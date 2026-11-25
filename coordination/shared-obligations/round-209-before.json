@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T16:59:57.936075Z",
+  "prepared_by": "Codex coordinator 01a21393-a424-7d43-a657-4cf2e35d306c",
+  "coordinator": "coordination/round-208.json#next_calls",
+  "coordinator_sha256": "b1089b536ad5fa8a3704f63bb0aeb82639fd92a1785b5778219699f8ca9a0469",
+  "call_ids": [
+    "odd-subgroup-indicator-deficit"
+  ],
+  "routes": {
+    "r209/odd-subgroup-indicator-deficit": {
+      "question": "On primes p=5 mod 8, can an odd-order multiplicative subgroup L⊂Q that is a local clique have its normalized indicator score tend to 1/8 along a cofinal sequence, or is its limsup uniformly below 1/8?",
+      "scope": "Use the R208 centered objective, h*, and its spatial leakage identity. Work with odd k=|L|, L−L contained in squares or 0, p=5 mod 8. Verify from the R208 referee the reduction to k~√p/2 and the mean cubic Legendre trace on L minus the identity; retain the sign of that mean. Seek a fixed loss via the actual arithmetic of L, L∪(−L) with only antipodal non-square differences, or the fact that squaring permutes L. Test exact moment or cyclotomic constraints and their joint compatibility, without simply assuming an unresolved square-root-scale character sum estimate. Distinguish all eligible primes from a density-one divisor exclusion or a fixed subgroup order. Derive what a genuine cofinal prime obstruction would imply for the full completion. Use both square-root controls and 125 as comparisons (state when a control does not meet the prime or odd-order hypotheses), reproduce p=37 and check actual larger prime subgroups where informative. Keep finite and asymptotic scopes separate. If a method merely reproduces the size coefficient 1/2 or restates leakage or the elliptic mean, stop and identify precisely what is missing.",
+      "remaining": "General large high-energy prime cliques remain. Within odd-order clique cosets only indicators at p=5 mod 8 remain as possible near-extremizers. Test their signed elliptic mean; bounded energy for all large cliques would be a separate sufficient condition."
+    }
+  },
+  "candidate_ids_by_call": {
+    "odd-subgroup-indicator-deficit": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One selected research lane, with no running research or audit from R208. R208 provides the identical subgroup block, the signed mode distinction, upper size coefficient 1/2 at primes 5 mod 8, and the Hasse size lower coefficient 1/2 for near-saturation. Its referee at q=37 supplies actual normalized order-three indicator −28/333 and nontrivial-mode 14/333; this finite comparison is not evidence at k~√p/2. R201 square witnesses use the full subfield group of even order; the two square-root classes control the free dual but do not satisfy the new odd-order prime hypotheses. Nonsquare 125 tests extension-field transfer. All these comparisons are against completed work, and R208’s original 41/97/401 primes are exclusively 1 mod 8. General large-clique energy bounds and weighted Frobenius estimates are different sufficient tests not dispatched alongside this one. No intercall shared candidate."
+}
