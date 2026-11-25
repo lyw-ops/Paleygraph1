@@ -1,0 +1,92 @@
+{
+  "round": 206,
+  "coordinator_chat": "01a21358-1f75-77f3-ae0b-b4d6a553289a",
+  "dispatch_status": "Research and the two-stage dispatch-blind and mathematical audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-205-acceptance.json",
+    "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+  },
+  "coordinator": {
+    "path": "coordination/round-205.json",
+    "sha256": "47de1d59b9b5a88e716633d9bc1d0b57aff281afa6861fd7176884fe9f3b1332"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-205.md",
+    "sha256": "2683fb5402c17b007e6d6ff697977600e5b699902f336538cb52026606ebff1c"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-206-before.json",
+    "sha256": "08f2104970be7d1fa53a6c40775f4cbfb13db9345617431e91b7fc1d3c12458f"
+  },
+  "lanes": [
+    {
+      "call_id": "matching-clique-profiles",
+      "mission_file": {
+        "path": "coordination/missions/round-206/matching-clique-profiles.md",
+        "sha256": "8359e47d8affd35f6311a08d5fed91b90515283f584cf84e9af4014aeadf4977"
+      },
+      "pending_candidate": "research/gpt-matching-clique-profiles-206.md",
+      "started_utc_epoch": 1795621800.37569,
+      "timestamp_role": "Captured immediately after watchdog allow and before actual request.",
+      "model": "gpt-6.2-astra",
+      "session_id": "/root/matching_clique_profiles_206",
+      "codex_thread_id": "01a21366-63f6-7422-8e5f-118b8a6697bb",
+      "status": "completed",
+      "actual_final_utc": "2026-11-25T16:02:53.603Z",
+      "completed_utc": "2026-11-25T16:02:53.689Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-matching-clique-profiles-206.md": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751",
+    "research/paley-206-clique-check.py": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r206-independent-4h73vxbm/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-matching-clique-profiles-206.md": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751",
+      "research/paley-206-clique-check.py": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9"
+    },
+    "blind_requested_utc_epoch": 1795622585.303851,
+    "codex_thread_id": "01a21372-4417-7ed1-b7a2-92b054d22bd6",
+    "blind_report": "research/gpt-isolated-audit-206.md",
+    "blind_prefix_bytes": 6171,
+    "blind_sha256": "27815317a0d7b5560032ea16d52edbdc2ef62c71b6ea2fa72a03e19e43a626bf",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T16:04:17.360Z",
+      "completed_utc": "2026-11-25T16:04:17.495Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "math_requested_utc_epoch": 1795622672.170157,
+    "actual_final_utc": "2026-11-25T16:13:48.728Z",
+    "completed_utc": "2026-11-25T16:13:48.869Z",
+    "final_report_sha256": "13e4e5de16d1fecd2e4caae61d6457404d0ca19120d9b9d82c5ce57051074ba8",
+    "independent_program_sha256": {
+      "research/paley-206-audit-check.py": "770d3a33f2454c89b6f48227b96c419bcbb7930f2cd59336459627fe53ad4349"
+    }
+  },
+  "final_review": {
+    "coordinator": "01a21367-671e-7be3-b63e-69b641d221e1",
+    "replays": [
+      {
+        "command": ".venv/bin/python -B research/paley-206-clique-check.py",
+        "exit_code": 0,
+        "source_sha256": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9",
+        "log_local": "/tmp/paley-r206-final-94c211cbb2d9.log",
+        "stdout_sha256": "e7182b3439de0ecf3db5567f4db0f75412548a152f8abd59cfe3f208213ed830"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-206-audit-check.py",
+        "exit_code": 0,
+        "source_sha256": "770d3a33f2454c89b6f48227b96c419bcbb7930f2cd59336459627fe53ad4349",
+        "log_local": "/tmp/paley-r206-referee-770d3a33f245.log",
+        "stdout_sha256": "dca8602622fa71ac42a5c13b04abf435aa466edae567b558e75ff68fde5dfc0f"
+      }
+    ],
+    "evidence": "Verified actual research and both CLI final/task_complete pairs, initial isolated inputs and absence of tool calls before the blind assessment. Earlier research sources are frozen. Replays use the final bytes of both programs."
+  }
+}

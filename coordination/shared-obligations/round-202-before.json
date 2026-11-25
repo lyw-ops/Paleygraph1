@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T14:30:24.800227Z",
+  "prepared_by": "Codex coordinator 01a21318-6db4-79b2-ba1b-9d0a32a2c2f8",
+  "coordinator": "coordination/round-201.json#next_calls",
+  "coordinator_sha256": "80b8475573696b80f62989eef1de09bc93118d41bffb3de5422d14c32c6a9cce",
+  "call_ids": [
+    "free-nonedge-support"
+  ],
+  "routes": {
+    "r202/free-nonedge-support": {
+      "question": "How many independently adjustable positional nonedge inverse pairs can be necessary for a fixed fractional saving in the prime codegree completion? Let c_s(q) be the infimum of lambda_max over E+t(C-E)+bB+D where D is real inversion-even circulant, supported on at most s freely chosen inverse pairs in the nonedge row, including any singleton. Optimize the support as well as all real entries and t,b, separately at every field. Prove or disprove c_s(p)/p→1/8 for every s(p)=o(sqrt(p)). A smaller genuinely growing uniform budget or a construction beating this scale is informative. This is a question about the structure of successful unrestricted certificates.",
+      "scope": "Start with an archive and source check for positional modifications of this completion. Test the proposed scaling on primes p≡1 mod 4; square controls in both root classes are already settled even for free entries, and 125 supplies an odd-extension control. A possible approach is to spread R201's balancing measure over four full-character neighborhoods, cancel the chosen entries exactly in positional coordinates and certify positivity and both global slopes after repair. Check nontrivial positional coefficients uniformly, possible exceptional points or translates, the trivial frequency and the cost of repair. R6's even modes alone may leave a large positional coefficient at minus one. Cite original uniform inputs or retain a conditional result. Use optimization for a few exact small cases or a validated lower/upper bracket, include an order beyond 401 if feasible, and label heuristic support selections as upper certificates only. Per-row positional support, unrestricted magnitudes, not a bound on rank or on total matrix entries. No necessity for ETH26 is claimed.",
+      "remaining": "cand:free-codegree-prime-saving asks whether the unrestricted completion has limsup cost/p<1/8 on primes. It is a sufficient construction for fixed theta gain; its necessity for the theta target is unknown. The proposed call tests the number of freely modifiable positional nonedge inverse pairs required for a saving."
+    }
+  },
+  "candidate_ids_by_call": {
+    "free-nonedge-support": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One new research lane, no other active research or audit. R201 supplies the global-column barrier and exact finite free comparisons. R6 and R23 supply field-size corners rather than sharp positional coefficient control. R23 full-character convolution bounds and R6 fixed-test rank arguments might supply the missing dispersed probability and coefficient bound. R199 counts another variable (masked Fourier characters); check its explicit rate but do not transfer it without proof. All sparse support search, same-field s=0 and free baselines, arithmetic rarity and both root-class square controls belong to this call. The unrestricted primal can certify an upper bound only when its chosen support is admissible. R201’s 97 and 401 are fixed baselines; use a held-out order if computing. R49 explicitly records the alternate density-one result."
+}

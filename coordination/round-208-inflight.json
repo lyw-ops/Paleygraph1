@@ -1,0 +1,125 @@
+{
+  "round": 208,
+  "coordinator_chat": "01a21393-a424-7d43-a657-4cf2e35d306c",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-207-acceptance.json",
+    "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+  },
+  "coordinator": {
+    "path": "coordination/round-207.json",
+    "sha256": "e19bc827666f23547ef7dbdf881eb7e7131301af26c4ee2af8d74ca591bbf1ae"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-207.md",
+    "sha256": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-208-before.json",
+    "sha256": "ccaeb0c25ee5c41941fe7e84751c6286df659f2ad579463fcb7696afce89f8b5"
+  },
+  "lanes": [
+    {
+      "call_id": "clique-supported-completion-dual",
+      "mission_file": {
+        "path": "coordination/missions/round-208/clique-supported-completion-dual.md",
+        "sha256": "6ad2f60c7e5e10cfcc09fc757183217754c9bf6913699b1351bffbcfb3fbb0fe"
+      },
+      "pending_candidate": "research/gpt-clique-supported-completion-dual-208.md",
+      "started_utc_epoch": 1795624818.271332,
+      "timestamp_role": "Sampled after watchdog allowed the launch, immediately before the spawn request.",
+      "session_id": "/root/clique_completion_208",
+      "codex_thread_id": "01a21394-700d-7122-b3ad-7cd35cb8cf84",
+      "session_meta_utc": "2026-11-25T16:40:26.880Z",
+      "model": "gpt-6.2-astra",
+      "status": "completed",
+      "actual_final_utc": "2026-11-25T16:48:52.662Z",
+      "completed_utc": "2026-11-25T16:48:52.726Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/paley-208-clique-check.py": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r208-independent-62h_w1hd/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/paley-208-clique-check.py": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a"
+    },
+    "blind_requested_utc_epoch": 1795625340.760712,
+    "codex_thread_id": "01a2139c-4f93-7360-9431-a69cdb0c06f7",
+    "blind_report": "research/gpt-isolated-audit-208.md",
+    "blind_prefix_bytes": 5555,
+    "blind_sha256": "2a61113ea592e1e21b81c6156ac44df5698bc7a180eec847d4e76474e1ed935d",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T16:50:06.444Z",
+      "completed_utc": "2026-11-25T16:50:06.634Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "coordination/checkpoints/round-207.md": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f",
+      "coordination/drafts/round-208-dependency-assessment.json": "6d0055a350f8077066acac99318c8ad0efbf2b5b9af314e5f9c967ec04e0c9ef",
+      "coordination/missions/round-208/clique-supported-completion-dual.md": "6ad2f60c7e5e10cfcc09fc757183217754c9bf6913699b1351bffbcfb3fbb0fe",
+      "coordination/round-207.json": "e19bc827666f23547ef7dbdf881eb7e7131301af26c4ee2af8d74ca591bbf1ae",
+      "coordination/round-208-inflight.json": "350f1117e0191d4cc5a2df863ecffba0101f9fc8d24b0fdb125e0a51db75d7da",
+      "coordination/shared-obligations/round-208-before.json": "ccaeb0c25ee5c41941fe7e84751c6286df659f2ad579463fcb7696afce89f8b5",
+      "references/hanson-petridis.pdf": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f",
+      "references/hanson-petridis.txt": "361181f47d823210adf6a74733473440b2e4576674b9050fb21112f2453c4cdf",
+      "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+      "research/gpt-dense-codegree-square-207.md": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36",
+      "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+      "research/gpt-isolated-audit-207.md": "6ee6ef6b0d045e5429ff923999b7c8872e95a1a1ec5be2e7c017820d8dbf56bf",
+      "research/native-claude-audit-201.md": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93",
+      "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+      "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+      "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7",
+      "research/paley-195-whp-lp.py": "cc2cff16250800389997be2df50e1974ed37cd75815d4947bfaf6e43ae96a91e",
+      "research/paley-201-audit-check.py": "bf67b3fa245ca4d6fb7d06e3ed162c90ec47280b92705c37fd22b9370a4fe2d7",
+      "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+      "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+      "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+      "research/round-195-acceptance.json": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d",
+      "research/round-201-acceptance.json": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b",
+      "research/round-202-acceptance.json": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c",
+      "research/round-206-acceptance.json": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b",
+      "research/round-207-acceptance.json": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab",
+      "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+    },
+    "math_brief_sha256": "a106294a309d0da25083266504b9b21c81fd85266c7cd3c31d52a134c12cabcc",
+    "math_requested_utc_epoch": 1795625416.254138,
+    "actual_final_utc": "2026-11-25T16:58:20.294Z",
+    "completed_utc": "2026-11-25T16:58:20.376Z",
+    "final_report_sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+    "independent_program_sha256": {
+      "research/paley-208-audit-check.py": "1e8b0449a376411b61e3f6791761d74c0dd84da71c4fd8f2437f105b4a8bc7dd"
+    }
+  },
+  "final_review": {
+    "coordinator": "01a21393-a424-7d43-a657-4cf2e35d306c",
+    "replays": [
+      {
+        "command": ".venv/bin/python -B research/paley-208-clique-check.py",
+        "exit_code": 0,
+        "source_sha256": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a",
+        "log_local": "/tmp/paley-r208-final-study-34d5cf0052dd.log",
+        "stdout_sha256": "71c8735932f0578b1a0d37c4fbf65575849712fd389f86106326e7ae8600e81a"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-208-audit-check.py",
+        "exit_code": 0,
+        "source_sha256": "1e8b0449a376411b61e3f6791761d74c0dd84da71c4fd8f2437f105b4a8bc7dd",
+        "log_local": "/tmp/paley-r208-referee-1e8b0449a376.log",
+        "stdout_sha256": "eee56356ee4a108ee24a5224cf4f78ccc96f0ad325656963ce61a9bc8d0179f3"
+      }
+    ],
+    "evidence": "Actual final and task-complete events checked for the research and both referee phases. Dispatch material was unlocked only after verifying the first final verbatim and the absence of tool calls, and recording its hash. Both programs were replayed from their frozen final sources."
+  }
+}

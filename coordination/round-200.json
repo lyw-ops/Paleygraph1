@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "round": 200,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a21308-f924-7b40-a113-0c72e22e1dd0 after independent Fable audit and final source replays. Agent assessment.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-199-acceptance.json",
+      "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+    },
+    "current": {
+      "path": "research/round-200-acceptance.json",
+      "sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+    }
+  },
+  "changes": [
+    {
+      "id": "upper-half",
+      "route": "Exact Hoffman equality on the upper side",
+      "effect": "removed",
+      "before": "R199 left open whether optimized finite Hoffman equality can persist along a sequence of eligible primes.",
+      "after": "For every prime p ≡ 1 mod 4 with p≥13, theta_+(p)<H_p. At five there is equality. All odd square orders attain H_(r²)=r−1. At 125 the inequality is strict. The all-prime equality question is closed. The proof combines a uniform multiplicity bound of 78 with exact modular checks below the analytic threshold. Equation (5) gives an explicit positive additive gap for p>24649.",
+      "remaining": "cand:theta-plus-upper-primes requires theta_+(p)≤(1+o(1))sqrt(n) for n=(p−1)/2. Even a fixed δ>0 with theta_+(p)≤(1−δ)sqrt(p) eventually remains open. Control of just the exact spectral edge allows a vanishing relative gap.",
+      "evidence": [
+        {
+          "path": "research/round-200-acceptance.json",
+          "sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+        },
+        {
+          "path": "research/gpt-hoffman-strictness-200.md",
+          "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+        },
+        {
+          "path": "research/native-claude-audit-200.md",
+          "sha256": "0595045b209d395a5e21ae36fc0bb61bf3abdaf51593a3e2a03e0af535fb4587"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "Complementary upper estimate for the lower side",
+      "effect": "unchanged",
+      "before": "The unrestricted prime minus theta upper estimate was open.",
+      "after": "R200 estimates the plus optimum relative to its constant dual. It supplies no sharper upper estimate on the minus optimum.",
+      "remaining": "cand:theta-minus-upper-primes requires theta_-(p)≤(1+o(1))sqrt(n) along all eligible primes, giving the matching lower side by theta_+ theta_-=n. Both classes of odd square controls satisfy the desired direction.",
+      "evidence": [
+        {
+          "path": "research/round-200-acceptance.json",
+          "sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+        },
+        {
+          "path": "research/round-199-acceptance.json",
+          "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Move from exact edge equality to a test which can decide a leading-constant question. The public second-moment inequality gives a numerical target for a feasible construction, and the published obstruction to sublinear completion cost leaves an interval up to p/8 to investigate. The necessity of this construction for the theta target is unknown.",
+  "next_calls": [
+    {
+      "id": "codegree-completion-test",
+      "priority": 1,
+      "change_id": "upper-half",
+      "question": "Can a completion of the edge codegree residual with two free real coefficients yield a fixed fractional improvement on the prime upper side? For the plus adjacency A on Q, n=(p-1)/2, d=(p-5)/4, set C=A^2-(d^2/n)J-(d-d^2/n)I, E=A∘C (entrywise), and B=J-I-A. Determine whether limsup_p inf_{t,b real} lambda_max(E+t(C-E)+bB)/p < 1/8, or prove a barrier for that family. Both coefficients can depend on p.",
+      "why_now": "R200 tests exact equality at a single spectral edge. A leading-constant gain needs a different test. Jig #7 statements 5 and 6 give the second-moment ceiling 2+sqrt(p/2+4c) for every valid completion. Statement 18 reports an ordinary obstruction to c=o(p), specifically c>p/192 at p>=1024, which leaves the fixed-gain threshold p/8 open. Read the current primary text at https://jig.so/p/7?s=6 and https://jig.so/p/7?s=18. R198 (4) uses the codegree on edges but tests one scalar inequality. Here C-E and B can vary on nonedges while every specified edge value is preserved. Check for an existing result before treating this as a new test.",
+      "scope": "A method-feasibility test. The existence of this restricted completion is a sufficient condition with unestablished necessity. Do not make it a new required estimate for Problem 26. Verify the graph orientation, diagonal and trace normalization, zero frequency and all nontrivial Fourier modes. Compare t=0 and t=1, with b free, to the optimized two-parameter family and, at a few modest orders, to the unrestricted completion if it distinguishes failure mechanisms. Work with the actual inverse-even circulant data, controlling all frequencies. Include squares with roots from each class mod 4 and 125. Distinguish finite certified intervals from diagnostics, a cofinal subsequence from all primes, and a bound for this family from a bound for all completions. Do not duplicate the public c=o(p) obstruction or the R198 scalar calculation. An unconditional asymptotic gain needs genuine prime versus square input. Check the trivial character separately, include both primal and dual bounds for a rigorous barrier, and compute a cheap all-mode comparison before any long proof attempt. If the optimum already has a cofinal barrier by an existing result, identify the result and stop. An archived or public bound on a different class of completions does not establish that barrier.",
+      "if_yes": "An unconditional limsup below 1/8 on primes proves a fixed saving for ordinary theta_+/sqrt(p) by the public second-moment inequality. Record the actual coefficient, whether the construction verifies all modes and its exact field coverage. This alone would not prove the lower side or the target constant.",
+      "if_no": "A rigorous cofinal prime barrier at 1/8 rules out this two-parameter family for uniform gain. Retire it. State whether freer completions survive and identify which simultaneous frequencies cause the obstruction. An equality for a square or failure at finitely many primes does not refute the prime limsup.",
+      "if_inconclusive": "Return the decisive verified prime and square comparisons and identify the first unresolved simultaneous-frequency bound. If only a new stronger equidistribution assumption, a restatement of the full LP, or another copy of a fixed-support obstruction remains, retire the proposal and reassess the lower half.",
+      "inputs": [
+        {
+          "path": "research/round-200-acceptance.json",
+          "sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+        },
+        {
+          "path": "research/gpt-neighbourhood-projectors-198.md",
+          "sha256": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        },
+        {
+          "path": "research/gpt-hoffman-strictness-200.md",
+          "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+        },
+        {
+          "path": "research/native-claude-audit-200.md",
+          "sha256": "0595045b209d395a5e21ae36fc0bb61bf3abdaf51593a3e2a03e0af535fb4587"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

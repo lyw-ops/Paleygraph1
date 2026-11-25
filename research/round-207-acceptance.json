@@ -1,0 +1,105 @@
+{
+  "round": 207,
+  "accepted_at_utc": "2026-11-25T16:38:22.270442+00:00",
+  "previous": "research/round-206-acceptance.json",
+  "previous_sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-206.json",
+    "sha256": "674b481d9b9ee56c7c0e72b6aff2b2bbd856a77aa928c65f6dc301b7002efbd8"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21384-c27e-7960-859b-6ff96a068157 after the independent same-model GPT review and final-byte replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a2137e-25eb-74d1-bfd8-c29a3c54e733"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "GPT",
+      "thread": "01a21385-71ca-7d11-a0f5-36e6e26b0766"
+    },
+    {
+      "role": "independent re-review of the exceptional-character correction",
+      "provider": "GPT",
+      "thread": "01a21391-53e8-7490-ac4b-48483c447fff"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-dense-codegree-square-207.md": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36",
+    "research/paley-207-codegree-check.py": "0af0b01b84c682fa8e148749a914994d69f35ca4086a39529e001ae9317bd1da",
+    "research/gpt-isolated-audit-207.md": "6ee6ef6b0d045e5429ff923999b7c8872e95a1a1ec5be2e7c017820d8dbf56bf",
+    "research/paley-207-audit-check.py": "8e313e73cf49d231521e14a9f9bce7ea11fb3a796809cb872f5d3e4bb143e3e2",
+    "coordination/checkpoints/round-207-laurent-correction.md": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d",
+    "research/gpt-laurent-rereview-207.md": "65f3b488c79bc6fc5ef8c0454e7cc3e0cbea65ed4871f240fa5be16195e93c1d"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+  },
+  "context_sha256": {
+    "research/round-201-acceptance.json": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/native-claude-audit-201.md": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93",
+    "research/round-202-acceptance.json": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c",
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/round-195-acceptance.json": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d",
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+  },
+  "coordination_sha256": {
+    "coordination/round-206.json": "674b481d9b9ee56c7c0e72b6aff2b2bbd856a77aa928c65f6dc301b7002efbd8",
+    "coordination/checkpoints/round-206.md": "9fcc2a844e62d2d43c4378a8fac7d129220c9ae73fcb0738f18bb2ebd091f78f",
+    "coordination/missions/round-207/dense-codegree-square.md": "c8162ddc7bcaf88c8b6bb957c67ecc7b0238a2e0bfc3ac95042f643dc18686d2",
+    "coordination/shared-obligations/round-207-before.json": "e43077c730768df734c2e75ef7a22dacf317da065802bd223c74b19362790713",
+    "coordination/shared-obligations/round-207-after.json": "924189271b66b2a9c4e514c07a7f9ec608eabd45316596f589da07da18d3adb7",
+    "coordination/drafts/round-207-dependency-assessment.json": "310aa3ce71489fff644dd9c1e9f188115b5b8fcb3383d40d2c1effbd80662a01",
+    "coordination/drafts/round-207-closeout-assessment.json": "045e1b20857716b729494c5d7bea01ecee2a0030bb1138a69c4910cdc5988900",
+    "coordination/round-207-inflight.json": "a5ff49b37407047603326567063ea04b7d247be80bc746a68c293b2795ff31f6"
+  },
+  "primary_reference": {
+    "title": "Nicholas M. Katz, Convolution and Equidistribution",
+    "url": "https://web.math.princeton.edu/~nmk/mellin331.pdf",
+    "sha256": "af8a4d93b7795a046480949464621224424060e16d26a3fcca3bcecf12d0aa14"
+  },
+  "main_ranked_closeout": [
+    "Retire the three-parameter masked-square family for a fixed asymptotic saving with the stated exceptional-character correction.",
+    "Test clique-supported dual vectors for the unrestricted completion at eligible primes. A cofinal obstruction in this subclass would settle the free route negatively. A proven gap in this subclass would exclude the square-type witness on primes and leave the general PSD cone open."
+  ],
+  "proof_scope": [
+    "For odd q≡1 mod 4, S equals qU/64+(2c/√q)F+((q/64−c²)/√q)B with c=1/4−1/n and U=B(τ²−q)/q^(3/2). The full masked Mellin formula includes t_P(1)/2=−1/(2q^(3/2)). The two sign-twisted lifts are dual. The four rank-two factors have joint SL₂⁴ and the independent derived SL₃ kernel suffices for conditional zero first moments in every determinant coset.",
+    "With negative tests interpreted via the convolution dual and raw compact traces reinstated, the fixed-word weight and rank bounds are uniform in the growing odd fields. Each of four limiting old slope corners has actual witnesses of both signs for the third slope. Interpolate to make that slope exactly zero, then mix the four resulting distributions inside the old slope rectangle to cancel the other two exactly. Together with the existing all-frequency upper certificate this yields c₃(q)/q→1/8 for arbitrary field-dependent coefficients.",
+    "Two implementations with outward arithmetic certified all eight pairs of intervals. The normalized optima agree exactly at 25 and 49. The three-column cost strictly improves on two columns at 125,41,97,401,1009,9413. At 97 the two and three column intervals are [0.12500977,0.12500978] and [0.12100367,0.12100368]. At 401,1009,9413 both exceed 1/8."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The three columns are exhausted. No bound for a family with higher-degree or arbitrarily many columns, for sparse perturbations around the three-column family, or for arbitrary nonedge entries at primes follows.",
+    "Unrestricted prime saving, both sharp one-letter theta bounds, matching and ordinary conflict-theta fixed gains, and ETH Problem 26 remain open."
+  ],
+  "independent_review": [
+    "The fresh mathematical referee received the frozen study and checker for a tool-free blind phase with a verbatim frozen final. After lock the same session received the dispatch records, R201/R202 inputs and the hash-pinned Katz original. Its block-by-block check found the negative Laurent issue. All eight finite controls were rebuilt independently using finite-field counts, cosine enclosures and interval dual systems. The two checkers share the field list, HiGHS proposals and FLINT/Arb, and the coordinator replayed their final bytes. See inflight for the actual session IDs, terminal times, hashes and logs.",
+    "A fresh third GPT session independently re-reviewed the separate Laurent correction against the fixed Katz text. It confirmed the two exceptions, the scalar sign on the dual Jacobi line, bounded raw compact traces, field-uniform rank control and exact zeroing of the actual slopes. It supported the full stated three-parameter limit."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-207-codegree-check.py",
+      "exit_code": 0,
+      "source_sha256": "0af0b01b84c682fa8e148749a914994d69f35ca4086a39529e001ae9317bd1da",
+      "log_local": "/tmp/paley-r207-final-study-0af0b01b84c6.log",
+      "stdout_sha256": "c8139aeb4a6d9732f7ab834d903c8cc168c291a19e420a19c498f2e4214d72e7"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-207-audit-check.py",
+      "exit_code": 0,
+      "source_sha256": "8e313e73cf49d231521e14a9f9bce7ea11fb3a796809cb872f5d3e4bb143e3e2",
+      "log_local": "/tmp/paley-r207-referee-8e313e73cf49.log",
+      "stdout_sha256": "94d2ee4e6153ddd4cdf578b51533ebe8b0cc92af9b28f081b7a2ed5c0c7ac06b"
+    }
+  ]
+}

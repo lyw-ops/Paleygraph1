@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T16:40:15.356603Z",
+  "prepared_by": "Codex coordinator 01a21393-a424-7d43-a657-4cf2e35d306c",
+  "coordinator": "coordination/round-207.json#next_calls",
+  "coordinator_sha256": "e19bc827666f23547ef7dbdf881eb7e7131301af26c4ee2af8d74ca591bbf1ae",
+  "call_ids": [
+    "clique-supported-completion-dual"
+  ],
+  "routes": {
+    "r208/clique-supported-completion-dual": {
+      "question": "Does the R201 fully free completion dual admit a sequence with normalized objective tending to 1/8 through eligible primes using one normalized vector supported on a clique of the local graph, or is the limsup for all such vectors strictly below 1/8?",
+      "scope": "For Q the nonzero squares, H its local Paley graph and C=A²−(d²/n)J−hI as in R201, take the supremum of v*Cv over unit vectors supported on a clique K in H. Establish the exact connection to translation averages of vv* and convex mixtures, and to the largest eigenvalue of the specified principal block. On a clique E and C agree. Include arbitrary signed real weights; justify the complex case and shifts if used. Compare the known subfield vector in BOTH square-root classes, the nonsquare 125, and eligible primes. Determine what elementary row bounds (off-diagonal elliptic trace) and Hanson–Petridis on K∪{0} already imply, including an explicit necessary clique size for near-saturation. Investigate use of the actual clique constraints, such as the finite-field character sums on edges and simultaneous common-neighborhood restrictions, or a quantitative prime-field uncertainty estimate on that support. Exhibit a separating inequality with uniform slack, or an actual cofinal feasible witness. State precisely if a proposed strengthening instead assumes an unresolved Paley clique bound. For finite comparisons, enumerate maximal cliques up to symmetry or certify the part covered, bound their principal eigenvalues outward and compare with a certified full optimum at the same order. Report any structural gap between clique mixtures and the full signed PSD cone. A finite gap, an indicator-only result, a square witness or lack of pure Jacobi phases is insufficient for an all-prime conclusion. Stop if the remaining input merely restates two-ended dispersion for this subclass. Preserve unrelated files.",
+      "remaining": "cand:free-codegree-prime-saving remains a limsup strictly below 1/8 through all eligible primes. A cofinal sequence of feasible free duals approaching 1/8 would rule it out. The proposed clique-supported test targets actual feasible duals."
+    }
+  },
+  "candidate_ids_by_call": {
+    "clique-supported-completion-dual": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research call. R207 research and both independent audits have completed. R201 supplies the unrestricted primal and dual (finite comparisons must use the identical order, centered C and q normalization) and the subfield witness for squares in both root classes. Its primal upper bounds alone do not certify a gap above a clique maximum: obtain a feasible lower certificate for the full dual as well. At 125 compare both cones on that same nonsquare extension, separately from the sequence of eligible primes. R202 gives the two-ended dispersion criterion for the general dual, and R195 uses clique-supported signed vectors but optimizes the all-ones quadratic form. R207's restricted three-column limiting value is an upper-side benchmark and cannot be used as a feasible full lower witness. Evaluation of the clique class, its arithmetic size constraints and same-order full optimum are intentionally one assignment; no active concurrent call or shared estimate between calls."
+}

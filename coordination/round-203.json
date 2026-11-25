@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "round": 203,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2132b-c05c-7473-8f91-d8586acb71a6 after independent same-model-family GPT review and two local final-script replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-202-acceptance.json",
+      "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+    },
+    "current": {
+      "path": "research/round-203-acceptance.json",
+      "sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983"
+    }
+  },
+  "changes": [
+    {
+      "id": "two-letter",
+      "route": "Two-letter necessary test for lower-side theta",
+      "effect": "removed",
+      "before": "It was open whether two bounded fibres suffice to force the asymptotic cap.",
+      "after": "All fibres satisfy |C|≤n+(32+o(1))√q; the relative bound alone follows from classical fractional packing and localization. Bounded energy further forces a 3/4 asymptotic cap for nonmatchings, and d≤√q/64 forces the eventual exact cap.",
+      "remaining": "The two-letter upper test is settled. cand:theta-minus-upper-primes still asks for θ(H)≤(1+o(1))√n. Exact unrestricted finite excess, a separate question, would require high fibres.",
+      "evidence": [
+        {
+          "path": "research/round-203-acceptance.json",
+          "sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983"
+        },
+        {
+          "path": "research/gpt-local-strong-square-fibres-203.md",
+          "sha256": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce"
+        },
+        {
+          "path": "research/native-claude-audit-203.md",
+          "sha256": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "Direct upper-side theta certificate",
+      "effect": "unchanged",
+      "before": "Pointwise strictness was known; every fixed proportional prime gain remained open.",
+      "after": "No asymptotic lower construction for code size beyond n/2 was obtained. A gain in the opposite direction on actual code size would now supply a sufficient certificate for upper theta.",
+      "remaining": "cand:theta-plus-upper-primes still requires θ(overline H)≤(1+o(1))√n; even the earlier fixed proportional milestone for all eligible primes is open.",
+      "evidence": [
+        {
+          "path": "research/round-203-acceptance.json",
+          "sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/round-200-acceptance.json",
+          "sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+        }
+      ]
+    },
+    {
+      "id": "completion-support",
+      "route": "Unrestricted codegree completion",
+      "effect": "unchanged",
+      "before": "After R202 the strictly sub-1/8 normalized free limsup at primes remained open.",
+      "after": "This round concerns independent codes. The sparse completion obstruction and dense free question persist.",
+      "remaining": "cand:free-codegree-prime-saving concerns all nonedge positions and prime-field dispersion in the full dual.",
+      "evidence": [
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Switch from the settled asymptotic upper bound on two-letter codes to a construction which, if successful, proves a fixed proportional upper-side theta gain. The selected scope is a partial matching and the first benchmark is n/2.",
+  "next_calls": [
+    {
+      "id": "partial-matching-gain",
+      "priority": 1,
+      "change_id": "two-letter",
+      "question": "Can arbitrary partial matchings C⊂H⊠H attain |C|≥(1/2+ε)n for some fixed ε>0 at all sufficiently large primes p≡1 mod 4? Seek a construction or an inverse bound. If general rigidity is out of reach, obtain a discriminating obstruction beyond the rational-graph screen, such as an explicit growing-complexity range.",
+      "why_now": "R203 settles the unrestricted upper test for the lower side. The opposite inequality on the size of an explicitly constructed code supplies a certificate for the upper side: θ(H)≥√|C| and θ(overline H)=n/θ(H). A nonsquare affine line with a nonzero intercept gives exactly n/2 words at each eligible prime. Beating this baseline by a fixed fraction gives the first proportional gain θ(overline H)≤(1−δ)√p at those primes. The two-sided endpoint dispersion question for free completions would otherwise still require new prime-specific input.",
+      "scope": "For distinct words of a matching, independence permits one or two nonsquare differences. R203 implies at most √p·|C| ordered double nonsquares, so after scaling one coordinate by a nonsquare the map preserves difference signs for all but O(p^{3/2}) ordered pairs at linear size. Retain the exact one-sided prohibition. Test applicability of partial/robust quadratic-character preserver or direction results, including their density and error thresholds. A global affine sign-reverser with nonzero intercept has exactly n/2 words in Q². A structural theorem forcing o(p) deviations from such a line at densities >1/4 would rule out fixed matching gain; a positive construction must evade it. The R203 auditor separately screened bounded-degree rational graphs (see audit supplement), and Kim–Yip–Yoo arXiv:2405.09319 Theorem 1.4 concerns admissible symmetric polynomials. Do not merely reprove that rational screen. If needed, test a genuine extension: uniform p-dependent reducible plane curves with an explicit increasing degree bound, using normalization, odd divisors, cross-component correlations, singularities, vertical/horizontal projections and inseparability as applicable. Distinguish a fixed-degree bound from an arbitrary-matching bound. No assumption that Q has a nontrivial anti-automorphism. Independent finite anchor matchings: p=13 has six pairs (1,1),(3,3),(4,9),(9,4),(10,12),(12,10); p=17 has seven (1,1),(2,4),(4,9),(8,2),(9,8),(13,15),(16,13). Check signs and fibre degrees independently, compare both square classes and one odd extension, and identify whether finite upper bounds are exact. Restricting to matchings is a sufficient construction for the upper milestone, and other codes and theta certificates remain open.",
+      "if_yes": "For a fixed gain at every sufficiently large eligible prime derive the resulting δ with correct normalization and retain the other half. If evidence only covers a subsequence, give the corresponding restricted conclusion. An explicit prime-by-prime exact certificate can be audited independently.",
+      "if_no": "An all-matching ceiling (1/2+o(1))n rules out this certificate class; list any restricted degree, algebraic or density cases actually proved and keep open the larger cases. Rule out a uniform claim or a limsup only to the extent justified by the quantifiers.",
+      "if_inconclusive": "Specify the precise density/error regime lacking a rigidity theorem, together with a quantified, genuinely new obstruction or a counterexample to that mechanism. A finite code or an abstract graph model cannot decide the prime limit.",
+      "inputs": [
+        {
+          "path": "research/round-203-acceptance.json",
+          "sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983"
+        },
+        {
+          "path": "research/gpt-local-strong-square-fibres-203.md",
+          "sha256": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce"
+        },
+        {
+          "path": "research/native-claude-audit-203.md",
+          "sha256": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        }
+      ]
+    }
+  ]
+}

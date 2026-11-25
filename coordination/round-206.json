@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "round": 206,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a21367-671e-7be3-b63e-69b641d221e1 after the isolated same-family GPT mathematical review and exact-source local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-205-acceptance.json",
+      "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+    },
+    "current": {
+      "path": "research/round-206-acceptance.json",
+      "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+    }
+  },
+  "changes": [
+    {
+      "id": "matching",
+      "route": "Conflict-clique cuts and one-letter stable-set profiles",
+      "effect": "new_obstruction",
+      "before": "R205 excluded a particular 29 full-size witness. Whether every row failed rectangle cuts or stronger inequalities was unknown. At 125 the integer matching was in [32,52].",
+      "after": "At q=17,29 some full-size rows of sizes 8,14 satisfy exact stable-set-polytope membership for all one-letter clique profiles, hence also the associated theta-body and rectangle conditions. The translated crosses exclude every full-size overlap row at both orders. All conflict cliques plus all profiles have exact fractional maxima 7 and 13 respectively; the accepted integral maxima are 7 and 12. Ordinary conflict theta equals 8 and 14. The order-29 size-13 row and all its cuts are finite evidence. A conflict clique decomposes into a central product between universal projection vertices, with two arms whose assignments to distinct columns require pairwise cross-adjacency. For symmetric nonnegative weights the maximum is a finite maximization over core cliques with independent complete-bipartite splits of each arm. At q=125 a rational feasible size-52 row has maximum off-origin clique mass 991565/1000000 and all one-letter STAB profiles. The integer matching cap from R205 remains 52, and the known matching lower bound is 32. For the strengthened real optimum the certified range is [52,52.77216]; its exact value is unresolved. Square controls q=25,49 attain 9,16.",
+      "remaining": "The all-clique tests preserve the R205 additive square-root witness. They neither construct an integral gain of fixed proportion nor upper-bound ordinary conflict theta. At 125 general integral matchings remain in [32,52]; the upper 67 for unrestricted two-letter codes is a different quantity.",
+      "evidence": [
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        },
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/gpt-matching-clique-profiles-206.md",
+          "sha256": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751"
+        },
+        {
+          "path": "research/gpt-isolated-audit-206.md",
+          "sha256": "13e4e5de16d1fecd2e4caae61d6457404d0ca19120d9b9d82c5ce57051074ba8"
+        }
+      ]
+    },
+    {
+      "id": "fractional",
+      "route": "Fractional matching witnesses over growing primes",
+      "effect": "new_obstruction",
+      "before": "The R205 row had square-root additive excess over n/2. Its behavior under the full clique family on primes was unknown.",
+      "after": "At all sufficiently large primes p≡1 (mod 4), the R205 explicit nonnegative row of objective n/2+√p/2+O(1) survives every conflict-clique inequality. The prime argument uses Hanson–Petridis Theorem 1.2 and Corollary 1.5 on differences of cliques augmented with field zero, uniform three-shift quadratic character estimates for crosses, and the clique decomposition. It does not establish STAB membership of all profiles asymptotically.",
+      "remaining": "cand:matching-conflict-fractional-gain requires an ordinary row with objective at least (1/2+ε)n throughout sufficiently large eligible primes. The survival of one additive witness under stronger cuts does not decide this.",
+      "evidence": [
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        },
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/gpt-matching-clique-profiles-206.md",
+          "sha256": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751"
+        },
+        {
+          "path": "research/gpt-isolated-audit-206.md",
+          "sha256": "13e4e5de16d1fecd2e4caae61d6457404d0ca19120d9b9d82c5ce57051074ba8"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary one-letter theta and the dense free completion",
+      "effect": "unchanged",
+      "before": "Both sharp one-letter prime bounds and a fixed saving on the full codegree completion were open.",
+      "after": "R206 gives no new leading constant. R201 and R202 retire two global columns and o(√p) freely changed pairs. The R202 referee suggested a dense nonlinear column; its optimized spectral effect has not been determined.",
+      "remaining": "cand:free-codegree-prime-saving asks for a prime limsup below 1/8. A successful three-parameter subfamily would imply a sufficient upper-side milestone. The sharp one-letter estimates remain separate.",
+      "evidence": [
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        },
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the dense nonedge column given by the centered codegree squared pointwise in the R201 free-completion objective. The R202 referee proposed this full-support direction but did not evaluate it. Its positive outcome gives a direct upper-side milestone, whereas the integral matching cuts tested in R206 only constrain true matchings.",
+  "next_calls": [
+    {
+      "id": "dense-codegree-square",
+      "priority": 1,
+      "change_id": "prime-theta",
+      "question": "For primes p≡1 mod 4, can a dense free nonedge column proportional to the pointwise square of the centered codegree give a fixed saving below the spectral-completion threshold 1/8, or can this entire three-parameter family be ruled out?",
+      "why_now": "The R202 referee proposed this explicit column but did not test it. Its formula is defined on every nonedge and is allowed a free amplitude. The R202 bound for o(√p) modified locations alone does not determine its effect. R206 tests necessary constraints on integral matchings; this test instead feeds the existing sufficient upper-side theta inequality directly.",
+      "scope": "Use R201 normalization Q, n, A, B, C, E, F=C−E. Let S have zero diagonal, equal C_ij²/√q on B-entries and zero elsewhere. Study the infimum over all real t,b,s of λmax(E+tF+bB+sS)/q, allowing coefficients to vary with q. Subtracting any constant times B from S only changes coordinates. Distinguish entrywise squaring on nonedges from matrix multiplication and transform products. First identify exact affine redundancies, exceptional trivial and small-order frequencies, twists, polynomial weights, possible punctual terms and the R201 comparison. In the arithmetic analysis compare the full masked trace with the source theorems for Mellin transforms and local/geometric monodromy; do not assume a new trace factor is independent of the old corners. Explore whether an exact or limiting dual cancels the new slope while preserving the former objective; corner splitting and degeneracy must handle unbounded coefficients. Conversely a positive result needs a feasible primal uniformly on all sufficiently large eligible primes. Separate a cofinal obstruction from an all-prime limit; density-one facts and finite experiments do not prove either. Check both square-root classes (25,49 or larger), nonsquare 125, and primes with earlier finite improvements; enclose each reported decisive optimum or bound with rational/outward arithmetic. Label any remaining missing character-sum estimate exactly and stop on reduction to an equivalent unproved joint-support assumption.",
+      "if_yes": "A uniform limsup below 1/8 gives a valid full free completion and the first fixed proportional upper-side milestone via R201’s prime theta implication. Record the gap and its quantifiers; the sharp constant remains separate.",
+      "if_no": "A cofinal barrier at 1/8 rules out an all-prime fixed saving in this family. A uniform limiting barrier or an exact affine collapse retires it more fully. Neither excludes other dense completions.",
+      "if_inconclusive": "State which arithmetic correlation or endpoint-slope separation is missing, which finite optima genuinely separate this family from R201, and whether the remaining estimate is already equivalent to the unrestricted free-completion question. Do not launch another coefficient search on finite evidence alone.",
+      "inputs": [
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/paley-201-codegree-check.py",
+          "sha256": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "research/paley-202-support-check.py",
+          "sha256": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

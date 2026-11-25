@@ -1,0 +1,128 @@
+{
+  "round": 205,
+  "accepted_at_utc": "2026-11-25T15:49:37.662762+00:00",
+  "previous": "research/round-204-acceptance.json",
+  "previous_sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-204.json",
+    "sha256": "88bcaf6356f6b7fa24e9aca1616c560c0f46b05cd9f615d82b0852f73d8383d8"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21358-1f75-77f3-ae0b-b4d6a553289a after two GPT mathematical reviews. One reviewer received a historical dispatch summary. A separate GPT supplied the isolated dispatch-blind comparison. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a2134e-fed5-7ec1-9d81-e5c01627294b"
+    },
+    {
+      "role": "independent mathematical check with disclosed initial dispatch summary",
+      "provider": "GPT",
+      "thread": "01a2135b-2800-7d50-81f1-76ab475d1fbe"
+    },
+    {
+      "role": "isolated dispatch-blind assessment and second-phase mathematical review",
+      "provider": "GPT",
+      "thread": "01a2135d-5842-7b80-962c-57ab80ba6bca"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-matching-conflict-theta-205.md": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4",
+    "research/paley-205-conflict-check.py": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44",
+    "research/native-claude-audit-205.md": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4",
+    "research/paley-205-audit-spectral.py": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b",
+    "research/gpt-isolated-audit-205.md": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09",
+    "research/paley-205-isolated-modes.py": "44a1ca47d5ee7fe753bba624e1bdb42e64d407527e3c6f4ce991dd4238631916",
+    "research/paley-205-isolated-overlap.py": "fca63288cac5009393a4e676bc30844cbbe3326a37571f19ffeb952948b12633",
+    "research/paley-205-isolated-saturation.py": "a3b9d322c32cf286177776fc2726816fd3be8d6049c4675c6135e4b6bf852218",
+    "research/paley-205-isolated-corners.py": "c74dddaddb06642bdd38aac2edab86c5b73fccd64893d87f6e52704e3571ccf7"
+  },
+  "direct_replay_dependency_sha256": {
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/paley-204-audit-matching.py": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65"
+  },
+  "context_sha256": {
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/gpt-sparse-character-dual-199.md": "de22cd521eec6ba392a01e8588d7ecc6dbcff07c9b5799bb6d185e85f7b6ee53",
+    "research/paley-194-nsuniv-table.csv": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518",
+    "research/round-203-acceptance.json": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983",
+    "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+    "research/native-claude-audit-204.md": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75"
+  },
+  "coordination_sha256": {
+    "coordination/round-204.json": "88bcaf6356f6b7fa24e9aca1616c560c0f46b05cd9f615d82b0852f73d8383d8",
+    "coordination/checkpoints/round-204.md": "fa0c5935e0ca5c2295d1a554527e82b38bb9f2ca2cb9194cc7f8bc86f7f608a4",
+    "coordination/missions/round-205/matching-conflict-theta.md": "78b6fe50a1cad11a590bfae0e68a1e76370f0d79eccaa1364dc60dc43e2cfdb0",
+    "coordination/shared-obligations/round-205-before.json": "d1ced2690e741deae08440d83b0dd580a02d3f8a632f2822049fb86b2d480c02",
+    "coordination/shared-obligations/round-205-after.json": "0bd4df2dfeb13745abef202b9149d401c79703773206a9a74a36d0d159f474bd",
+    "coordination/drafts/round-205-dependency-assessment.json": "b2e697c2cf28be8492c7554a69441a58a495168cbd8526214ee54dd12f8ff027",
+    "coordination/drafts/round-205-closeout-assessment.json": "e80468964dee629d6df307230a44ea6e741844352b975941118f7461bcf40b2f",
+    "coordination/round-205-inflight.json": "2a869cc4d026662ef4e9fd9dfe674f7882e22ae3d99607b0f362583cf9054118"
+  },
+  "main_ranked_closeout": [
+    "Retire the symmetric two-parameter sign family for fixed gain and the single signed aggregate as a pointwise substitute.",
+    "Test all clique rectangle inequalities, and where needed the induced one-letter column profiles, on the full R205 matching relaxation. One rejected full-size witness at 29 does not decide the existence of another."
+  ],
+  "proof_scope": [
+    "For odd prime powers q congruent to 1 modulo 4, let Q be the nonzero squares, n=(q−1)/2, H the induced local Paley graph, J the graph of the R204 matching conflicts, and r=√q. The signed ordinary theta LP on Q² has doubly stochastic Fourier representation with objective nP00 and pointwise zero inverse coefficients on the double-positive block. The autocorrelation program with nonnegativity and both margins at its own objective k satisfies α(J)≤Kov≤θ′(J)≤θ(J)≤min(n,θ(H)²). Any feasible fractional row gives an ordinary lower bound. An overlap upper dual bounds genuine matchings.",
+    "For the symmetric family constant on mixed signs and on double negatives with independent coefficients, a feasible ordinary row has K=(r+1)²/4−r(r+1)/(r²+3r−2). It satisfies both overlap bounds at all sufficiently large eligible q. This is optimal against the hypothetical full spectral interval [−r,r]. For genuine spectra, with T the largest absolute nontrivial Fourier coefficient of s(t)=χ(1−t), the signed family optimum is n²/T²+r/2+O(1)=n/2+Θ(√q) along all growing eligible fields. This uses Xi’s absolute one-character discrepancy on the full finite-field character group and the two-lift identity. Neither the explicit witness nor the restricted-family ceiling supplies a fixed proportional improvement. Both square classes and fixed-characteristic odd extensions are in the stated field scope.",
+    "Replacing every double-positive constraint by their single sum, while retaining axes and PSD and allowing signed entries, gives an optimum at least n−O(√q) and at most n for all growing eligible fields. The proof couples reversed ordered Jacobi angles and cancels the residual moment by an exact convex mixture. It uses discrepancy for the full quantile distribution. Entrywise nonnegativity changes this weakening because a zero sum of nonnegative entries forces the full zero block.",
+    "At 17 and 29 the overlap and ordinary programs reach 8 and 14 while the integral maxima are 7 and 12. Ordinary, entrywise-nonnegative and overlap optima strictly separate at 37,41,125. At 125 their outward brackets are respectively [58.32508,58.32509], [53.40898,53.40899] and [52.77215,52.77216]. R204 supplies the integral lower endpoint 32; the overlap upper dual gives 52. The additional independent spectral proof rules out k≥53 directly. Thus the integral matching interval is [32,52]. The unrestricted two-letter code upper bound 67 has different scope.",
+    "The independent audit verifies that a genuine matching autocorrelation puts total mass at most one on each clique of J. The explicit R205 full-size 29 fractional witness has mass 10671/10000 on a particular product clique, so that witness is excluded by the cut. Feasibility of some other full-size row under all such cuts is a new question."
+  ],
+  "failed_paths_and_open_bounds": [
+    "cand:partial-matching-prime-gain is still open for general matchings. cand:matching-conflict-fractional-gain asks whether some fixed ε>0 permits actual θ(J)≥(1/2+ε)n throughout all sufficiently large eligible primes. The signed two-parameter obstruction does not extend to unrestricted rows; a single aggregate zero is too weak. Neither a fixed prime-proportional gain nor a cofinal barrier for unrestricted signed rows was proved.",
+    "The ordinary theta limit, both one-sided sharp bounds, and the strict prime free-codegree limsup below 1/8 remain open. At 125 the exact matching optimum remains unknown."
+  ],
+  "independent_review": [
+    "The first independent GPT used a separately constructed GF(125) and frequency-space upper certificate to exclude k≥53. It exhibited a 29 clique rectangle of mass 10671/10000. Its initial platform inputs contained the predecessor handoff, so it is not the dispatch-blind comparator. Its check also reuses the repository rational cosine primitive.",
+    "A separate GPT CLI session in a four-file packet froze its 2353-byte dependency assessment before any dispatch material was added. Post-lock it verified Xi Theorem 1.1, its uniform discrepancy proof and the two graph-product statements, rederived the Fourier and aggregate arguments and checked both square classes. For the lower construction G(T) is a conservative extended-interval test when T>M; G(M) is the actual minimum. This clarification preserves the theorem.",
+    "The isolated referee also independently checked small full-size rows, the 125 construction and optimal intervals using Arb and rational bounds, including overlap [52.77215885,52.77215891] and ordinary [58.32508495,58.32508505]. The four successful command bodies from its actual session are archived verbatim for replay; the source and finite matching baselines are still identifiable shared inputs. The rigorous analytic field-uniform conclusions rely on the cited published Jacobi discrepancy theorem. These remain same-model-family agent assessments."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-205-conflict-check.py",
+      "exit_code": 0,
+      "source_sha256": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44",
+      "log_local": "/tmp/paley-r205-final-study-2c0ee529a77d.log",
+      "stdout_sha256": "4cac47f9c20865a23bf1cb09e145ac3ba8e4afa3cf9da18f18f9e1036ab7cc80"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-205-audit-spectral.py",
+      "exit_code": 0,
+      "source_sha256": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b",
+      "log_local": "/tmp/paley-r205-final-audit-0c9a7e703e3c.log",
+      "stdout_sha256": "d8dde0f69b4a1007b5ca7a5a0330fae5445c5ed80cf3761314e0fb431fb1ba1d"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-205-isolated-modes.py",
+      "exit_code": 0,
+      "source_sha256": "44a1ca47d5ee7fe753bba624e1bdb42e64d407527e3c6f4ce991dd4238631916",
+      "log_local": "/tmp/paley-r205-final-modes-44a1ca47d5ee.log",
+      "stdout_sha256": "6e251c01a939eb72ac0cf11af905c7540994ec16e2bc6a2ff8739a43a718b0b2"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-205-isolated-overlap.py",
+      "exit_code": 0,
+      "source_sha256": "fca63288cac5009393a4e676bc30844cbbe3326a37571f19ffeb952948b12633",
+      "log_local": "/tmp/paley-r205-final-overlap-fca63288cac5.log",
+      "stdout_sha256": "41bca8027383882b34759558424e72defba5c00a278a1f82ad6c9a3b350739e5"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-205-isolated-saturation.py",
+      "exit_code": 0,
+      "source_sha256": "a3b9d322c32cf286177776fc2726816fd3be8d6049c4675c6135e4b6bf852218",
+      "log_local": "/tmp/paley-r205-final-saturation-a3b9d322c32c.log",
+      "stdout_sha256": "f0af7769b45d4aeae938f60f6b281f3207ec1bbe7b3acbbeace965597c0037a0"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-205-isolated-corners.py",
+      "exit_code": 0,
+      "source_sha256": "c74dddaddb06642bdd38aac2edab86c5b73fccd64893d87f6e52704e3571ccf7",
+      "log_local": "/tmp/paley-r205-final-corners-c74dddaddb06.log",
+      "stdout_sha256": "6e9d0a84f2b46edd52274eec62b81b509413ae7a3ec2a5392519f11a4427a8ab"
+    }
+  ]
+}

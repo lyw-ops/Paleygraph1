@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T15:50:00.324239Z",
+  "prepared_by": "Codex coordinator 01a21358-1f75-77f3-ae0b-b4d6a553289a",
+  "coordinator": "coordination/round-205.json#next_calls",
+  "coordinator_sha256": "47de1d59b9b5a88e716633d9bc1d0b57aff281afa6861fd7176884fe9f3b1332",
+  "call_ids": [
+    "matching-clique-profiles"
+  ],
+  "routes": {
+    "r206/matching-clique-profiles": {
+      "question": "For the partial-matching conflict graph J, do valid clique inequalities for the autocorrelation row rule out every full-size fractional row at q=17 or 29, or improve the certified integer upper bound at q=125? Determine whether the cuts supply an arithmetic obstruction for general large primes.",
+      "scope": "For M of k words, a(g)=|M intersect gM|/k is the mean of the indicators of the k translates M/m containing the identity. Thus sums on every clique of J are at most one. First test all clique rectangles C×D for local one-letter cliques, on the original row and at every translate; use all maximal cliques if needed at small orders. Translation invariance of J includes those translates, and row symmetrization must retain the inequalities on every orbit. Enforce exact PSD, injectivity, nonnegativity and both nonlinear lower margins at actual k from R205. Check the excluded interval (n−1,n) and handle the isolated full-size endpoint independently. Derive or disprove the proposed stronger profile test: for a clique C of H, the column vector b_C(u)=sum_{t in C} a(t,u) belongs to STAB(H) for a genuine matching because each translated matching hits C in an independent column set. Rectangles correspond to testing b_C against cliques; TH(H) is a computable intermediate condition, not an integral membership oracle. Compare which constraints are already implied or circular before applying them. At q=17,29 search for an exact full-size surviving row or a rational separation that excludes ALL such rows. At 125 rigorously certify any integer improvement, or report feasibility bounds with their exact direction. Check both square controls (25,49), use R204 integral witnesses as lower controls, and separate arbitrary two-letter codes. Seek a uniform or cofinal prime consequence only through a precise class of cliques/profiles; test whether known Paley clique bounds or one-letter theta already imply the asserted consequence. If rows near n/2 satisfy a whole cut class by size alone, prove the precise scope. A failed fractional witness or finite exclusion supplies no general asymptotic bound. No upper dual here upper-bounds ordinary theta(J). Limit dense SDP work by symmetry and rational enclosures.",
+      "remaining": "cand:partial-matching-prime-gain is still open for general matchings. Can all rectangle cuts exclude saturation at 17 or 29, or size 52 at 125?"
+    }
+  },
+  "candidate_ids_by_call": {
+    "matching-clique-profiles": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One call. No active R205 research or audit. R204 integral values 7,12 at 17,29 and square maxima 9,16 at 25,49 are controls. R205 exact full-size rows at 17,29 and three 125 certified optima supply distinct baselines: at 125 matchings lie in [32,52], Kov in [52.77215,52.77216], theta(J) in [58.32508,58.32509]. The independent R205 referee already proved the translated clique cut and found one violating 29 rectangle; the new question concerns feasibility over ALL rows. Rectangle cuts and the one-letter column profile use the same uniform average of translates of an integral matching, so they are deliberately assigned together. If moving to TH(H), separate its one-letter control and interpretation from exact STAB(H); no claim of progress via assuming an oracle for the unknown matching. No cross-call shared candidate. Both upper duals and lower witnesses require all cuts in their claimed family, same support and actual-k overlap; include the isolated endpoint n."
+}

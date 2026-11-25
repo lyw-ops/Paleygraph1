@@ -1,0 +1,105 @@
+{
+  "round": 199,
+  "accepted_at_utc": "2026-11-25T13:36:59Z",
+  "previous": "research/round-198-acceptance.json",
+  "previous_sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-198.json",
+    "sha256": "3c4791402d613b3a738705c97ce6d53fc05fec6a5c057c6da6847eb34cf2a5ef"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "research_execution": "One fresh GPT research call followed by an independent Claude Desktop Fable 5.2 High audit in Paleygraph1. See the R199 inflight manifest.",
+  "acceptance_authority": "Agent assessment by the successor Codex coordinator. Cross-model review of the worker argument and bounded coordinator replays. Human review and formal certification remain open.",
+  "research_agents": [
+    {
+      "role": "research",
+      "session": "/root/sparse_character_dual",
+      "provider": "GPT"
+    },
+    {
+      "role": "audit",
+      "session": "local_d1e24bb3-0d39-4cb4-99fd-7dbf2618b5ab",
+      "provider": "Claude Fable 5.2 High"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-sparse-character-dual-199.md": "de22cd521eec6ba392a01e8588d7ecc6dbcff07c9b5799bb6d185e85f7b6ee53",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/paley-199-audit-check.py": "8cbb60fb40fafaf8280ca877f7b0f954c393a4c4e69d635a58183f529e5164f4",
+    "research/paley-199-audit-corners.py": "4f71ea6269a477516a81d3e7f5b6bc64f028c40c832f8497800cd62d182fb6ab",
+    "research/paley-199-sparse-check.py": "a68c5225d9c7610a89817a0e349517e55b1c31f82f34054a5e1c54d141e63920"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-194-audit-theta.py": "59d5a14bcd4a43fe11c3ad1d3325ced27b6f87d5b4a00f190f37925069fbfee6"
+  },
+  "coordination_sha256": {
+    "coordination/round-198.json": "3c4791402d613b3a738705c97ce6d53fc05fec6a5c057c6da6847eb34cf2a5ef",
+    "coordination/checkpoints/round-198-before-r199.json": "246d4c8e3ff34b32187cd33eb4bc8fad9b1d70bd5567b1ab2de13a39167e1e8a",
+    "coordination/checkpoints/round-198.md": "f25c36856282e298df65dee8f2bf2f553929f81e8563f87572c8dd88272b43b8",
+    "coordination/round-199-inflight.json": "795ad8f244c12689ed4f217bbd16cbfee2bacba626fce5161d1d52979b3da7cb",
+    "coordination/missions/round-199/sparse-character-dual.md": "37c2d2e66141f3d525c6f16a10522a7d5899fef2ce7803fb958ab9825d4d4722",
+    "coordination/drafts/round-199-dependency-assessment.json": "9dbec7fbca8c8eaa3146c06d9cd83e694094990b2334c2460fa2680354fc6e3e",
+    "coordination/shared-obligations/round-199-before.json": "f2b8b07bdc4613329933df28ba0c1de348643dfc93c420b88218f95903862c7c",
+    "coordination/shared-obligations/round-199-after.json": "ade569a3ae52573d291d2523cfb182b7abfda343d70cdc5cae7e8aadb4dd5ff6"
+  },
+  "context_sha256": {
+    "research/native-claude-audit-198.md": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855",
+    "research/gpt-neighbourhood-projectors-198.md": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/parallel-overlap-3.md": "607a90e552a0d179bd94f88cb134bf2e3e128172aced227af784f63691e50e3a",
+    "research/astra-surviving-80.md": "9a666db4777e8f8e19e9f58ced7892a379d7383cf3ee72db0571fa295c7a0b3c",
+    "research/entropy-heads-81.md": "7276c86f1eb06941fbd4922f045548cc6905cd79ee1471aee645971861e7ee7e",
+    "research/astra-minors-93.md": "115def73eba82f72cbb90d567c7cd809c6c10967ac1632dca781d825504f8e62",
+    "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+  },
+  "main_ranked_closeout": [
+    "Retire bounded character supports for a fixed fractional improvement on the prime upper side. Both prime obligations remain open.",
+    "Test whether the unrestricted prime theta eventually lies strictly below the optimized constant Hoffman certificate. The square cases attain that certificate. Qualitative strictness would leave the leading constant undetermined."
+  ],
+  "proof_scope": [
+    "Fix any integer m>=1. Let q=1 mod 4 run through prime powers, n=(q-1)/2. For f=delta_1+q^(-1/2)1_D- w, with every Fourier coefficient of f nonnegative and real inversion-even w supported on at most m multiplicative Fourier characters, the maximum mass M_m(q) is (1/2+o_m(1))sqrt(q). A constant costs one character. Frequencies and signed coefficients may depend on the field, without a prior size bound.",
+    "Katz Theorem 9.5 for distinct full lifts gives a joint signed corner outside all spikes. Positivity at that frequency bounds the coefficient l1 norm before optimization. The zero mode then yields the upper mass bound, matched to leading order by the explicit constant row. Consequently n/M_m(q)=(1+o_m(1))sqrt(q).",
+    "For fixed 0<delta<1, any sequence of positive-mass minus-feasible rows certifying n/sum(f)<=(1-delta)sqrt(p) along primes p=1 mod 4 tending to infinity has diverging minimum support over real even extensions of sqrt(p) f on D_-. This applies to every optimal row under (U), for 0<delta<1-1/sqrt(2).",
+    "For q=r^2 and any odd prime power r in either residue class mod 4, the subfield plus row and constant minus row give M_m(q)=theta_-(q)=(r+1)/2 and theta_+(q)=r-1 exactly. No unrestricted nonsquare asymptotic follows."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No unrestricted prime upper or lower bound improves here. A growing support is necessary for a fixed gain and is insufficient by itself to construct a witness.",
+    "The original target is theta_+(p)/sqrt((p-1)/2) tending to 1. Even limsup theta_+(p)/sqrt(p)<1 is open."
+  ],
+  "independent_review": [
+    "Fable observed no mathematical error in the worker argument. The final verdict accepts the fixed-m refutation after independently rederiving the transform, checking exceptional characters and comparing Katz 9.4–9.5 at the primary source. The coordinator also checked the statement of 9.5. The monodromy proof was used as literature.",
+    "C2 symmetrizes an arbitrary complex extension at a support cost of at most two. C3 notes k=0 can be retained as a corner when it is good. C4 notes the qualitative proof gives no effective field threshold, and C5 limits the consequence to a complexity requirement. The author and auditor agree on the divergence of the minimum real even extension support.",
+    "C1 is the auditor's own proposed quantitative extension, based on Katz 9.6. For fixed fractional gain it proposes an effective lower bound of order log(q)/log(log(q)). It remains an unaudited addition outside the accepted fixed-m result. Numerical threshold and moment checks cannot verify its asymptotic quantifiers.",
+    "One actual lane. Sequential reuse was anticipated, and the auditor considered the fixed-support outcome predictable from archived joint shifts and mask calculations. The archive and external literature search were limited. No global priority claim."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-199-sparse-check.py",
+      "result": "Successor coordinator reproduced all ten study rows for primes, squares and 125. LP and transform comparisons are floating point."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-199-audit-check.py",
+      "result": "Successor ran full independent checker to exit 0. Fourier and LP controls at 28 eligible orders, Gauss monomial diagnostic at four fields, and exact integer subfield controls at ten squares through 729. The LP optima are numerical."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-199-audit-corners.py",
+      "result": "Successor replayed the full default seeded sweep. Small enumerations and sampled large support sets are distinguished in the output. Floating corner statistics extend to q=1000033. Sampled maxima only bound the worst defect from below."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-199-audit-corners.py --lp",
+      "result": "Restricted LP diagnostics replayed through 10009, using floating optimization."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-199-audit-corners.py --moments",
+      "result": "Replayed seeded mixed-moment comparisons through 1000033."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-199-audit-corners.py --threshold",
+      "result": "Reproduced threshold diagnostics, including q about 5.36e11 for d=3 and epsilon=0.1. Sufficient threshold for the proposed test. No lower limitation on the actual size of fields exhibiting a corner follows."
+    }
+  ]
+}

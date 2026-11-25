@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T15:07:08.182189Z",
+  "prepared_by": "Codex coordinator 01a2132b-c05c-7473-8f91-d8586acb71a6",
+  "coordinator": "coordination/round-203.json#next_calls",
+  "coordinator_sha256": "9b3d00c4a119cf6c08dc868bfab0cb4c76364a710506c81522420c9f34eac89c",
+  "call_ids": [
+    "partial-matching-gain"
+  ],
+  "routes": {
+    "r204/partial-matching-gain": {
+      "question": "Can arbitrary partial matchings C⊂H⊠H attain |C|≥(1/2+ε)n for some fixed ε>0 at all sufficiently large primes p≡1 mod 4? Seek a construction or an inverse bound. If general rigidity is out of reach, obtain a discriminating obstruction beyond the rational-graph screen, such as an explicit growing-complexity range.",
+      "scope": "For distinct words of a matching, independence permits one or two nonsquare differences. R203 implies at most √p·|C| ordered double nonsquares, so after scaling one coordinate by a nonsquare the map preserves difference signs for all but O(p^{3/2}) ordered pairs at linear size. Retain the exact one-sided prohibition. Test applicability of partial/robust quadratic-character preserver or direction results, including their density and error thresholds. A global affine sign-reverser with nonzero intercept has exactly n/2 words in Q². A structural theorem forcing o(p) deviations from such a line at densities >1/4 would rule out fixed matching gain; a positive construction must evade it. The R203 auditor separately screened bounded-degree rational graphs (see audit supplement), and Kim–Yip–Yoo arXiv:2405.09319 Theorem 1.4 concerns admissible symmetric polynomials. Do not merely reprove that rational screen. If needed, test a genuine extension: uniform p-dependent reducible plane curves with an explicit increasing degree bound, using normalization, odd divisors, cross-component correlations, singularities, vertical/horizontal projections and inseparability as applicable. Distinguish a fixed-degree bound from an arbitrary-matching bound. No assumption that Q has a nontrivial anti-automorphism. Independent finite anchor matchings: p=13 has six pairs (1,1),(3,3),(4,9),(9,4),(10,12),(12,10); p=17 has seven (1,1),(2,4),(4,9),(8,2),(9,8),(13,15),(16,13). Check signs and fibre degrees independently, compare both square classes and one odd extension, and identify whether finite upper bounds are exact. Restricting to matchings is a sufficient construction for the upper milestone, and other codes and theta certificates remain open.",
+      "remaining": "The two-letter upper test is settled. cand:theta-minus-upper-primes still asks for θ(H)≤(1+o(1))√n. Exact unrestricted finite excess, a separate question, would require high fibres."
+    }
+  },
+  "candidate_ids_by_call": {
+    "partial-matching-gain": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One proposed research call; no active research, audit or calculation. R203 closed the unrestricted upper cap and supplies the correct two-sign counting identity. R204 reverses the direction of the code inequality for a sufficient certificate for the other theta side. R203 post-lock audit screened a bounded-degree rational graph; its statement is not a general curve or arbitrary partial matching theorem. Explicitly require a prior-theorem check and go beyond that case. At 13 and 17 the small partial matchings in the brief were exactly pair-checked in a separate local enumeration; their sizes are 6 and 7 versus baselines 3 and 4. Square θ(H)=(r+1)/2 caps all codes at n/2+O(√q), and R194 at 125 permits 67 with n/2=31; a finite gain or an odd extension cannot prove an all-prime gain. R203 found 33 words at 125 with repeated coordinates; it does not certify a 33-word matching. A genuinely general inverse theorem, degree growth and positive constructions are alternate outcomes of this one study. No cross-call shared estimate."
+}

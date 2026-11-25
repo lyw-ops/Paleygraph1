@@ -1,0 +1,50 @@
+{
+  "round": 200,
+  "coordinator_chat": "01a212e5-d022-7702-b056-27e934abb40c",
+  "dispatch_status": "Research and independent audit complete. All three full final-byte replays passed.",
+  "accepted_checkpoint": {
+    "path": "research/round-199-acceptance.json",
+    "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+  },
+  "coordinator": {
+    "path": "coordination/round-199.json",
+    "sha256": "a4405b98f3293c6c2e98eab164ab67be7d8454f04efa2785df3370b69a5bb9ad"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-199.md",
+    "sha256": "f807271c0d9ef278b4c6b0a47513962ea76b1281fef7e294d1f7e341781476c5"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-200-before.json",
+    "sha256": "59448b28452841f31f26350b1bebc9f1e5298e06cb74c29a140d5471b5e25274"
+  },
+  "lanes": [
+    {
+      "call_id": "hoffman-strictness",
+      "mission_file": {
+        "path": "coordination/missions/round-200/hoffman-strictness.md",
+        "sha256": "ece16dafd4a8dab18a80e0df269d65a4f5a980059fb09ad6b7cd45a0a7a7c47c"
+      },
+      "pending_candidate": "research/gpt-hoffman-strictness-200.md",
+      "started_utc_epoch": 1795613835.530238,
+      "timestamp_role": "immediately before the GPT launch request",
+      "model": "inherited GPT, fresh context",
+      "session_id": "/root/hoffman_strictness"
+    }
+  ],
+  "research_sessions_ended": "Final worker reply, on-disk Verdict, both SHA-256 values and absence of active study calculations checked.",
+  "audit": {
+    "session_id": "local_7c4d3c85-ddf1-4ece-87e8-21e3477d3e98",
+    "cli_session_id": "9878e01a-270e-4855-bdc2-d18d8f78cc8c",
+    "requested_at_utc": "2026-11-25T13:45:28.900Z",
+    "timestamp_role": "First audit prompt timestamp in the actual CLI transcript",
+    "provider": "Claude Desktop, Paleygraph1, Fable 5.2 High, Worktree off, existing checkout",
+    "pending_candidate": "research/native-claude-audit-200.md",
+    "status": "Completed. Explicit final reply and Verdict verified, including separate verdict on equation (5).",
+    "coordinator_chat": "01a212f3-2409-7600-9bad-697d82cfc341",
+    "additional_scope": "Independent normalization, conjugates, field degree and algebraic norm audit for equation (5), with separate verdict.",
+    "completed_utc": "2026-11-25T14:14:17.562Z",
+    "completion_evidence": "Latest assistant message in the mapped CLI session ended with end_turn; final report contains Verdict. No live round computations at replay start. Coordinator checked replay termination and source hashes.",
+    "closeout_coordinator": "01a21308-f924-7b40-a113-0c72e22e1dd0"
+  }
+}

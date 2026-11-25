@@ -1,0 +1,46 @@
+{
+  "round": 199,
+  "coordinator_chat": "01a212d3-2ac0-7bc2-976c-50f8584c7d3e",
+  "dispatch_status": "Research and independent audit completed. Successor coordinator observed the final Claude end_turn and bound the closeout separately.",
+  "accepted_checkpoint": {
+    "path": "research/round-198-acceptance.json",
+    "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+  },
+  "coordinator": {
+    "path": "coordination/round-198.json",
+    "sha256": "3c4791402d613b3a738705c97ce6d53fc05fec6a5c057c6da6847eb34cf2a5ef"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-198.md",
+    "sha256": "f25c36856282e298df65dee8f2bf2f553929f81e8563f87572c8dd88272b43b8"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-199-before.json",
+    "sha256": "f2b8b07bdc4613329933df28ba0c1de348643dfc93c420b88218f95903862c7c"
+  },
+  "lanes": [
+    {
+      "call_id": "sparse-character-dual",
+      "mission_file": {
+        "path": "coordination/missions/round-199/sparse-character-dual.md",
+        "sha256": "37c2d2e66141f3d525c6f16a10522a7d5899fef2ce7803fb958ab9825d4d4722"
+      },
+      "pending_candidate": "research/gpt-sparse-character-dual-199.md",
+      "started_utc_epoch": 1795612265.482688,
+      "timestamp_role": "immediately before GPT launch request",
+      "model": "inherited GPT, fresh context",
+      "session_id": "/root/sparse_character_dual"
+    }
+  ],
+  "research_sessions_ended": "Research worker confirmed stable artifacts; verdict present and no active study calculation found.",
+  "audit": {
+    "requested_utc_epoch": 1795612505.956266,
+    "pending_candidate": "research/native-claude-audit-199.md",
+    "provider": "Claude Desktop, Paleygraph1, Fable 5.2 High; same checkout, Worktree off",
+    "status": "Completed, final text and on-disk Verdict checked",
+    "session_id": "local_d1e24bb3-0d39-4cb4-99fd-7dbf2618b5ab",
+    "completed_utc": "2026-11-25T13:34:20.780Z",
+    "terminal_evidence": "Claude Desktop session metadata binds cliSessionId b7414b80-e7c8-4f29-a09e-89097a7b0141. Its final assistant text carries stop_reason end_turn."
+  },
+  "closeout_coordinator_chat": "01a212e5-d022-7702-b056-27e934abb40c"
+}

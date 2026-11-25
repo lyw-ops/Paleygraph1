@@ -1,0 +1,98 @@
+{
+  "round": 206,
+  "accepted_at_utc": "2026-11-25T16:15:33.860234+00:00",
+  "previous": "research/round-205-acceptance.json",
+  "previous_sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-205.json",
+    "sha256": "47de1d59b9b5a88e716633d9bc1d0b57aff281afa6861fd7176884fe9f3b1332"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21367-671e-7be3-b63e-69b641d221e1 after a separate GPT mathematical review and post-final replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a21366-63f6-7422-8e5f-118b8a6697bb"
+    },
+    {
+      "role": "dispatch-blind assessment followed by independent mathematical audit",
+      "provider": "GPT",
+      "thread": "01a21372-4417-7ed1-b7a2-92b054d22bd6"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-matching-clique-profiles-206.md": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751",
+    "research/paley-206-clique-check.py": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9",
+    "research/gpt-isolated-audit-206.md": "13e4e5de16d1fecd2e4caae61d6457404d0ca19120d9b9d82c5ce57051074ba8",
+    "research/paley-206-audit-check.py": "770d3a33f2454c89b6f48227b96c419bcbb7930f2cd59336459627fe53ad4349"
+  },
+  "direct_replay_dependency_sha256": {
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/paley-205-conflict-check.py": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44",
+    "research/paley-204-audit-matching.py": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65"
+  },
+  "context_sha256": {
+    "research/round-204-acceptance.json": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f",
+    "research/gpt-matching-conflict-theta-205.md": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4",
+    "research/native-claude-audit-205.md": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4",
+    "research/gpt-isolated-audit-205.md": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09",
+    "research/round-201-acceptance.json": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+    "research/round-202-acceptance.json": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c",
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+    "research/paley-202-support-check.py": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-205.json": "47de1d59b9b5a88e716633d9bc1d0b57aff281afa6861fd7176884fe9f3b1332",
+    "coordination/checkpoints/round-205.md": "2683fb5402c17b007e6d6ff697977600e5b699902f336538cb52026606ebff1c",
+    "coordination/missions/round-206/matching-clique-profiles.md": "8359e47d8affd35f6311a08d5fed91b90515283f584cf84e9af4014aeadf4977",
+    "coordination/shared-obligations/round-206-before.json": "08f2104970be7d1fa53a6c40775f4cbfb13db9345617431e91b7fc1d3c12458f",
+    "coordination/shared-obligations/round-206-after.json": "396f10bce811edfe2341f65c026b6a2141f0dda2a8098c29bb8d216add516776",
+    "coordination/drafts/round-206-dependency-assessment.json": "4d024b8850a518096d21b4a3dce2bf4038361e500f5bdc984f3e589bfdc7b5ac",
+    "coordination/drafts/round-206-closeout-assessment.json": "86763b850cad9a990f6beab7a94231b5f2318cc9521a92674f8ef3e9cac9dbbb",
+    "coordination/round-206-inflight.json": "6fb4545e214ecf0d2871787a15a266d25df1355d9ce6122d06480838b2adea4b"
+  },
+  "main_ranked_closeout": [
+    "Close the clique/profile test at 17,29,125 and preserve its asymptotic additive witness conclusion within the proven scope.",
+    "Test the dense nonedge column given by the centered codegree squared pointwise in the R201 free-completion objective. The R202 referee proposed this full-support direction but did not evaluate it. Its positive outcome gives a direct upper-side milestone, whereas the integral matching cuts tested in R206 only constrain true matchings."
+  ],
+  "proof_scope": [
+    "For eligible odd q≡1 (mod 4), Q the nonzero squares, n=(q−1)/2, and H the local Paley graph, a genuine k-word matching autocorrelation belongs to all conflict-clique half-spaces and its profiles over each one-letter clique belong to STAB(H), in both coordinates. The two actual-k lower margins exclude n−1<k<n. At full size the translated two-arm clique inequalities distinguish genuine autocorrelation constraints from separate one-letter profiles.",
+    "At q=17,29 some full-size rows of sizes 8,14 satisfy exact stable-set-polytope membership for all one-letter clique profiles, hence also the associated theta-body and rectangle conditions. The translated crosses exclude every full-size overlap row at both orders. All conflict cliques plus all profiles have exact fractional maxima 7 and 13 respectively; the accepted integral maxima are 7 and 12. Ordinary conflict theta equals 8 and 14. The order-29 size-13 row and all its cuts are finite evidence.",
+    "A conflict clique decomposes into a central product between universal projection vertices, with two arms whose assignments to distinct columns require pairwise cross-adjacency. For symmetric nonnegative weights the maximum is a finite maximization over core cliques with independent complete-bipartite splits of each arm. At q=125 a rational feasible size-52 row has maximum off-origin clique mass 991565/1000000 and all one-letter STAB profiles. The integer matching cap from R205 remains 52, and the known matching lower bound is 32. For the strengthened real optimum the certified range is [52,52.77216]; its exact value is unresolved. Square controls q=25,49 attain 9,16.",
+    "At all sufficiently large primes p≡1 (mod 4), the R205 explicit nonnegative row of objective n/2+√p/2+O(1) survives every conflict-clique inequality. The prime argument uses Hanson–Petridis Theorem 1.2 and Corollary 1.5 on differences of cliques augmented with field zero, uniform three-shift quadratic character estimates for crosses, and the clique decomposition. It does not establish STAB membership of all profiles asymptotically."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The all-clique tests preserve the R205 additive square-root witness. They neither construct an integral gain of fixed proportion nor upper-bound ordinary conflict theta. At 125 general integral matchings remain in [32,52]; the upper 67 for unrestricted two-letter codes is a different quantity.",
+    "cand:partial-matching-prime-gain, cand:matching-conflict-fractional-gain, both sharp one-letter bounds cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, and cand:free-codegree-prime-saving remain open. No proof of ETH Problem 26."
+  ],
+  "independent_review": [
+    "Independent GPT, same model family, in a dedicated CLI session. Its initial prompt included only the frozen research manuscript and checker plus the two working-instruction files. The 6171-byte dispatch-blind assessment was frozen before supplying any current dispatch materials. No tool calls or inherited project dispatch summary appear in that first turn. The same referee then performed the mathematical review.",
+    "Independently constructed field arithmetic, tested full spatial and frequency grids, checked the 17 and 29 endpoint exclusions, stable profiles and square controls. At 17 a cross-only size-8 spatial row with orbit weights (3,1,0,0,2,2,2)/8 has Fourier coefficient 1−√2 at (3,4), proving PSD matters to that cross test. At 29 the spatial cross constraints already exclude full size without PSD. The 29 size-13 joint witness is fractional.",
+    "At 125 an independent direct maximum-weight clique search on 2821 positive cells used integer covers and a 184862-node verification independent of the study’s clique-decomposition algorithm; a translated cross attains the upper 991565 in millionths. Full frequency-grid Arb checks have strictly positive lower bound and exact rational decompositions check every required stable profile. The tested weight literals and matching controls are shared inputs.",
+    "The prime proof was reviewed using the augmented difference sets in Hanson–Petridis, common-neighborhood bounds, all four core-size corners, the empty-core and cross exceptions, and the distinct-shift cubic character estimate. The result covers the explicit additive witness under all conflict cliques. Asymptotic feasibility under all STAB tests is open.",
+    "The surviving-witness conclusion needs every claimed inequality; an exclusion only needs a valid subset. One historical R205 spectral-audit script was absent from the audit packet. Its report was available, and the referee independently recovered the old violating rectangle and replayed the R205 primary 125 brackets. This round does not renew the rest of the R205 review."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-206-clique-check.py",
+      "exit_code": 0,
+      "source_sha256": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9",
+      "log_local": "/tmp/paley-r206-final-94c211cbb2d9.log",
+      "stdout_sha256": "e7182b3439de0ecf3db5567f4db0f75412548a152f8abd59cfe3f208213ed830"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-206-audit-check.py",
+      "exit_code": 0,
+      "source_sha256": "770d3a33f2454c89b6f48227b96c419bcbb7930f2cd59336459627fe53ad4349",
+      "log_local": "/tmp/paley-r206-referee-770d3a33f245.log",
+      "stdout_sha256": "dca8602622fa71ac42a5c13b04abf435aa466edae567b558e75ff68fde5dfc0f"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "round": 208,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a21393-a424-7d43-a657-4cf2e35d306c after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-207-acceptance.json",
+      "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+    },
+    "current": {
+      "path": "research/round-208-acceptance.json",
+      "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "Clique-supported duals of the free completion",
+      "effect": "weakened",
+      "before": "Any clique-supported matrix could in principle furnish a prime obstruction, as at squares.",
+      "after": "A prime obstruction in this class requires a square-root size clique and unbounded normalized multiplicative energy. Fixed energy budgets have explicit proportional slack. The referee excluded the nontrivial character modes of the odd-order subgroup model for 5 mod 8 primes.",
+      "remaining": "General large high-energy prime cliques remain. Within odd-order clique cosets only indicators at p=5 mod 8 remain as possible near-extremizers. Test their signed elliptic mean; bounded energy for all large cliques would be a separate sufficient condition.",
+      "evidence": [
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "Unrestricted prime completion",
+      "effect": "unchanged",
+      "before": "The three-column family was exhausted and a free obstruction was known at square orders.",
+      "after": "Five finite comparisons strictly separate clique mixtures from the general dual. The prime unrestricted limsup is open.",
+      "remaining": "cand:free-codegree-prime-saving requires a prime limsup strictly below 1/8, or a cofinal feasible dual of normalized value tending to 1/8 to exclude that gain.",
+      "evidence": [
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary theta of the local prime graph",
+      "effect": "unchanged",
+      "before": "Both sharp one-letter bounds and a fixed upper-side proportional gain were open.",
+      "after": "The clique objective constrains one potential obstruction to a sufficient criterion. Neither theta side follows.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes require both theta numbers at most (1+o(1))√n; the R204–206 matching gains remain open.",
+      "evidence": [
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the only surviving character mode on odd-order subgroup clique cosets at primes 5 mod 8: can their unit indicator approach normalized cost 1/8, or does prime arithmetic force a fixed loss? The referee already excluded every nontrivial character, and R208 excluded the 1 mod 8 prime class on these cosets.",
+  "next_calls": [
+    {
+      "id": "odd-subgroup-indicator-deficit",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "On primes p=5 mod 8, can an odd-order multiplicative subgroup L⊂Q that is a local clique have its normalized indicator score tend to 1/8 along a cofinal sequence, or is its limsup uniformly below 1/8?",
+      "why_now": "R208 reduced every remaining odd-order coset witness to the trivial character at p=5 mod 8, and its size must be asymptotic to √p/2. This subgroup models the exact square obstruction. Excluding the indicator eliminates this entire prime witness family without assuming an energy bound on every large clique.",
+      "scope": "Use the R208 centered objective, h*, and its spatial leakage identity. Work with odd k=|L|, L−L contained in squares or 0, p=5 mod 8. Verify from the R208 referee the reduction to k~√p/2 and the mean cubic Legendre trace on L minus the identity; retain the sign of that mean. Seek a fixed loss via the actual arithmetic of L, L∪(−L) with only antipodal non-square differences, or the fact that squaring permutes L. Test exact moment or cyclotomic constraints and their joint compatibility, without simply assuming an unresolved square-root-scale character sum estimate. Distinguish all eligible primes from a density-one divisor exclusion or a fixed subgroup order. Derive what a genuine cofinal prime obstruction would imply for the full completion. Use both square-root controls and 125 as comparisons (state when a control does not meet the prime or odd-order hypotheses), reproduce p=37 and check actual larger prime subgroups where informative. Keep finite and asymptotic scopes separate. If a method merely reproduces the size coefficient 1/2 or restates leakage or the elliptic mean, stop and identify precisely what is missing.",
+      "if_yes": "Exhibit actual eligible primes, odd-order clique subgroups and the indicator score approaching 1/8. The full free dual then also reaches 1/8 along that sequence by the R201 upper bound.",
+      "if_no": "A fixed indicator gap rules out all odd-order subgroup clique cosets with arbitrary signed or complex weights on all eligible primes by R208. General high-energy clique supports and more general PSD matrices remain open.",
+      "if_inconclusive": "Record a new structural or arithmetic restriction on near-saturation and clearly identify any remaining incomplete character-sum or prime-distribution estimate. If there is no added restriction, change line; do not repeatedly assign the same mean.",
+      "inputs": [
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

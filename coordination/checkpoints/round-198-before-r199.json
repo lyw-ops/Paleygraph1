@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "round": 198,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator after a GPT worker report and independent Claude Fable 5.2 audit, agent assessment only",
+  "sources": {
+    "baseline": {
+      "path": "research/round-197-acceptance.json",
+      "sha256": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8"
+    },
+    "current": {
+      "path": "research/round-198-acceptance.json",
+      "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+    }
+  },
+  "changes": [
+    {
+      "id": "upper-half",
+      "route": "cand:theta-plus-upper-primes, confinement to the neighbourhood of a vertex",
+      "effect": "new_obstruction",
+      "before": "R197 left the upper half open; R195 had already tested the constant dual and the ambient additive example. The neighbourhood compression was proposed as an explicit feasibility test.",
+      "after": "The raw traces give sqrt(q), centering gives sqrt(q)-1 and the best local adjacency pencil has H_p/sqrt(n) tending to sqrt(2). The new edge-codegree inequality does not lower either scalar endpoint. Withdraw these specific constructions.",
+      "remaining": "For p=1 mod 4 prime, obtain theta_+ <= (1+o(1))sqrt(n). Even limsup theta_+/sqrt(p)<1 remains open. General two-anchor tests retaining full PSD have no verdict here.",
+      "evidence": [
+        {
+          "path": "research/gpt-neighbourhood-projectors-198.md",
+          "sha256": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "cand:theta-minus-upper-primes",
+      "effect": "unchanged",
+      "before": "No admitted first step at R197.",
+      "after": "R198 tested only the upper side.",
+      "remaining": "theta_- <= (1+o(1))sqrt(n) on primes; no admitted first step.",
+      "evidence": [
+        {
+          "path": "research/round-198-acceptance.json",
+          "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Retire both specified upper-side scalar constructions. The audit supplied no new reduction satisfying the R197 admission tests. The nearest weaker milestone is limsup theta_+/sqrt(p)<1 along primes; no nonconstant dual mechanism with justified hypotheses was found. Resume dispatch if a new construction distinguishes prime and square controls and yields a smaller unconditional bound or an intermediate condition implied by the target. Do not relaunch scalar tests or presume a restricted dual is optimal.",
+  "next_calls": []
+}

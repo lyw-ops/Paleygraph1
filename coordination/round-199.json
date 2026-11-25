@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "round": 199,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a212e5-d022-7702-b056-27e934abb40c, after GPT research and an independent Claude Fable audit. Agent assessment.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-198-acceptance.json",
+      "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+    },
+    "current": {
+      "path": "research/round-199-acceptance.json",
+      "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+    }
+  },
+  "changes": [
+    {
+      "id": "upper-half",
+      "route": "Bounded character support for the minus certificates of cand:theta-plus-upper-primes",
+      "effect": "new_obstruction",
+      "before": "R198 ruled out a leading gain for the single optimized constant minus row. It left masked characters chosen separately for each field untested.",
+      "after": "For each fixed m at least one, the largest minus mass is (1/2+o_m(1))sqrt(q) for real even extensions with at most m multiplicative characters, along eligible prime powers q tending to infinity. Any fixed fractional gain over sqrt(p) requires the minimum extension support to diverge. Both square controls attain the constant exactly.",
+      "remaining": "For p = 1 mod 4 prime and n=(p-1)/2, establish theta_+(p) <= (1+o(1))sqrt(n). Even a fixed fractional gain over sqrt(p) remains open. An eventual strict inequality theta_+(p)<H_p for the optimized Hoffman value would be a weaker consequence. It could hold with a vanishing gap.",
+      "evidence": [
+        {
+          "path": "research/gpt-sparse-character-dual-199.md",
+          "sha256": "de22cd521eec6ba392a01e8588d7ecc6dbcff07c9b5799bb6d185e85f7b6ee53"
+        },
+        {
+          "path": "research/native-claude-audit-199.md",
+          "sha256": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "cand:theta-minus-upper-primes",
+      "effect": "unchanged",
+      "before": "The lower estimate on theta_+ was open by the product identity.",
+      "after": "The fixed-support result caps a restricted maximum for minus rows. A bound on the unrestricted maximum is still required.",
+      "remaining": "Prove theta_-(p) <= (1+o(1))sqrt(n) along primes p = 1 mod 4. The equivalent lower bound on theta_+ must cover all sufficiently large such primes. The square controls for this half must satisfy it.",
+      "evidence": [
+        {
+          "path": "research/round-199-acceptance.json",
+          "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test exact equality for the unrestricted localized theta and the best constant Hoffman upper bound. This issue permits opposite outcomes on primes and squares and follows from (U) on sufficiently large primes. R198 already supplies H_p/sqrt(p) tending to one. The audit-only rate for restricted supports is peripheral to this decision.",
+  "next_calls": [
+    {
+      "id": "hoffman-strictness",
+      "priority": 1,
+      "change_id": "upper-half",
+      "question": "For all sufficiently large primes p = 1 mod 4, is theta_+(p) strictly less than the optimized constant certificate H_p=nL/(n/2+L), L=-lambda_min(B), B the adjacency of D_- on Q? Derive and use the exact complementary slackness criterion for equality. Seek an unconditional all-prime proof, an infinite equality family, or a substantive unconditional result on a specified class of primes.",
+      "why_now": "R198 fixes the denominator and leading Hoffman asymptotic, R199 eliminates all fixed sparse masked duals as a source of a leading improvement. Here even a vanishing strict improvement counts, and squares attain H_q exactly. The initial literature screen covered Magsino–Mixon–Parshall (arXiv:1907.05971), Kunisky (arXiv:2303.16475), the Jig Problem 7 public submissions, and the repository. It found spectral bounds and finite diagnostics. Verify exact prior results before claiming new mathematics. Yves Benoist (https://www.imo.universite-paris-saclay.fr/~yves.benoist/prepubli/24fourierv3.pdf, Prop. 3.1), treats a particular conjugate Jacobi-sum ratio; check its hypotheses before using it to control multiplicities.",
+      "scope": "Use ordinary Lovász theta with all Fourier constraints. Distinguish the optimized finite-order H_p from sqrt(p)-1 and sqrt(p). Allow arbitrary multiplicity of extremal modes, both inversion classes and composite order of Q. Judge exact equality with algebraic arithmetic or outward bounds. Small primes, squares of odd prime powers from both residue classes and an odd extension such as 125 are controls. Check R195 §4.2 and R198 before any numerical sweep. Do not presume generic simple spectrum, pass a prime-group uncertainty theorem to composite Q, or turn a qualitative gap into an asymptotic constant. If the exact criterion is already known, a restatement does not count as progress. Stop if the only new task is a stronger unmotivated estimate.",
+      "if_yes": "Record proven coverage and any explicit gap, including its scale. Distinguish eventual strictness, a subfamily, and a uniform fractional improvement. A finite test alone gives no asymptotic verdict.",
+      "if_no": "An infinite equality family would refute eventual strictness and, using H_p/sqrt(p) tending to one on that family, refute (U) and the original limit. Verify the sequence, all constraints and the explicit equality independently. Sporadic finite equalities are compatible with eventual strictness.",
+      "if_inconclusive": "Identify the exact surviving feasibility question and any proven prime subfamilies. If it merely restates theta or needs generic simplicity without evidence, retire this test and switch to the lower side or a distinct prime-sensitive mechanism.",
+      "inputs": [
+        {
+          "path": "research/round-199-acceptance.json",
+          "sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a"
+        },
+        {
+          "path": "research/gpt-neighbourhood-projectors-198.md",
+          "sha256": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

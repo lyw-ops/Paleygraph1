@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "round": 207,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a21384-c27e-7960-859b-6ff96a068157 after independent GPT mathematical review and local final-byte replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-206-acceptance.json",
+      "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+    },
+    "current": {
+      "path": "research/round-207-acceptance.json",
+      "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+    }
+  },
+  "changes": [
+    {
+      "id": "dense-codegree",
+      "route": "Dense masked square of the centered codegree",
+      "effect": "new_obstruction",
+      "before": "R201 retired the two global columns F,B and R202 retired o(√q) added nonedge inverse pairs around that family. The optimized dense pointwise square was open.",
+      "after": "For q→∞ through odd prime powers q≡1 mod 4 the infimum over arbitrary real t,b,s of λmax(E+tF+bB+sS)/q tends to 1/8, S=B∘C∘C/√q. Exact cancellation of the three actual slopes permits field-dependent unbounded coefficients. The varying-characteristic moment argument uses the convolution dual on good characters and raw bounded compact traces upon reinsertion as described in the separate correction.",
+      "remaining": "The three columns are exhausted. No bound for a family with higher-degree or arbitrarily many columns, for sparse perturbations around the three-column family, or for arbitrary nonedge entries at primes follows.",
+      "evidence": [
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        },
+        {
+          "path": "research/gpt-dense-codegree-square-207.md",
+          "sha256": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36"
+        },
+        {
+          "path": "research/gpt-isolated-audit-207.md",
+          "sha256": "6ee6ef6b0d045e5429ff923999b7c8872e95a1a1ec5be2e7c017820d8dbf56bf"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "Unrestricted completion on nonedges",
+      "effect": "unchanged",
+      "before": "The free primal had an upper bound p/8+O(1), successful finite certificates, and a square-subfield dual showing an asymptotic barrier on square orders.",
+      "after": "The new nonedge column alters the finite program and can cross 1/8 at 97. Its asymptotic barrier does not give a full dual vanishing on every nonedge. At squares the R201 subfield obstruction already holds for the entire free completion.",
+      "remaining": "cand:free-codegree-prime-saving remains a limsup strictly below 1/8 through all eligible primes. A cofinal sequence of feasible free duals approaching 1/8 would rule it out. The proposed clique-supported test targets actual feasible duals.",
+      "evidence": [
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        },
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/native-claude-audit-201.md",
+          "sha256": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/round-195-acceptance.json",
+          "sha256": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary theta and the two one-letter sides",
+      "effect": "unchanged",
+      "before": "Both sharp bounds and a fixed proportional upper-side milestone were open.",
+      "after": "The restricted family gives no fixed saving via the R201 sufficient upper bound. No inference about either sharp one-letter bound follows from the finite crossing.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes require θ(complement H) and θ(H) respectively to be at most (1+o(1))√n. The matching gain and fractional conflict-theta gain from R204–206 also remain open.",
+      "evidence": [
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        },
+        {
+          "path": "research/round-206-acceptance.json",
+          "sha256": "993a8416ee37210dcfa89ccf084994d1cc8a46f280b120a290b49ff8b4eec05b"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test clique-supported dual vectors for the unrestricted completion at eligible primes. A cofinal obstruction in this subclass would settle the free route negatively. A proven gap in this subclass would exclude the square-type witness on primes and leave the general PSD cone open.",
+  "next_calls": [
+    {
+      "id": "clique-supported-completion-dual",
+      "priority": 1,
+      "change_id": "free-completion",
+      "question": "Does the R201 fully free completion dual admit a sequence with normalized objective tending to 1/8 through eligible primes using one normalized vector supported on a clique of the local graph, or is the limsup for all such vectors strictly below 1/8?",
+      "why_now": "The subfield obstruction for the unrestricted dual at squares uses one clique indicator. A prime sequence of clique-supported vectors reaching 1/8 would also rule out the entire free-completion approach to a uniform prime gain. Conversely, exclusion would identify a genuine difference between the two controls and all prime clique witnesses. R195 treated the ordinary theta objective on the clique-decomposable cone. This call treats the centered codegree quadratic form, with arbitrary signed weights on the clique. R202 identifies the relevant two-ended dispersion. Higher powers of the dense column are not needed for this test.",
+      "scope": "For Q the nonzero squares, H its local Paley graph and C=A²−(d²/n)J−hI as in R201, take the supremum of v*Cv over unit vectors supported on a clique K in H. Establish the exact connection to translation averages of vv* and convex mixtures, and to the largest eigenvalue of the specified principal block. On a clique E and C agree. Include arbitrary signed real weights; justify the complex case and shifts if used. Compare the known subfield vector in BOTH square-root classes, the nonsquare 125, and eligible primes. Determine what elementary row bounds (off-diagonal elliptic trace) and Hanson–Petridis on K∪{0} already imply, including an explicit necessary clique size for near-saturation. Investigate use of the actual clique constraints, such as the finite-field character sums on edges and simultaneous common-neighborhood restrictions, or a quantitative prime-field uncertainty estimate on that support. Exhibit a separating inequality with uniform slack, or an actual cofinal feasible witness. State precisely if a proposed strengthening instead assumes an unresolved Paley clique bound. For finite comparisons, enumerate maximal cliques up to symmetry or certify the part covered, bound their principal eigenvalues outward and compare with a certified full optimum at the same order. Report any structural gap between clique mixtures and the full signed PSD cone. A finite gap, an indicator-only result, a square witness or lack of pure Jacobi phases is insufficient for an all-prime conclusion. Stop if the remaining input merely restates two-ended dispersion for this subclass. Preserve unrelated files.",
+      "if_yes": "A cofinal prime witness of cost (1/8−o(1))p also gives c_free(p)/p→1/8 on that sequence by the full upper bound, retiring the whole free-completion route to a uniform saving. State the implied clique size, field sequence and exact feasibility.",
+      "if_no": "A uniform gap for every clique-supported vector retires all convex mixtures of their translation averages as prime obstructions. It narrows any cofinal obstruction to more general PSD duals. It cannot furnish an upper bound on c_free without a separate representation theorem.",
+      "if_inconclusive": "Record an explicit size, arithmetic, or weighted spectral restriction on possible counterexamples and any independently certified finite separation from the full optimum. Identify exactly where present prime-field input runs out. Do not infer asymptotic dispersion from finite enumeration.",
+      "inputs": [
+        {
+          "path": "research/round-207-acceptance.json",
+          "sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab"
+        },
+        {
+          "path": "research/gpt-dense-codegree-square-207.md",
+          "sha256": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36"
+        },
+        {
+          "path": "research/gpt-isolated-audit-207.md",
+          "sha256": "6ee6ef6b0d045e5429ff923999b7c8872e95a1a1ec5be2e7c017820d8dbf56bf"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/native-claude-audit-201.md",
+          "sha256": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93"
+        },
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/round-195-acceptance.json",
+          "sha256": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d"
+        },
+        {
+          "path": "research/paley-201-codegree-check.py",
+          "sha256": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531"
+        }
+      ]
+    }
+  ]
+}

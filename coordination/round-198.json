@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "round": 198,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator after a GPT worker report and independent Claude Fable 5.2 audit, agent assessment only; dispatch addendum by successor GPT coordinator 01a212d3-2ac0-7bc2-976c-50f8584c7d3e under user authorization. The original hold is preserved byte-for-byte in coordination/checkpoints/round-198-before-r199.json.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-197-acceptance.json",
+      "sha256": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8"
+    },
+    "current": {
+      "path": "research/round-198-acceptance.json",
+      "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+    }
+  },
+  "changes": [
+    {
+      "id": "upper-half",
+      "route": "cand:theta-plus-upper-primes, confinement to the neighbourhood of a vertex",
+      "effect": "new_obstruction",
+      "before": "R197 left the upper half open; R195 had already tested the constant dual and the ambient additive example. The neighbourhood compression was proposed as an explicit feasibility test.",
+      "after": "The raw traces give sqrt(q), centering gives sqrt(q)-1 and the best local adjacency pencil has H_p/sqrt(n) tending to sqrt(2). The new edge-codegree inequality does not lower either scalar endpoint. Withdraw these specific constructions.",
+      "remaining": "For p=1 mod 4 prime, obtain theta_+ <= (1+o(1))sqrt(n). Even limsup theta_+/sqrt(p)<1 remains open. General two-anchor tests retaining full PSD have no verdict here.",
+      "evidence": [
+        {
+          "path": "research/gpt-neighbourhood-projectors-198.md",
+          "sha256": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "cand:theta-minus-upper-primes",
+      "effect": "unchanged",
+      "before": "No admitted first step at R197.",
+      "after": "R198 tested only the upper side.",
+      "remaining": "theta_- <= (1+o(1))sqrt(n) on primes; no admitted first step.",
+      "evidence": [
+        {
+          "path": "research/round-198-acceptance.json",
+          "sha256": "08312628b6bed2388ded07a34536ff010e5c7a01dadc7c5e2be6d688e7be8602"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Run one construction screen with all Fourier positivity constraints. R198 hold remains the historical verdict on both scalar constructions. Compare an adaptive bounded multiplicative Fourier support on the allowed nonedges with the constant row, using the earlier shifted-character calculations as inputs. The decision does not admit an unproved sufficient condition or assume this class captures the unrestricted optimum.",
+  "next_calls": [
+    {
+      "id": "sparse-character-dual",
+      "priority": 1,
+      "change_id": "upper-half",
+      "question": "For fixed m>=1 (count distinct characters including any constant), optimize the minus-feasible row f=delta_1 + q^(-1/2) 1_{D_-} w on Q, where w is real inversion-even and has multiplicative Fourier support at most m. Coefficients and character locations can be chosen after seeing each field. What is the leading prime-order bound on theta_+ from n/max sum f in this family? Does any fixed m improve the R198 leading constant? Locate a precise obstruction or a certified uniform improvement. If the family fails, state the resulting necessary complexity of any witnesses beating the constant by a fixed factor.",
+      "why_now": "R195 and Kunisky/R198 give the one-weight benchmark. The opposite-point and triangle weights in research/fourier.md and research/parallel-witness-6.md, and fixed graph shapes in research/parallel-graph-shapes-23.md, are prior art; use their inputs but check whether any of them already treats arbitrary moving sparse Fourier supports. Katz, Gauss sums, Kloosterman sums, and monodromy groups, Thm 9.5 concerns fixed tuple length with varying shifts. Check exact hypotheses on actual lifts. A uniform complexity barrier would eliminate many new restricted-certificate searches at once.",
+      "scope": "Primes p=1 mod 4 going to infinity, n=(p-1)/2. Include real coefficients of either sign, arbitrarily large a priori; handle colliding shifts, order-two characters, exceptional Fourier modes, diagonal and mass. Enforce every Fourier constraint when constructing witnesses. Do not infer joint endpoint support from individual spectral laws. Mark exact, cited and floating results. Check small primes, squares r^2 for r=1 and 3 mod 4 and one odd extension such as 5^3; scope each asymptotic claim separately. Do not extend a fixed-m proof to growing m without a new uniform estimate. Do not assume sparse optimality for full theta. If exact archive duplication, a sharp no-gain argument, or a circular implication is found, stop the construction and give its provenance. No new hierarchy or unbounded computation.",
+      "if_yes": "If the best bound is uniformly below sqrt(p) by a fixed fraction, verify both positivity and all-prime coverage and record the weaker upper-side milestone for independent audit. Quantify its distance from sqrt(n).",
+      "if_no": "If every fixed m attains only the constant-row leading coefficient, retire the entire specified family. Deduce any resulting necessary divergence of support for improving duals, stating the quantifiers on representations and the exact sense in which (U) implies it.",
+      "if_inconclusive": "State the exact missing inequality or shift coincidence, any subfamily actually settled and whether the result is already in the archive. Keep both prime targets open and avoid promoting a finite fit.",
+      "inputs": [
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/native-claude-audit-198.md",
+          "sha256": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    }
+  ]
+}

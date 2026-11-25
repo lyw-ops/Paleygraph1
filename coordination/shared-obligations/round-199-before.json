@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T13:10:58.284096Z",
+  "prepared_by": "Successor Codex coordinator",
+  "coordinator": "coordination/round-198.json#next_calls",
+  "coordinator_sha256": "3c4791402d613b3a738705c97ce6d53fc05fec6a5c057c6da6847eb34cf2a5ef",
+  "call_ids": [
+    "sparse-character-dual"
+  ],
+  "routes": {
+    "r199/sparse-character-dual": {
+      "question": "For fixed m>=1 (count distinct characters including any constant), optimize the minus-feasible row f=delta_1 + q^(-1/2) 1_{D_-} w on Q, where w is real inversion-even and has multiplicative Fourier support at most m. Coefficients and character locations can be chosen after seeing each field. What is the leading prime-order bound on theta_+ from n/max sum f in this family? Does any fixed m improve the R198 leading constant? Locate a precise obstruction or a certified uniform improvement. If the family fails, state the resulting necessary complexity of any witnesses beating the constant by a fixed factor.",
+      "scope": "Primes p=1 mod 4 going to infinity, n=(p-1)/2. Include real coefficients of either sign, arbitrarily large a priori; handle colliding shifts, order-two characters, exceptional Fourier modes, diagonal and mass. Enforce every Fourier constraint when constructing witnesses. Do not infer joint endpoint support from individual spectral laws. Mark exact, cited and floating results. Check small primes, squares r^2 for r=1 and 3 mod 4 and one odd extension such as 5^3; scope each asymptotic claim separately. Do not extend a fixed-m proof to growing m without a new uniform estimate. Do not assume sparse optimality for full theta. If exact archive duplication, a sharp no-gain argument, or a circular implication is found, stop the construction and give its provenance. No new hierarchy or unbounded computation.",
+      "remaining": "For p=1 mod 4 prime, obtain theta_+ <= (1+o(1))sqrt(n). Even limsup theta_+/sqrt(p)<1 remains open. General two-anchor tests retaining full PSD have no verdict here."
+    }
+  },
+  "candidate_ids_by_call": {
+    "sparse-character-dual": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single research route and no active R198 workers. R195 and Kunisky/R198 are the m=1 baseline, not a new calculation. The earlier opposite-point/triangle formulas, graph-shape barriers, spectral Jacobi shift calculations and square controls are sequential dependencies. A joint endpoint law (possibly Katz Thm 9.5) is needed for adaptive frequencies; marginal eigenvalue bounds alone do not settle that. Controls: primes versus both classes of square root and one odd extension, finite diagnostics within tested orders only. The independent audit is sequential. No concurrent comparison pair or shared ID."
+}

@@ -1,0 +1,88 @@
+{
+  "round": 203,
+  "coordinator_chat": "01a2132b-c05c-7473-8f91-d8586acb71a6",
+  "dispatch_status": "Study and independent audit complete; both final programs and archived q=125 theta calculation replayed.",
+  "accepted_checkpoint": {
+    "path": "research/round-202-acceptance.json",
+    "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+  },
+  "coordinator": {
+    "path": "coordination/round-202.json",
+    "sha256": "c93dca93e0d8880044e68a3050743c64af43489c3d42f12459d053736e77ec31"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-202.md",
+    "sha256": "ed40fbeda19e1e83c1f1ae1eed634c5690efb05ef030f3bf2d7ac889250aa9ee"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-203-before.json",
+    "sha256": "db7bd3fcb156fbb41b53c73a71d31f878335b2c12420e37809d4d4792e48ba54"
+  },
+  "lanes": [
+    {
+      "call_id": "local-strong-square-fibres",
+      "mission_file": {
+        "path": "coordination/missions/round-203/local-strong-square-fibres.md",
+        "sha256": "024c0047433751595b47f3f8bbfa3848b4020cf5346efbda7096aea18f784a2b"
+      },
+      "pending_candidate": "research/gpt-local-strong-square-fibres-203.md",
+      "started_utc_epoch": 1795618012.5218492,
+      "timestamp_role": "Recorded after the allowing watchdog check immediately before the spawn request.",
+      "model": "gpt-6.2-astra",
+      "session_id": "/root/local_strong_square_fibres_203",
+      "codex_thread_id": "01a2132c-996b-7ac2-ac30-ce2b25c0d284",
+      "actual_final_utc": "2026-11-25T14:57:21.874Z",
+      "completed_utc": "2026-11-25T14:57:21.976Z"
+    }
+  ],
+  "research_sessions_ended": "Original rollout final and task_complete verified; no R203 worker computation remained before coordinator replay.",
+  "research_final_hashes": {
+    "research/gpt-local-strong-square-fibres-203.md": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce",
+    "research/paley-203-fibres-check.py": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040"
+  },
+  "audit": {
+    "provider": "fresh GPT, same model family as study",
+    "model": "gpt-6.2-astra",
+    "session_id": "/root/audit_local_strong_square_203",
+    "codex_thread_id": "01a21336-5321-7690-8799-ce73f32b82de",
+    "coordinator_chat": "01a2132b-c05c-7473-8f91-d8586acb71a6",
+    "requested_at_utc_epoch": 1795618647.25244,
+    "timestamp_role": "Measured at the allowing watchdog check immediately before requesting the audit.",
+    "pending_candidate": "research/native-claude-audit-203.md",
+    "status": "complete",
+    "blind_save_confirmed_utc": "2026-11-25T14:58:27.538Z",
+    "first_dispatch_material_read_utc": "2026-11-25T14:58:29.975Z",
+    "blind_sha256": "235b447be037dd70a8f49ec274b5dc6d301ca6e63ea957ebbe8d88ff4e98b73f",
+    "blind_prefix_bytes": 3452,
+    "actual_final_utc": "2026-11-25T15:05:59.508Z",
+    "completed_utc": "2026-11-25T15:05:59.608Z",
+    "final_report_sha256": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24"
+  },
+  "final_review": {
+    "coordinator": "01a2132b-c05c-7473-8f91-d8586acb71a6",
+    "evidence": "Original rollout finals and task_complete for both sessions, no surviving R203 research or audit computation, frozen blind prefix matches final report, two final script replays and 125 control passed.",
+    "replays": [
+      {
+        "command": "python3 -B research/paley-203-fibres-check.py",
+        "exit_code": 0,
+        "source_sha256": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040",
+        "log_local": "/tmp/paley-r203-final-study-252d868dba7a.log",
+        "stdout_sha256": "76a715c8b94f4660a122780b90c2079e3150b245e283c29ebee7528bead1422d"
+      },
+      {
+        "command": "python3 -B research/paley-203-audit-fibres.py",
+        "exit_code": 0,
+        "source_sha256": "c1e4ff8f055f92522bf1aae7cad71e1d1081e397ad3104f742441075ab7f008a",
+        "log_local": "/tmp/paley-r203-audit-c1e4ff8f055f.log",
+        "stdout_sha256": "c502499b9f47ea1b37507f3b556b09a4052d8e4090c1bfedd54d2dbda3cb61d2"
+      }
+    ],
+    "q125_control": {
+      "command": ".venv/bin/python -B research/paley-194-nsuniv-theta.py --method lp '5^3'",
+      "exit_code": 0,
+      "source_sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+      "log_local": "/tmp/paley-r203-control-125.log",
+      "stdout_sha256": "29f2b2b4e4949b871ff914541509d1f4ee42f89e70921ebb7ef75e70195e27bb"
+    }
+  }
+}

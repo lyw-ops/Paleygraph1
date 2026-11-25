@@ -1,0 +1,99 @@
+{
+  "round": 200,
+  "accepted_at_utc": "2026-11-25T14:16:55Z",
+  "previous": "research/round-199-acceptance.json",
+  "previous_sha256": "35fc9494decb8ff7c7c2cf95d9f23c446b428fde60e3fcb42aebb9d10b5f910a",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-199.json",
+    "sha256": "a4405b98f3293c6c2e98eab164ab67be7d8454f04efa2785df3370b69a5bb9ad"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "research_execution": "One fresh GPT study and one fresh independent Fable audit in Paleygraph1. See the manifest for session IDs and actual completion evidence.",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21308-f924-7b40-a113-0c72e22e1dd0 after cross-model review and local replays. Expert review and formal verification remain outstanding.",
+  "research_agents": [
+    {
+      "role": "research",
+      "session": "/root/hoffman_strictness",
+      "provider": "GPT"
+    },
+    {
+      "role": "audit",
+      "session": "local_7c4d3c85-ddf1-4ece-87e8-21e3477d3e98",
+      "provider": "Claude Fable 5.2 High"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+    "research/native-claude-audit-200.md": "0595045b209d395a5e21ae36fc0bb61bf3abdaf51593a3e2a03e0af535fb4587",
+    "research/paley-200-audit-check.py": "e07537389be216bb0b32a0a275e34dd5c55c890d452de2324d83a73e19aa83a2",
+    "research/paley-200-audit-lp.py": "95c14ef122c8b58cb448df19ab5f988c6732050cc4732be349691b6c169134be",
+    "research/paley-200-hoffman-check.py": "fec9dd9c16dc479c96a1c69a820c3f2e5e15b53e2fd9c392bc50c07bbbdcf45b"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7",
+    "data/theta-certified.csv": "314da8919eb0c112ff741e1b3c4c79055592a206ad05650349e795bf8825644f",
+    "data/theta-large.csv": "1f4fd7e9a223d9a9570153545be7e9811dc3378f50b2aa518c4eba5f0e636d00"
+  },
+  "coordination_sha256": {
+    "coordination/round-199.json": "a4405b98f3293c6c2e98eab164ab67be7d8454f04efa2785df3370b69a5bb9ad",
+    "coordination/checkpoints/round-199.md": "f807271c0d9ef278b4c6b0a47513962ea76b1281fef7e294d1f7e341781476c5",
+    "coordination/shared-obligations/round-200-before.json": "59448b28452841f31f26350b1bebc9f1e5298e06cb74c29a140d5471b5e25274",
+    "coordination/missions/round-200/hoffman-strictness.md": "ece16dafd4a8dab18a80e0df269d65a4f5a980059fb09ad6b7cd45a0a7a7c47c",
+    "coordination/round-200-inflight.json": "b6280f4fdb109914a119e93a4247729030a4908a42337f98dc827e0c3436b55b",
+    "coordination/drafts/round-200-dependency-assessment.json": "e7f623aedfff4d4462db8f3d8555ce4d583b3e083e459072324aeb3d13a3c9c4",
+    "coordination/shared-obligations/round-200-after.json": "a41109e3c2860e46411260178176636990336a0262e1686fb00f531337d17ee4"
+  },
+  "context_sha256": {
+    "research/gpt-neighbourhood-projectors-198.md": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8",
+    "research/native-claude-audit-198.md": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855",
+    "research/gpt-sparse-character-dual-199.md": "de22cd521eec6ba392a01e8588d7ecc6dbcff07c9b5799bb6d185e85f7b6ee53",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/rank-partitions.md": "b52c21c02ce1649ab05d95b06825ea9a044ac876e0072b34fdfda2030fcf9b42",
+    "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+  },
+  "main_ranked_closeout": [
+    "Close the all-prime qualitative Hoffman strictness question for ordinary theta on the plus side. The only prime equality is 5.",
+    "Both prime asymptotic obligations remain open. Test the fixed-fraction threshold for a two-parameter completion of the edge codegrees as a method-feasibility question. Retire it on a cofinal barrier or duplication."
+  ],
+  "proof_scope": [
+    "For p ≡ 1 (mod 4) prime, n=(p−1)/2, m=n/2, B the complementary D_- adjacency, and L=−lambda_min(B), the ordinary clique-bounding theta_+(p) is strictly less than H_p=nL/(m+L) at every p≥13; theta_+(5)=H_5=1.",
+    "Translation averaging gives a Fourier probability vector. Equality requires support on the trivial and minimum modes and vanishing on every minus edge. Jacobi reductions at all places over p and a Ramanujan-sum count bound each nonconstant eigenvalue multiplicity by 78. Gram diagonal dominance excludes equality for p>157²=24649; exact modular computation covers the finite complement.",
+    "For p>24649 equation (5) gives H_p−theta_+(p) ≥ [n/(m+L)] [1−158/(sqrt(p)+1)] p^(-(d−1)/2), with d=φ(n)/2. The positive norm bound concerns a nonzero algebraic integer and its conjugates. It is a bound on the additive gap, with a right hand side tiny enough to allow a vanishing relative gain.",
+    "For q=r² with r an odd prime power in either class modulo 4, the subfield witness gives theta_+(q)=H_q=r−1. At q=125 the exact finite rank certificate gives strictness. General odd-degree extensions remain outside the theorem."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Pointwise strictness removes the exact Hoffman optimizer on primes p≥13. It gives no uniform δ>0 with theta_+(p)≤(1−δ)sqrt(p) eventually. A quantitative argument must also control feasible mass on a collection of near-minimum frequencies.",
+    "The target theta_+(p)/sqrt((p−1)/2)→1 still requires theta_+ and theta_- each ≤(1+o(1))sqrt(n), via the product identity. Neither prime obligation was weakened to an equivalent smaller estimate here.",
+    "The auditor’s suggested A1 edge-spacing scale near p^(-1/2) is numerical and heuristic. Fixed-window limiting laws alone do not give shrinking-window rates. At orders above 3000 the large-place fibre sizes are rigorous upper bounds, while float identification of the minimum is diagnostic."
+  ],
+  "independent_review": [
+    "Independent Claude Fable 5.2 High checked the ordinary LP and both directions of complementary slackness, Jacobi reductions and exceptions, the Ramanujan count and the rank criterion, independent field constructions and a second finite sieve. The worker and auditor proofs were compared with their final locked code.",
+    "Fable separately accepted equation (5), including normalization, the factor 158, real cyclotomic degree, conjugate bound, exponent and positivity range. Its numerical size and the auditor’s A1 heuristic imply no reviewed fixed-fraction or sharp spacing result.",
+    "R6 proved one strict value already. Fermat CM-type results (Aoki) are relevant prior art for Jacobi coincidences. No priority or sharp multiplicity claim. Exact minimum multiplicity two is verified by Arb only from 13 through 3000 among eligible primes. Blind comparison was saved first. Human and formal reviews remain outstanding."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-200-hoffman-check.py",
+      "result": "Worker code and R194 field dependency. Reproduced the 1347 diagonal-dominance passes and nine residual primes. All eight residual primes above five have full-rank certificates. Expected deficient blocks at 5,25,49; full rank at 125.",
+      "exit_code": 0,
+      "source_sha256": "fec9dd9c16dc479c96a1c69a820c3f2e5e15b53e2fd9c392bc50c07bbbdcf45b"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-200-audit-check.py",
+      "result": "Independent code. Completed jacobi, pattern, sieve, rank, powers, beyond. Finite-field residues bound characteristic-zero multiplicity from above. Two-place ranks at small primes and the large-place sieve through 24649 give an independent exact finite complement. FFT localization and edge-spacing samples are diagnostics.",
+      "exit_code": 0,
+      "source_sha256": "e07537389be216bb0b32a0a275e34dd5c55c890d452de2324d83a73e19aa83a2"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-200-audit-lp.py",
+      "result": "Completed primes, powers, norm, exactmult. Arb strict certificates at 153 prime orders, plus 125. The 153 consist of all 146 eligible primes from 13 through 2000 and seven larger orders through 10009. Arb detects exact multiplicities at 210 primes from 13 through 3000. Approximate equality at squares and at five is separate from the exact group argument. CSVs are float cross-checks only. Output decimal midpoints describe the enclosures and need outward rounding if reused as endpoints.",
+      "exit_code": 0,
+      "source_sha256": "95c14ef122c8b58cb448df19ab5f988c6732050cc4732be349691b6c169134be"
+    }
+  ]
+}

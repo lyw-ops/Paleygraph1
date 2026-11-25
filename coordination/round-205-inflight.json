@@ -1,0 +1,142 @@
+{
+  "round": 205,
+  "coordinator_chat": "01a21341-2ac0-7d12-9b87-aab6819388ed",
+  "dispatch_status": "Research, independent calculation, isolated mathematical audit and six final-source replays complete.",
+  "accepted_checkpoint": {
+    "path": "research/round-204-acceptance.json",
+    "sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f"
+  },
+  "coordinator": {
+    "path": "coordination/round-204.json",
+    "sha256": "88bcaf6356f6b7fa24e9aca1616c560c0f46b05cd9f615d82b0852f73d8383d8"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-204.md",
+    "sha256": "fa0c5935e0ca5c2295d1a554527e82b38bb9f2ca2cb9194cc7f8bc86f7f608a4"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-205-before.json",
+    "sha256": "d1ced2690e741deae08440d83b0dd580a02d3f8a632f2822049fb86b2d480c02"
+  },
+  "lanes": [
+    {
+      "call_id": "matching-conflict-theta",
+      "mission_file": {
+        "path": "coordination/missions/round-205/matching-conflict-theta.md",
+        "sha256": "78b6fe50a1cad11a590bfae0e68a1e76370f0d79eccaa1364dc60dc43e2cfdb0"
+      },
+      "pending_candidate": "research/gpt-matching-conflict-theta-205.md",
+      "started_utc_epoch": 1795620264.064799,
+      "timestamp_role": "Recorded after allowing watchdog check and before actual first GPT dispatch.",
+      "model": "gpt-6.2-astra",
+      "session_id": "/root/matching_conflict_theta_205",
+      "codex_thread_id": "01a2134e-fed5-7ec1-9d81-e5c01627294b",
+      "actual_final_utc": "2026-11-25T15:37:31.779Z",
+      "completed_utc": "2026-11-25T15:37:31.838Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-matching-conflict-theta-205.md": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4",
+    "research/paley-205-conflict-check.py": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44"
+  },
+  "research_sessions_ended": "Confirmed actual worker final answer, task_complete, completed chat turn and absence of residual worker calculation before audit launch. The concluding section is titled Implications and next decision.",
+  "audit": {
+    "provider": "Fresh GPT, same model family, no inherited chat context.",
+    "model": "gpt-6.2-astra",
+    "session_id": "/root/audit_conflict_205",
+    "codex_thread_id": "01a2135b-2800-7d50-81f1-76ab475d1fbe",
+    "coordinator_chat": "01a21358-1f75-77f3-ae0b-b4d6a553289a",
+    "requested_at_utc_epoch": 1795621061.33296,
+    "timestamp_role": "After successful watchdog check, immediately before actual dispatch.",
+    "pending_candidate": "research/native-claude-audit-205.md",
+    "status": "completed",
+    "blind_prefix_bytes": 1519,
+    "blind_sha256": "dde5c43e36d471aae607a2831b4b5f4f0d89153d2e841e495c74c0b19d5e0ec9",
+    "blind_save_confirmed_utc": "2026-11-25T15:38:10.958Z",
+    "first_dispatch_material_read_utc": "2026-11-25T15:38:18.744Z",
+    "blind_input_limitation": "Although its prefix predates every explicit dispatch-file read, the initial platform function_call_output at 15:37:52.857Z contained the predecessor handoff including numerical and dependency summaries. Reviewer reported the exposure; coordinator verified it. Use this reviewer for mathematical verification, not as the dispatch-blind comparator.",
+    "actual_final_utc": "2026-11-25T15:41:28.330Z",
+    "completed_utc": "2026-11-25T15:41:28.462Z",
+    "final_report_sha256": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4"
+  },
+  "isolated_audit": {
+    "provider": "Independent GPT via new Codex CLI process in separate four-source packet; no prior conversation supplied.",
+    "model": "gpt-6.2-astra",
+    "phase": "complete",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r205-clean-audit-6ibwqqg8",
+    "requested_at_utc_epoch": 1795621214.222195,
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-matching-conflict-theta-205.md": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4",
+      "research/paley-205-conflict-check.py": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44"
+    },
+    "codex_thread_id": "01a2135d-5842-7b80-962c-57ab80ba6bca",
+    "blind_report": "research/gpt-isolated-audit-205.md",
+    "blind_prefix_bytes": 2353,
+    "blind_sha256": "b0f404b1c60c92055b7e3914ecb807772f51cebb4e4abb065fe293e63278f866",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T15:41:03.593Z",
+      "completed_utc": "2026-11-25T15:41:03.656Z"
+    },
+    "phase_two_requested_utc_epoch": 1795621320.345355,
+    "blind_input_check": "Separate directory; the only inspected files in the complete phase-one event log were working instructions, workflow, final research manuscript and its checker. No coordinator dispatch summary in initial inputs. Prefix locked to repository before phase-two copy of coordination sources.",
+    "actual_final_utc": "2026-11-25T15:48:22.104Z",
+    "completed_utc": "2026-11-25T15:48:22.201Z",
+    "final_report_sha256": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09",
+    "auditor_command_sources": {
+      "modes": "research/paley-205-isolated-modes.py",
+      "overlap": "research/paley-205-isolated-overlap.py",
+      "saturation": "research/paley-205-isolated-saturation.py",
+      "corners": "research/paley-205-isolated-corners.py"
+    }
+  },
+  "final_review": {
+    "coordinator": "01a21358-1f75-77f3-ae0b-b4d6a553289a",
+    "replays": [
+      {
+        "command": ".venv/bin/python -B research/paley-205-conflict-check.py",
+        "exit_code": 0,
+        "source_sha256": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44",
+        "log_local": "/tmp/paley-r205-final-study-2c0ee529a77d.log",
+        "stdout_sha256": "4cac47f9c20865a23bf1cb09e145ac3ba8e4afa3cf9da18f18f9e1036ab7cc80"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-205-audit-spectral.py",
+        "exit_code": 0,
+        "source_sha256": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b",
+        "log_local": "/tmp/paley-r205-final-audit-0c9a7e703e3c.log",
+        "stdout_sha256": "d8dde0f69b4a1007b5ca7a5a0330fae5445c5ed80cf3761314e0fb431fb1ba1d"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-205-isolated-modes.py",
+        "exit_code": 0,
+        "source_sha256": "44a1ca47d5ee7fe753bba624e1bdb42e64d407527e3c6f4ce991dd4238631916",
+        "log_local": "/tmp/paley-r205-final-modes-44a1ca47d5ee.log",
+        "stdout_sha256": "6e251c01a939eb72ac0cf11af905c7540994ec16e2bc6a2ff8739a43a718b0b2"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-205-isolated-overlap.py",
+        "exit_code": 0,
+        "source_sha256": "fca63288cac5009393a4e676bc30844cbbe3326a37571f19ffeb952948b12633",
+        "log_local": "/tmp/paley-r205-final-overlap-fca63288cac5.log",
+        "stdout_sha256": "41bca8027383882b34759558424e72defba5c00a278a1f82ad6c9a3b350739e5"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-205-isolated-saturation.py",
+        "exit_code": 0,
+        "source_sha256": "a3b9d322c32cf286177776fc2726816fd3be8d6049c4675c6135e4b6bf852218",
+        "log_local": "/tmp/paley-r205-final-saturation-a3b9d322c32c.log",
+        "stdout_sha256": "f0af7769b45d4aeae938f60f6b281f3207ec1bbe7b3acbbeace965597c0037a0"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-205-isolated-corners.py",
+        "exit_code": 0,
+        "source_sha256": "c74dddaddb06642bdd38aac2edab86c5b73fccd64893d87f6e52704e3571ccf7",
+        "log_local": "/tmp/paley-r205-final-corners-c74dddaddb06.log",
+        "stdout_sha256": "6e9d0a84f2b46edd52274eec62b81b509413ae7a3ec2a5392519f11a4427a8ab"
+      }
+    ],
+    "evidence": "Actual research final/task_complete, both audit completions, immutable blind prefixes, phase-one command history and no outstanding worker computation verified. Isolated audit command bodies preserved verbatim before six post-final local replays."
+  }
+}

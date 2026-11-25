@@ -1,0 +1,88 @@
+{
+  "round": 204,
+  "coordinator_chat": "01a2132b-c05c-7473-8f91-d8586acb71a6",
+  "dispatch_status": "Research and independent audit complete; both final checkers and the archived order-125 rational theta calculation replayed.",
+  "accepted_checkpoint": {
+    "path": "research/round-203-acceptance.json",
+    "sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983"
+  },
+  "coordinator": {
+    "path": "coordination/round-203.json",
+    "sha256": "9b3d00c4a119cf6c08dc868bfab0cb4c76364a710506c81522420c9f34eac89c"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-203.md",
+    "sha256": "91bdf99c3a5488faafa9a42196318a1c117dd5016bac71da739a8b5b3feeea00"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-204-before.json",
+    "sha256": "6cead5860c3b7f4542b75458a776b9ce641da5e1d23c293827d3de29867bc355"
+  },
+  "lanes": [
+    {
+      "call_id": "partial-matching-gain",
+      "mission_file": {
+        "path": "coordination/missions/round-204/partial-matching-gain.md",
+        "sha256": "7f3debbb11265e588ffe2a05c2a4f876f17824a4ac96a88561e307210ad9a41c"
+      },
+      "pending_candidate": "research/gpt-partial-matching-gain-204.md",
+      "started_utc_epoch": 1795619234.499879,
+      "timestamp_role": "Measured immediately after the allowing watchdog check and before the actual GPT request.",
+      "model": "gpt-6.2-astra",
+      "session_id": "/root/partial_matching_gain_204",
+      "codex_thread_id": "01a2133f-3ff8-7081-af01-96a8567d84c4",
+      "actual_final_utc": "2026-11-25T15:16:11.707Z",
+      "completed_utc": "2026-11-25T15:16:12.378Z"
+    }
+  ],
+  "research_sessions_ended": "Verified original final answer and task_complete in the actual predecessor-owned rollout. No R204 worker computation remained before independent audit dispatch.",
+  "research_final_hashes": {
+    "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+    "research/paley-204-matching-check.py": "7323c66be0a30cdcb59ceeb39b774c74d01ab546bb2037c2dc7ca417759bd06e"
+  },
+  "audit": {
+    "provider": "Fresh GPT, same model family as research; separate context.",
+    "model": "gpt-6.2-astra",
+    "session_id": "/root/audit_partial_matching_204",
+    "codex_thread_id": "01a21347-a36c-7a41-90de-fdfccfbf0f32",
+    "coordinator_chat": "01a21341-2ac0-7d12-9b87-aab6819388ed",
+    "requested_at_utc_epoch": 1795619781.135355,
+    "timestamp_role": "Captured after the allowing watchdog check, immediately before requesting audit.",
+    "pending_candidate": "research/native-claude-audit-204.md",
+    "status": "complete",
+    "blind_prefix_bytes": 4369,
+    "blind_sha256": "aee2209e6ac6c219f905f0960622c74b36b1002b81b0af585efb010160c424aa",
+    "blind_save_confirmed_utc": "2026-11-25T15:17:11.481Z",
+    "first_dispatch_material_read_utc": "2026-11-25T15:17:18.297Z",
+    "actual_final_utc": "2026-11-25T15:22:49.635Z",
+    "completed_utc": "2026-11-25T15:22:49.718Z",
+    "final_report_sha256": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75"
+  },
+  "final_review": {
+    "coordinator": "01a21341-2ac0-7d12-9b87-aab6819388ed",
+    "replays": [
+      {
+        "command": "python3 -B research/paley-204-matching-check.py",
+        "exit_code": 0,
+        "source_sha256": "7323c66be0a30cdcb59ceeb39b774c74d01ab546bb2037c2dc7ca417759bd06e",
+        "log_local": "/tmp/paley-r204-final-study-7323c66be0a3.log",
+        "stdout_sha256": "85f7dfacd0c6f22bfdd7871366f9d867e377aa69dd578b4ce6c397e61e7d5984"
+      },
+      {
+        "command": "python3 -B research/paley-204-audit-matching.py",
+        "exit_code": 0,
+        "source_sha256": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65",
+        "log_local": "/tmp/paley-r204-final-audit-187dbc6fec41.log",
+        "stdout_sha256": "c7a25aff7ccac517827bc13891b79f5ddd996f202f1b0e940b3bc997807a9582"
+      }
+    ],
+    "q125_control": {
+      "command": ".venv/bin/python -B research/paley-194-nsuniv-theta.py --method lp '5^3'",
+      "exit_code": 0,
+      "source_sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+      "log_local": "/tmp/paley-r204-control-125.log",
+      "stdout_sha256": "ae5592586951860dfd0edd0920c75911363f6fe46846490537bd1741660d24dc"
+    },
+    "evidence": "Verified both rollout final answers and task_complete events, absence of remaining worker computations, immutable blind prefix, distinct algorithms, exact order-125 inertia exclusion."
+  }
+}

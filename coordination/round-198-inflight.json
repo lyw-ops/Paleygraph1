@@ -1,0 +1,43 @@
+{
+  "round": 198,
+  "dispatch_status": "GPT research and Fable independent audit both delivered; the Claude Desktop session has completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-197-acceptance.json",
+    "sha256": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8"
+  },
+  "coordinator": {
+    "path": "coordination/round-197.json",
+    "sha256": "8b269b3f80cb16805a2b0ce1129a3cbe7eb58b620557b4523e8bcb4936e1df90"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-197.md",
+    "sha256": "a59fcbedd5b1140e05d558c1da0a41e3c9a6da64120256dddff3d504941db273"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-198-before.json",
+    "sha256": "d57cb330b300eba5056ab7464f3c1dcf9c230e2fde99a75a9ce5a9eeb5ad062c"
+  },
+  "lanes": [
+    {
+      "call_id": "neighbourhood-projectors",
+      "mission_file": {
+        "path": "coordination/missions/round-198/neighbourhood-projectors.md",
+        "sha256": "c2485d7d2fc5e546e5fe9ee11474086a07d4bac54e5101101144390ed9240039"
+      },
+      "pending_candidate": "research/gpt-neighbourhood-projectors-198.md",
+      "session_id": "/root/neighbourhood",
+      "started_utc_epoch": 1795609690.363317,
+      "timestamp_role": "immediately before first GPT launch request",
+      "agent_label": "Codex GPT fresh-context worker",
+      "model": "inherited GPT; precise deployment not independently verified"
+    }
+  ],
+  "research_sessions_ended": "GPT confirmed stable report and checker; no remaining computation reported.",
+  "audit": {
+    "session_id": "local_7a25fada-8148-4434-93ca-8b037cfb260e",
+    "requested_utc_epoch": 1795609981.662634,
+    "provider": "Claude Desktop, Paleygraph1, shared checkout, Fable 5.2 High selected. Weekly Fable usage displayed as 70% before request.",
+    "pending_candidate": "research/native-claude-audit-198.md",
+    "status": "completed, end_turn; verdict saved and reviewed by the coordinator."
+  }
+}

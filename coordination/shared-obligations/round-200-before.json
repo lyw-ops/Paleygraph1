@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T13:37:15.469079Z",
+  "prepared_by": "Codex coordinator 01a212e5-d022-7702-b056-27e934abb40c",
+  "coordinator": "coordination/round-199.json#next_calls",
+  "coordinator_sha256": "a4405b98f3293c6c2e98eab164ab67be7d8454f04efa2785df3370b69a5bb9ad",
+  "call_ids": [
+    "hoffman-strictness"
+  ],
+  "routes": {
+    "r200/hoffman-strictness": {
+      "question": "For all sufficiently large primes p = 1 mod 4, is theta_+(p) strictly less than the optimized constant certificate H_p=nL/(n/2+L), L=-lambda_min(B), B the adjacency of D_- on Q? Derive and use the exact complementary slackness criterion for equality. Seek an unconditional all-prime proof, an infinite equality family, or a substantive unconditional result on a specified class of primes.",
+      "scope": "Use ordinary Lovász theta with all Fourier constraints. Distinguish the optimized finite-order H_p from sqrt(p)-1 and sqrt(p). Allow arbitrary multiplicity of extremal modes, both inversion classes and composite order of Q. Judge exact equality with algebraic arithmetic or outward bounds. Small primes, squares of odd prime powers from both residue classes and an odd extension such as 125 are controls. Check R195 §4.2 and R198 before any numerical sweep. Do not presume generic simple spectrum, pass a prime-group uncertainty theorem to composite Q, or turn a qualitative gap into an asymptotic constant. If the exact criterion is already known, a restatement does not count as progress. Stop if the only new task is a stronger unmotivated estimate.",
+      "remaining": "For p = 1 mod 4 prime and n=(p-1)/2, establish theta_+(p) <= (1+o(1))sqrt(n). Even a fixed fractional gain over sqrt(p) remains open. An eventual strict inequality theta_+(p)<H_p for the optimized Hoffman value would be a weaker consequence. It could hold with a vanishing gap."
+    }
+  },
+  "candidate_ids_by_call": {
+    "hoffman-strictness": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research lane. Both R199 sessions and all coordinator replays ended. The optimized finite-order comparison value is exactly H_q of R198 for the complementary adjacency, with square equality in both residue classes and a prime asymptotic from Kunisky. Small prime numerical baselines in R195 and R199 overlap the proposed controls. Use these as sequential inputs. The new decision concerns exact unrestricted equality, which cannot be settled by coincident floating LP values or the leading coefficient of a restricted dual. R199's fixed support barrier and the auditor's proposed rate address only fixed fractional improvements. The external literature screen and its limits are in the exported mission. No concurrent pair and no other active route."
+}

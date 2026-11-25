@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T14:17:04.636456Z",
+  "prepared_by": "Codex coordinator 01a21308-f924-7b40-a113-0c72e22e1dd0",
+  "coordinator": "coordination/round-200.json#next_calls",
+  "coordinator_sha256": "0bbf66faa60cd18d203a4ba812f626106ab2edc252128d103f621b967d4f2b38",
+  "call_ids": [
+    "codegree-completion-test"
+  ],
+  "routes": {
+    "r201/codegree-completion-test": {
+      "question": "Can a completion of the edge codegree residual with two free real coefficients yield a fixed fractional improvement on the prime upper side? For the plus adjacency A on Q, n=(p-1)/2, d=(p-5)/4, set C=A^2-(d^2/n)J-(d-d^2/n)I, E=A∘C (entrywise), and B=J-I-A. Determine whether limsup_p inf_{t,b real} lambda_max(E+t(C-E)+bB)/p < 1/8, or prove a barrier for that family. Both coefficients can depend on p.",
+      "scope": "A method-feasibility test. The existence of this restricted completion is a sufficient condition with unestablished necessity. Do not make it a new required estimate for Problem 26. Verify the graph orientation, diagonal and trace normalization, zero frequency and all nontrivial Fourier modes. Compare t=0 and t=1, with b free, to the optimized two-parameter family and, at a few modest orders, to the unrestricted completion if it distinguishes failure mechanisms. Work with the actual inverse-even circulant data, controlling all frequencies. Include squares with roots from each class mod 4 and 125. Distinguish finite certified intervals from diagnostics, a cofinal subsequence from all primes, and a bound for this family from a bound for all completions. Do not duplicate the public c=o(p) obstruction or the R198 scalar calculation. An unconditional asymptotic gain needs genuine prime versus square input. Check the trivial character separately, include both primal and dual bounds for a rigorous barrier, and compute a cheap all-mode comparison before any long proof attempt. If the optimum already has a cofinal barrier by an existing result, identify the result and stop. An archived or public bound on a different class of completions does not establish that barrier.",
+      "remaining": "cand:theta-plus-upper-primes requires theta_+(p)≤(1+o(1))sqrt(n) for n=(p−1)/2. Even a fixed δ>0 with theta_+(p)≤(1−δ)sqrt(p) eventually remains open. Control of just the exact spectral edge allows a vanishing relative gap."
+    }
+  },
+  "candidate_ids_by_call": {
+    "codegree-completion-test": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research lane. R200 research, audit and all final replays are complete. The new question uses R198 plus-side degree and edge codegrees. Its objective is the spectral cost divided by p and its comparator is the explicit p/8 threshold from public Jig #7 statement 6. The positive linear lower bound in the commentary on statement 18 applies to all completions and is below that threshold. R198 equation (4) is a single scalar restriction on theta-feasible rows; check its exact relation to this two-parameter off-edge completion before extending it. The t=0, t=1 and unrestricted baselines must use the same field and edge data as the two-parameter test. Square controls must use both residue classes and 125 is an odd extension; none establishes a prime limsup. All baselines belong to this one session. No active comparison lane."
+}

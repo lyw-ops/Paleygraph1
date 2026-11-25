@@ -1,0 +1,99 @@
+{
+  "round": 208,
+  "accepted_at_utc": "2026-11-25T16:59:13.939848+00:00",
+  "previous": "research/round-207-acceptance.json",
+  "previous_sha256": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-207.json",
+    "sha256": "e19bc827666f23547ef7dbdf881eb7e7131301af26c4ee2af8d74ca591bbf1ae"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21393-a424-7d43-a657-4cf2e35d306c following independent same-model GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a21394-700d-7122-b3ad-7cd35cb8cf84"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "GPT",
+      "thread": "01a2139c-4f93-7360-9431-a69cdb0c06f7"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/paley-208-clique-check.py": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a",
+    "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+    "research/paley-208-audit-check.py": "1e8b0449a376411b61e3f6791761d74c0dd84da71c4fd8f2437f105b4a8bc7dd"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+  },
+  "context_sha256": {
+    "research/round-201-acceptance.json": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/native-claude-audit-201.md": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93",
+    "research/round-202-acceptance.json": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c",
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/gpt-dense-codegree-square-207.md": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+  },
+  "coordination_sha256": {
+    "coordination/round-207.json": "e19bc827666f23547ef7dbdf881eb7e7131301af26c4ee2af8d74ca591bbf1ae",
+    "coordination/checkpoints/round-207.md": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f",
+    "coordination/missions/round-208/clique-supported-completion-dual.md": "6ad2f60c7e5e10cfcc09fc757183217754c9bf6913699b1351bffbcfb3fbb0fe",
+    "coordination/shared-obligations/round-208-before.json": "ccaeb0c25ee5c41941fe7e84751c6286df659f2ad579463fcb7696afce89f8b5",
+    "coordination/shared-obligations/round-208-after.json": "f0e4a103f1ad3b734a0a6eab4949464900024bc9bf3df8a18f01422e3c97dee8",
+    "coordination/drafts/round-208-dependency-assessment.json": "6d0055a350f8077066acac99318c8ad0efbf2b5b9af314e5f9c967ec04e0c9ef",
+    "coordination/drafts/round-208-closeout-assessment.json": "0ddcca8a16581517a8642cf04a4d8d537a128e4bccd00f1cbea7380451021023",
+    "coordination/round-208-inflight.json": "c2d10e62707da88adccd2d08ccec04fedfa2159cbdddeba05fd912384897991b"
+  },
+  "primary_reference": {
+    "title": "Hanson and Petridis, Refined Estimates Concerning Sumsets Contained in the Roots of Unity",
+    "url": "https://arxiv.org/pdf/1905.09134",
+    "sha256": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f"
+  },
+  "main_ranked_closeout": [
+    "Bounded normalized multiplicative energy excludes near saturation for clique-supported duals; retain high-energy large prime cliques and more general feasible matrices.",
+    "Test the only surviving character mode on odd-order subgroup clique cosets at primes 5 mod 8: can their unit indicator approach normalized cost 1/8, or does prime arithmetic force a fixed loss? The referee already excluded every nontrivial character, and R208 excluded the 1 mod 8 prime class on these cosets."
+  ],
+  "proof_scope": [
+    "On an odd field q=1 mod 4, the optimum for convex mixtures of multiplicatively translated clique-supported unit vectors equals the maximum top eigenvalue of a clique principal block. For clique-supported v, the deficit from h*=q/8+7/8+1/n is (1+1/n)|sum v|²+||Mv||²/4, with M consisting of nonsquare rows and square columns of the additive quadratic-character matrix. Proper subsets of columns are independent over the prime field and over the reals at prime order. Both square-root residue classes have an exact subfield null vector.",
+    "At eligible primes, reaching normalized limit 1/8 in this subclass requires k/√p between 1/2−o(1) and 1/√2+o(1) and E×(K)/k²→∞. For each fixed M≥1, the normalized clique supremum at energy at most M k² has limsup at most [1−sin²(π/(128M))]/8. This follows by delocalizing a top eigenvector inside its block and using its multiplicative Fourier fourth moment and the fixed-window arcsine marginal. Odd-order clique cosets have a separate upper bound 1/(8√2) on primes 1 mod 8.",
+    "Across 25,49,125,41,97,401, all maximal cliques were enumerated. Five orders strictly separate the normalized clique optimum from the full optimum. At 49 a signed four-point vector attains 73/1176 exactly, and a matching feasible primal supplies the upper bound.",
+    "The independent reviewer obtained the identity C−B=h*I−(1+1/n)J−M*M/4 for the full matrices. In the remaining odd-order subgroup clique case p=5 mod 8, only the indicator can saturate: for each nontrivial subgroup character the real part has squared sum k/2, and inversion symmetry, Hasse and the size bound give normalized limsup at most 1/(8√2). At 37 a separate complete check gives clique and full normalized optima in [0.06576501,0.06576502] and [0.08384303,0.08384304]. At 41 the clique optimum is exactly 1/20."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No cofinal prime sequence of extremizing high-energy cliques or uniform bound for all such cliques. Energy growth is necessary. The prime-only rank bound is pointwise and gives no fixed proportion.",
+    "The full feasible PSD cone may exceed the clique cone; exclusion of all clique witnesses alone would leave the prime free-completion saving, the matching milestones, and both sharp theta sides open."
+  ],
+  "independent_review": [
+    "An isolated GPT referee first issued its blind dependency assessment without any tools. Its final was locked byte-for-byte and hashed before the dispatch records were released. In the second phase it derived the matrix identity by splitting the rows of the full-field sign matrix and checked the eigenvector, energy, rank, subgroup and asymptotic arguments. It accepted the R23 full-character Jacobi marginal as an inherited theorem.",
+    "The referee rebuilt exact fields and direct adjacency, enumerated maximal cliques on the whole graph, bounded principal spectra by exact characteristic polynomials, and separately supplied rational full primal and dual bounds with outward cosine intervals. Both final programs passed coordinator replay. They share field orders, HiGHS, FLINT/Arb and the supplied 49 certificate. The referee reproduced all six original comparisons and independently added 37."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-208-clique-check.py",
+      "exit_code": 0,
+      "source_sha256": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a",
+      "log_local": "/tmp/paley-r208-final-study-34d5cf0052dd.log",
+      "stdout_sha256": "71c8735932f0578b1a0d37c4fbf65575849712fd389f86106326e7ae8600e81a"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-208-audit-check.py",
+      "exit_code": 0,
+      "source_sha256": "1e8b0449a376411b61e3f6791761d74c0dd84da71c4fd8f2437f105b4a8bc7dd",
+      "log_local": "/tmp/paley-r208-referee-1e8b0449a376.log",
+      "stdout_sha256": "eee56356ee4a108ee24a5224cf4f78ccc96f0ad325656963ce61a9bc8d0179f3"
+    }
+  ]
+}

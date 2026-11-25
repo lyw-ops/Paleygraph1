@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "round": 202,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2131f-2c31-77d2-b42b-bacfb0d3278f after an independent GPT audit and two final local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-201-acceptance.json",
+      "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+    },
+    "current": {
+      "path": "research/round-202-acceptance.json",
+      "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+    }
+  },
+  "changes": [
+    {
+      "id": "completion-support",
+      "route": "Centered codegree completion on the upper side",
+      "effect": "new_obstruction",
+      "before": "The fate of o(√q) individually chosen nonedge inverse pairs was open after R201.",
+      "after": "For arbitrary placements, coefficients and growing eligible fields the normalized optimum tends to 1/8. Fixed savings force Ωδ(√q) inverse pairs and row ℓ¹ mass Ωδ(q^{3/2}); bounded O(√q) amplitudes require linearly many positions.",
+      "remaining": "cand:free-codegree-prime-saving is open for unrestricted prime completions. This sufficient method for a fixed theta gain is separate from the original target.",
+      "evidence": [
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "research/round-201-acceptance.json",
+          "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "Sharp upper bound for θ₊ on primes",
+      "effect": "unchanged",
+      "before": "R200 gave pointwise strictness against H_p and an additive gap for p>24649.",
+      "after": "The new restriction on sparse completion certificates leaves the best asymptotic result for theta unchanged.",
+      "remaining": "cand:theta-plus-upper-primes asks for θ₊(p)≤(1+o(1))√n. An eventual uniform (1−δ)√p bound is also open.",
+      "evidence": [
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/gpt-hoffman-strictness-200.md",
+          "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "Upper bound for θ₋ on primes",
+      "effect": "unchanged",
+      "before": "The prime bound for the opposite graph remained open.",
+      "after": "No new lower-side bound has been proved. A two-letter obstruction can witness failure of the lower-side inequality.",
+      "remaining": "cand:theta-minus-upper-primes asks for θ₋(p)≤(1+o(1))√n. The bounded-fibre strong-square test is a necessary consequence; even the unrestricted two-letter independence bound would not imply the full theta estimate.",
+      "evidence": [
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The new support theorem closes a uniform sparse certificate family. A two-letter independent code gives a necessary consequence of the other side of the target, with a potential counting argument using repeated coordinates and opposite-mask tests. Finite examples and square controls distinguish the exact inequalities. Archive search located R195’s explicitly unexamined direction-set argument, but no direct result on these local product codes. The upper certificate family and the density-one Ford detour are set aside.",
+  "next_calls": [
+    {
+      "id": "local-strong-square-fibres",
+      "change_id": "lower-half",
+      "priority": 1,
+      "question": "For H induced by the prime Paley graph on the n=(p−1)/2 nonzero squares, prove or refute |C|≤(1+o(1))n uniformly for independent codes C in H⊠H with any fixed bound d on both coordinate fibre sizes. Can d grow with p? Begin at d=2. State an explicit growing range if justified; any fixed d≥2 already covers codes outside single matchings. Keep unrestricted large fibres as an explicit branch.",
+      "why_now": "Switch from negative results for a sufficient upper certificate to an unconditional necessary consequence of the lower-side estimate. Lovász multiplicativity gives |C|≤θ(H)^2=θ_−^2. One matching always has size at most n; two matchings are the first fibre budget where a fixed excess is combinatorially possible. R195 tested weighted one-coordinate Hanson–Petridis constructions; its explicitly unexamined alternative was the Rédei direction approach. R49 treats a one-coordinate subgroup pattern. Neither concerns arbitrary pairs of partial matchings. At 13 a degree-two code of eight words with n=6 already violates the exact finite inequality. Hence a proof must retain an asymptotic error. This is a necessary test of the lower-side target on a different object from the R201/202 sufficient upper-side constructions.",
+      "scope": "Research feasibility rather than assume the full lower side. At d=2 encode C as a bipartite graph of maximum degree two, equivalently a union of two partial matchings. Distinct words must have a coordinate with a nonzero nonsquare difference; equal coordinates are confusable. Use the fact both coordinates are themselves squares. Compare the sharp graph product implication to any direction or collision estimate; read primary Lovász Shannon capacity, Hanson–Petridis, Di Benedetto et al., and Yip's direction theorem (DOI 10.1007/s10623-025-01721-w). Ordinary Rédei counts cannot assume both differences have opposite signs, since two nonsquare differences are allowed. Factorable rectangular codes, an ambient-only argument, a mere restriction of the theta LP, a density-one statement or a finite violation do not decide this test. Check prior work and any applicable general graph theorem before new proofs. At squares, θ_−=(r+1)/2 supplies the correct control for both r mod 4. At 125 R194 gives θ_−∈[8.1902,8.1903] and n=62, so the theta bound alone permits 67 words. Verify explicit finite packings at small primes, 25 and 49, and an odd extension as practical. Exact codes/upper certificates vs floating or heuristic estimates must be distinguished. Stop a failed counting mechanism if it recovers only the ambient or tautological bound. Screen the following tentative counting mechanism before computational search. Pull back adjacency with equality in each coordinate to the words of C. The two off-diagonal edge sets are disjoint. Marginal degree bounds and Paley mixing should quantify the deficit of their total from the complete graph. With two words in a fibre, a word whose second-coordinate adjacency distinguishes their second coordinates forces an unused pair. Estimate the sizes of agreement sets on Q by character sums, allowing arbitrary fibre positions, coincident roots, nonuniform degrees, and multiplicities. For d>2 choose the more heavily used coordinate first, test several points in the same fibre, and avoid overcounting. These are suggestions, not accepted inequalities. Baseline rigorously checked for d=2 at p=13: (1,12),(3,12),(4,4),(4,10),(9,3),(9,9),(10,1),(12,1). Also distinguish general two-letter product codes from the classical rectangular bounds obtained from one-letter independent sets. If the bounded-fibre claim is a direct prior result, transfer it and spend effort only on the smallest genuine extension. No assertion that a code cap is sufficient for the full theta limit.",
+      "if_yes": "A prime-uniform estimate settles the indicated class of two-letter obstructions. Report the degree range proved, any remaining high-fibre or large-code cases, and the distinction from ordinary theta. If a general theorem already suffices, transfer it and retire the duplicated subcase.",
+      "if_no": "An explicit sequence with a fixed fractional excess implies θ_−/√n≥√(1+ε), refuting the asserted prime limit via θ₊θ₋=n. Check all hypotheses and quantifiers independently. A single exceptional prime is only a finite counterexample to a stronger exact inequality.",
+      "if_inconclusive": "Provide the smallest unsolved incidence estimate (or an explicit counterexample to the proposed proof mechanism), and a certified finite witness or bracket with degree data. If the obstacle is the original theta bound or an existing route in disguise, close this route without proposing a synonymous estimate.",
+      "inputs": [
+        {
+          "path": "research/round-202-acceptance.json",
+          "sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        }
+      ]
+    }
+  ]
+}

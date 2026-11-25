@@ -1,0 +1,89 @@
+{
+  "round": 201,
+  "accepted_at_utc": "2026-11-25T14:29:33+00:00",
+  "previous": "research/round-200-acceptance.json",
+  "previous_sha256": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-200.json",
+    "sha256": "0bbf66faa60cd18d203a4ba812f626106ab2edc252128d103f621b967d4f2b38"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21318-6db4-79b2-ba1b-9d0a32a2c2f8. Research and blind audit were independent fresh GPT contexts in the same model family. No human or formal certification of R201.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a21311-6bca-71a1-a364-6346bf8160b4"
+    },
+    {
+      "role": "blind audit",
+      "provider": "GPT",
+      "thread": "01a21316-a186-76f3-8ec8-6a226be341ab"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/native-claude-audit-201.md": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/paley-201-audit-check.py": "bf67b3fa245ca4d6fb7d06e3ed162c90ec47280b92705c37fd22b9370a4fe2d7",
+    "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+  },
+  "context_sha256": {
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/gpt-sparse-character-dual-199.md": "de22cd521eec6ba392a01e8588d7ecc6dbcff07c9b5799bb6d185e85f7b6ee53",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/astra-odd-49.md": "ed90a3b4fa1ff6ad04853b120f92f09cddbdb9e0de7361b8c1e952822f1b9ce4",
+    "research/coset-progression-gap.md": "3fe9ac4506097217d86b8070bbe9c10caecbc5bd52f676a522cff272b0151bb1",
+    "research/gpt-neighbourhood-projectors-198.md": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+  },
+  "coordination_sha256": {
+    "coordination/round-200.json": "0bbf66faa60cd18d203a4ba812f626106ab2edc252128d103f621b967d4f2b38",
+    "coordination/checkpoints/round-200.md": "016f233614295ddf8a2594813ca65df98512ee57866ae1df5052c25ac9004f25",
+    "coordination/shared-obligations/round-201-before.json": "8a771255180ccca6a0faaf9666956f3b8d0f46415b4275fef87b7f8dba20ad04",
+    "coordination/missions/round-201/codegree-completion-test.md": "74d460d369bb5153f71dabd637f5b3e6ea4fa2612214db7449f5ca288d89bba8",
+    "coordination/round-201-inflight.json": "7ef07d4f09d68d1058d22267a9431ee25b56a642be03c4e41c807fbc6b6a8611",
+    "coordination/drafts/round-201-dependency-assessment.json": "a4fa725c391fc0e8f155e63aeba2f13dbc519f64d2be85438cecfd35ea56b9d7",
+    "coordination/shared-obligations/round-201-after.json": "b2024f25401a7e20bd68bce92cb8e4cc7d42d68fed69d433ebb7ff46e2a3032f"
+  },
+  "main_ranked_closeout": [
+    "Retire the two-parameter codegree completion. The normalized limiting cost is exactly 1/8 on primes and all growing eligible fields.",
+    "Test the number of individually free nonedge locations needed for the finite prime separation to persist at a fixed fractional scale. The previously proposed density-one pentagon exclusion was already recorded in R49."
+  ],
+  "proof_scope": [
+    "For q→∞ through odd prime powers q≡1 mod 4, set n=(q−1)/2, d=n/2−1, A the plus adjacency, B=J−I−A, C=A²−(d²/n)J−(d−d²/n)I, E=A∘C. The infimum of lambda_max(E+t(C−E)+bB)/q over field-dependent real t,b tends to 1/8. With b free and fixed t=0 the limit is 3/16; with fixed t=1 it is 1/8.",
+    "R6 establishes four simultaneous nontrivial corners on even modes, uniformly for fixed tests across eligible growing fields; R23 gives the required pair on full modes. The finite convex hull of the scaled (C−E,B) slopes contains zero in its interior, so actual probabilities annihilate both exactly for arbitrary coefficients. The matching H=C−B has negative trivial eigenvalue and a uniform all-mode upper bound. The derivation relies on archived ordinary proofs and cited arithmetic results.",
+    "For every odd prime power r and q=r², even fully unrestricted real symmetric completions have cost between h*−(q+1)/(r+1) and h*, with h*=q/8+7/8+1/n. A trace-one subfield row annihilates every nonedge entry. Both root residue classes are covered. Unrestricted normalized cost therefore tends to 1/8 at squares.",
+    "Outward bounds straddle 1/8 at primes 97 and 401. At 401 restricted cost/p belongs to [125722760,125722761]×10⁻⁹, fully free cost/p to [72567905,72567906]×10⁻⁹. This only separates the two objectives at finite order."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The explicit completion gives limsup c_free(p)/p≤1/8. A strict limsup saving at primes is open. The two global dual equations do not enforce annihilation on individual nonedge positions. The public p/192 lower obstruction addresses sublinear cost.",
+    "R200 proves pointwise theta_+(p)<H_p for every eligible p≥13 and an explicit positive additive gap for p>24649. Existence of fixed δ>0 with theta_+≤(1−δ)√p eventually and both sharp one-sided estimates theta_±≤(1+o(1))√n remain open."
+  ],
+  "independent_review": [
+    "Blind prefix and first subsequent dispatch reads confirmed in actual local audit rollout. Final answer and task_complete verified for both workers. Both final scripts replayed from the same locked bytes.",
+    "Auditor checked Katz 15.2 and uniform fixed-test input, actual finite slope balancing, exceptional and trivial modes, an independent subfield coset count, PSD repairs and prime finite bounds. The last two larger orders have only the worker certificate path.",
+    "R6/R23 reuse predates this batch. There was one research call and no concurrent dependency pair. The earlier awareness of these particular references is unknown."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-201-codegree-check.py",
+      "exit_code": 0,
+      "log_local": "/tmp/paley-r201-final-paley-201-codegree-check-09fce71a254b.log",
+      "source_sha256": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+      "result": "Reproduced all eight field rows, with three restricted objectives and the free one through 401. HiGHS proposals, outward Arb transforms and rational dual repair."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-201-audit-check.py",
+      "exit_code": 0,
+      "log_local": "/tmp/paley-r201-final-paley-201-audit-check-bf67b3fa245c.log",
+      "source_sha256": "bf67b3fa245ca4d6fb7d06e3ed162c90ec47280b92705c37fd22b9370a4fe2d7",
+      "result": "Confirmed all four objectives at 25,49,125,41,97,401, including the stated 401 and 97 separation. Independent dense FLINT fields, exact matrix product, interval cosines and positional l1 positivity repair."
+    }
+  ]
+}

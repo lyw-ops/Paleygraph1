@@ -1,0 +1,96 @@
+{
+  "round": 203,
+  "accepted_at_utc": "2026-11-25T15:06:31.001933+00:00",
+  "previous": "research/round-202-acceptance.json",
+  "previous_sha256": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-202.json",
+    "sha256": "c93dca93e0d8880044e68a3050743c64af43489c3d42f12459d053736e77ec31"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a2132b-c05c-7473-8f91-d8586acb71a6 after a fresh, same-model-family GPT review. Human and formal certification remain outstanding.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a2132c-996b-7ac2-ac30-ce2b25c0d284"
+    },
+    {
+      "role": "blind audit",
+      "provider": "GPT",
+      "thread": "01a21336-5321-7690-8799-ce73f32b82de"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-local-strong-square-fibres-203.md": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce",
+    "research/native-claude-audit-203.md": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24",
+    "research/paley-203-fibres-check.py": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040",
+    "research/paley-203-audit-fibres.py": "c1e4ff8f055f92522bf1aae7cad71e1d1081e397ad3104f742441075ab7f008a"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-194-nsuniv-theta.py": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7",
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+  },
+  "context_sha256": {
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/paley-194-nsuniv-table.csv": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+    "research/round-200-acceptance.json": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302"
+  },
+  "coordination_sha256": {
+    "coordination/round-202.json": "c93dca93e0d8880044e68a3050743c64af43489c3d42f12459d053736e77ec31",
+    "coordination/checkpoints/round-202.md": "ed40fbeda19e1e83c1f1ae1eed634c5690efb05ef030f3bf2d7ac889250aa9ee",
+    "coordination/shared-obligations/round-203-before.json": "db7bd3fcb156fbb41b53c73a71d31f878335b2c12420e37809d4d4792e48ba54",
+    "coordination/shared-obligations/round-203-after.json": "f1b323a491ff8332736c7a107586e578d9803cb394575ed1c7796249ad25732c",
+    "coordination/missions/round-203/local-strong-square-fibres.md": "024c0047433751595b47f3f8bbfa3848b4020cf5346efbda7096aea18f784a2b",
+    "coordination/drafts/round-203-dependency-assessment.json": "4f48ed7e042428710d20d95f88724c454fc8fc8c041a65c70519e5213521ff43",
+    "coordination/drafts/round-203-closeout-assessment.json": "39718664a02dbf2e2ead7edb61f24f5a78032e56b3b8c626f483409115e77428",
+    "coordination/round-203-inflight.json": "04eb328e8ff685fbc04bfd7974700d404f861d57cf4f08b72be6aacc79e7c375"
+  },
+  "main_ranked_closeout": [
+    "Close the unrestricted two-letter asymptotic upper test and record the additional fibre stability bounds.",
+    "Switch from the settled asymptotic upper bound on two-letter codes to a construction which, if successful, proves a fixed proportional upper-side theta gain. The selected scope is a partial matching and the first benchmark is n/2."
+  ],
+  "proof_scope": [
+    "Over every growing odd prime power q≡1 mod 4, for Q the nonzero squares, H=P_q[Q] and n=(q−1)/2, every independent C⊂H⊠H satisfies |C|≤(1+o(1))n, regardless of fibre sizes. If t=ω(P_q)=α(P_q), localization gives ω(H)=t−1. Averaging some maximum local clique over square dilations gives |C|≤nα(H)/(t−1)≤nt/(t−1). Self-complementarity and Ramsey give t→∞. This is a transfer of the classical fractional packing inequality.",
+    "The two-coordinate character argument proves |C|≤n eventually if the maximum over both coordinate fibres is at most √q/64. For d=o(√q), any repeated coordinate forces |C|≤(3/4+o(1))n. For linear-size codes, the latter also holds under sum of the squared marginal multiplicities o(q^{3/2}). The ordered double-nonsquare count allows repeated symbols and coincident chosen pairs. At |C|>n the necessary large fibre implies t>√q/64, which upgrades the unrestricted cap to n+(32+o(1))√q.",
+    "If a sufficiently large field admits any exact excess |C|>n, O(√q) rows and columns together cover every word of the code. This limits the size of any matching inside that code, without deciding exact unrestricted excess on primes.",
+    "Exact cap-two maxima at q=5,13,17,25,49 are respectively 4,8,10,9,16. At 125 cap two lies in [33,67], unrestricted in [49,67], ω(H)=6 and α(H)=7. The integer 67 uses the archived rational theta upper interval. Square cases attain the unrestricted maximum with degree two."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The unrestricted two-letter asymptotic necessary test is settled. It supplies no upper bound on θ(H); cand:theta-minus-upper-primes and the full ordinary prime theta limit remain open. Eventual exact |C|≤n for arbitrary fibres is stronger and is unresolved at primes.",
+    "For the upper side, R200 pointwise strictness and formula (5) persist. An eventual fixed proportional gain and cand:theta-plus-upper-primes remain open. The strict prime limsup for R202 free completion remains open. A code attaining a fixed relative gain above n/2 would yield a proportional upper theta gain at the same primes."
+  ],
+  "independent_review": [
+    "The same-model-family independent GPT review supported all four claims, with blind assessment frozen before dispatch review. Auditing the ordered-pair count and quadratic/quartic correlations independently gave the strict rational slack 91/17664 in the sufficient threshold argument.",
+    "The finite audit read the study witness coordinates, independently evaluated signs with determinant norms, used a separate search for the three prime exclusions, and obtained both square upper bounds by one-letter enumeration and fractional packing. The 125 rational LP was replayed. The bounded-degree rational curve screen added after blind lock is a proposal; no general curve classification is accepted in R203."
+  ],
+  "replay_checks": [
+    {
+      "command": "python3 -B research/paley-203-fibres-check.py",
+      "exit_code": 0,
+      "source_sha256": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040",
+      "log_local": "/tmp/paley-r203-final-study-252d868dba7a.log",
+      "stdout_sha256": "76a715c8b94f4660a122780b90c2079e3150b245e283c29ebee7528bead1422d"
+    },
+    {
+      "command": "python3 -B research/paley-203-audit-fibres.py",
+      "exit_code": 0,
+      "source_sha256": "c1e4ff8f055f92522bf1aae7cad71e1d1081e397ad3104f742441075ab7f008a",
+      "log_local": "/tmp/paley-r203-audit-c1e4ff8f055f.log",
+      "stdout_sha256": "c502499b9f47ea1b37507f3b556b09a4052d8e4090c1bfedd54d2dbda3cb61d2"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-194-nsuniv-theta.py --method lp '5^3'",
+      "exit_code": 0,
+      "source_sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+      "log_local": "/tmp/paley-r203-control-125.log",
+      "stdout_sha256": "29f2b2b4e4949b871ff914541509d1f4ee42f89e70921ebb7ef75e70195e27bb"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "round": 198,
+  "accepted_at_utc": "2026-11-25T12:48:40Z",
+  "previous": "research/round-197-acceptance.json",
+  "previous_sha256": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-197.json",
+    "sha256": "8b269b3f80cb16805a2b0ce1129a3cbe7eb58b620557b4523e8bcb4936e1df90"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "research_execution": "One fresh GPT worker, followed by an independent Fable 5.2 High session in the Claude Desktop Paleygraph1 project. Launch records are in the R198 manifest.",
+  "acceptance_authority": "Codex coordinator agent assessment after cross-model audit and local replay. No human review or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "session": "/root/neighbourhood"
+    },
+    {
+      "role": "audit",
+      "provider": "Claude Fable 5.2 High",
+      "session": "local_7a25fada-8148-4434-93ca-8b037cfb260e"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-neighbourhood-projectors-198.md": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8",
+    "research/native-claude-audit-198.md": "faf6e652414ccbc5afd08f17666f1338f2dff258087db9e05d4498d68281d855",
+    "research/paley-198-projectors-check.py": "51fc1a686d3c959c5e28c7a5719df00250549435fc2cea4852643011f60d5f45",
+    "research/paley-198-audit-check.py": "5b0193090794b66850715fcec5bc8a4de39ac736fa92ae1cb9fd149f3df23bc4"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+  },
+  "coordination_sha256": {
+    "coordination/round-197.json": "8b269b3f80cb16805a2b0ce1129a3cbe7eb58b620557b4523e8bcb4936e1df90",
+    "coordination/checkpoints/round-197-before-codex-resume.json": "dbb22c805fdbeaf399b67c97167a12fdaf877d606fe76841d03778f3e56864ff",
+    "coordination/checkpoints/round-197.md": "a59fcbedd5b1140e05d558c1da0a41e3c9a6da64120256dddff3d504941db273",
+    "coordination/missions/round-198/neighbourhood-projectors.md": "c2485d7d2fc5e546e5fe9ee11474086a07d4bac54e5101101144390ed9240039",
+    "coordination/round-198-inflight.json": "6cd82b3d934acea79aab329547415755760f2edbd658362ea6d28202c3b07acc",
+    "coordination/drafts/round-198-dependency-assessment.json": "f706e8be51f608734dfc90fd469515f2d2dcb1ece482f8c73c8bfe63c232a8c6",
+    "coordination/shared-obligations/round-198-before.json": "d57cb330b300eba5056ab7464f3c1dcf9c230e2fde99a75a9ce5a9eeb5ad062c",
+    "coordination/shared-obligations/round-198-after.json": "f277552874c2b0261a5756c684335476479476fe4780f99a8f4cda7c9d60ce32"
+  },
+  "context_sha256": {
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+  },
+  "main_ranked_closeout": [
+    "Retire the two scalar projector tests and the tested edge-codegree moment for improving the upper bound. At primes the best local adjacency pencil still has normalized ceiling tending to sqrt(2).",
+    "No new admitted proof route for either half. A strictly smaller intermediate goal for (U) is limsup over primes of theta_+/sqrt(p) < 1. Square controls and necessity of any new hypothesis still have to be checked."
+  ],
+  "proof_scope": [
+    "For prime powers q=1 mod 4 with q>5, t=sqrt(q), n=(q-1)/2, the raw projector trace relaxation has upper endpoint t and the centered version t-1. Unit diagonal, support and symmetry are retained; full Fourier positivity is relaxed. q=5 is degenerate (no plus edges, T=1).",
+    "Let B be the complementary adjacency on Q and L=-lambda_min(B). The best certificate in span{I,B,J} gives H_q=nL/(n/2+L) <= t-1. At q=r² the local theta upper side attains r-1. On primes H_p/sqrt(n) tends to sqrt(2); this last spectral obstruction follows from Kunisky, arXiv:2303.16475v1, Thms 1.18–1.19 and Remark 5.2. Sources checked at statement level.",
+    "The additional edge-codegree moment from two anchors is a valid necessary condition for a plus-feasible Gram matrix. The constant-on-edges test row still attains each tested scalar relaxation endpoint. This row can have a negative Fourier coefficient and does not furnish a counterexample to theta. The independence example at p=41 concerns only scalar tests; entrywise bounds already imply the inequality there."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Both prime-order obligations cand:theta-plus-upper-primes and cand:theta-minus-upper-primes remain open. No improvement on the leading upper constant for the actual theta problem was proved.",
+    "The tested common-neighbour inequality leaves the scalar endpoints unchanged; general two-anchor arguments retaining the full positive-semidefinite constraints remain open. Restricting a dual to a new family requires a justification of what is captured. The growing-depth marked window remains separate and unreviewed."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-198-projectors-check.py",
+      "result": "All eight orders replayed by coordinator. Edge counts exact. Hoffman decimals and direct matrix trace comparisons floating."
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-198-audit-check.py",
+      "result": "Independent field construction. Exact sweep over 231 eligible orders with 5<q<3000 passed, endpoint inequality equality only at q=9 in this sweep. LP and eigenvalue diagnostics are floating."
+    }
+  ],
+  "independent_review": [
+    "Fable saved a blind overlap assessment first, checked the argument, reconstructed finite fields independently and verified the primary source statements. Four scope/citation clarifications are recorded in the audit. The original proof paper was not re-proved.",
+    "Prior art: R195 already tabulated the constant-dual comparison. The prospective comparison missed this sequential duplication. No concurrent overlap group in the single-call batch."
+  ]
+}

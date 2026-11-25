@@ -1,0 +1,80 @@
+{
+  "round": 202,
+  "coordinator_chat": "01a21318-6db4-79b2-ba1b-9d0a32a2c2f8",
+  "dispatch_status": "Research and independent audit complete. Both final scripts replayed.",
+  "accepted_checkpoint": {
+    "path": "research/round-201-acceptance.json",
+    "sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b"
+  },
+  "coordinator": {
+    "path": "coordination/round-201.json",
+    "sha256": "80b8475573696b80f62989eef1de09bc93118d41bffb3de5422d14c32c6a9cce"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-201.md",
+    "sha256": "e792163e63806a164d9ab54820b228023b4db39f965e2bba57cbd29cce1da342"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-202-before.json",
+    "sha256": "09ff22c16aa51c413583faa2068b06de608f6e74606d6489f493bfaea6124937"
+  },
+  "lanes": [
+    {
+      "call_id": "free-nonedge-support",
+      "mission_file": {
+        "path": "coordination/missions/round-202/free-nonedge-support.md",
+        "sha256": "91b50f31849fc4af24ac7b521a6bf6062ee1c0e74f8f9f3755ed85fc4d166a20"
+      },
+      "pending_candidate": "research/gpt-free-nonedge-support-202.md",
+      "started_utc_epoch": 1795617024.848638,
+      "timestamp_role": "measured immediately before GPT launch request after allowing watchdog check",
+      "model": "inherited GPT, fresh context",
+      "session_id": "/root/free_nonedge_support_202",
+      "codex_thread_id": "01a2131d-8483-7971-b760-50b549a9d9b8",
+      "actual_final_utc": "2026-11-25T14:34:49.398Z",
+      "completed_utc": "2026-11-25T14:34:49.496Z"
+    }
+  ],
+  "research_sessions_ended": "Actual final and task_complete in original GPT rollout, Verdict present, no remaining R202 checker observed, hashes agree with the final.",
+  "research_final_hashes": {
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/paley-202-support-check.py": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13"
+  },
+  "audit": {
+    "provider": "GPT, independent fresh context, same model family as study",
+    "session_id": "/root/audit_positional_support_202",
+    "codex_thread_id": "01a21321-fafd-7323-bda5-1a60b84d4e8d",
+    "coordinator_chat": "01a2131f-2c31-77d2-b42b-bacfb0d3278f",
+    "requested_at_utc_epoch": 1795617310.456676,
+    "timestamp_role": "Measured at the allowing watchdog check immediately before requesting the audit.",
+    "pending_candidate": "research/native-claude-audit-202.md",
+    "status": "complete",
+    "actual_final_utc": "2026-11-25T14:42:38.397Z",
+    "completed_utc": "2026-11-25T14:42:38.499Z",
+    "blind_save_confirmed_utc": "2026-11-25T14:36:31.861Z",
+    "first_dispatch_material_read_utc": "2026-11-25T14:36:52.295Z",
+    "blind_prefix_bytes": 4301,
+    "blind_sha256": "80584cad12d28e3508c0328df87ae7477159602eff1065c0eb459aacbf20582b",
+    "final_report_sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+  },
+  "final_review": {
+    "coordinator": "01a2131f-2c31-77d2-b42b-bacfb0d3278f",
+    "evidence": "Actual finals and subsequent task_complete events checked in both rollouts. The audit launch identifies the study and inherited handoff subject. Blindness concerns the saved dispatch/dependency records. The first 4301 report bytes match the digest saved before accessing those records. No worker calculation observed before final replays.",
+    "replays": [
+      {
+        "command": ".venv/bin/python -B research/paley-202-support-check.py",
+        "exit_code": 0,
+        "source_sha256": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13",
+        "log_local": "/tmp/paley-r202-closeout-study-5e5a71d66451.log",
+        "stdout_sha256": "a0174e80b94dd9e8723050e4a02e70b16d8197fa0fc2d6542f19cdb6a56354bc"
+      },
+      {
+        "command": ".venv/bin/python -B research/paley-202-audit-support.py",
+        "exit_code": 0,
+        "source_sha256": "3739abff013c47f4180099c0bf534d4410dd7b535a61dc3a03a70ca4fe166c42",
+        "log_local": "/tmp/paley-r202-final-audit-3739abff013c.log",
+        "stdout_sha256": "056c877b4224722902aa9e8fd5b45c46355eb81e118b4dbffe7d58b7c819a328"
+      }
+    ]
+  }
+}

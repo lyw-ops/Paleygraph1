@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T12:27:58.179695Z",
+  "prepared_by": "Codex coordinator",
+  "coordinator": "coordination/round-197.json#next_calls",
+  "coordinator_sha256": "8b269b3f80cb16805a2b0ce1129a3cbe7eb58b620557b4523e8bcb4936e1df90",
+  "call_ids": [
+    "neighbourhood-projectors"
+  ],
+  "routes": {
+    "r198/neighbourhood-projectors": {
+      "question": "For Q the nonzero squares, n=(q-1)/2, restrict the two nonconstant additive Paley spectral idempotents to Q. Test the upper bound on theta_+ obtained by pairing their positive semidefinite compressions with a plus-feasible translation-invariant Gram matrix X on Q. What is the exact best inequality from those projector traces (including the trivial projector, nonnegative combinations and unit diagonal/support)? Do they use the single-vertex neighbourhood beyond the usual ambient bound? Compare with the local adjacency ratio/Hoffman bound after subtracting the constant direction on Q. If it collapses to a known bound, stop that family and test one different use of confinement, e.g. a second anchor or a weighted local spectral projection. Identify the first independent constraint or a precise obstruction.",
+      "scope": "Prime target p=1 mod 4. Distinguish PSD of a matrix from feasibility as a theta dual. State explicitly what the restricted family optimizes, treatment of the constant vector and active constraints. Check signs and normalizations on a prime and controls r² for r=1,3 mod 4 and 5³, using exact arithmetic for decisive conclusions or label numerical results. For any alternative state why its hypothesis is necessary or what smaller unconditional milestone it actually proves, and preserve square obstructions. No growing-depth or weighted HP rerun. Single tightly scoped note. No new unbounded searches.",
+      "remaining": "cand:theta-plus-upper-primes is open and has no admitted first step."
+    }
+  },
+  "candidate_ids_by_call": {
+    "neighbourhood-projectors": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One new mathematical lane, no active earlier Paley research lane found in the current snapshot or R197 closeout. R195 weighted HP supplies a known additive control, not a simultaneous estimate. The alternate anchor is a sequential pivot within this call. Audit will be sequential."
+}

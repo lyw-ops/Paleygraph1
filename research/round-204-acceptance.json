@@ -1,0 +1,97 @@
+{
+  "round": 204,
+  "accepted_at_utc": "2026-11-25T15:23:51.155375+00:00",
+  "previous": "research/round-203-acceptance.json",
+  "previous_sha256": "f7b8ae237279a6633929302bfa62781934804a3c6176b00fbccb9d0ce861c983",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-203.json",
+    "sha256": "9b3d00c4a119cf6c08dc868bfab0cb4c76364a710506c81522420c9f34eac89c"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a21341-2ac0-7d12-9b87-aab6819388ed after independent same-model-family GPT audit; human and formal certification remain outstanding.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a2133f-3ff8-7081-af01-96a8567d84c4"
+    },
+    {
+      "role": "blind audit",
+      "provider": "GPT",
+      "thread": "01a21347-a36c-7a41-90de-fdfccfbf0f32"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+    "research/native-claude-audit-204.md": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75",
+    "research/paley-204-matching-check.py": "7323c66be0a30cdcb59ceeb39b774c74d01ab546bb2037c2dc7ca417759bd06e",
+    "research/paley-204-audit-matching.py": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-203-fibres-check.py": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040",
+    "research/paley-194-nsuniv-theta.py": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7",
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+  },
+  "context_sha256": {
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/paley-194-nsuniv-table.csv": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518",
+    "research/native-claude-audit-203.md": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24",
+    "research/round-200-acceptance.json": "5a0cb4048a3fc349ea62958b423bc00b76d1103426d82f4c4497f30ae3763302",
+    "research/round-202-acceptance.json": "fbc3726d59943bb0c48e386ea46ed623af4b6c256569314abc73be8a157f5b0c"
+  },
+  "coordination_sha256": {
+    "coordination/round-203.json": "9b3d00c4a119cf6c08dc868bfab0cb4c76364a710506c81522420c9f34eac89c",
+    "coordination/checkpoints/round-203.md": "91bdf99c3a5488faafa9a42196318a1c117dd5016bac71da739a8b5b3feeea00",
+    "coordination/missions/round-204/partial-matching-gain.md": "7f3debbb11265e588ffe2a05c2a4f876f17824a4ac96a88561e307210ad9a41c",
+    "coordination/shared-obligations/round-204-before.json": "6cead5860c3b7f4542b75458a776b9ce641da5e1d23c293827d3de29867bc355",
+    "coordination/shared-obligations/round-204-after.json": "3d5ff544b5ce160d37d9765dd2324a05241b2d38bcf2503dce438a661f88fac4",
+    "coordination/drafts/round-204-closeout-assessment.json": "8e0e6b895571875c3f63eb5f8efeca9b3ec856b9473fc1e257fde7abcd0e4f35",
+    "coordination/drafts/round-204-dependency-assessment.json": "a26a3e48e7d2e7b66626f364dc2369e9148b209820991f49f11897fcfda010c1",
+    "coordination/round-204-inflight.json": "2be5db5e3b6fe5c68e7385a0491039acfa86f4225bdc4c8870b5bf39793a68b7"
+  },
+  "main_ranked_closeout": [
+    "Retire the covered small-degree and monomial matching constructions for fixed gain. The arbitrary matching question remains open.",
+    "Test the ordinary theta relaxation of the explicit matching conflict graph on Q² as a sufficient route to the upper-side milestone. It permits fractional witnesses where R204 rules out broad integral constructions."
+  ],
+  "proof_scope": [
+    "On every odd prime power q≡1 mod 4, with Q its nonzero squares, n=(q−1)/2 and H=P_q[Q], an independent matching in H⊠H of n/2+1 words is obtained by augmenting a nonsquare-slope affine line in Q². Its theta upper bound (q−1)/√(q+3) is weaker than the existing √q−1 ceiling.",
+    "For sufficiently large primes p≡1 mod 4, if an independent matching M in Q² has m≥n/2+2 (n=(p−1)/2), every nonzero plane polynomial of total degree D≥1 contains at most O(D²√p) matching words in its zero set. For D=o(√p) the sharper bound is O(D²+√p·Σ(g_i+d_i)), over base-defined absolutely irreducible components. Constants are absolute. The largest matching contained in some curve of degree at most D is eventually exactly n/2+1 for 2≤D=o(p^{1/4}), or 2≤D=o(√p) when the base-defined absolute components have genus zero.",
+    "For all eligible q≥13, a matching on y=c x^e or on a translated monomial graph with nonzero coefficient has at most n/2 words for every exponent. For e a unit modulo n the unshifted power map with c∈Q has at least (n−6)/8 double-positive ratios. A Möbius transform of a power permits at most n/2+O(√q) words, uniformly over the exponent.",
+    "Partial matching optima at q=5,13,17,25,29,37,41,49 are respectively 2,6,7,9,12,13,13,16. At q=125 the study constructs 32 words. The audit excludes a full matching of 62 by a perfect-matching residual and exact rational inertia counts of 25 and 37 in dimension 61. Thus the interval is [32,61]; 61 is undecided. The separately replayed rational one-letter theta bound caps unrestricted codes at 67."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No fixed ε>0 is established for arbitrary matchings of size ≥(1/2+ε)n along all sufficiently large eligible primes or an unbounded prime subsequence. The curve obstruction assumes algebraic concentration. The ambient full-permutation and exact missing-direction results have different hypotheses.",
+    "The ordinary prime limit, both one-sided obligations cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, the fixed proportional gain below √p, and the strict prime limsup improvement for free codegree completions remain open. R203 bounds arbitrary independent two-letter codes from above; it supplies no matching construction of fixed gain."
+  ],
+  "independent_review": [
+    "The independent reviewer supports the curve and power proofs, including singular and exceptional fibres, the no-complexity restriction on probes and the uniform constants, drawing on standard classical curve theorems. The 4369-byte blind prefix was saved before all dispatch materials were read.",
+    "Independent finite-field arithmetic and coloring exclusions checked the prime cases; one-letter coloring and square clique averaging verified both square optima. The full-matching inertia certificate is an independent audit supplement. This interval supersedes the unreviewed 125 upper endpoint. The autocorrelation-array proposal in the audit is a future test."
+  ],
+  "replay_checks": [
+    {
+      "command": "python3 -B research/paley-204-matching-check.py",
+      "exit_code": 0,
+      "source_sha256": "7323c66be0a30cdcb59ceeb39b774c74d01ab546bb2037c2dc7ca417759bd06e",
+      "log_local": "/tmp/paley-r204-final-study-7323c66be0a3.log",
+      "stdout_sha256": "85f7dfacd0c6f22bfdd7871366f9d867e377aa69dd578b4ce6c397e61e7d5984"
+    },
+    {
+      "command": "python3 -B research/paley-204-audit-matching.py",
+      "exit_code": 0,
+      "source_sha256": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65",
+      "log_local": "/tmp/paley-r204-final-audit-187dbc6fec41.log",
+      "stdout_sha256": "c7a25aff7ccac517827bc13891b79f5ddd996f202f1b0e940b3bc997807a9582"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-194-nsuniv-theta.py --method lp '5^3'",
+      "exit_code": 0,
+      "source_sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3",
+      "log_local": "/tmp/paley-r204-control-125.log",
+      "stdout_sha256": "ae5592586951860dfd0edd0920c75911363f6fe46846490537bd1741660d24dc"
+    }
+  ]
+}

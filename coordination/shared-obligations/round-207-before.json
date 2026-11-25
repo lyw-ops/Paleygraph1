@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T16:15:54.386224Z",
+  "prepared_by": "Codex coordinator 01a21367-671e-7be3-b63e-69b641d221e1",
+  "coordinator": "coordination/round-206.json#next_calls",
+  "coordinator_sha256": "674b481d9b9ee56c7c0e72b6aff2b2bbd856a77aa928c65f6dc301b7002efbd8",
+  "call_ids": [
+    "dense-codegree-square"
+  ],
+  "routes": {
+    "r207/dense-codegree-square": {
+      "question": "For primes p≡1 mod 4, can a dense free nonedge column proportional to the pointwise square of the centered codegree give a fixed saving below the spectral-completion threshold 1/8, or can this entire three-parameter family be ruled out?",
+      "scope": "Use R201 normalization Q, n, A, B, C, E, F=C−E. Let S have zero diagonal, equal C_ij²/√q on B-entries and zero elsewhere. Study the infimum over all real t,b,s of λmax(E+tF+bB+sS)/q, allowing coefficients to vary with q. Subtracting any constant times B from S only changes coordinates. Distinguish entrywise squaring on nonedges from matrix multiplication and transform products. First identify exact affine redundancies, exceptional trivial and small-order frequencies, twists, polynomial weights, possible punctual terms and the R201 comparison. In the arithmetic analysis compare the full masked trace with the source theorems for Mellin transforms and local/geometric monodromy; do not assume a new trace factor is independent of the old corners. Explore whether an exact or limiting dual cancels the new slope while preserving the former objective; corner splitting and degeneracy must handle unbounded coefficients. Conversely a positive result needs a feasible primal uniformly on all sufficiently large eligible primes. Separate a cofinal obstruction from an all-prime limit; density-one facts and finite experiments do not prove either. Check both square-root classes (25,49 or larger), nonsquare 125, and primes with earlier finite improvements; enclose each reported decisive optimum or bound with rational/outward arithmetic. Label any remaining missing character-sum estimate exactly and stop on reduction to an equivalent unproved joint-support assumption.",
+      "remaining": "cand:free-codegree-prime-saving asks for a prime limsup below 1/8. A successful three-parameter subfamily would imply a sufficient upper-side milestone. The sharp one-letter estimates remain separate."
+    }
+  },
+  "candidate_ids_by_call": {
+    "dense-codegree-square": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One selected research call. Both R206 research and referee are complete, and their final calculators have exited. The sole candidate reuses R201’s two existing columns, its spectral scale c/q and known threshold 1/8, and R202’s explicitly proposed dense column and exact mass criterion. R201 and R202 provide comparisons for the same q and ordinary upper-side objective. A field-specific finite strict inequality relative to 1/8 does not settle a fixed prime limsup. Square fields test an already established barrier even with fully free spectra. Nonsquare 125 is a fixed-characteristic control. The R206 matching study involves a different graph and objective; its 125 numerical values are not a free-completion benchmark. Candidate parameter coercivity, joint Mellin support and comparisons against the t,b baseline must be handled together in this call. No active comparator, no cross-call shared candidate. The selected three-parameter question is sufficient for, but distinct from, cand:free-codegree-prime-saving."
+}

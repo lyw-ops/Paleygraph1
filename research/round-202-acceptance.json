@@ -1,0 +1,92 @@
+{
+  "round": 202,
+  "accepted_at_utc": "2026-11-25T14:43:58.489185+00:00",
+  "previous": "research/round-201-acceptance.json",
+  "previous_sha256": "2e416e3ef2e0cc61d48039dd5fca85c9cdf9cbf4ec902221af31d6da1598685b",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-201.json",
+    "sha256": "80b8475573696b80f62989eef1de09bc93118d41bffb3de5422d14c32c6a9cce"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a2131f-2c31-77d2-b42b-bacfb0d3278f after a same-model-family independent GPT review. Human and formal verification are outstanding.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "GPT",
+      "thread": "01a2131d-8483-7971-b760-50b549a9d9b8"
+    },
+    {
+      "role": "blind audit",
+      "provider": "GPT",
+      "thread": "01a21321-fafd-7323-bda5-1a60b84d4e8d"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/paley-202-support-check.py": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13",
+    "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+    "research/paley-202-audit-support.py": "3739abff013c47f4180099c0bf534d4410dd7b535a61dc3a03a70ca4fe166c42"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-201-codegree-check.py": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531",
+    "research/paley-194-nsuniv-field.py": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+  },
+  "context_sha256": {
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/native-claude-audit-201.md": "48dfc26d2bea94c27394adf5d1c71463b72b49f3ccd8613d54702bedf9187d93",
+    "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/astra-complement-84.md": "5b60d751c9b52085866af417caaaf71f0b36e5f0768e4b2aff137c28605f4ec0",
+    "research/native-claude-review-iteration-parity-197.md": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/paley-194-nsuniv-table.csv": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518",
+    "research/astra-odd-49.md": "ed90a3b4fa1ff6ad04853b120f92f09cddbdb9e0de7361b8c1e952822f1b9ce4"
+  },
+  "coordination_sha256": {
+    "coordination/round-201.json": "80b8475573696b80f62989eef1de09bc93118d41bffb3de5422d14c32c6a9cce",
+    "coordination/checkpoints/round-201.md": "e792163e63806a164d9ab54820b228023b4db39f965e2bba57cbd29cce1da342",
+    "coordination/shared-obligations/round-202-before.json": "09ff22c16aa51c413583faa2068b06de608f6e74606d6489f493bfaea6124937",
+    "coordination/missions/round-202/free-nonedge-support.md": "91b50f31849fc4af24ac7b521a6bf6062ee1c0e74f8f9f3755ed85fc4d166a20",
+    "coordination/round-202-inflight.json": "5b01f09b97fb8e1aef30bc0f0a41ac523d788c4cd1b548d94518d18811032308",
+    "coordination/drafts/round-202-dependency-assessment.json": "97a3afc8cd2d1dc7532b44a85a34ba88a9bae0e32126ef86de7e3cb6d3a83f1f",
+    "coordination/shared-obligations/round-202-after.json": "0824e48f72db31c464c07745c06544c1a570372bbb61390467a0c0ed9b6cad4f"
+  },
+  "main_ranked_closeout": [
+    "Retire sub-square-root positional perturbations as a method for a fixed normalized saving. The full prime completion remains open.",
+    "Test a necessary consequence of the lower-side theta bound on independent sets in the local graph strong square with bounded coordinate fibres."
+  ],
+  "proof_scope": [
+    "For any growing odd prime powers q≡1 mod 4, allowing s=o(√q) arbitrarily chosen nonedge inverse orbits per circulant row in E+t(C−E)+bB+D gives c_s(q)/q→1/8. The two global coefficients and the added coefficients are real, unrestricted and may depend on q. For each δ>0 a saving below (1/8−δ)q needs at least c_δ√q inverse orbits for all sufficiently large eligible q.",
+    "The proof uses a positionally weighted full-character fixed-polynomial estimate, uniform for all nonidentity positions including −1. Four nonnegative densities survive exact coordinate erasure and can be mixed to annihilate both actual slopes, even with unbounded coefficients. Bounds hold after fixing accuracy; no growing-degree arithmetic theorem is used.",
+    "Audit corollary checked by the coordinator: with no erasure, use the four flat densities and exactly balance both slopes. Testing any D against this probability gives |E_w Dhat|≤K_δ‖D‖₁/√q and baseline ≥(1/8−δ/2)q. Fixed saving δq therefore requires row ℓ¹ mass Ω_δ(q^{3/2}) relative to every two-column choice. With each change bounded by K√q, a positive fraction of row positions must change.",
+    "All 19 finite groups of tests over 25,49,125,41,97,401,1009 were independently enclosed (439 placements, plus the separate free 401 check). At 97,401,1009 the zero-budget costs exceed q/8 while a single pair suffices to get below q/8. E.g. c₁(1009)/1009 ∈ [0.12388963,0.12388964]. An asymptotic fixed saving does not follow."
+  ],
+  "failed_paths_and_open_bounds": [
+    "For prime free completions a fixed normalized gain below 1/8 remains open, including the regime with many large positional changes. Both square-root residue classes have normalized free cost tending to 1/8 by R201. The audit’s exact full-dual endpoint-mass criterion reformulates the free question.",
+    "R200 still gives strict θ₊(p)<H_p for eligible primes p≥13, and its additive formula (5) for p>24649. No eventual fixed proportional theta improvement or sharp θ±≤(1+o(1))√n has been obtained."
+  ],
+  "independent_review": [
+    "The audit wrote a 4301-byte comparison before reading the saved mission, pre-dispatch comparison or manifest. The rollout includes the handoff topic and review brief. Source-level checks of Katz and Xi, exceptional characters, full-group normalization, convolution ranks and singularities, exact repair and quantifiers are in the audit. Geometric input is used as published.",
+    "Numerical verification used independent finite-field arithmetic, interval cosines and exact pivot equations. Both actual final replies, task completion events, locked sources and coordinator replays were checked. No human mathematical approval is asserted."
+  ],
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-202-support-check.py",
+      "exit_code": 0,
+      "source_sha256": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13",
+      "log_local": "/tmp/paley-r202-closeout-study-5e5a71d66451.log",
+      "stdout_sha256": "a0174e80b94dd9e8723050e4a02e70b16d8197fa0fc2d6542f19cdb6a56354bc"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-202-audit-support.py",
+      "exit_code": 0,
+      "source_sha256": "3739abff013c47f4180099c0bf534d4410dd7b535a61dc3a03a70ca4fe166c42",
+      "log_local": "/tmp/paley-r202-final-audit-3739abff013c.log",
+      "stdout_sha256": "056c877b4224722902aa9e8fd5b45c46355eb81e118b4dbffe7d58b7c819a328"
+    }
+  ]
+}

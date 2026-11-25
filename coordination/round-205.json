@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "round": 205,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a21358-1f75-77f3-ae0b-b4d6a553289a following independent GPT reviews and both final program replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-204-acceptance.json",
+      "sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f"
+    },
+    "current": {
+      "path": "research/round-205-acceptance.json",
+      "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+    }
+  },
+  "changes": [
+    {
+      "id": "matching",
+      "route": "Partial matchings and projection marginals",
+      "effect": "weakened",
+      "before": "The integral matching range at 125 was [32,61]. The extent of the gap between strengthened fractional rows and matchings was unknown.",
+      "after": "At 17 and 29 the overlap and ordinary programs reach 8 and 14 while the integral maxima are 7 and 12. Ordinary, entrywise-nonnegative and overlap optima strictly separate at 37,41,125. At 125 their outward brackets are respectively [58.32508,58.32509], [53.40898,53.40899] and [52.77215,52.77216]. R204 supplies the integral lower endpoint 32; the overlap upper dual gives 52. The additional independent spectral proof rules out k≥53 directly. Thus the integral matching interval is [32,52]. The unrestricted two-letter code upper bound 67 has different scope. The independent audit verifies that a genuine matching autocorrelation puts total mass at most one on each clique of J. The explicit R205 full-size 29 fractional witness has mass 10671/10000 on a particular product clique, so that witness is excluded by the cut. Feasibility of some other full-size row under all such cuts is a new question.",
+      "remaining": "cand:partial-matching-prime-gain is still open for general matchings. Can all rectangle cuts exclude saturation at 17 or 29, or size 52 at 125?",
+      "evidence": [
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/round-204-acceptance.json",
+          "sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f"
+        },
+        {
+          "path": "research/gpt-matching-conflict-theta-205.md",
+          "sha256": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4"
+        },
+        {
+          "path": "research/native-claude-audit-205.md",
+          "sha256": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4"
+        },
+        {
+          "path": "research/paley-205-audit-spectral.py",
+          "sha256": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b"
+        }
+      ]
+    },
+    {
+      "id": "fractional",
+      "route": "Ordinary theta of the matching conflict graph",
+      "effect": "new_obstruction",
+      "before": "R204 proposed seeking signed feasible rows exceeding half the dimension by a fixed proportion.",
+      "after": "For the symmetric family constant on mixed signs and on double negatives with independent coefficients, a feasible ordinary row has K=(r+1)²/4−r(r+1)/(r²+3r−2). It satisfies both overlap bounds at all sufficiently large eligible q. This is optimal against the hypothetical full spectral interval [−r,r]. For genuine spectra, with T the largest absolute nontrivial Fourier coefficient of s(t)=χ(1−t), the signed family optimum is n²/T²+r/2+O(1)=n/2+Θ(√q) along all growing eligible fields. This uses Xi’s absolute one-character discrepancy on the full finite-field character group and the two-lift identity. Neither the explicit witness nor the restricted-family ceiling supplies a fixed proportional improvement. Both square classes and fixed-characteristic odd extensions are in the stated field scope. Replacing every double-positive constraint by their single sum, while retaining axes and PSD and allowing signed entries, gives an optimum at least n−O(√q) and at most n for all growing eligible fields. The proof couples reversed ordered Jacobi angles and cancels the residual moment by an exact convex mixture. It uses discrepancy for the full quantile distribution. Entrywise nonnegativity changes this weakening because a zero sum of nonnegative entries forces the full zero block.",
+      "remaining": "cand:matching-conflict-fractional-gain requires exact cancellation of the entire forbidden block at P00≥1/2+ε on all sufficiently large eligible primes. A successful positive witness transfers to cand:theta-plus-upper-primes as a milestone.",
+      "evidence": [
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/gpt-matching-conflict-theta-205.md",
+          "sha256": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4"
+        },
+        {
+          "path": "research/gpt-isolated-audit-205.md",
+          "sha256": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Both one-letter estimates and free completions",
+      "effect": "unchanged",
+      "before": "The sharp upper bounds for both local complementary theta numbers and the free-completion limsup were open.",
+      "after": "The explicit all-field row gives n/√K exceeding the existing √q−1. The integer and fractional finite computations do not imply the prime limit.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes ask for the separate sharp upper bounds (1+o(1))√n; cand:free-codegree-prime-saving asks for normalized cost with prime limsup strictly below 1/8.",
+      "evidence": [
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/round-204-acceptance.json",
+          "sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test all clique rectangle inequalities, and where needed the induced one-letter column profiles, on the full R205 matching relaxation. One rejected full-size witness at 29 does not decide the existence of another.",
+  "next_calls": [
+    {
+      "id": "matching-clique-profiles",
+      "priority": 1,
+      "change_id": "matching",
+      "question": "For the partial-matching conflict graph J, do valid clique inequalities for the autocorrelation row rule out every full-size fractional row at q=17 or 29, or improve the certified integer upper bound at q=125? Determine whether the cuts supply an arithmetic obstruction for general large primes.",
+      "why_now": "The R205 full-size nonnegative witnesses at 17 and 29 coexist with strictly smaller true matching optima. The first independent mathematical auditor identified a concrete rectangle cut violated by the displayed 29 witness. A single violated witness cannot settle feasibility at saturation. These cuts use higher consistency of genuine matchings absent in the R205 overlap relaxation; potential finite exclusions and surviving fractional witnesses distinguish which consistency is missing.",
+      "scope": "For M of k words, a(g)=|M intersect gM|/k is the mean of the indicators of the k translates M/m containing the identity. Thus sums on every clique of J are at most one. First test all clique rectangles C×D for local one-letter cliques, on the original row and at every translate; use all maximal cliques if needed at small orders. Translation invariance of J includes those translates, and row symmetrization must retain the inequalities on every orbit. Enforce exact PSD, injectivity, nonnegativity and both nonlinear lower margins at actual k from R205. Check the excluded interval (n−1,n) and handle the isolated full-size endpoint independently. Derive or disprove the proposed stronger profile test: for a clique C of H, the column vector b_C(u)=sum_{t in C} a(t,u) belongs to STAB(H) for a genuine matching because each translated matching hits C in an independent column set. Rectangles correspond to testing b_C against cliques; TH(H) is a computable intermediate condition, not an integral membership oracle. Compare which constraints are already implied or circular before applying them. At q=17,29 search for an exact full-size surviving row or a rational separation that excludes ALL such rows. At 125 rigorously certify any integer improvement, or report feasibility bounds with their exact direction. Check both square controls (25,49), use R204 integral witnesses as lower controls, and separate arbitrary two-letter codes. Seek a uniform or cofinal prime consequence only through a precise class of cliques/profiles; test whether known Paley clique bounds or one-letter theta already imply the asserted consequence. If rows near n/2 satisfy a whole cut class by size alone, prove the precise scope. A failed fractional witness or finite exclusion supplies no general asymptotic bound. No upper dual here upper-bounds ordinary theta(J). Limit dense SDP work by symmetry and rational enclosures.",
+      "if_yes": "A proof excluding all candidate rows at the specified threshold sharpens the matching upper bound there. Identify exactly which inequalities separate. A cofinal prime upper bound (1/2+o(1))n would rule out all-prime integral matching gain; a uniform such bound would also rule out subsequence gain by integral matchings.",
+      "if_no": "An explicit surviving row satisfying the entire stated cut family gives ordinary theta lower evidence and demonstrates a gap in the matching relaxation when known integral maxima are smaller. Preserve all translates and distinguish rectangles from arbitrary cliques.",
+      "if_inconclusive": "State the strongest exact finite separation or structural implication, whether it already follows from a one-letter bound, and an explicit remaining obstruction. Stop at the same cut strength if no full-feasibility or strict new bound or independent structural statement follows.",
+      "inputs": [
+        {
+          "path": "research/round-205-acceptance.json",
+          "sha256": "1ffe61d2901db9569ffe6c1750c4b4fb20601e7fa9a2b88dae853dba0fa502c7"
+        },
+        {
+          "path": "research/gpt-matching-conflict-theta-205.md",
+          "sha256": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4"
+        },
+        {
+          "path": "research/paley-205-conflict-check.py",
+          "sha256": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44"
+        },
+        {
+          "path": "research/native-claude-audit-205.md",
+          "sha256": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4"
+        },
+        {
+          "path": "research/paley-205-audit-spectral.py",
+          "sha256": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b"
+        },
+        {
+          "path": "research/gpt-isolated-audit-205.md",
+          "sha256": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09"
+        },
+        {
+          "path": "research/round-204-acceptance.json",
+          "sha256": "9cf53752c3b49bd849f236ba0e412a35da6d490010d04c04b7b77f04ace7cf7f"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}
