@@ -1,0 +1,27 @@
+{
+  "reviewed_by": "Blind overlap review by the independent audit (subagent/r194-audit, a background Claude subagent of the generation-3 brain session), written and saved before it opened any shared-obligation, draft or inflight file (research/native-claude-audit-194.md, section 'Blind overlap judgment'); classification against the pre-dispatch record by the Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment, not human review).",
+  "comparison": "Four-call batch (C1 ns-universality-certified, C2 prime-fluctuation-scan, C3 obstruction-inventory-lu, C4 purity-and-prime-power-literature). Auditor's blind answer: no open estimate or lemma to be proved is common to two calls, and none of the calls works on (A-slope), (A-vertex), (SS*) or the cold line; but the calls were not independent in data. It lists eleven overlaps O1-O11, all classified by the auditor as shared data, tools or sources rather than shared obligations. The weightiest: O1, C1's verdict compares non-square prime powers against the prime fluctuation scale of delta_p = theta_+ - sqrt n, which is the quantity C2 was dispatched to measure, and C1 did not wait for C2 (it used the saved tables and 28 primes of its own); O2, C1 and C2 both computed theta at the primes 113, 137, 2161, 2213, 3121, 3137, 4909, 4933 with the same theta.py LP and certify path (values agree, every C2 float lies inside C1's rational enclosure); O3, C4 read C1's unreviewed CSV for theta_+(5^5) and derived omega(P_3125) <= 41 from it; O4, C3 section 6.3 Remark 2 asks whether a field-general (L) would give a new clique-type bound in fixed characteristic and C4 (b) answers it (best published bound is Yip's (1+O(p^(-1/2))) sqrt(q/2)), a combination neither report states. O5-O11 are common sources or corroborations (norm-one subgroup at squares, the smoothing bracket (4.7) of arXiv:2610.22971, the random circulant model, Katz equidistribution as an unverified common input, Hasse-Davenport lifted characters, novelty of non-square theta values, the coset line). No factual conflict between reports. Comparison with the pre-dispatch record (coordination/drafts/round-194-dependency-assessment.json): it was right that no two calls need the same unproved estimate and named the shared theta.py dependency of C1 and C2; it was wrong in calling the C1 and C2 orders disjoint (prime powers versus primes), which was foreseeable from the C1 mission text ('next to the nearest primes'); it missed O1 and O3, and did not anticipate O4-O9. Coordinator classification: O1 with O2 is recorded as one missed group, because the pre-dispatch record affirmatively treated the two computations as disjoint while both estimate the same empirical quantity at the same primes and one verdict rests on it; this is stricter than the auditor, who counts it as shared data and not a shared obligation, and it concerns a finite measurement, not a proof obligation. O3 and O4 are one-directional uses of another call's output or question and O5-O11 are shared sources; following the README they are not counted as groups.",
+  "groups": [
+    {
+      "id": "cand:prime-delta-scale",
+      "routes": [
+        "r194/ns-universality-certified",
+        "r194/prime-fluctuation-scan"
+      ],
+      "classification": "missed",
+      "math_evidence": "research/native-claude-audit-194.md, blind section rows O1 and O2 and section 'Cross-report consistency': the shared quantity is the empirical distribution of delta_p = theta_+ - sqrt n over primes p = 1 mod 4 (finite evidence, not a proved estimate). C1's verdict ('non-square orders stay within the prime-like fluctuation') is a comparison against it (C1: 28 primes, RMS 0.39, range [-0.90, 0.71]); C2 measures it on 438 primes (sd 0.358, mean -0.135, range [-0.98, 0.93]). Both computed theta at 113, 137, 2161, 2213, 3121, 3137, 4909, 4933 by theta.optimize and theta.certify; the values agree. With C2's benchmark the auditor finds non-square RMS 0.49 against 0.38 for primes (Mann-Whitney p = 0.08), so C1's 'matches primes' is weakened to 'same order'.",
+      "prior_evidence": "coordination/drafts/round-194-dependency-assessment.json (bound in coordination/shared-obligations/round-194-before.json, known_shared []) states that the first two calls 'both run the theta LP (same tool, disjoint orders: prime powers versus primes)' and that no result changes another call's assignment; both sessions were launched at one timestamp.",
+      "dispatch_effect": "change",
+      "effect_reason": "Both calls would still have been dispatched, but the C1 mission would have been rewritten to take its prime benchmark from C2's table (or C1's comparison step delayed until C2 reported) instead of computing 28 primes of its own with an unstated selection rule; the duplicated LP runs at eight primes would have been dropped. The auditor judges that no verdict changes."
+    }
+  ],
+  "dispatch": "coordination/round-194-inflight.json",
+  "launched_at_utc": "2026-11-24T10:13:18.464171Z",
+  "launched_calls": [
+    "ns-universality-certified",
+    "prime-fluctuation-scan",
+    "obstruction-inventory-lu",
+    "purity-and-prime-power-literature"
+  ],
+  "before_sha256": "e8579c8b6b68228b362af08e527d04ee4020a8c962fecd646d01231ed53962c0"
+}

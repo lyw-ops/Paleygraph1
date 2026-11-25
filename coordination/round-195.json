@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "round": 195,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment after an independent agent audit; not human acceptance and not mathematical certification)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-194-acceptance.json",
+      "sha256": "7a5cc1e05eb99e621c5ce039e2e787fa91429ae0ea5973bcb740cc607c87c24d"
+    },
+    "current": {
+      "path": "research/round-195-acceptance.json",
+      "sha256": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d"
+    }
+  },
+  "changes": [
+    {
+      "id": "field-class",
+      "route": "Which class of orders q carries theta_+ = (1+o(1)) sqrt n (measurements)",
+      "effect": "evidence_only",
+      "before": "Certified enclosures at eight non-square prime powers up to 8*10^4 with |delta| <= 0.84, 'same order as primes' (RMS 0.49 against 0.38); the prime benchmark cand:prime-delta-scale measured on primes up to 20000 (n <= 9996); open whether fixed characteristic drifts at larger orders.",
+      "after": "Finite evidence only. Nineteen non-square orders up to 2*10^6 are certified with saved witnesses (|delta| <= 1.58, theta_+/sqrt n within 0.3 percent of 1 at the 11 new orders; squares of that size would have delta of 110 to 410). Their delta is more spread than the Round 194 benchmark (RMS 0.70 against 0.38, p = 0.0014) with no offset, but that benchmark stops at n = 9996. The audit computed 44 primes matched in n (cand:prime-delta-scale-matched-n: RMS 0.458, brackets of width at most 0.1, witnesses not saved): against them the 11 new orders have RMS 0.82, ratio 1.79, p = 0.09, so a non-square excess at matched n is probable and not established. The excess is present at k = 3, so restricting to k odd fixed does not remove it. Post hoc description by the auditor (cand:ns-delta-scale-sqrt-k, not tested on new data): delta/sqrt k over the 19 orders has RMS 0.35 against 0.38 for primes, with a proposed mechanism (Frobenius multiplicity 2k of the spectrum).",
+      "remaining": "No asymptotic statement in any class. Not established: the non-square excess at matched n and the sqrt k scaling; the audit judges a confirmatory test underpowered with the orders within reach (seven further cubes, power about 0.27), so none is proposed. The 44 matched-prime brackets have no saved witnesses and no second code path. The original prime-order target is open.",
+      "evidence": [
+        {
+          "path": "research/native-claude-ns-regime-scan-195.md",
+          "sha256": "c7a74de80ef628cb3a1464786f3235c736507b55e20c3de4206f83e0ca7cbe31"
+        },
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        },
+        {
+          "path": "coordination/missions/round-195/ns-regime-scan.md",
+          "sha256": "28864971cbe2fa9f3548c3d62bcb5651771706222579e9ef94c00349d360aa76"
+        },
+        {
+          "path": "coordination/shared-obligations/round-195-after.json",
+          "sha256": "a51d3b233374c8b05e669e0ab0a8071328b5071dd631a51d560d6804d8a2138c"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "(L) at primes, cand:theta-minus-upper-primes: theta_- <= (1+o(1)) sqrt n",
+      "effect": "evidence_only",
+      "before": "No (L)-side criterion of the archive had been evaluated at a square or at a non-square prime power; one (L)-side reduction (minus-sign sector constancy) known to fail at squares with r = 1 mod 4; an (L)-side reduction must hold at squares in both residue classes of r.",
+      "after": "Floating finite evidence. Of the archive's (L)-side sufficient criteria, three quantities were evaluated for the minus sign in four classes of orders and are one obstacle, not three (the drift d_- follows from the same inequality as the norm bound; E15 at M = 10 is vacuous on the range). The surviving candidate is bounded ||A_-(tau)||_2 at fixed tau: about 1.9 and flat at primes and non-square prime powers up to n = 5*10^5 (and at 5^9, 17^5 in the audit's run), tending to about 1.485 at squares in both residue classes. The plus-side form of the same criterion, a (U)-side statement, holds at primes and non-square prime powers on the range and fails at squares (growth like n^(1/4)), as it must. Stated precisely by the auditor as cand:smoothed-spectrum-l2-primes: for sigma = +/- and tau in a sequence decreasing to 0, limsup over primes of ||A_sigma(tau)||_2 is finite; with fixed-depth parity it gives (L) for sigma = - and (U) for sigma = +. Audit remark, numerically checked and not reviewed: at squares with r = 1 mod 4 the indicator of N^2 is an optimal minus-feasible function with unbounded l2 norm, so the criterion concerns the smoothed optimiser only.",
+      "remaining": "cand:theta-minus-upper-primes is open. Not known whether cand:smoothed-spectrum-l2-primes is implied by the half it would prove; if not, it is stronger than its conclusion and falls under the roadmap's admission rule 2. The parity input is stated in the archive for primes and squares only and its acceptance status is not established here. Inventory rows E9 and E13 were not evaluated. Squares do not discriminate between criteria of this type.",
+      "evidence": [
+        {
+          "path": "research/native-claude-l-criteria-field-test-195.md",
+          "sha256": "2297e98b071f8aa6b4b1bcd42fa54e08e7756409b53b25735fdb9f362cc66b85"
+        },
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        },
+        {
+          "path": "coordination/missions/round-195/l-criteria-field-test.md",
+          "sha256": "645b795a9f990f5b9bd0419d37a648f0fe058f00def8dde5e77df2b7aa03628f"
+        },
+        {
+          "path": "coordination/checkpoints/round-194-synthesis-addendum.md",
+          "sha256": "7cda446180746821e646dfdde3e57b48477c9b98765578e175ae8446679def18"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "(U) at primes, cand:theta-plus-upper-primes: theta_+ <= (1+o(1)) sqrt n",
+      "effect": "new_obstruction",
+      "before": "(U) at the exact constant identified as the weighted form of the Hanson-Petridis clique bound; open whether a Hanson-Petridis type inequality holds for positive-definite functions.",
+      "after": "The direct extension is obstructed (Propositions 1-6 and Remark 7 of the weighted-hp note, one agent check by an auditor on the same model as the author, no human review): the exact-shape conclusions are false for theta_+ on certified values (K1 at 111 of 133 certified primes; K2 at 73^3 and 101^3 on Round 195 values, correcting the note; K2c at 5 of 19 non-square orders; K3 unfalsified at non-square orders); certificates of indicator type are bounded by omega(H), respectively n/alpha(H); the translation-invariant weighted statement is false by a factor sqrt 2, so a proof of (U) must use the confinement to the neighbourhood of one vertex. The repair statement (W) is (U) restated in both classes in scope and is no reduction. Known constants are unchanged: theta_+ lies between about sqrt(n/2) and sqrt(2n) by the note's explicit family and the constant dual. The plus-side l2 criterion measured by the (L)-side call is a second, numerically consistent candidate for this half (same ID cand:smoothed-spectrum-l2-primes, sigma = +).",
+      "remaining": "cand:theta-plus-upper-primes is open. Stepanov-type polynomials as a tool family are not excluded by what is proved; no call is proposed on them until an argument is stated that uses the confinement to Q and 0. The roadmap's stop rule is applied to the Hanson-Petridis polynomial with its exact-shape conclusions.",
+      "evidence": [
+        {
+          "path": "research/native-claude-weighted-hp-feasibility-195.md",
+          "sha256": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7"
+        },
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        },
+        {
+          "path": "coordination/missions/round-195/weighted-hp-feasibility.md",
+          "sha256": "aaa2a9379fa8fcbd264c49c1d4e36f16df1bd715fe0359c3a237dd8a9c590061"
+        }
+      ]
+    },
+    {
+      "id": "weighted-real",
+      "route": "Actual ordinary positive completion and marked cancellation (critical-branch plan of Rounds 150-193, set aside by the user's instruction of 2026-11-24)",
+      "effect": "unchanged",
+      "before": "(A-vertex) of target depth; (A-slope) behind cand:gp-shifted-energy and cand:gp-sector-constancy; (SS*) and (Clean_a) internal and unsourced; Sigma g^2 >> sqrt p open; cold paused since Round 189.",
+      "after": "No call of Round 195 worked on these obligations; unchanged.",
+      "remaining": "Unchanged and not queued: (A-vertex), (A-slope), (SS*) / (Clean_a), Sigma g^2 >> sqrt p; cold paused. Human review of the Rounds 187-190 results still open.",
+      "evidence": [
+        {
+          "path": "coordination/checkpoints/round-194.md",
+          "sha256": "993e8d35f9528bfa843f56995969fd747b7ca06160e1ed6b296db41cfb689765"
+        },
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Round 195 changed no proof obligation. It removed routes (the exact-shape Hanson-Petridis/Yip extension, indicator-type certificates, translation-invariant statements, 'restrict to k = 3') and left one candidate that passed its admission test on a tested range for both halves: a bounded l2 norm of the smoothed extremal spectrum of one sign, cand:smoothed-spectrum-l2-primes. Whether that criterion is implied by its own conclusion is not known, and the roadmap forbids working on a reduction stronger than what the target implies; so the next step is that question together with the status of the parity input, not a proof attempt. A second, cheap call completes the part of the Round 195 mission that was not done (inventory rows E9 and E13). The (U) side through Hanson-Petridis/Yip and any direct proof attempt on either half are on hold. No confirmatory call on the sqrt k scaling is proposed (underpowered with the orders within reach); non-square orders compared with primes are to be normalised by sqrt k as a post hoc description, and no milestone is stated for all non-squares. The two proposed calls share one input, registered as cand:fixed-depth-marked-cancellation (the l2 criterion's parity step and rows E9 and E13 all rest on it); l2-criterion-necessity settles its statement and status, l-criteria-e9-e13 evaluates the rows' own quantities and leaves that input to the other call. Both read, without recomputing, the theta values of Rounds 194-195, each within the range its file covers. Lessons recorded from two consecutive missed overlaps: before dispatch, compare the range of every benchmark with the range of the new values, and hand a later call the outputs of an earlier one when its candidates can be tested on them. Dispatch needs the user's turn; nothing is committed.",
+  "next_calls": [
+    {
+      "id": "l2-criterion-necessity",
+      "priority": 1,
+      "change_id": "lower-half",
+      "question": "For the criterion cand:smoothed-spectrum-l2-primes (for sigma = +/- and each fixed tau, ||A_sigma(tau)||_2 stays bounded along the family, with A_+/- = (Phi(v) +/- v)/2 at the stationary point v = K Phi(v) of research/signed-drift.md): (i) along a family of even sign arrays, does theta_sigma <= (1+o(1)) sqrt n imply that bound, that is, is the criterion implied by its own conclusion? Decide by a proof or by a counter-model (for instance degree-matched random circulants or an explicit family in which theta_sigma/sqrt n stays bounded by 1 + o(1) while the norm grows). (ii) State the exact fixed-depth parity statement that turns the criterion into (L) for sigma = - and into (U) for sigma = +, name the accepted record that contains its proof at primes, say whether that proof uses primality, and measure the parity quantity at 5^9, 17^5, 113^3 against primes of matched n. (iii) Extend ||A_+/-(tau)||_2 at primes to n about 10^7 and to tau = 0.002.",
+      "why_now": "It is the only candidate left for either half after Round 195, it passed the square test on a range for both signs, and it is not known whether it is stronger than the half it would prove. The roadmap's admission rule requires that to be settled before any proof attempt on it.",
+      "scope": "Mathematics with small numerics; each half stated separately (sigma = - for cand:theta-minus-upper-primes, sigma = + for cand:theta-plus-upper-primes); class: primes p = 1 mod 4, with squares in both residue classes of r and non-square prime powers including 5^9 as controls. Not a proof attempt at either half. Square controls: sigma = + must fail and the size must be explained (the subfield function has sum of squares r - 1, predicting about sqrt((r-1)W); 26.6 predicted against 26.06 measured at 701^2, tau = 0.01); sigma = - must hold in both residue classes, and the call must deal with the audit's remark that at r = 1 mod 4 the indicator of N^2 is an optimal minus-feasible function with unbounded l2 norm, so that a criterion phrased for arbitrary near-optimal functions fails at squares where (L) holds and any proof must use the smoothing (q to infinity at fixed tau, then tau to 0). Non-square test: reproduce ||A_+/-||_2 of about 1.93 at 5^9 and 17^5 and measure the parity input there. Build sign arrays with research/paley-195-nsscan-field.py (the fast construction) and do not rebuild arrays that already exist for a different purpose without saying so. Any comparison of a non-square order with primes uses primes of matched n computed in this call, with the selection rule stated before computing. Keep proved statements, conditional statements and floating evidence apart. Part (ii) is the place where cand:fixed-depth-marked-cancellation is settled for this batch: quote its exact statement from the source notes, name the accepted record with its proof at primes, and report its status at squares and at non-square prime powers; the other call of the batch relies on this and does not re-derive it.",
+      "if_yes": "If the criterion is implied by its conclusion (for a sign): it is an equivalent reformulation of that half; record it as such and ask next whether it suggests a mechanism, with the parity input as the remaining separate obligation.",
+      "if_no": "If a counter-model shows it is not implied: the criterion is stronger than its conclusion and is set aside under admission rule 2; both halves are then without a candidate and the decision is hold.",
+      "if_inconclusive": "If neither is obtained, or the parity statement is unproved at primes or fails at a control: record that the route has two open inputs, with the exact statements, and do not issue a proof attempt on it.",
+      "inputs": [
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        },
+        {
+          "path": "research/native-claude-l-criteria-field-test-195.md",
+          "sha256": "2297e98b071f8aa6b4b1bcd42fa54e08e7756409b53b25735fdb9f362cc66b85"
+        },
+        {
+          "path": "research/signed-drift.md",
+          "sha256": "95220ffd9103736ab9ecb53a535e78fc9cf6fb70bf395bb2092555c673fac1b3"
+        },
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "square_control.py",
+          "sha256": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122"
+        },
+        {
+          "path": "smoothing.py",
+          "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+        },
+        {
+          "path": "theta.py",
+          "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+        },
+        {
+          "path": "research/paley-195-nsscan-field.py",
+          "sha256": "32c89bda0c6fd7f36a8a3b7990d4cc142611871ca1834027a83613d1de65769e"
+        },
+        {
+          "path": "research/paley-195-lcrit-compute.py",
+          "sha256": "21ef548c5a645d47153d45470f58983d19dde33adc76f50ca4f4344e78504abb"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    },
+    {
+      "id": "l-criteria-e9-e13",
+      "priority": 2,
+      "change_id": "lower-half",
+      "question": "Evaluate the two (L)-side inventory rows that Round 195 did not reach, E9 (the feasible positive row with mark, research/averaged-mark-35.md section 1) and E13 (the critical-slice score S_{-,T}, research/critical-shell-44.md), with the definitions of those notes, for the minus sign at squares q = r^2 with r = 1 mod 4 and r = 3 mod 4 separately, at non-square prime powers and at matched primes. Does either fail at squares, where (L) holds?",
+      "why_now": "It is the unfinished part of the Round 195 mission and costs one LP per order and depth at n up to about 3000. A criterion that fails where its conclusion holds is removed from the candidates; one that holds becomes a second candidate next to the l2 criterion.",
+      "scope": "Computation on existing criteria only; no new criterion, no proof; floating finite evidence. Quote each definition with its note and section before computing; if a row is not computable as stated outside prime fields, say so and stop on that row. Orders with n up to about 3000: at least four squares in each residue class of r, the non-square prime powers 13^3, 5^5, 17^3 and smaller, and primes matched in n chosen by a stated rule. Read theta values, where a row needs them, from research/paley-194-nsuniv-table.csv (non-square orders), the exact square formulas, and for primes from data/theta-certified.csv (20 primes, p <= 1997 only) or research/paley-194-pscan-paley.csv (floating, every prime p = 1 mod 4 up to 5000); state for each benchmark the range it covers and do not use one outside its range; do not recompute them as benchmarks. Report each row separately as holds on the range, fails on the range or unclear, in each of the four classes, with the numbers; say whether the test can fail at all on the range (the E15 test of Round 195 was vacuous). Rows E9 and E13 reach (L) only through cand:fixed-depth-marked-cancellation (see the shared statement): for each row say exactly where that input enters, evaluate the row's own quantity, and do not draw a conclusion about field-generality of the implication to (L) at non-square prime powers; the status of that input is examined by the call l2-criterion-necessity in the same batch.",
+      "if_yes": "If a row fails at squares in either residue class: record it as not field-general and remove it from the candidates for (L).",
+      "if_no": "If a row holds in all four classes on the range and the test is not vacuous: record it as a second candidate criterion with its exact statement, to be put to the same necessity question as the l2 criterion before any proof attempt.",
+      "if_inconclusive": "If a row is not computable as stated or the test is vacuous on the range: record that and leave the row unclassified.",
+      "inputs": [
+        {
+          "path": "research/native-claude-obstruction-inventory-lu-194.md",
+          "sha256": "3728911c3863ec97a59fbdaca9b13dc6df3e1c72b73e945618e487622405c2c0"
+        },
+        {
+          "path": "research/native-claude-audit-195.md",
+          "sha256": "1a0534b38b302e43e0e1ac36c6e4335cff32c27c72eb1bbf124a077598b41ff1"
+        },
+        {
+          "path": "research/native-claude-l-criteria-field-test-195.md",
+          "sha256": "2297e98b071f8aa6b4b1bcd42fa54e08e7756409b53b25735fdb9f362cc66b85"
+        },
+        {
+          "path": "research/averaged-mark-35.md",
+          "sha256": "ca083dab20e92db24e3ed27ae1b521e01cb52eac9bfee3facddf422a81f7f90b"
+        },
+        {
+          "path": "research/critical-shell-44.md",
+          "sha256": "67db34e693ff9221b1e26bcb34245073ba92e96db4bec2e61ac06de68946d4ea"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        },
+        {
+          "path": "research/paley-194-nsuniv-field.py",
+          "sha256": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+        },
+        {
+          "path": "research/paley-195-lcrit-compute.py",
+          "sha256": "21ef548c5a645d47153d45470f58983d19dde33adc76f50ca4f4344e78504abb"
+        },
+        {
+          "path": "theta.py",
+          "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        },
+        {
+          "path": "research/paley-194-pscan-paley.csv",
+          "sha256": "0851d549f34a5c8ce77fd548d0303e7bab30a15826807ca510184a59747f51e9"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:fixed-depth-marked-cancellation",
+      "statement": "Fixed-depth marked cancellation, the arithmetic input common to the archive's depth-T criteria: for each fixed floor tau > 0 and fixed depth T, the marked coordinate of the depth-T iterate tends to 0 along primes p = 1 mod 4 (field first, then depth and floor). It is the input behind 'fixed-depth parity gives H_T-bar = o(1) for every fixed T' in research/signed-drift.md (the step from the l2 criterion to (L) and (U)), behind 'inherited fixed-depth marked cancellation' in research/averaged-mark-35.md (row E9) and behind 'fixed-depth marked cancellation suffices for B_T/T -> 0' in research/critical-shell-44.md (row E13); the archive attributes it to the Round 38 marked window (research/vanishing-floor-38.md) and shows it failing at squares (marked coordinate 0.635 at 97^2 against 0.00081 at p = 9413, tau = 0.05, depth 1024, research/iteration-parity.md). This wording is the coordinator's paraphrase from those four notes, written before dispatch and not checked against the Round 38 proof; its exact statement, the acceptance record that contains its proof at primes, whether that proof uses primality, and its status at non-square prime powers are not established here.",
+      "calls": [
+        "l2-criterion-necessity",
+        "l-criteria-e9-e13"
+      ]
+    }
+  ]
+}

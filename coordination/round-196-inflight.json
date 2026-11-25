@@ -1,0 +1,57 @@
+{
+  "round": 196,
+  "dispatch_status": "Two Claude Code desktop research sessions (fresh context, shared checkout), started together on the user's own turn; the user chose 'dispatch two' when asked whether to dispatch the two calls proposed in coordination/round-195.json",
+  "provider": "Claude Code sessions started by the Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b; the mathematical call was assigned Fable (inherited) and the computation Opus 5.5, following the user's rule of 2026-11-24 as read by the coordinator; PALEY_GATEWAY_API_KEY not used. Before export the coordinator found, by reading the source notes, that both calls rest on one arithmetic input, registered it as cand:fixed-depth-marked-cancellation in the coordinator record's shared_candidates, corrected a benchmark range in the second call's scope, and exported the missions from the revised record (hash below); an earlier export of the same two missions from the unrevised record was overwritten and never dispatched. The session briefs add operating rules to the mission files (file ownership, benchmark ranges, the Verdict section, waiting for background jobs).",
+  "accepted_checkpoint": {
+    "path": "research/round-195-acceptance.json",
+    "sha256": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d"
+  },
+  "coordinator": {
+    "path": "coordination/round-195.json",
+    "sha256": "ed7bb37714212379a42e6b6a2028fc0d03086f00527985aaea415260d953e7ea"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-195.md",
+    "sha256": "8042d95e9d8033b05df02c13e2360a1924bdb1717548d58605206fd6675c3eb6"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-196-before.json",
+    "sha256": "f7c060680f747ba8fe5cc4a0b165270de52831041421f2fbcf2e55bdf1acbf47"
+  },
+  "lanes": [
+    {
+      "call_id": "l2-criterion-necessity",
+      "agent_label": "session/r196-l2-necessity",
+      "session_id": "local_9b1577f7-19bf-4a32-8474-e91d038d0168",
+      "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+      "mission_file": {
+        "path": "coordination/missions/round-196/l2-criterion-necessity.md",
+        "sha256": "51a04de0aef970bfeb52a5cf54858b584d26b3f5ec67d3654e984f3f03603860"
+      },
+      "pending_candidate": "research/native-claude-l2-criterion-necessity-196.md",
+      "started_utc_epoch": 1795538559.160813,
+      "timestamp_role": "recorded immediately before the launch (one timestamp for both sessions, launched together in one message)"
+    },
+    {
+      "call_id": "l-criteria-e9-e13",
+      "agent_label": "session/r196-e9-e13",
+      "session_id": "local_9fc8bbdc-d2d2-4259-ab39-8952b9ba8737",
+      "model": "claude-opus-5-5 (requested in start_session)",
+      "mission_file": {
+        "path": "coordination/missions/round-196/l-criteria-e9-e13.md",
+        "sha256": "6c6773d37848add09d2bc99cb6b68e39e81f21497e532f74247615518c37f56c"
+      },
+      "pending_candidate": "research/native-claude-l-criteria-e9-e13-196.md",
+      "started_utc_epoch": 1795538559.160813,
+      "timestamp_role": "recorded immediately before the launch (one timestamp for both sessions, launched together in one message)"
+    }
+  ],
+  "research_sessions_ended": "both sessions ended on 2026-11-25 (local time about 01:01 for l-criteria-e9-e13 and about 03:30 for l2-criterion-necessity, whose Verdict waited for background jobs at n about 10^7); each report ends with a '## Verdict' section and no paley-196 computation was running when the audit was started (checked by the coordinator with grep and ps; contents not reviewed at that point). The monitor reported the l2-criterion-necessity session at 55.3 percent context; no follow-up was sent to it.",
+  "audit": {
+    "agent_label": "subagent/r196-audit",
+    "session_id": "subagent of local_7b811eca-db50-410b-a080-177d29c2539b (background general-purpose agent, fresh context; started while the user was asleep, under the user's instruction of 2026-11-25 to push forward overnight)",
+    "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+    "pending_candidate": "research/native-claude-audit-196.md",
+    "blind_overlap_instruction": "brief requires the '## Blind overlap judgment' section to be written and saved before opening coordination/shared-obligations/, coordination/drafts/ or this file, and tells the auditor to skip the shared-candidates section of the mission files until then, because the missions print cand:fixed-depth-marked-cancellation"
+  }
+}

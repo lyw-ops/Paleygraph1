@@ -1,0 +1,83 @@
+{
+  "round": 194,
+  "dispatch_status": "Four Claude Code desktop research sessions (fresh context, shared checkout), started together on the user's own turn after the user approved writing the Phase 0 calls of coordination/roadmaps/roadmap-v2-2026-11-24.md into the coordinator record and asked to dispatch all four; started_utc_epoch recorded immediately before the launch",
+  "provider": "Claude Code sessions started by the Claude Fable 5.2 coordinating session local_7b811eca-db50-410b-a080-177d29c2539b, opened by the user on 2026-11-24 (not registered in paley-root.json at launch; appointed generation-3 brain by the user afterwards) on the user's reply '可以，难的可以用Fable，简单的可以用opus5.5，然后派出四个'; the two computations were assigned Opus 5.5 and the archive audit and literature check Fable, by the coordinator's choice; PALEY_GATEWAY_API_KEY not used",
+  "accepted_checkpoint": {
+    "path": "research/round-193-acceptance.json",
+    "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+  },
+  "coordinator": {
+    "path": "coordination/round-193.json",
+    "sha256": "4be44a2c61047e1b0b3de8c57c3acd7478428cdcf6a422a6416d96870cba7e51"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-193.md",
+    "sha256": "7abef27f2ef39d0c915e2f18381d8d12e3909983118cf5199d0aa2f0f02ea652"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-194-before.json",
+    "sha256": "e8579c8b6b68228b362af08e527d04ee4020a8c962fecd646d01231ed53962c0"
+  },
+  "lanes": [
+    {
+      "call_id": "ns-universality-certified",
+      "agent_label": "session/r194-ns-certified",
+      "session_id": "local_fc5299b6-46f8-4f4f-9b75-fc2c9690ff15",
+      "model": "claude-opus-5-5 (requested in start_session)",
+      "mission_file": {
+        "path": "coordination/missions/round-194/ns-universality-certified.md",
+        "sha256": "809a75b9db18221b7f6f25f9d1af97b6a53b660fbf3668b689d906fd9290274d"
+      },
+      "pending_candidate": "research/native-claude-ns-universality-certified-194.md",
+      "started_utc_epoch": 1795515198.464171,
+      "timestamp_role": "immediately before launch (one timestamp for all four sessions, launched together)"
+    },
+    {
+      "call_id": "prime-fluctuation-scan",
+      "agent_label": "session/r194-prime-scan",
+      "session_id": "local_5b3aae8f-a2ca-410a-bd22-14950f6fb678",
+      "model": "claude-opus-5-5 (requested in start_session)",
+      "mission_file": {
+        "path": "coordination/missions/round-194/prime-fluctuation-scan.md",
+        "sha256": "8165109095f89f43747b8552ff24389bfda1de761d3b1fcc61b6affc4d69c711"
+      },
+      "pending_candidate": "research/native-claude-prime-fluctuation-scan-194.md",
+      "started_utc_epoch": 1795515198.464171,
+      "timestamp_role": "immediately before launch (one timestamp for all four sessions, launched together)"
+    },
+    {
+      "call_id": "obstruction-inventory-lu",
+      "agent_label": "session/r194-inventory-lu",
+      "session_id": "local_e7f98e65-ddbb-4b50-a418-670f161c0a12",
+      "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+      "mission_file": {
+        "path": "coordination/missions/round-194/obstruction-inventory-lu.md",
+        "sha256": "f288ca21f8a2d9b436dfed08cdf66e94f065902409e965efc70e146d7f218026"
+      },
+      "pending_candidate": "research/native-claude-obstruction-inventory-lu-194.md",
+      "started_utc_epoch": 1795515198.464171,
+      "timestamp_role": "immediately before launch (one timestamp for all four sessions, launched together)"
+    },
+    {
+      "call_id": "purity-and-prime-power-literature",
+      "agent_label": "session/r194-purity-lit",
+      "session_id": "local_03488c00-cdd0-4eb9-80fa-b2c6cdf71057",
+      "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+      "mission_file": {
+        "path": "coordination/missions/round-194/purity-and-prime-power-literature.md",
+        "sha256": "d6cfa050fdb3dc0f4dbae23e745970220160a33865612a632a7165f42b83b50e"
+      },
+      "pending_candidate": "research/native-claude-purity-and-prime-power-literature-194.md",
+      "started_utc_epoch": 1795515198.464171,
+      "timestamp_role": "immediately before launch (one timestamp for all four sessions, launched together)"
+    }
+  ],
+  "research_sessions_ended": "all four sessions reported the end of their turn on 2026-11-24; each report ends with a '## Verdict' section (checked by the coordinator with grep, contents not reviewed at that point)",
+  "audit": {
+    "agent_label": "subagent/r194-audit",
+    "session_id": "subagent of local_7b811eca-db50-410b-a080-177d29c2539b (background general-purpose agent, fresh context; started on a session-end event turn, where the coordinator's own rules send the audit to a subagent rather than a new session)",
+    "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+    "pending_candidate": "research/native-claude-audit-194.md",
+    "blind_overlap_instruction": "brief requires the '## Blind overlap judgment' section to be written and saved before opening coordination/shared-obligations/, coordination/drafts/ or this file"
+  }
+}

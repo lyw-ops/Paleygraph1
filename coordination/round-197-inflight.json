@@ -1,0 +1,44 @@
+{
+  "round": 197,
+  "dispatch_status": "One Claude Code desktop research session (fresh context, shared checkout), started on the user's own turn after the user replied 'dispatch the audit' to the coordinator's question whether to send one call to audit research/iteration-parity.md",
+  "provider": "Claude Code session started by the Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b; assigned Fable (inherited) as a hard mathematical review; PALEY_GATEWAY_API_KEY not used. coordination/round-196.json was revised from hold to continue with this single non-search call before export (hash below); coordination/checkpoints/round-196.md was revised to say so. The session brief adds operating rules to the mission file and names context files that no acceptance record binds (research/uniform-fixed-depth.md, research/marked-response.md, research/stationary-tails.md, research/round-38-acceptance.json, research/ledger.md).",
+  "accepted_checkpoint": {
+    "path": "research/round-196-acceptance.json",
+    "sha256": "fb763f710ab2d00bc2c77893eb02c6f9efd69546de3db4415d9a7d45a13a67a4"
+  },
+  "coordinator": {
+    "path": "coordination/round-196.json",
+    "sha256": "153c23f741c1f99c6d3bc9a002ea6e75481ade8b447a22f1cf820280d6959c2d"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-196.md",
+    "sha256": "e985f1e69455f65cb3c9c86eef406b1305f820ff6808b557f1dca132a835f64e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-197-before.json",
+    "sha256": "da12bc1331db23b802b46492ca46583130acab966fbe7d00a5bed0cffa7345c0"
+  },
+  "lanes": [
+    {
+      "call_id": "review-iteration-parity",
+      "agent_label": "session/r197-parity-review",
+      "session_id": "local_fd510c39-40b9-4c84-bb7c-a74b7a740206",
+      "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+      "mission_file": {
+        "path": "coordination/missions/round-197/review-iteration-parity.md",
+        "sha256": "e651d4137c8bc89b739e039319eeabce7a03174ed9bf612c879b64251af32667"
+      },
+      "pending_candidate": "research/native-claude-review-iteration-parity-197.md",
+      "started_utc_epoch": 1795588325.215761,
+      "timestamp_role": "recorded immediately before the launch"
+    }
+  ],
+  "research_sessions_ended": "the review session ended on 2026-11-25; its report ends with a '## Verdict' section and no paley-197 computation was running when the audit was started (checked by the coordinator with grep and ps; contents not reviewed at that point)",
+  "audit": {
+    "agent_label": "subagent/r197-audit",
+    "session_id": "subagent of local_7b811eca-db50-410b-a080-177d29c2539b (background general-purpose agent, fresh context; started on a session-end event turn)",
+    "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed; the same model as the reviewer, so a second reading and not a specialist's",
+    "pending_candidate": "research/native-claude-audit-197.md",
+    "blind_overlap_instruction": "single-call batch; the brief still requires the '## Blind overlap judgment' section (relation to the Round 196 reading of the draft, benchmark ranges) to be written and saved before opening coordination/shared-obligations/, coordination/drafts/ or this file"
+  }
+}

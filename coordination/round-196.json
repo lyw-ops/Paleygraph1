@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "round": 196,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment after an independent agent audit, prepared while the user was asleep under the user's instruction of 2026-11-25 to push forward overnight; not human acceptance and not mathematical certification); revised on 2026-11-25 on the user's reply 'dispatch the audit' to the question whether to send one call to audit research/iteration-parity.md (decision hold changed to continue with that single call; the assessments in changes are unchanged except the last sentence of lower-half.remaining)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-195-acceptance.json",
+      "sha256": "3b72d66f82a1e4b5c274464c5f95956cb494a23b29f0635ae8bbb4cece69fd8d"
+    },
+    "current": {
+      "path": "research/round-196-acceptance.json",
+      "sha256": "fb763f710ab2d00bc2c77893eb02c6f9efd69546de3db4415d9a7d45a13a67a4"
+    }
+  },
+  "changes": [
+    {
+      "id": "lower-half",
+      "route": "(L) at primes, cand:theta-minus-upper-primes: theta_- <= (1+o(1)) sqrt n",
+      "effect": "new_obstruction",
+      "before": "One candidate sufficient criterion had passed the square test on a range, bounded ||A_-(tau)||_2 at fixed tau (cand:smoothed-spectrum-l2-primes, sigma = -); not known whether it is implied by (L); its parity input believed to rest on an accepted statement at primes; inventory rows E9 and E13 not evaluated.",
+      "after": "The criterion is not admitted as a route. Proved (one agent check, auditor on the same model as the author, no human review): in the class of even sign arrays theta_- <= (1+o(1)) sqrt n does not imply it; explicit families have theta_+ = theta_- = sqrt n exactly and ||A_-(tau)||_2 tending to infinity for every tau > 0. Open: the same question in the class of arrays with fixed-depth parity (floating evidence against, from a planted probe) and along primes. What the criterion adds to its conclusion is exact: no l2 concentration of the smoothed optimiser. Its second input, the parity statement, rests on cand:fixed-depth-marked-cancellation, whose corrected statement is field-general (all q = 1 mod 4, squares included) and whose only proof is the unaudited draft research/iteration-parity.md. Rows E9 and E13 do not fail at squares, but E9 is (L) restated (the inequality theta_+ >= X_+(0)/M_T) and E13 for the minus sign is its contrapositive and vacuous at squares; neither is a candidate. Floating finite evidence that the criterion holds: norms flat along 21 primes from n = 10^6 to 10^7 at four floors.",
+      "remaining": "cand:theta-minus-upper-primes is open and has no admitted first step. Open and not queued: whether the l2 criterion follows from (L) along primes or in the parity class. Queued on the user's instruction of 2026-11-25: an independent audit of the proof draft research/iteration-parity.md behind cand:fixed-depth-marked-cancellation. The l2 criterion is kept as a diagnostic only.",
+      "evidence": [
+        {
+          "path": "research/native-claude-l2-criterion-necessity-196.md",
+          "sha256": "9fee773406ac0c466e7e678feb39bbf1e647a83686daddacdeca5eae5bae8775"
+        },
+        {
+          "path": "research/native-claude-l-criteria-e9-e13-196.md",
+          "sha256": "0c8f1d08df77331501a6c7966f1283e1286fcde7bbe4ddb27b0f1ad9e0e264a9"
+        },
+        {
+          "path": "research/native-claude-audit-196.md",
+          "sha256": "b932700de0bd0f322b3e3a46613769a4f5bb89eba420b1aa2f8783f99bff8399"
+        },
+        {
+          "path": "coordination/missions/round-196/l2-criterion-necessity.md",
+          "sha256": "51a04de0aef970bfeb52a5cf54858b584d26b3f5ec67d3654e984f3f03603860"
+        },
+        {
+          "path": "coordination/missions/round-196/l-criteria-e9-e13.md",
+          "sha256": "6c6773d37848add09d2bc99cb6b68e39e81f21497e532f74247615518c37f56c"
+        },
+        {
+          "path": "coordination/shared-obligations/round-196-after.json",
+          "sha256": "f965da0d3ed1484aeccbd7187d1d0c8fb24dff1757413a5b467fa7f2ce07a198"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "(U) at primes, cand:theta-plus-upper-primes: theta_+ <= (1+o(1)) sqrt n",
+      "effect": "new_obstruction",
+      "before": "The direct weighted Hanson-Petridis/Yip extension obstructed (Round 195); the plus-side form of the l2 criterion (cand:smoothed-spectrum-l2-primes, sigma = +) numerically consistent as a second candidate for this half.",
+      "after": "The plus-side l2 criterion is not admitted as a route, for the same reasons as the minus side: not implied by theta_+ <= (1+o(1)) sqrt n in the class of even sign arrays (proved, same families), open in the parity class and along primes, parity input unaudited. On Paley-type data it tracks the target (holds at primes to n = 10^7 and at 5^9, 17^5, 113^3; fails at all 14 squares tested, with ||A_+(tau)||_2 about ((1 - tau)/(1 + tau)) (W(r - 1))^(1/2), 26.064 measured and predicted at 701^2, tau = 0.01).",
+      "remaining": "cand:theta-plus-upper-primes is open and has no admitted first step. Stepanov-type tools remain not excluded and not queued (no argument using the confinement to one vertex neighbourhood has been stated).",
+      "evidence": [
+        {
+          "path": "research/native-claude-l2-criterion-necessity-196.md",
+          "sha256": "9fee773406ac0c466e7e678feb39bbf1e647a83686daddacdeca5eae5bae8775"
+        },
+        {
+          "path": "research/native-claude-audit-196.md",
+          "sha256": "b932700de0bd0f322b3e3a46613769a4f5bb89eba420b1aa2f8783f99bff8399"
+        },
+        {
+          "path": "coordination/checkpoints/round-195.md",
+          "sha256": "8042d95e9d8033b05df02c13e2360a1924bdb1717548d58605206fd6675c3eb6"
+        }
+      ]
+    },
+    {
+      "id": "field-class",
+      "route": "Which class of orders q carries theta_+ = (1+o(1)) sqrt n (measurements)",
+      "effect": "unchanged",
+      "before": "Nineteen non-square orders certified up to 2*10^6; a non-square excess of the spread of delta at matched n probable and not established; post hoc sqrt k scaling (cand:ns-delta-scale-sqrt-k) untested.",
+      "after": "No new measurement of theta. The fixed-depth marks at 5^9, 17^5, 113^3 computed in this round are the Round 195 values of delta seen through v_0 of about 2 delta/sqrt n; after division by sqrt k they lie inside the prime range, which is the same post hoc description and no new information.",
+      "remaining": "Unchanged: no asymptotic statement in any class; the sqrt k scaling is untested and no confirmatory call is proposed.",
+      "evidence": [
+        {
+          "path": "research/native-claude-audit-196.md",
+          "sha256": "b932700de0bd0f322b3e3a46613769a4f5bb89eba420b1aa2f8783f99bff8399"
+        },
+        {
+          "path": "research/native-claude-l2-criterion-necessity-196.md",
+          "sha256": "9fee773406ac0c466e7e678feb39bbf1e647a83686daddacdeca5eae5bae8775"
+        }
+      ]
+    },
+    {
+      "id": "weighted-real",
+      "route": "Actual ordinary positive completion and marked cancellation (critical-branch plan of Rounds 150-193, set aside by the user's instruction of 2026-11-24)",
+      "effect": "unchanged",
+      "before": "(A-vertex) of target depth; (A-slope) behind cand:gp-shifted-energy and cand:gp-sector-constancy; (SS*) and (Clean_a) internal and unsourced; Sigma g^2 >> sqrt p open; cold paused since Round 189.",
+      "after": "No call of Round 196 worked on these obligations; unchanged. One bookkeeping fact surfaced that touches the whole archive and not only this plan: the fixed-depth draft research/iteration-parity.md is an inherited dependency of 62 acceptance records and has never been audited.",
+      "remaining": "Unchanged and not queued: (A-vertex), (A-slope), (SS*) / (Clean_a), Sigma g^2 >> sqrt p; cold paused. Human review of the Rounds 187-190 results still open.",
+      "evidence": [
+        {
+          "path": "coordination/checkpoints/round-195.md",
+          "sha256": "8042d95e9d8033b05df02c13e2360a1924bdb1717548d58605206fd6675c3eb6"
+        },
+        {
+          "path": "research/native-claude-audit-196.md",
+          "sha256": "b932700de0bd0f322b3e3a46613769a4f5bb89eba420b1aa2f8783f99bff8399"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Continue with one call that is not a search call, on the user's instruction of 2026-11-25 ('dispatch the audit'): an independent audit of the proof draft research/iteration-parity.md. The search itself stays on hold, for the reasons recorded when this record was first prepared: Hold, as fixed in advance by the Round 195 record for this outcome. After three rounds on roadmap v2 (194-196) neither half of the target has a first step that passes the admission rule 'not stronger than what the target implies'. The one criterion with content, a bounded l2 norm of the smoothed extremal spectrum (cand:smoothed-spectrum-l2-primes), is proved not to follow from its conclusion in the class of even sign arrays, is open in the parity class and along primes, and needs a second input (cand:fixed-depth-marked-cancellation) whose only proof is an unaudited draft; it stays as a diagnostic because it tracks the target on all Paley-type data. The rows that do pass the rule (E9, E13 for the minus sign) pass because they are (L) restated or contraposed and contain no mechanism; the rule as written does not distinguish a restatement from a reduction, and such rows are recorded as restatements. The independent audit recommends hold and no further search call: more evaluations of archive criteria or more numerics on the norm would only keep the search moving. Not adopted as a call by the coordinator while the user is asleep: an independent audit of research/iteration-parity.md (62 records and every depth-T criterion lean on it); it would change the status of existing records, not of the target, and whether to spend a call on it is left to the user. What would end the hold: a statement about primes that is proved to follow from the target, has content beyond restating it, fails at squares for the plus sign or holds there for the minus sign in both residue classes of r, and is tested at 5^k; or a new idea that uses the confinement to one vertex neighbourhood on the (U) side. Corrections recorded in this round: the statement of cand:fixed-depth-marked-cancellation written before dispatch was wrong (the archive says it holds at squares and for all field orders q = 1 mod 4, and it is a draft, not an accepted proof); the corrected statement is in research/round-196-acceptance.json. Nothing is committed.",
+  "next_calls": [
+    {
+      "id": "review-iteration-parity",
+      "priority": 1,
+      "change_id": "lower-half",
+      "question": "Is the proof draft research/iteration-parity.md correct? Check line by line (1) its statement: for every fixed smoothing weight tau > 0 and every fixed number t of Picard updates, the marked coordinate v^(t)_0 tends to 0 through primes p = 1 mod 4, with the companion statements the draft makes (z^(t)_0, the vanishing of fixed-degree odd bulk means, the uniform fixed-expression trace estimates); (2) each step of the argument: the two types of local inertia at 1, their behaviour under the quadratic twist, duality and middle convolution, the use of Rojas-Leon's finite-point formula (Theorem 5.1) and Corollary 5.7 and of Katz's middle-convolution category with the hypotheses verified at source, the exclusion of a delta_1 summand for an odd number of negative factors, the uniformity in p of the trace estimates, and the passage from sheaf-theoretic statements to the Picard iterates of the smoothing map; (3) for which field orders q = 1 mod 4 the argument is valid as written (primes, squares, other prime powers) and where primality is or is not used; (4) whether the downstream uses need more than the draft proves: the parity statement (P) of research/signed-drift.md, equation (7) of research/averaged-mark-35.md, B_T/T -> 0 in research/critical-shell-44.md, and the quantitative window of research/vanishing-floor-38.md accepted in Round 38 conditionally on the draft.",
+      "why_now": "Round 196 found that the statement behind every depth-T criterion of the archive is this draft, that it has never been audited, that 62 acceptance records carry it as an inherited dependency, and that even its statement had drifted in the coordination layer (the coordinator recorded it wrongly before dispatch). The search is on hold, so this is the one piece of work whose outcome changes the status of existing records.",
+      "scope": "A review, not new mathematics and not a search call: it changes the status of existing records, not of the target. Do not edit the draft or any accepted note; write corrections into the review. Read Katz and Rojas-Leon at source for every cited statement and quote the hypotheses; a citation that cannot be retrieved is marked not verified, never trusted from memory. Separate four outcomes for each step: correct as written, correct with a stated repair, gap (state exactly what is missing), wrong (give the failing instance). Controls: the argument must be consistent with the Round 196 numerics (fixed-depth marks of order n^(-1/2) at primes with n from 10^3 to 10^6 and depth up to 512, at squares in both residue classes of r with a constant growing linearly in depth, and at 5^9, 17^5, 113^3); and it must not prove too much: at squares the mark does not vanish as the depth grows (0.635 at 97^2, depth 1024, tau = 0.05, research/iteration-parity.md itself), so any step that would give cancellation uniformly in depth is wrong. Verify small exact instances numerically where a step can be tested (for example the first few Picard updates at small primes, and at a square). List the acceptance records that carry the draft as an inherited dependency and say, for each kind of downstream use, whether it is covered by what the draft proves. No claim about the target.",
+      "if_yes": "If the draft is correct as written or with stated repairs, in a stated class of field orders: record cand:fixed-depth-marked-cancellation as an agent-reviewed proof in that class (still not human review), with the exact statement, and record which downstream uses it covers.",
+      "if_no": "If a step is wrong or has a gap that the review cannot repair: record the exact gap and the list of records and criteria that lose their basis (the depth-T criteria, the Round 38 window, the parity step of the l2 criterion); those records then need reassessment under the existing review process, and no proof or stored hash is edited to clear it.",
+      "if_inconclusive": "If the cited results cannot be verified at source or a step can be neither confirmed nor refuted: record which steps are verified, which rest on unverified citations, and what a specialist would need to check.",
+      "inputs": [
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        },
+        {
+          "path": "research/signed-drift.md",
+          "sha256": "95220ffd9103736ab9ecb53a535e78fc9cf6fb70bf395bb2092555c673fac1b3"
+        },
+        {
+          "path": "research/averaged-mark-35.md",
+          "sha256": "ca083dab20e92db24e3ed27ae1b521e01cb52eac9bfee3facddf422a81f7f90b"
+        },
+        {
+          "path": "research/critical-shell-44.md",
+          "sha256": "67db34e693ff9221b1e26bcb34245073ba92e96db4bec2e61ac06de68946d4ea"
+        },
+        {
+          "path": "research/vanishing-floor-38.md",
+          "sha256": "a3d43dd4a461747d9e1e6d227028e2a172626dce16c6f8fa3b48167909c3a7ce"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/smoothing.md",
+          "sha256": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+        },
+        {
+          "path": "research/native-claude-l2-criterion-necessity-196.md",
+          "sha256": "9fee773406ac0c466e7e678feb39bbf1e647a83686daddacdeca5eae5bae8775"
+        },
+        {
+          "path": "research/native-claude-audit-196.md",
+          "sha256": "b932700de0bd0f322b3e3a46613769a4f5bb89eba420b1aa2f8783f99bff8399"
+        },
+        {
+          "path": "smoothing.py",
+          "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+        }
+      ]
+    }
+  ]
+}

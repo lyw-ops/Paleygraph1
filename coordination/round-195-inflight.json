@@ -1,0 +1,71 @@
+{
+  "round": 195,
+  "dispatch_status": "Three Claude Code desktop research sessions (fresh context, shared checkout), started together on the user's own turn; the user chose 'dispatch three' when asked whether to dispatch the three calls proposed in coordination/round-194.json",
+  "provider": "Claude Code sessions started by the Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b; the two computations were assigned Opus 5.5 and the mathematical feasibility call Fable, following the user's rule of 2026-11-24 (hard tasks Fable, simple ones Opus 5.5) as read by the coordinator; PALEY_GATEWAY_API_KEY not used. The session briefs add operating rules to the mission files (file ownership, saved benchmarks to read instead of recomputing, pre-registration order, the Verdict section); the brief for weighted-hp-feasibility names arXiv:1905.09134 for Hanson-Petridis from the coordinator's memory, with the instruction to verify citations at source.",
+  "accepted_checkpoint": {
+    "path": "research/round-194-acceptance.json",
+    "sha256": "7a5cc1e05eb99e621c5ce039e2e787fa91429ae0ea5973bcb740cc607c87c24d"
+  },
+  "coordinator": {
+    "path": "coordination/round-194.json",
+    "sha256": "0b78342184afedf9f6317d8c3b05ca779f9ba257121832a7de43e8ec4390bac9"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-194.md",
+    "sha256": "993e8d35f9528bfa843f56995969fd747b7ca06160e1ed6b296db41cfb689765"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-195-before.json",
+    "sha256": "5ee348210e363202f5855753d7ecccf1ac501c77bf2172194b5b405225fe66aa"
+  },
+  "lanes": [
+    {
+      "call_id": "ns-regime-scan",
+      "agent_label": "session/r195-ns-regime",
+      "session_id": "local_73dfa2c7-9b52-465e-bea0-c3196b149650",
+      "model": "claude-opus-5-5 (requested in start_session)",
+      "mission_file": {
+        "path": "coordination/missions/round-195/ns-regime-scan.md",
+        "sha256": "28864971cbe2fa9f3548c3d62bcb5651771706222579e9ef94c00349d360aa76"
+      },
+      "pending_candidate": "research/native-claude-ns-regime-scan-195.md",
+      "started_utc_epoch": 1795525201.8955579,
+      "timestamp_role": "recorded immediately before the launch (one timestamp for all three sessions, launched together in one message)"
+    },
+    {
+      "call_id": "l-criteria-field-test",
+      "agent_label": "session/r195-l-criteria",
+      "session_id": "local_a23da2bf-eece-4a3a-b7cf-ca05c1d64c88",
+      "model": "claude-opus-5-5 (requested in start_session)",
+      "mission_file": {
+        "path": "coordination/missions/round-195/l-criteria-field-test.md",
+        "sha256": "645b795a9f990f5b9bd0419d37a648f0fe058f00def8dde5e77df2b7aa03628f"
+      },
+      "pending_candidate": "research/native-claude-l-criteria-field-test-195.md",
+      "started_utc_epoch": 1795525201.8955579,
+      "timestamp_role": "recorded immediately before the launch (one timestamp for all three sessions, launched together in one message)"
+    },
+    {
+      "call_id": "weighted-hp-feasibility",
+      "agent_label": "session/r195-weighted-hp",
+      "session_id": "local_bcc4b0c6-6f4b-454f-862a-d0c8a1868361",
+      "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+      "mission_file": {
+        "path": "coordination/missions/round-195/weighted-hp-feasibility.md",
+        "sha256": "aaa2a9379fa8fcbd264c49c1d4e36f16df1bd715fe0359c3a237dd8a9c590061"
+      },
+      "pending_candidate": "research/native-claude-weighted-hp-feasibility-195.md",
+      "started_utc_epoch": 1795525201.8955579,
+      "timestamp_role": "recorded immediately before the launch (one timestamp for all three sessions, launched together in one message)"
+    }
+  ],
+  "research_sessions_ended": "all three sessions ended on 2026-11-24 (local time 21:23, 22:24 and about 23:45 for weighted-hp-feasibility, l-criteria-field-test and ns-regime-scan); each report ends with a '## Verdict' section (checked by the coordinator with grep; contents not reviewed at that point) and no computation was still running when the audit was started",
+  "audit": {
+    "agent_label": "subagent/r195-audit",
+    "session_id": "subagent of local_7b811eca-db50-410b-a080-177d29c2539b (background general-purpose agent, fresh context; started on a session-end event turn)",
+    "model": "inherited from the coordinating session (claude-fable-5-2); not independently confirmed",
+    "pending_candidate": "research/native-claude-audit-195.md",
+    "blind_overlap_instruction": "brief requires the '## Blind overlap judgment' section to be written and saved before opening coordination/shared-obligations/, coordination/drafts/ or this file",
+    "coordinator_prompted_question": "the brief asks the auditor to test whether the ns-regime-scan comparison (non-square orders up to n about 10^6 against primes with n <= 10^4) separates a field effect from a dependence on n, and to compute primes of comparable size if feasible; this question comes from the coordinator, not from the auditor's blind reading"
+  }
+}

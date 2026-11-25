@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 193,
   "record_status": "ready",
-  "prepared_by": "Claude Opus 5.5 coordinator, generation-2 brain session local_3dfd5de8-2703-4331-bc4e-f2baf2f80c23 (agent assessment after an independent agent audit run as a background subagent; not human acceptance or mathematical certification)",
+  "prepared_by": "Claude Opus 5.5 coordinator, generation-2 brain session local_3dfd5de8-2703-4331-bc4e-f2baf2f80c23 (agent assessment after an independent agent audit run as a background subagent; not human acceptance or mathematical certification); revised 2026-11-24 by a Claude Fable 5.2 coordinating session (agent assessment, not human acceptance) on the user's instruction to design a new roadmap and to write its first batch into this record, changing the decision from hold to continue; the assessment under changes is not altered",
   "sources": {
     "baseline": {
       "path": "research/round-192-acceptance.json",
@@ -49,7 +49,112 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "Hold, as the Round 193 audit recommends. Round 193 (run on the user's instruction to have an agent review the R187-R190 theorems and to go ahead) confirmed the foundations and left the proof plan unchanged: (A-slope) remains behind two external geometric-progression problems, (A-vertex) is of target depth, and (SS*) is unsourced. The audit names two optional internal calls that only settle the status of (V) on (NC) and touch neither (A-slope) nor the original target: ordinary-a4-c1-dependence (cheap; does R151's (A4) constant allow an epsilon-form of (SS*)), then ordinary-ss-clean (does sharpness imply (Clean_a)) only if the first is favourable. They are not proposed as calls here because neither would change the proof plan; the generation-2 brain asks the user whether to run the first. Claude weekly quota is about 80%. The cold line stays paused.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "Continue on the user's instruction of 2026-11-24. The user judged the Round 150-193 plan wrong and asked for a new roadmap; the planning draft is coordination/roadmaps/roadmap-v2-2026-11-24.md (agent plan, unreviewed). Reasons recorded there for setting the old plan aside, each from accepted records: it treats only the critical branch (R152, R157 acceptances; diffuse branches are untreated); its incidence tools lose powers (X << p^(4/3+o(1)) at the method cap, R182/R187) while the target needs a sharp constant; it reduced to external statements stronger than what the target itself implies (cand:gp-sector-constancy at c < 1/4, against the Hanson-Petridis level c > 1/sqrt 2); and (A-vertex) is of target depth (R192). The new plan separates the two one-sided statements (U) theta_+ <= (1+o(1)) sqrt n, which is false at square orders and implies the Hanson-Petridis asymptotic clique bound, and (L) theta_+ >= (1-o(1)) sqrt n, which holds at square orders. An unreviewed floating diagnostic by the roadmap author (coordination/roadmaps/ppower_theta_diagnostic.py; finite evidence on four fields, no interval certificate) gave theta_+/sqrt n = 0.961, 1.004, 1.007, 1.014 at q = 5^3, 13^3, 17^3, 5^5, against exact r-1 at the square controls. If that survives certification, the operative hypothesis is 'q is not a square' rather than 'q is prime', and the prime-only tools of the old plan are not where the mechanism lies. Four independent Phase 0 calls follow; each is cheap and each outcome changes which branch of the roadmap is dispatched next. None shares an estimate with another, so no cand: ID is registered; cand:gp-shifted-energy and cand:gp-sector-constancy stay recorded as external problems and are not worked on. None of the four calls can prove or refute the target. Nothing is dispatched by this record. Previous hold reason, unchanged as an assessment of the old plan: Hold, as the Round 193 audit recommends. Round 193 (run on the user's instruction to have an agent review the R187-R190 theorems and to go ahead) confirmed the foundations and left the proof plan unchanged: (A-slope) remains behind two external geometric-progression problems, (A-vertex) is of target depth, and (SS*) is unsourced. The audit names two optional internal calls that only settle the status of (V) on (NC) and touch neither (A-slope) nor the original target: ordinary-a4-c1-dependence (cheap; does R151's (A4) constant allow an epsilon-form of (SS*)), then ordinary-ss-clean (does sharpness imply (Clean_a)) only if the first is favourable. They are not proposed as calls here because neither would change the proof plan; the generation-2 brain asks the user whether to run the first. Claude weekly quota is about 80%. The cold line stays paused.",
+  "next_calls": [
+    {
+      "id": "ns-universality-certified",
+      "priority": 1,
+      "change_id": "weighted-real",
+      "question": "For every prime power q = p^k with k odd, k >= 3, q = 1 (mod 4) and q <= 8*10^4 (that is 5^3, 13^3, 5^5, 17^3, 29^3, 37^3, 41^3 and 5^7), what are rational-interval enclosures of theta_+ and theta_- for the Paley graph of F_q induced on the nonzero squares, and is theta_+ - sqrt n of the same size as for primes of comparable n (about 0.5 in absolute value in data/theta-certified.csv and data/theta-large.csv), or of order sqrt n as at square orders?",
+      "why_now": "Every arithmetic input of the Round 150-193 plan is specific to prime fields. An unreviewed floating run on four non-square prime powers suggests they behave like primes. Whether the right hypothesis is primality or non-squareness decides which tools the next missions may use, and the check is a small computation.",
+      "scope": "Finite computation only. Define the graph and the circulant LP over F_q exactly (Q is cyclic of order n = (q-1)/2; state the generator and the sign sequence), and verify the construction on square controls (q = 7^2, 13^2, 3^6 must give theta_+ = sqrt q - 1 exactly). Certify with rational enclosures in the manner of theta.py --certify where the LP is feasible; where it is not (the largest orders), use the existing certified bracket tools or report the order as not certified. Label floating values as floating. Report theta_+ - sqrt n and theta_+/sqrt n for each order next to the nearest primes in the saved tables. Do not reuse the numbers in the roadmap; recompute. A finite table does not prove a limit and says nothing rigorous about the prime-order target. Notation as in research/fourier.md: Q the nonzero squares, n = |Q|, s(x) = chi(1-x), theta_+ = theta(complement of H), theta_- = theta(H), theta_+ theta_- = n. This call belongs to Phase 0 of the planning draft coordination/roadmaps/roadmap-v2-2026-11-24.md (an agent plan, not an accepted record; read it for context only). It does not address (A-slope), (A-vertex) or the cold line. The original prime-order target stays open whatever the outcome.",
+      "if_yes": "Non-square prime powers stay within the prime-like fluctuation: record this as finite evidence that 'q not a square' is the operative hypothesis, restate the working target for non-square fields, and take the roadmap's NS branch (tools valid in every non-square field; prime-only incidence and Stepanov inputs leave the main line).",
+      "if_no": "Some non-square prime powers deviate systematically (drift with small p or with k): primality is essential; record the orders and take the roadmap's P branch (feasibility of a Hanson-Petridis/Stepanov inequality for positive-definite functions).",
+      "if_inconclusive": "Record which orders could not be certified and what computation would settle them; keep both branches open.",
+      "inputs": [
+        {
+          "path": "research/round-193-acceptance.json",
+          "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+        },
+        {
+          "path": "research/smoothing.md",
+          "sha256": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+        },
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        }
+      ]
+    },
+    {
+      "id": "prime-fluctuation-scan",
+      "priority": 2,
+      "change_id": "weighted-real",
+      "question": "Over all primes p = 1 (mod 4) with p <= 5000 and a stated sample of at least 100 primes in (5000, 20000], is delta_p = theta_+ - sqrt n bounded with no growth trend, and is it statistically unrelated to (a) whether n has a divisor within a fixed factor of sqrt n (subgroups of Q of critical order), (b) the factorisation of p+1, while (c) having the same scale as theta - sqrt n for random circulant graphs on Z/n with independent fair distance bits?",
+      "why_now": "Rounds 27-49 and 151 spent many calls on subgroup and coset configurations at the critical scale. The saved table has only 27 primes. A scan decides whether subgroup availability influences the actual optimum at all, which decides whether that structured analysis sits on the difficulty.",
+      "scope": "Finite floating computation with theta.py (state solver tolerances; certify a subsample with rational enclosures). Define the divisor window and the random model before looking at the data (n is even here, unlike the odd-n model of arXiv:2610.22971; state how the element n/2 is treated). Report the full table, the empirical distribution of delta_p, rank correlations with the arithmetic covariates and the random-model comparison with sample sizes. Finite statistics are evidence only; a correlation or its absence proves nothing about the limit. Notation as in research/fourier.md: Q the nonzero squares, n = |Q|, s(x) = chi(1-x), theta_+ = theta(complement of H), theta_- = theta(H), theta_+ theta_- = n. This call belongs to Phase 0 of the planning draft coordination/roadmaps/roadmap-v2-2026-11-24.md (an agent plan, not an accepted record; read it for context only). It does not address (A-slope), (A-vertex) or the cold line. The original prime-order target stays open whatever the outcome.",
+      "if_yes": "delta_p is O(1)-looking, unrelated to divisor structure and comparable to the random model: record that subgroup availability does not drive the optimum; the coset line (R27-R49, R151 (A4)) is not prioritised and the universality framing of the roadmap stands.",
+      "if_no": "delta_p correlates with critical divisors or shows a trend: keep the subgroup line, record the exceptional primes as test cases, and compare them in the next mission.",
+      "if_inconclusive": "Record the sample size reached and the effect size that could not be resolved.",
+      "inputs": [
+        {
+          "path": "research/round-193-acceptance.json",
+          "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+        },
+        {
+          "path": "research/critical-sets.md",
+          "sha256": "1b7adbf29a540f6801d79667ca1ae9245946e56435b9843b724f4b5a07577b10"
+        },
+        {
+          "path": "research/ordinary-prime-coset-spread-151.md",
+          "sha256": "2029d03cff0d88b9afb13a1e6a2957cee9d30842213d7ca79240432047823282"
+        }
+      ]
+    },
+    {
+      "id": "obstruction-inventory-lu",
+      "priority": 3,
+      "change_id": "weighted-real",
+      "question": "Is there any accepted record (ledger route rows, or failed_paths_and_open_bounds of the Round 1-193 acceptances) that obstructs a proof of (L) theta_+ >= (1-o(1)) sqrt n, equivalently theta_- <= (1+o(1)) sqrt n, by arguments valid over every finite field? More fully: for each accepted obstruction or method cap, which of (U) theta_+ <= (1+o(1)) sqrt n and (L) does it obstruct, and does it use primality, only non-squareness, or no field hypothesis?",
+      "why_now": "At square orders theta_+ = r-1 and theta_- = (r+1)/2, so the square control falsifies (U)-type field-general arguments but not (L). The old plan treated both signs inside one contradiction. Whether (L) is open to field-general methods changes which missions are worth dispatching, and the answer is already in the archive.",
+      "scope": "Read-only audit of the archive; prove nothing new. Sources to sweep beyond the hashed inputs: research/ledger.md (route table and round entries), research/square-order-control.md, research/README.md and the acceptance records it links. Give a table: obstruction, source path, half obstructed ((U), (L), both, neither), field hypothesis used, and whether it is an exact statement, a finite computation or a method cap. Keep each obstruction's own hypotheses and quantifiers; a square-order control is not a counterexample to the prime-order target. Also list any earlier round that already separated the two halves or computed non-square prime-power orders, so the roadmap does not repeat it. Notation as in research/fourier.md: Q the nonzero squares, n = |Q|, s(x) = chi(1-x), theta_+ = theta(complement of H), theta_- = theta(H), theta_+ theta_- = n. This call belongs to Phase 0 of the planning draft coordination/roadmaps/roadmap-v2-2026-11-24.md (an agent plan, not an accepted record; read it for context only). It does not address (A-slope), (A-vertex) or the cold line. The original prime-order target stays open whatever the outcome.",
+      "if_yes": "An accepted field-general obstruction to (L) exists: register it as the control for (L), record that (L) is not easier than (U) for that reason, and do not open a separate field-general (L) mission.",
+      "if_no": "No accepted record obstructs (L) field-generally: open the (L) mission of the roadmap (first an anti-square control search, then a constructive field-general attempt).",
+      "if_inconclusive": "Record which parts of the archive were not swept and the closest candidate obstruction found.",
+      "inputs": [
+        {
+          "path": "research/round-193-acceptance.json",
+          "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+        },
+        {
+          "path": "research/round-192-acceptance.json",
+          "sha256": "25a7b70e92e6a4640c3d671af94cedbb1f0445934e55f763b9caa577b0cc1041"
+        },
+        {
+          "path": "research/native-claude-ordinary-obligation-map-stocktake-190.md",
+          "sha256": "bced35fcbb697a9bf23e884de3a8c7686a6bf21fc409b6e57bef547f58442c8a"
+        },
+        {
+          "path": "research/ordinary-marked-frequency-localization-157.md",
+          "sha256": "ed758de9af41901284daca5c6163bd04d7ff0418f21eb7f16bbea510d96c7fee"
+        }
+      ]
+    },
+    {
+      "id": "purity-and-prime-power-literature",
+      "priority": 4,
+      "change_id": "weighted-real",
+      "question": "Read at source: do the classification theorems for pure Gauss and Jacobi sums (Evans 1981, Akiyama, Aoki) imply that F_q with q = p^k, k odd, has no character psi of Q for which the Jacobi sum J(psi, chi) with chi quadratic equals +sqrt q or -sqrt q exactly? Alongside: (b) the best published clique bounds for Paley graphs of non-square prime-power order against sqrt(q/2); (c) any published statement on the Lovasz theta or Delsarte LP of local graphs of Paley or generalised Paley graphs over prime powers; (d) whether condition (4.10) of Proposition 4.2 in arXiv:2610.22971 is a deterministic sufficient condition on a sign sequence, and its exact statement.",
+      "why_now": "The square-order obstruction is carried by exactly pure Jacobi sums on the characters trivial on the subfield. If purity is impossible in odd-degree extensions, the obstruction class has one description valid for every non-square field, which is what the roadmap's NS branch would aim at. The roadmap author stated this from memory; it must be read at source before any mission relies on it.",
+      "scope": "Literature check at source (papers read, not quoted from memory); write out any short derivation in full, with the source's hypotheses. Exact purity is an exact statement: it says nothing quantitative about near-aligned Jacobi sums, and must not be reported as excluding the critical branch. For (d) quote the condition and say which steps of that paper use independence. Say which sources could not be retrieved. The project's own use of the pure Jacobi classification is in research/square-endpoint-uniqueness.md (not bound by the linked acceptances; read for context). Notation as in research/fourier.md: Q the nonzero squares, n = |Q|, s(x) = chi(1-x), theta_+ = theta(complement of H), theta_- = theta(H), theta_+ theta_- = n. This call belongs to Phase 0 of the planning draft coordination/roadmaps/roadmap-v2-2026-11-24.md (an agent plan, not an accepted record; read it for context only). It does not address (A-slope), (A-vertex) or the cold line. The original prime-order target stays open whatever the outcome.",
+      "if_yes": "Exact purity is confined to even-degree extensions: record the sourced statement; the NS branch formulates its first target (a constant-factor bound limsup theta_+/sqrt q < 1 over non-square q) as a quantitative repulsion-from-purity statement.",
+      "if_no": "Pure Jacobi sums occur in some odd-degree extension: record the family, compute theta_+ there as a new control, and do not use 'non-square' as the hypothesis without excluding it.",
+      "if_inconclusive": "Record the strongest sourced statement and the exact case left open.",
+      "inputs": [
+        {
+          "path": "research/round-193-acceptance.json",
+          "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+        },
+        {
+          "path": "research/joint-law-32.md",
+          "sha256": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd"
+        },
+        {
+          "path": "research/native-claude-ordinary-gp-sector-constancy-literature-191.md",
+          "sha256": "738c6594f78658ba8beca24fba4f61ebe9ebfd7e95d9d75e2fed2997679c09c9"
+        }
+      ]
+    }
+  ]
 }

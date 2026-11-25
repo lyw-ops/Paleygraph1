@@ -1,0 +1,74 @@
+sign-array checks pass on all rows: True | rows: 107
+squares: +1 on subfield: True | norm formula agrees (k = 2): True | max|lambda|/sqrt q at squares: 1.0 1.0000000000000013
+max|lambda|/sqrt q overall max: 1.0000000000000013
+closed forms: max |v1 - closed|, |v2 - closed|, bulk recurrence error: 1.207801220148852e-16 1.6653345369377348e-16 6.972200594645983e-14
+
+== Picard marks, tau = 0.05: sqrt(n) * max_{t<=8} |v_t,0|
+primes: 17 orders, n 8 .. 976578; range 0.46 .. 1.88; slope in n of max|v_t,0| (n > 200): -0.456 | slope of ||V_8 - W_8||: -0.477 | slope of ||V_2 - W_2||: -0.498
+   n in [10, 1000): rms of sqrt(n) v_t,0 over t = 2..8: 0.67  (5 orders)
+   n in [1000, 10000): rms of sqrt(n) v_t,0 over t = 2..8: 0.82  (4 orders)
+   n in [10000, 100000): rms of sqrt(n) v_t,0 over t = 2..8: 0.50  (3 orders)
+   n in [100000, 10000000): rms of sqrt(n) v_t,0 over t = 2..8: 0.80  (4 orders)
+squares: 21 orders, n 60 .. 519180; range 0.92 .. 4.67; slope in n of max|v_t,0| (n > 200): -0.476 | slope of ||V_8 - W_8||: -0.465 | slope of ||V_2 - W_2||: -0.498
+   n in [10, 1000): rms of sqrt(n) v_t,0 over t = 2..8: 2.05  (4 orders)
+   n in [1000, 10000): rms of sqrt(n) v_t,0 over t = 2..8: 1.56  (5 orders)
+   n in [10000, 100000): rms of sqrt(n) v_t,0 over t = 2..8: 2.34  (6 orders)
+   n in [100000, 10000000): rms of sqrt(n) v_t,0 over t = 2..8: 2.07  (6 orders)
+others: 14 orders, n 62 .. 976562; range 0.92 .. 3.08; slope in n of max|v_t,0| (n > 200): -0.456 | slope of ||V_8 - W_8||: -0.437 | slope of ||V_2 - W_2||: -0.498
+   n in [10, 1000): rms of sqrt(n) v_t,0 over t = 2..8: 0.56  (1 orders)
+   n in [1000, 10000): rms of sqrt(n) v_t,0 over t = 2..8: 1.16  (3 orders)
+   n in [10000, 100000): rms of sqrt(n) v_t,0 over t = 2..8: 1.16  (3 orders)
+   n in [100000, 10000000): rms of sqrt(n) v_t,0 over t = 2..8: 1.42  (7 orders)
+
+== averaged marks, tau = 0.05: sqrt(n) * z_T,0
+primes (17 orders): T=2: [-0.61, +0.19]; T=8: [-1.16, +1.13]; T=32: [-1.47, +0.98]; T=128: [-1.49, +1.11]; T=512: [-1.49, +1.11]
+squares (12 orders, n >= 20000): T=2: [-0.21, +0.25]; T=8: [-1.12, +2.20]; T=32: [+1.99, +6.59]; T=128: [+13.80, +18.02]; T=512: [+59.72, +62.52]
+others (14 orders): T=2: [-0.24, +0.23]; T=8: [-1.28, +2.01]; T=32: [-1.96, +2.78]; T=128: [-1.91, +3.06]; T=512: [-1.91, +3.06]
+   97^2: -0.02 +0.23 +3.72 +14.79 +43.29 | sqrt(n) Hbar_512 = +11.27 | Picard max = 1.68
+   701^2: +0.13 +1.58 +4.99 +16.33 +61.27 | sqrt(n) Hbar_512 = +13.79 | Picard max = 2.97
+   691^2: +0.18 +1.94 +5.59 +16.96 +61.64 | sqrt(n) Hbar_512 = +13.99 | Picard max = 2.98
+   1019^2: +0.25 +0.52 +4.71 +16.11 +61.48 | sqrt(n) Hbar_512 = +13.77 | Picard max = 2.17
+   5^9: +0.06 +1.16 +2.78 +3.06 +3.06 | sqrt(n) Hbar_512 = +1.31 | Picard max = 2.99
+   17^5: +0.21 -0.57 -1.96 -1.91 -1.91 | sqrt(n) Hbar_512 = -0.83 | Picard max = 2.52
+   113^3: +0.11 -0.44 -0.10 -0.18 -0.18 | sqrt(n) Hbar_512 = -0.10 | Picard max = 1.92
+   1953157: +0.18 +1.13 +0.58 +0.66 +0.66 | sqrt(n) Hbar_512 = +0.36 | Picard max = 1.67
+
+== odd statistics of the scaled bulk, tau = 0.05: sqrt(n) * mean, Picard t = 8 and averaged T = 8, 512
+primes (13 orders, n > 200): Picard t=8  arsinh [-1.58, +1.36] tanh [-0.97, +0.80] clip [-1.14, +0.99] cube [-41.29, +26.77] max|V| [+4.96, +8.33]
+      averaged T=8: arsinh [-0.58, +1.07] cube [-31.34, +26.67] max|Z| [+4.51, +6.96]
+      averaged T=512: arsinh [-1.53, +1.10] cube [-44.35, +56.41] max|Z| [+4.90, +8.08]
+squares (19 orders, n > 200): Picard t=8  arsinh [-5.17, -0.97] tanh [-2.71, -0.34] clip [-2.90, -0.37] cube [+270.64, +515.84] max|V| [+9.05, +13.71]
+      averaged T=8: arsinh [-2.79, +0.49] cube [+41.21, +158.44] max|Z| [+6.52, +9.46]
+      averaged T=512: arsinh [-113.10, -26.95] cube [+25698.55, +5367939.91] max|Z| [+33.51, +199.80]
+others (13 orders, n > 200): Picard t=8  arsinh [-2.92, +2.88] tanh [-1.72, +1.77] clip [-2.11, +1.92] cube [-122.91, +114.19] max|V| [+5.63, +8.21]
+      averaged T=8: arsinh [-2.43, +1.26] cube [-57.43, +78.14] max|Z| [+5.12, +6.77]
+      averaged T=512: arsinh [-3.88, +2.04] cube [-84.66, +177.31] max|Z| [+5.60, +7.80]
+
+== tau = 0.01
+       13^3 n=   1098 max sqrt(n)|v_t,0| = 1.38; sqrt(n) z_T,0: -0.26 -0.30 +0.67 +0.25 +0.26
+        5^7 n=  39062 max sqrt(n)|v_t,0| = 2.12; sqrt(n) z_T,0: -0.24 -1.26 -1.30 -1.19 -1.15
+       13^5 n= 185646 max sqrt(n)|v_t,0| = 1.22; sqrt(n) z_T,0: +0.19 +0.44 -0.40 -0.45 -0.44
+       1109 n=    554 max sqrt(n)|v_t,0| = 0.52; sqrt(n) z_T,0: -0.07 +0.13 -0.59 -0.44 -0.43
+      21001 n=  10500 max sqrt(n)|v_t,0| = 0.76; sqrt(n) z_T,0: -0.12 +0.11 +0.26 +0.16 +0.15
+     300017 n= 150008 max sqrt(n)|v_t,0| = 1.07; sqrt(n) z_T,0: -0.15 +0.01 +0.37 +0.38 +0.38
+      107^2 n=   5724 max sqrt(n)|v_t,0| = 5.12; sqrt(n) z_T,0: +0.18 +2.26 +5.45 +15.42 +50.97
+      109^2 n=   5940 max sqrt(n)|v_t,0| = 2.66; sqrt(n) z_T,0: +0.01 +0.12 +4.12 +14.81 +51.96
+      409^2 n=  83640 max sqrt(n)|v_t,0| = 4.18; sqrt(n) z_T,0: +0.17 +2.22 +6.00 +17.00 +60.06
+      419^2 n=  87780 max sqrt(n)|v_t,0| = 3.63; sqrt(n) z_T,0: +0.21 +1.41 +6.44 +17.54 +60.35
+
+== words: max over 27 odd words of |mean| * sqrt(q); explicit bound for x^3, x^5, x^7
+primes: 15 orders, q 17 .. 1500041; max odd range 2.42 .. 12.32; slope in q of the max odd mean (q > 500): -0.592 | largest |mean x^d| / bound: 0.156
+      even words at q > 500: xx [0.998, 1.000] xxxx [1.496, 1.509] AA [0.499, 0.513] BB [0.456, 0.518] CC [0.371, 0.412] PP [0.424, 0.570] RR [0.446, 0.537] xxAA [0.458, 0.519]
+      exact integer triple sum vs float mean of xxx: 8 orders, max abs difference 8.3e-17
+squares: 19 orders, q 81 .. 1038361; max odd range 9.48 .. 25.74; slope in q of the max odd mean (q > 500): -0.438 | largest |mean x^d| / bound: 0.174
+      even words at q > 500: xx [0.997, 1.000] xxxx [1.458, 1.522] AA [0.465, 0.524] BB [0.497, 0.532] CC [0.376, 0.457] PP [0.512, 0.834] RR [0.499, 0.581] xxAA [0.498, 0.533]
+      exact integer triple sum vs float mean of xxx: 8 orders, max abs difference 9.0e-17
+others: 11 orders, q 125 .. 1295029; max odd range 5.75 .. 17.63; slope in q of the max odd mean (q > 500): -0.419 | largest |mean x^d| / bound: 0.163
+      even words at q > 500: xx [0.999, 1.000] xxxx [1.496, 1.513] AA [0.497, 0.515] BB [0.468, 0.506] CC [0.363, 0.423] PP [0.379, 0.579] RR [0.463, 0.549] xxAA [0.469, 0.507]
+      exact integer triple sum vs float mean of xxx: 4 orders, max abs difference 4.2e-17
+
+== review ladder rows: 22 shared orders, max abs difference (scaled quantities) 1.1e-13: 1009 1019^2 113^3 11^2 13^2 13^3 13^5 17^3 17^5 2017 227^2 229^2 29^3 43^2 5^3 5^5 5^7 5^9 67^2 691^2 701^2 97^2
+== review word rows: 17 shared orders, 457 values, max abs difference 3.6e-14
+== Round 196 rows: 13 shared (order, tau) pairs, 166 values, max abs difference (unscaled) 1.1e-15: 1019^2@0.05 113^3@0.05 17^5@0.05 1953157@0.05 2017@0.05 227^2@0.05 229^2@0.05 43^2@0.05 5^9@0.05 691^2@0.05 701^2@0.05 9413@0.05 97^2@0.05
+== deep 9413: z_1024,0 = 0.00081, residual 1.082e-15, sqrt(n) max bulk 6.9; z_t,0 along the run {'2': 0.002752962696255461, '8': 0.004656393463172955, '32': 0.003200048696323298, '128': 0.0008230077601904578, '512': 0.0008107579350916667, '1024': 0.0008107579356357132}
+== deep 97^2: z_1024,0 = 0.63503, residual 2.053e-07, sqrt(n) max bulk 89.4; z_t,0 along the run {'2': -0.00029498904921415375, '8': 0.0033857301597432386, '32': 0.05424865099211887, '128': 0.21565417259755087, '512': 0.6312444942454571, '1024': 0.6350317772685079}

@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Blind overlap review by the independent audit (subagent/r196-audit, a background Claude subagent of the generation-3 brain session), written and saved before it opened any shared-obligation, draft or inflight file and before it read the shared-candidates section of the mission files (research/native-claude-audit-196.md, section 'Blind overlap judgment'); classification against the pre-dispatch record by the Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment, not human review; done while the user was asleep, under the user's instruction of 2026-11-25 to push forward overnight).",
+  "comparison": "Two-call batch (A l2-criterion-necessity, B l-criteria-e9-e13). The pre-dispatch record registered one shared input, cand:fixed-depth-marked-cancellation, with both calls, and shaped the missions around it (A settles its statement and status; B says where it enters and does not conclude on the implication to (L)). The audit, as summarised in its comparison section and hand-back, confirms that this is the one shared input and that both missions were correctly shaped around it. It also finds that the statement recorded for the ID was wrong in three ways: the archive says the statement holds at squares (the coordinator wrote that it fails there), it is stated for all field orders q = 1 mod 4 and not for primes only, and it is a proof draft (research/iteration-parity.md) carried as an inherited dependency by 62 records, with Round 38 accepting only the quantitative window on top of it; and the recorded statement omitted the second half that the parity statement needs, the vanishing of fixed-degree odd bulk means, from the same draft. Corrected statement (audit): for fixed tau > 0 and t, the marked coordinates v^(t)_0 and z^(t)_0 tend to 0 as q tends to infinity through field orders q = 1 mod 4, together with the vanishing of fixed-degree odd bulk means. Other findings of the comparison that are not overlaps between the two routes: the assessment missed that row E9 in its literal reading and row E13 at squares for the minus sign are decidable on paper (E9 is (L) by definition; the minus slice is empty at squares), which would have shrunk or cancelled call B; it said cand:prime-delta-scale was not used as a benchmark by either call, while call B's prime benchmark is that Round 194 file (one call only, so not a group); call B's statement that no benchmark file covers matched primes above 5000 is inaccurate (research/paley-194-nsuniv-table.csv has 20 certified primes with n from 12000 to 39170). The two calls share no prime and no non-square order; at the ten squares they both computed, their marked coordinates agree to 1e-17. No factual conflict between the reports. Coordinator classification: the shared input is recorded as recognized, since the ID and both routes were declared before dispatch; the error in its recorded statement is noted here and corrected in the Round 196 coordinator record, and is not a missed overlap.",
+  "groups": [
+    {
+      "id": "cand:fixed-depth-marked-cancellation",
+      "routes": [
+        "r196/l2-criterion-necessity",
+        "r196/l-criteria-e9-e13"
+      ],
+      "classification": "recognized",
+      "math_evidence": "research/native-claude-audit-196.md, sections 'Comparison with the pre-dispatch assessment', 'Cross-report consistency' and 'Strategic assessment' (a): the parity statement (P) that turns the l2 criterion into (U) and (L) (research/signed-drift.md), equation (7) of research/averaged-mark-35.md behind row E9, and B_T/T -> 0 behind row E13 (research/critical-shell-44.md) all rest on the fixed-depth odd-moment statement of the draft research/iteration-parity.md; report A section 3 quotes and corrects the statement, report B states where it enters each row.",
+      "prior_evidence": "coordination/shared-obligations/round-196-before.json lists cand:fixed-depth-marked-cancellation under known_shared with both calls, copied from shared_candidates of coordination/round-195.json, and coordination/drafts/round-196-dependency-assessment.json describes the link and its effect on the two missions; the recorded wording of the statement was the coordinator's unchecked paraphrase and was wrong about squares, field generality and acceptance status.",
+      "dispatch_effect": "same",
+      "effect_reason": "The link was seen before dispatch and the missions were written around it, so the calls ran as a correct assessment of this link would have had them run; the corrected statement would have changed the wording of the missions, not which calls ran. (Separately from this link, a paper check of E9 and of E13 at squares would have shrunk call B; that is a mission-design miss, not an overlap between the two routes.)"
+    }
+  ],
+  "dispatch": "coordination/round-196-inflight.json",
+  "launched_at_utc": "2026-11-24T16:42:39.160813Z",
+  "launched_calls": [
+    "l2-criterion-necessity",
+    "l-criteria-e9-e13"
+  ],
+  "before_sha256": "f7c060680f747ba8fe5cc4a0b165270de52831041421f2fbcf2e55bdf1acbf47"
+}

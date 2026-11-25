@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "round": 194,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment after an independent agent audit; not human acceptance and not mathematical certification)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-193-acceptance.json",
+      "sha256": "1e3ac2cba2d4d3e7a06473416d93c4d754684cae3f119ca2d979b24910476d6a"
+    },
+    "current": {
+      "path": "research/round-194-acceptance.json",
+      "sha256": "7a5cc1e05eb99e621c5ce039e2e787fa91429ae0ea5973bcb740cc607c87c24d"
+    }
+  },
+  "changes": [
+    {
+      "id": "field-class",
+      "route": "Roadmap v2 Phase 0: which class of orders q carries theta_+ = (1+o(1)) sqrt n",
+      "effect": "evidence_only",
+      "before": "Floating, unreviewed diagnostics at four non-square prime powers (5^3, 13^3, 17^3, 5^5) suggested prime-like behaviour; 27 saved primes showed |theta_+/sqrt n - 1| of order 0.5/sqrt n; the planning draft stated without a source that odd-degree extensions have no pure Gauss sums and treated 'q prime' against 'q not a square' as the two candidate hypotheses.",
+      "after": "Finite evidence only. Certified rational enclosures at eight non-square prime powers up to 8*10^4 give |theta_+ - sqrt n| <= 0.84, against 46 to 82 at squares of that size; squares 7^2, 13^2, 3^6 return r - 1 and (r + 1)/2 exactly. On 449 primes up to 20000, delta_p = theta_+ - sqrt n has sd about 0.36 with no trend and no relation (|rho| < 0.2) to divisors of n near the critical subgroup order; Paley is about 6 times more concentrated than independent-bit random circulants and about 2.7 times more than degree-matched random signs (post hoc, p <= 5000), so model universality is not supported. One exact statement with one agent check and no human review: for q = p^k, k odd, no Jacobi sum J(psi, chi) with psi not in {1, chi} is pure, so no frequency is exactly saturated in a non-square field; the sentence about Gauss sums was false (pure Gauss sums of order 14 exist at 37^3). The audit weakens 'non-squares match primes' to 'same order' (RMS 0.49 against 0.38, Mann-Whitney p = 0.08). The hypothesis classes are nested: primes, then p^k with k odd fixed and p to infinity, then all non-squares; (U) over all non-squares would exceed published clique bounds in fixed characteristic and is not adopted as the working target.",
+      "remaining": "No asymptotic statement in any class. Open as measurements: whether fixed characteristic (5^k) drifts away from primes at larger orders; whether the eight non-square values are distributed like the prime benchmark (cand:prime-delta-scale, the empirical distribution of delta_p measured in Round 194 on 438 to 449 primes). Witness rows of the certificates were not saved. The original prime-order target is open.",
+      "evidence": [
+        {
+          "path": "research/native-claude-ns-universality-certified-194.md",
+          "sha256": "dd34cda1fd3ea07cebb51428a84faac6856e2d5f6df25e44adbb4a165537a3ee"
+        },
+        {
+          "path": "research/native-claude-prime-fluctuation-scan-194.md",
+          "sha256": "85ef0cdb8755b97554593ee687dbe18a7cf7d5710740576f062c261cdd9d227e"
+        },
+        {
+          "path": "research/native-claude-purity-and-prime-power-literature-194.md",
+          "sha256": "b2a6251b521b434944598c329ba670ff83ba651061a384f947548eb4e7746e07"
+        },
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "coordination/missions/round-194/ns-universality-certified.md",
+          "sha256": "809a75b9db18221b7f6f25f9d1af97b6a53b660fbf3668b689d906fd9290274d"
+        },
+        {
+          "path": "coordination/missions/round-194/prime-fluctuation-scan.md",
+          "sha256": "8165109095f89f43747b8552ff24389bfda1de761d3b1fcc61b6affc4d69c711"
+        },
+        {
+          "path": "coordination/missions/round-194/purity-and-prime-power-literature.md",
+          "sha256": "d6cfa050fdb3dc0f4dbae23e745970220160a33865612a632a7165f42b83b50e"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "(L): theta_+ >= (1-o(1)) sqrt n, equivalently theta_- <= (1+o(1)) sqrt n",
+      "effect": "reformulated",
+      "before": "The planning draft split the target into (U) and (L), asserted that (L) is true at squares, has no clique corollary and might have no field-general obstruction, and asked the archive audit to check the last point; the archive had never isolated (L).",
+      "after": "Archive audit with stated coverage (ledger and two acceptance fields; note bodies not read exhaustively; auditor sampled 25 of 118 rows, no error): no accepted record obstructs (L) by a field-general argument, every accepted square-order control is a counterexample to (U) and an instance of (L). Two corrections to the draft, each with one agent check: (L) does have a clique-type corollary, alpha(H) <= (1+o(1)) sqrt(q/2), known at primes (Hanson-Petridis), true with room at squares, and not in the literature in fixed characteristic (best published: Yip Theorem 1.7); and one (L)-side reduction, minus-sign sector constancy, fails at squares q = r^2 with r = 1 mod 4 (a constant minus run of length (sqrt q - 1)/2). Hence an (L)-side reduction must be tested by holding at squares in both residue classes of r, not by failing there.",
+      "remaining": "No proof of (L) in any class and no evidence that (L) is easier than (U). The existing (L)-side sufficient criteria (inventory rows E1, E9, E13, E15: bounded ||A_-(tau)||_2 at fixed tau, the drift d_-(T), c_-(t,M,q) -> 0) have never been evaluated at squares or at non-square prime powers for the minus sign.",
+      "evidence": [
+        {
+          "path": "research/native-claude-obstruction-inventory-lu-194.md",
+          "sha256": "3728911c3863ec97a59fbdaca9b13dc6df3e1c72b73e945618e487622405c2c0"
+        },
+        {
+          "path": "research/native-claude-purity-and-prime-power-literature-194.md",
+          "sha256": "b2a6251b521b434944598c329ba670ff83ba651061a384f947548eb4e7746e07"
+        },
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "coordination/missions/round-194/obstruction-inventory-lu.md",
+          "sha256": "f288ca21f8a2d9b436dfed08cdf66e94f065902409e965efc70e146d7f218026"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "(U): theta_+ <= (1+o(1)) sqrt n, false at squares",
+      "effect": "reformulated",
+      "before": "The planning draft offered two branches for (U): NS (dual certificates under 'q is not a square', with a milestone M1 read as quantitative repulsion from purity) and P (a prime-specific weighted Hanson-Petridis or Stepanov argument), to be chosen by the outcome of the certified prime-power computation.",
+      "after": "The either/or branching is withdrawn (planning correction, agent opinion of the auditor adopted by the coordinator): the classes are nested, Yip's Theorem 1.7 already carries the Hanson-Petridis method to p^k with k odd fixed and p to infinity, and (U) at the exact constant is the weighted form of the Hanson-Petridis clique bound. A per-sum repulsion-from-purity statement is impossible in non-square fields (near-aligned Jacobi sums are abundant); any M1-type statement must concern a structured family of about sqrt n frequencies. Condition (4.10) of arXiv:2610.22971 gives no deterministic route. Every milestone must state the class it is claimed for; a claim for all non-squares needs a fixed-characteristic control (5^k).",
+      "remaining": "(U) is open in every class, including primes. Not known: whether a Hanson-Petridis type inequality holds for positive-definite functions supported on {1} and D_+ (equivalently an explicit dual-feasible spectrum built from the Stepanov auxiliary polynomial). At 5^3, 5^5, 5^7 the LP value stays near sqrt n where Yip's bound loses about 17 percent.",
+      "evidence": [
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "research/native-claude-purity-and-prime-power-literature-194.md",
+          "sha256": "b2a6251b521b434944598c329ba670ff83ba651061a384f947548eb4e7746e07"
+        },
+        {
+          "path": "research/native-claude-ns-universality-certified-194.md",
+          "sha256": "dd34cda1fd3ea07cebb51428a84faac6856e2d5f6df25e44adbb4a165537a3ee"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-2026-11-24.md",
+          "sha256": "f649f198a26826270798cd83a7982ac1679da4c85e73a274dfcd8667330cf6aa"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    },
+    {
+      "id": "weighted-real",
+      "route": "Actual ordinary positive completion and marked cancellation (critical-branch plan of Rounds 150-193, set aside by the user's instruction of 2026-11-24)",
+      "effect": "unchanged",
+      "before": "(A-vertex) of target depth; (A-slope) behind cand:gp-shifted-energy and cand:gp-sector-constancy; (SS*) and (Clean_a) internal and unsourced; Sigma g^2 >> sqrt p open; cold paused since Round 189; the plan covers the critical branch only.",
+      "after": "No call of Round 194 worked on these obligations; they are unchanged. The only contact is the inventory's Remark 1, which shows that the co-clique (minus-sign) form of cand:gp-sector-constancy fails at squares with r = 1 mod 4 for c < 1/2.",
+      "remaining": "Unchanged and not queued: (A-vertex), (A-slope), (SS*) / (Clean_a), Sigma g^2 >> sqrt p; cold paused. Human review of the Rounds 187-190 results still open.",
+      "evidence": [
+        {
+          "path": "coordination/checkpoints/round-193.md",
+          "sha256": "7abef27f2ef39d0c915e2f18381d8d12e3909983118cf5199d0aa2f0f02ea652"
+        },
+        {
+          "path": "research/native-claude-obstruction-inventory-lu-194.md",
+          "sha256": "3728911c3863ec97a59fbdaca9b13dc6df3e1c72b73e945618e487622405c2c0"
+        },
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "All four Phase 0 reports were accepted with corrections by an independent agent audit that found no wrong statement and no wrong number. They support 'non-square order' as the description of where theta_+ is close to sqrt n (certified finite evidence at eight orders, one agent-checked exact proposition on Jacobi sums) but do not support adopting it as the statement to be proved: (U) over all non-squares would imply a clique bound in fixed characteristic beyond anything published, which the roadmap's own admission rule 2 forbids. The planning draft is therefore corrected (coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md) rather than followed into its NS or P branch. The next step is two measurements that decide which class and which (L)-side criteria may be used, plus one feasibility question on the (U) side stated in the only framework known to reach the constant; no proof attempt at M1 or at a field-general (L) is proposed before the measurements report. Shared estimate: cand:prime-delta-scale (the empirical distribution of delta_p over primes, measured in Round 194 by prime-fluctuation-scan and used as benchmark by ns-universality-certified; recorded as a missed overlap at closeout) is used by one proposed call only, ns-regime-scan, which must take it from research/paley-194-pscan-paley.csv and not recompute it. Dispatch needs the user's turn; nothing is committed.",
+  "next_calls": [
+    {
+      "id": "ns-regime-scan",
+      "priority": 1,
+      "change_id": "field-class",
+      "question": "For every non-square prime power q = p^k = 1 mod 4 with 8*10^4 < q <= 2*10^6 (p^3 for p = 53, 61, 73, 89, 97, 101, 109, 113, and 13^5, 17^5, 5^9), compute certified brackets of theta_+ and theta_- for the Paley local graph over F_q, saving the witness rows. With the tests fixed in writing before any new value is computed: (1) is the distribution of delta = theta_+ - sqrt n over the 19 non-square orders (these 11 plus the 8 of Round 194) distinguishable from the prime distribution cand:prime-delta-scale, taken from research/paley-194-pscan-paley.csv and not recomputed (two-sample test on |delta| and on delta); (2) is there a trend in k at p = 5 (k = 3, 5, 7, 9) and at p = 13, 17 (k = 3, 5)?",
+      "why_now": "Round 194 certified only eight non-square orders, and the audit found their RMS 0.49 against 0.38 for primes (p = 0.08). Whether fixed characteristic may stay in the working hypothesis decides which class later milestones are stated for, and the (U) statement over all non-squares exceeds published clique bounds, so it needs more than three points at p = 5.",
+      "scope": "Computation only; finite evidence, no asymptotic claim. Reuse research/paley-194-nsuniv-field.py and research/paley-194-nsuniv-theta.py (smoothing brackets, tau about 1e-4, width about theta*tau) or equivalent; do not use the dense LP above n of a few thousand. Controls in the same pipeline: squares 7^4, 3^8, 5^6 and at least one square with r = 3 mod 4 (for example 19^2 or 3^6) must return r - 1 and (r + 1)/2. Save witness rows or enough data to re-verify each bracket without re-solving. Run long jobs in the background; if an order cannot be reached within the session, report which and why instead of lowering the standard. State the decision rule and the file timestamps so that pre-registration can be checked. Label the 5^k series as three to four points.",
+      "if_yes": "If the non-square distribution is indistinguishable from the prime benchmark and no trend in k appears: fixed characteristic stays in the descriptive hypothesis as finite evidence; milestones may be tested at 5^k controls, still without restating the target for all non-squares.",
+      "if_no": "If a drift in k or a distinguishable offset appears: restrict the working class to k odd fixed and p to infinity, record the fixed-characteristic series as a separate phenomenon, and treat 5^k only as a control where current Stepanov bounds are known to lose.",
+      "if_inconclusive": "If fewer than about 15 orders are certified or the tests are underpowered: record the values as finite evidence, keep the class question open, and do not base a milestone on fixed characteristic.",
+      "inputs": [
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "research/native-claude-ns-universality-certified-194.md",
+          "sha256": "dd34cda1fd3ea07cebb51428a84faac6856e2d5f6df25e44adbb4a165537a3ee"
+        },
+        {
+          "path": "research/native-claude-prime-fluctuation-scan-194.md",
+          "sha256": "85ef0cdb8755b97554593ee687dbe18a7cf7d5710740576f062c261cdd9d227e"
+        },
+        {
+          "path": "research/paley-194-pscan-paley.csv",
+          "sha256": "0851d549f34a5c8ce77fd548d0303e7bab30a15826807ca510184a59747f51e9"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        },
+        {
+          "path": "research/paley-194-nsuniv-field.py",
+          "sha256": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+        },
+        {
+          "path": "research/paley-194-nsuniv-theta.py",
+          "sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3"
+        },
+        {
+          "path": "theta.py",
+          "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+        },
+        {
+          "path": "smoothing.py",
+          "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    },
+    {
+      "id": "l-criteria-field-test",
+      "priority": 2,
+      "change_id": "lower-half",
+      "question": "For the (L)-side sufficient criteria already in the archive (inventory rows E1, E9, E13, E15: bounded ||A_-(tau)||_2 at fixed tau from research/signed-drift.md, the drift d_-(T), and c_-(t,M,q) -> 0 from research/projected-cap-completion-108.md), with definitions exactly as in the cited notes, compute each quantity for the minus sign at squares q = r^2 with r = 1 mod 4 and with r = 3 mod 4 separately, at non-square prime powers, and at primes of matched size, for three values of the parameter (tau, or t and M). Does any criterion fail to hold at squares, where (L) is true?",
+      "why_now": "The inventory found that no (L)-side criterion was ever evaluated at a square or at a non-square prime power, and its Remark 1 shows one (L)-side reduction failing at squares with r = 1 mod 4 although (L) holds there. A criterion that fails where its conclusion is true is stronger than its conclusion and cannot be a field-general route; this is the cheapest test of the roadmap's '(L) alone' line.",
+      "scope": "Computation on existing criteria only; no new criterion and no proof. Finite evidence. For each criterion state the exact definition used and the note and section it comes from; if a criterion is not computable as stated, say so and stop on that criterion. Use at least four squares in each residue class of r, at least six non-square prime powers (taking fields from research/paley-194-nsuniv-field.py) and matched primes. Report each criterion separately as holds, fails or unclear in each of the four classes, with the numbers. The archive has d_- only at 43^2 and 389^2; reproduce one of these as a pipeline check.",
+      "if_yes": "If some criterion fails at squares (in either residue class): record it as not field-general, that is, usable only with an input that excludes squares, and remove it from the candidates for a field-general (L).",
+      "if_no": "If a criterion holds in all four classes on the tested range: it becomes the candidate statement for a later (L)-only call, to be stated with its exact hypotheses and tested at larger orders first.",
+      "if_inconclusive": "If the quantities are not computable at useful sizes or the behaviour depends on the parameter in an unclear way: record the tables as finite evidence and leave the (L)-only line without a candidate.",
+      "inputs": [
+        {
+          "path": "research/native-claude-obstruction-inventory-lu-194.md",
+          "sha256": "3728911c3863ec97a59fbdaca9b13dc6df3e1c72b73e945618e487622405c2c0"
+        },
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "research/signed-drift.md",
+          "sha256": "95220ffd9103736ab9ecb53a535e78fc9cf6fb70bf395bb2092555c673fac1b3"
+        },
+        {
+          "path": "research/projected-cap-completion-108.md",
+          "sha256": "2032cc02885dc1acea7f2898414c14bc318d722f7e5b15cdfdaac3dd37c3afd5"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/paley-194-nsuniv-field.py",
+          "sha256": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+        },
+        {
+          "path": "theta.py",
+          "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    },
+    {
+      "id": "weighted-hp-feasibility",
+      "priority": 3,
+      "change_id": "upper-half",
+      "question": "Is there an inequality of Hanson-Petridis type for positive-definite functions: for f on the group Q of nonzero squares of F_q with f(1) = 1, nonnegative Fourier transform and support in {1} and D_+, a bound sum f <= (1+o(1)) sqrt(q/2) obtained from the Hanson-Petridis auxiliary polynomial (Yip's hyper-derivative form at q = p^k), equivalently an explicit dual-feasible spectrum built from it? First deliverable: either such an inequality for a restricted class (for example f a nonnegative combination of clique indicators), with a proof, or a numerical falsification of each natural candidate certificate against the certified LP optima.",
+      "why_now": "(U) at the exact constant is the weighted form of the Hanson-Petridis clique bound, the only known argument that reaches the constant sqrt(q/2) and, by Yip, one that extends to p^k with p to infinity. Round 194 withdrew the NS-or-P branching, so the (U) side currently has no stated first step.",
+      "scope": "Mathematics with numerical tests; (U) only; classes: primes, and p^k with k odd fixed and p to infinity. Not an attempt to prove the target. Read Hanson-Petridis and Yip arXiv:2004.01175 Theorem 1.7 at source and state exactly which step uses that the set is a clique (indicator structure). Controls: at q = r^2 every candidate inequality must be violated by f = indicator of F_r^x (value r - 1), and this must be shown, not assumed; at non-square prime powers compare with the certified theta_+(13^3) = 33.264 and theta_+(17^3) = 49.889, and record the expected loss at 5^3, 5^5, 5^7 (7.570, 40.060, 197.07 against Yip's 9.50, 46.52, 231.6). A candidate that does not fail at squares is rejected. Keep proved statements, conditional statements and numerical evidence apart.",
+      "if_yes": "If an inequality is proved for a restricted class of positive-definite functions: record its exact class and constant, and ask next how far the class is from the LP optimisers found numerically.",
+      "if_no": "If every natural candidate is falsified numerically or the method provably needs indicator structure: record the obstruction precisely; the (U) side then has no route through Stepanov-type polynomials and the roadmap's stop rule applies to that tool family.",
+      "if_inconclusive": "If neither a proof nor a falsification is obtained: record which step of the Hanson-Petridis argument fails to extend and what statement would repair it, with its test at the square control.",
+      "inputs": [
+        {
+          "path": "research/native-claude-audit-194.md",
+          "sha256": "08ca20a7ea72dfaf4c3a357e5bb39678cf1dc0db1947d4431a82cf78fad03fb1"
+        },
+        {
+          "path": "research/native-claude-purity-and-prime-power-literature-194.md",
+          "sha256": "b2a6251b521b434944598c329ba670ff83ba651061a384f947548eb4e7746e07"
+        },
+        {
+          "path": "research/native-claude-ns-universality-certified-194.md",
+          "sha256": "dd34cda1fd3ea07cebb51428a84faac6856e2d5f6df25e44adbb4a165537a3ee"
+        },
+        {
+          "path": "research/paley-194-nsuniv-table.csv",
+          "sha256": "e2423a8ffa259dc890b0423ac9b1b1599961365b174ea67f6be30ab0f806d518"
+        },
+        {
+          "path": "research/fourier.md",
+          "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        }
+      ]
+    }
+  ]
+}

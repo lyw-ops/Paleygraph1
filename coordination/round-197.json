@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "round": 197,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator, generation-3 brain session local_7b811eca-db50-410b-a080-177d29c2539b (agent assessment after an independent agent audit; reviewer, auditor and coordinator run on the same model; not human acceptance and not mathematical certification); dispatch amendment by the Codex coordinator on 2026-11-25; original R197 assessment preserved in coordination/checkpoints/round-197-before-codex-resume.json",
+  "sources": {
+    "baseline": {
+      "path": "research/round-196-acceptance.json",
+      "sha256": "fb763f710ab2d00bc2c77893eb02c6f9efd69546de3db4415d9a7d45a13a67a4"
+    },
+    "current": {
+      "path": "research/round-197-acceptance.json",
+      "sha256": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8"
+    }
+  },
+  "changes": [
+    {
+      "id": "fixed-depth-input",
+      "route": "cand:fixed-depth-marked-cancellation: the fixed-depth input behind the depth-T criteria (status of existing records; not a route to the target)",
+      "effect": "weakened",
+      "before": "The statement behind the parity step of the l2 criterion and inventory rows E9 and E13 rested on the proof draft research/iteration-parity.md, never audited at the record layer, carried as an inherited dependency by 62 records; its statement had drifted in the coordination layer (recorded wrongly before the Round 196 dispatch, then corrected with the wording 'vanishing of fixed-degree odd bulk means').",
+      "after": "The caveat is weakened, not removed. The draft was reviewed line by line and the review audited, both by agents on the same model; no gap and no wrong step was found; the one missing hypothesis (arithmetic semisimplicity) holds for the objects used. Statement that stands: for prime powers q = 1 mod 4, fixed tau > 0 and fixed depth t, as q tends to infinity the marked coordinates v^(t)_0 and z^(t)_0 tend to 0, the scaled iterates are l2-close to their bulk models, and means of odd Lipschitz functions of finitely many of the scaled fields tend to 0; no rate, nothing uniform in t or tau, growing depth not covered, odd polynomial moments of the iterates not covered. It is conditional on Rojas-Leon arXiv:1106.1398v1 (Theorem 5.1, Corollary 5.7) and Katz's preprint (Chapters 2-5 and 7), read at statement level with hypotheses checked against each use; their proofs and published versions were not checked. Fixed-depth downstream uses are covered: (P) of research/signed-drift.md, equation (7) of research/averaged-mark-35.md, B_T/T -> 0 in research/critical-shell-44.md in the order field first.",
+      "remaining": "No specialist or human review; the audit names the tame finite-point formula as the first thing a specialist should check. The draft's bytes are unchanged; whether to amend it (hypothesis, citation pointer, field class) is a matter for the existing review process, since it would change stored hashes. New separate obligation, unreviewed: cand:growing-depth-marked-window (marked cancellation in a window of depths growing with q and uniformly in the floor, research/parallel-depth-window-30.md and section 1 of research/vanishing-floor-38.md), on which the Round 38 window and the records that use it lean. research/uniform-fixed-depth.md and research/marked-response.md are separate and unreviewed.",
+      "evidence": [
+        {
+          "path": "research/native-claude-review-iteration-parity-197.md",
+          "sha256": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b"
+        },
+        {
+          "path": "research/native-claude-audit-197.md",
+          "sha256": "b46855b8d933a9bae8046e7611d333b861f7f2fae47c34450fc9d4a126598a44"
+        },
+        {
+          "path": "coordination/missions/round-197/review-iteration-parity.md",
+          "sha256": "e651d4137c8bc89b739e039319eeabce7a03174ed9bf612c879b64251af32667"
+        },
+        {
+          "path": "coordination/shared-obligations/round-197-after.json",
+          "sha256": "8dbe044d1b735b609ca215cd6a645968237ac706a559c708ad84e8d071d8a875"
+        },
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        }
+      ]
+    },
+    {
+      "id": "lower-half",
+      "route": "(L) at primes, cand:theta-minus-upper-primes: theta_- <= (1+o(1)) sqrt n",
+      "effect": "unchanged",
+      "before": "No admitted first step. The l2 criterion (cand:smoothed-spectrum-l2-primes, sigma = -) is a diagnostic: not implied by (L) in the class of even sign arrays (proved), open in the parity class and along primes; its parity input rested on an unaudited draft. E9 and E13 (minus sign) are (L) restated and contraposed.",
+      "after": "Unchanged as to admission. The parity input of the l2 criterion is now agent-reviewed at fixed depth, so that route would have one open input instead of two; it remains off the route list because the criterion itself is not known to follow from (L).",
+      "remaining": "cand:theta-minus-upper-primes is open and has no admitted first step.",
+      "evidence": [
+        {
+          "path": "research/native-claude-audit-197.md",
+          "sha256": "b46855b8d933a9bae8046e7611d333b861f7f2fae47c34450fc9d4a126598a44"
+        },
+        {
+          "path": "coordination/checkpoints/round-196.md",
+          "sha256": "e985f1e69455f65cb3c9c86eef406b1305f820ff6808b557f1dca132a835f64e"
+        }
+      ]
+    },
+    {
+      "id": "upper-half",
+      "route": "(U) at primes, cand:theta-plus-upper-primes: theta_+ <= (1+o(1)) sqrt n",
+      "effect": "unchanged",
+      "before": "No admitted first step; the plus-side l2 criterion is a diagnostic; the direct weighted Hanson-Petridis/Yip extension is obstructed; Stepanov-type tools not excluded and not queued.",
+      "after": "Unchanged; not worked on in Round 197.",
+      "remaining": "cand:theta-plus-upper-primes is open and has no admitted first step.",
+      "evidence": [
+        {
+          "path": "coordination/checkpoints/round-196.md",
+          "sha256": "e985f1e69455f65cb3c9c86eef406b1305f820ff6808b557f1dca132a835f64e"
+        }
+      ]
+    },
+    {
+      "id": "weighted-real",
+      "route": "Actual ordinary positive completion and marked cancellation (critical-branch plan of Rounds 150-193, set aside by the user's instruction of 2026-11-24)",
+      "effect": "unchanged",
+      "before": "(A-vertex) of target depth; (A-slope) behind cand:gp-shifted-energy and cand:gp-sector-constancy; (SS*) and (Clean_a) internal and unsourced; Sigma g^2 >> sqrt p open; cold paused since Round 189.",
+      "after": "Not worked on. The audit's regrouping of the records that depend on the fixed-depth draft shows that Rounds 140, 141, 142-150 and 153 of this plan lean on the growing-depth window, which is a separate unreviewed obligation.",
+      "remaining": "Unchanged and not queued: (A-vertex), (A-slope), (SS*) / (Clean_a), Sigma g^2 >> sqrt p; cold paused. Human review of the Rounds 187-190 results still open.",
+      "evidence": [
+        {
+          "path": "research/native-claude-audit-197.md",
+          "sha256": "b46855b8d933a9bae8046e7611d333b861f7f2fae47c34450fc9d4a126598a44"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "User resumed research with Codex coordinating. One upper-side neighbourhood compression feasibility test. The compression is an explicit use of confinement; admit a proof route only after a genuinely stronger, justified bound survives control fields. Abandon a redundant matrix family immediately. R197 results and all earlier caveats stand.",
+  "next_calls": [
+    {
+      "id": "neighbourhood-projectors",
+      "priority": 1,
+      "change_id": "upper-half",
+      "question": "For Q the nonzero squares, n=(q-1)/2, restrict the two nonconstant additive Paley spectral idempotents to Q. Test the upper bound on theta_+ obtained by pairing their positive semidefinite compressions with a plus-feasible translation-invariant Gram matrix X on Q. What is the exact best inequality from those projector traces (including the trivial projector, nonnegative combinations and unit diagonal/support)? Do they use the single-vertex neighbourhood beyond the usual ambient bound? Compare with the local adjacency ratio/Hoffman bound after subtracting the constant direction on Q. If it collapses to a known bound, stop that family and test one different use of confinement, e.g. a second anchor or a weighted local spectral projection. Identify the first independent constraint or a precise obstruction.",
+      "why_now": "The R195 additive example attains sqrt(q) without confinement, the direct clique extension fails, and R197 leaves (U) without an admitted entry. Restricting known projectors is a finite-dimensional experiment with a verifiable stopping rule.",
+      "scope": "Prime target p=1 mod 4. Distinguish PSD of a matrix from feasibility as a theta dual. State explicitly what the restricted family optimizes, treatment of the constant vector and active constraints. Check signs and normalizations on a prime and controls r² for r=1,3 mod 4 and 5³, using exact arithmetic for decisive conclusions or label numerical results. For any alternative state why its hypothesis is necessary or what smaller unconditional milestone it actually proves, and preserve square obstructions. No growing-depth or weighted HP rerun. Single tightly scoped note. No new unbounded searches.",
+      "if_yes": "Retain only the explicit inequality and its field hypotheses for independent audit. A sharp finite value is only a control. If it yields a weaker unconditional constant, record that milestone and residual gap.",
+      "if_no": "Retire the two-projector trace method at once and record the exact ceiling; examine one specified independent variation with a concrete pass/fail condition.",
+      "if_inconclusive": "Record the first undecided implication and an exact falsification test; no proof attempt on an unverified sufficient condition.",
+      "inputs": [
+        {
+          "path": "coordination/checkpoints/round-196.md",
+          "sha256": "e985f1e69455f65cb3c9c86eef406b1305f820ff6808b557f1dca132a835f64e"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-corrections-2026-11-24.md",
+          "sha256": "1ee8019db80e181d2efa9fcd72c07c8fa120e321f7bdfd08b0e48296ae1c6c85"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}
