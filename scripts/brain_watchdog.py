@@ -1,0 +1,86 @@
+"""Gate new Paley assignments against the registered coordinator and MacOps samples."""
+
+import argparse
+import json
+import math
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def fresh(stamp, minutes, now, label):
+    sampled = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    if sampled.tzinfo is None or not 0 <= (now - sampled).total_seconds() <= 60 * minutes:
+        raise ValueError(f"{label}: sample outside the {minutes}-minute window")
+
+
+def percent(value, label):
+    if type(value) not in (int, float) or not math.isfinite(value) or not 0 <= value <= 100:
+        raise ValueError(f"{label}: missing or invalid percentage")
+    return value
+
+
+def evaluate(provider, session_id, state, config, sessions, summary, now, rotation_signal=None):
+    if state["tool"] != "codex" or session_id != state["currentRootSessionId"]:
+        raise ValueError("this chat is not the registered Paley coordinator")
+    fresh(sessions["updatedAt"], 10, now, "sessions")
+    fresh(summary["updatedAt"], 10, now, "summary")
+    root = next((s for s in sessions["sessions"] if s["id"] == session_id
+                 and s["tool"] == "codex" and s["project"] == "Paley" and s["role"] == "root"), None)
+    if root is None:
+        raise ValueError("registered Paley coordinator missing from session sample")
+    fresh(root["lastActivity"], 10, now, "coordinator")
+    alerts = config["quotaAlerts"]
+    thresholds = config["thresholds"]
+    checks = [("root context", root.get("pct"), thresholds["rootPct"])]
+    codex = summary["quota"]["codex"]
+    fresh(codex["sampledAt"], 30, now, "Codex quota")
+    weekly = next((codex.get(k + "Pct") for k in ("primary", "secondary")
+                   if codex.get(k + "WindowMin") == 10080), None)
+    checks.append(("Codex weekly", weekly, alerts["codexWeeklyPct"]))
+    if provider == "claude":
+        claude = summary["quota"]["claude"]
+        fresh(claude["sampledAt"], 120, now, "Claude quota")
+        checks.extend([("Claude five-hour", claude.get("fiveHourPct"), alerts["claude5hPct"]),
+                       ("Claude weekly", claude.get("weeklyPct"), alerts["claudeWeeklyPct"])])
+    readings = {k: percent(v, k) for k, v, limit in checks}
+    reached = [k for k, v, limit in checks if readings[k] >= percent(limit, k + " limit")]
+    if state.get("handoffReadyFor") == session_id:
+        reached.append("coordinator handoff recorded")
+    if state.get("pendingRotation") or rotation_signal == session_id:
+        reached.append("automatic coordinator rotation")
+    return {"allow": not reached, "used_percent": readings, "limits_reached": reached}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("provider", choices=("codex", "claude"))
+    parser.add_argument("--run", nargs=argparse.REMAINDER, help="execute this assignment command only when allowed")
+    args = parser.parse_args()
+    home = Path.home() / ".local/share/macops"
+    try:
+        config = read(home / "config/watchdog.json")
+        project = next(p for p in config["projects"] if p["name"] == "Paley")
+        signal = home / "state/paley-rotation-due.json"
+        latched_root = read(signal)["root"] if signal.exists() else None
+        result = evaluate(args.provider, os.environ.get("CODEX_THREAD_ID"),
+                          read(Path(project["stateFile"])), config,
+                          read(home / "state/sessions.json"), read(home / "state/summary.json"),
+                          datetime.now(timezone.utc), latched_root)
+    except (OSError, KeyError, TypeError, ValueError, AttributeError, StopIteration) as error:
+        result = {"allow": False, "reason": f"unavailable telemetry or registration: {error}"}
+    print(json.dumps(result), flush=True)
+    if not result["allow"]:
+        return 2
+    if args.run:
+        os.execvp(args.run[0], args.run)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
