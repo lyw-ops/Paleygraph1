@@ -6,27 +6,22 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **193** — [round-193-acceptance.json](round-193-acceptance.json).
+- Round: **208** — [round-208-acceptance.json](round-208-acceptance.json).
 - Target status reported by this record: `open`.
-- Acceptance timestamp in the record: `2026-11-21T04:59:03Z`.
+- Acceptance timestamp in the record: `2026-11-25T16:59:13.939848+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [round-192.md](../coordination/checkpoints/round-192.md)
-- [ordinary-ss-star-literature.md](../coordination/missions/round-193/ordinary-ss-star-literature.md)
-- [review-lemma-mprime-theorem-a.md](../coordination/missions/round-193/review-lemma-mprime-theorem-a.md)
-- [native-claude-audit-193.md](native-claude-audit-193.md)
-- [native-claude-ordinary-ss-star-literature-193.md](native-claude-ordinary-ss-star-literature-193.md)
-- [native-claude-review-lemma-mprime-theorem-a-193.md](native-claude-review-lemma-mprime-theorem-a-193.md)
+- [gpt-clique-supported-completion-dual-208.md](gpt-clique-supported-completion-dual-208.md)
+- [gpt-isolated-audit-208.md](gpt-isolated-audit-208.md)
 
 ### Priorities recorded by the research session
 
-1. Hold: the open proof obligations are unchanged ((A-slope) behind cand:gp-shifted-energy and cand:gp-sector-constancy; (A-vertex) of target depth; Sigma g^2 >> sqrt p open; cold paused since Round 189).
-2. Optional internal calls, in order: ordinary-a4-c1-dependence, then ordinary-ss-clean only if the first is favourable; neither touches (A-slope) or the original target, they only settle the status of (V) on (NC).
-3. Lemma M' (R187), Theorem A (R188) and the R190 MPRRS application now have an independent agent review each; human review remains open.
+1. Bounded normalized multiplicative energy excludes near saturation for clique-supported duals; retain high-energy large prime cliques and more general feasible matrices.
+2. Test the only surviving character mode on odd-order subgroup clique cosets at primes 5 mod 8: can their unit indicator approach normalized cost 1/8, or does prime arithmetic force a fixed loss? The referee already excluded every nontrivial character, and R208 excluded the 1 mod 8 prime class on these cosets.
 
 ## Acceptance record archive
 
@@ -34,6 +29,21 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 208 | [round-208-acceptance.json](round-208-acceptance.json) |
+| 207 | [round-207-acceptance.json](round-207-acceptance.json) |
+| 206 | [round-206-acceptance.json](round-206-acceptance.json) |
+| 205 | [round-205-acceptance.json](round-205-acceptance.json) |
+| 204 | [round-204-acceptance.json](round-204-acceptance.json) |
+| 203 | [round-203-acceptance.json](round-203-acceptance.json) |
+| 202 | [round-202-acceptance.json](round-202-acceptance.json) |
+| 201 | [round-201-acceptance.json](round-201-acceptance.json) |
+| 200 | [round-200-acceptance.json](round-200-acceptance.json) |
+| 199 | [round-199-acceptance.json](round-199-acceptance.json) |
+| 198 | [round-198-acceptance.json](round-198-acceptance.json) |
+| 197 | [round-197-acceptance.json](round-197-acceptance.json) |
+| 196 | [round-196-acceptance.json](round-196-acceptance.json) |
+| 195 | [round-195-acceptance.json](round-195-acceptance.json) |
+| 194 | [round-194-acceptance.json](round-194-acceptance.json) |
 | 193 | [round-193-acceptance.json](round-193-acceptance.json) |
 | 192 | [round-192-acceptance.json](round-192-acceptance.json) |
 | 191 | [round-191-acceptance.json](round-191-acceptance.json) |
