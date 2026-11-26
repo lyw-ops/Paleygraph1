@@ -1,0 +1,134 @@
+{
+  "round": 212,
+  "coordinator_chat": "01a213fb-b490-78a2-8bb1-28ba81f437a5",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-211-acceptance.json",
+    "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+  },
+  "coordinator": {
+    "path": "coordination/round-211.json",
+    "sha256": "ef81ed6eb746ed9f8b1f7ef070217c8166be72c1571228c754c09a9d35530c8f"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-211.md",
+    "sha256": "7c3f7ef03f863e083d676b785b0dba6868fd0d8b2c9bb2439be5010ab64d4a3d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-212-before.json",
+    "sha256": "1710563d02d90f6423c0451a67bd9fd71f8a4e7f8e643d102614346fc4c26cbb"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-212-dependency-assessment.json",
+    "sha256": "7ef645cdf4836ce9fd0eb0b778a1b815fac90595c2fdae929d324cf56b3db0da"
+  },
+  "lanes": [
+    {
+      "call_id": "clique-trace-tail-counts",
+      "mission_file": {
+        "path": "coordination/missions/round-212/clique-trace-tail-counts.md",
+        "sha256": "4edd614c0a7179eb55fc659b516ca1d9fc311bb437e2304fe295184c0cd46d6b"
+      },
+      "provider": "GPT Codex CLI, fresh independent research session",
+      "model": "gpt-6.2-astra",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r212-research-xgx79uii/events.jsonl",
+      "brief_sha256": "d026b18b76b493cf19993096d65f27eafc4d44e512db0893740369355f8390ac",
+      "status": "completed",
+      "requested_utc_epoch": 1795631670.816905,
+      "codex_thread_id": "01a213fc-e65e-7390-bf06-7fb88ece7282",
+      "start_event_observed_utc_epoch": 1795631670.91777,
+      "actual_started_utc": "2026-11-25T18:34:32.200Z",
+      "started_utc_epoch": 1795631672.2,
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-25T18:44:05.295Z",
+      "completed_utc": "2026-11-25T18:44:05.378Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+    "research/paley-212-tail-counts.py": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r212-independent-yuet_lwm/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+      "research/paley-212-tail-counts.py": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145"
+    },
+    "blind_requested_utc_epoch": 1795632264.818379,
+    "codex_thread_id": "01a21405-f6ae-77e0-92c5-a124078de55b",
+    "blind_report": "research/gpt-isolated-audit-212.md",
+    "blind_prefix_bytes": 6617,
+    "blind_brief_sha256": "41b71c5b3f424788dd273835f0183edf5c18bfec14ccfb1f9507af56820b6618",
+    "blind_sha256": "1b60dbca155d534c7fbd0ff23e02edde9f1549380720ad0005c37148e0ae796e",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T18:45:53.121Z",
+      "completed_utc": "2026-11-25T18:45:53.216Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "research/round-211-acceptance.json": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+      "coordination/round-211.json": "ef81ed6eb746ed9f8b1f7ef070217c8166be72c1571228c754c09a9d35530c8f",
+      "coordination/checkpoints/round-211.md": "7c3f7ef03f863e083d676b785b0dba6868fd0d8b2c9bb2439be5010ab64d4a3d",
+      "coordination/missions/round-212/clique-trace-tail-counts.md": "4edd614c0a7179eb55fc659b516ca1d9fc311bb437e2304fe295184c0cd46d6b",
+      "coordination/shared-obligations/round-212-before.json": "1710563d02d90f6423c0451a67bd9fd71f8a4e7f8e643d102614346fc4c26cbb",
+      "coordination/drafts/round-212-dependency-assessment.json": "7ef645cdf4836ce9fd0eb0b778a1b815fac90595c2fdae929d324cf56b3db0da",
+      "coordination/round-212-inflight.json": "4191ce69b95034e3a7364b9ff7794528cc460797c3edff72b3d4e85ee540d269",
+      "coordination/checkpoints/round-207-laurent-correction.md": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d",
+      "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+      "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+      "research/gpt-isolated-audit-211.md": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2",
+      "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+      "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "references/mellin331.pdf": "af8a4d93b7795a046480949464621224424060e16d26a3fcca3bcecf12d0aa14",
+      "references/mellin331.txt": "d24074ed1a152ad4c13e5ea82e982850f53a0ddd2b9abf838e597a4ff75469ce",
+      "references/hanson-petridis.pdf": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f",
+      "references/hanson-petridis.txt": "361181f47d823210adf6a74733473440b2e4576674b9050fb21112f2453c4cdf",
+      "references/fkms-2511.09459v4.pdf": "c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be"
+    },
+    "math_brief_sha256": "e9ffe41477130dd6e10b52144957b33e5f3adef0e1e464af92121cc1867cdafd",
+    "math_requested_utc_epoch": 1795632364.603483,
+    "actual_final_utc": "2026-11-25T18:56:01.722Z",
+    "completed_utc": "2026-11-25T18:56:01.806Z",
+    "final_report_sha256": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492",
+    "independent_program_sha256": {
+      "research/paley-212-audit-independent.py": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f"
+    }
+  },
+  "research_replays": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-212-tail-counts.py",
+      "exit_code": 0,
+      "source_sha256": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145",
+      "log_local": "/tmp/paley-r212-paley-212-tail-counts-17323ef9aa11-0.log",
+      "stdout_sha256": "062281b564962f2f8ae34ea3426d10370371a43510da525e073c416f2ef6b471"
+    }
+  ],
+  "final_review": {
+    "coordinator": "01a213fb-b490-78a2-8bb1-28ba81f437a5",
+    "replays": [
+      {
+        "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-212-tail-counts.py",
+        "exit_code": 0,
+        "source_sha256": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145",
+        "log_local": "/tmp/paley-r212-paley-212-tail-counts-17323ef9aa11-0.log",
+        "stdout_sha256": "062281b564962f2f8ae34ea3426d10370371a43510da525e073c416f2ef6b471"
+      },
+      {
+        "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-212-audit-independent.py",
+        "exit_code": 0,
+        "source_sha256": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f",
+        "log_local": "/tmp/paley-r212-paley-212-audit-independent-5748dcc1bace-1.log",
+        "stdout_sha256": "5af191c2083010c65f2650b3430168d8830d5bc620271e8e0bac990d39c27fcf"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
+}

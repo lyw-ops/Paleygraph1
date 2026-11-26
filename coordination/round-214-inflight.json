@@ -1,0 +1,139 @@
+{
+  "round": 214,
+  "coordinator_chat": "01a213fb-b490-78a2-8bb1-28ba81f437a5",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-213-acceptance.json",
+    "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+  },
+  "coordinator": {
+    "path": "coordination/round-213.json",
+    "sha256": "d7334c3b04ee9404b47ad4dedeae9f83f6ebcf05e2064d9c9b8726329b8403f4"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-213.md",
+    "sha256": "724bd8f66cd17e4a7426d73b1214aafd79ce71b9d16436a133c1efd8c382b6bd"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-214-before.json",
+    "sha256": "505e3725b187c45fe6edd0353e366ed354695329ea25b2da520ff7935035d528"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-214-dependency-assessment.json",
+    "sha256": "17eaf0e05c6770fb3582fcdc9f883720a54148f121dbe514adee27a9c68b52d2"
+  },
+  "lanes": [
+    {
+      "call_id": "prime-quadratic-image-clique-intersection",
+      "mission_file": {
+        "path": "coordination/missions/round-214/prime-quadratic-image-clique-intersection.md",
+        "sha256": "d128ab3c136e52089881bea9a610c123b4349aeb9c9969e0489723332096478c"
+      },
+      "provider": "GPT Codex CLI, fresh independent research session",
+      "model": "gpt-6.2-astra",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r214-research-5q12wsqk/events.jsonl",
+      "brief_sha256": "62893cdee4a39ea79296ba200d3c936425f5fdeced553f729cfd944b392dd34a",
+      "status": "completed",
+      "requested_utc_epoch": 1795634120.1485288,
+      "codex_thread_id": "01a21422-460a-78e3-b900-cc1cc8c84986",
+      "start_event_observed_utc_epoch": 1795634120.240303,
+      "actual_started_utc": "2026-11-25T19:15:21.542Z",
+      "started_utc_epoch": 1795634121.542,
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-25T19:20:19.706Z",
+      "completed_utc": "2026-11-25T19:20:19.793Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-prime-quadratic-image-clique-intersection-214.md": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558",
+    "research/paley-214-quadratic-occupancy.py": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r214-independent-0hnw27jd/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-prime-quadratic-image-clique-intersection-214.md": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558",
+      "research/paley-214-quadratic-occupancy.py": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e"
+    },
+    "blind_requested_utc_epoch": 1795634427.671208,
+    "codex_thread_id": "01a21426-f74d-7c71-acc8-f9a59eeaed9d",
+    "blind_report": "research/gpt-isolated-audit-214.md",
+    "blind_prefix_bytes": 5069,
+    "blind_brief_sha256": "67ffdc9c3fc691e8f51f0b0c75e8cce4eaaa1228a24ed61ab0baf47ebe7d0ff4",
+    "blind_sha256": "0b807d113d7ac69b77bf1520fd3e5baf39b758d197bc20d23f94c7706d634989",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T19:21:21.019Z",
+      "completed_utc": "2026-11-25T19:21:21.104Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "research/round-213-acceptance.json": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20",
+      "coordination/round-213.json": "d7334c3b04ee9404b47ad4dedeae9f83f6ebcf05e2064d9c9b8726329b8403f4",
+      "coordination/checkpoints/round-213.md": "724bd8f66cd17e4a7426d73b1214aafd79ce71b9d16436a133c1efd8c382b6bd",
+      "coordination/missions/round-214/prime-quadratic-image-clique-intersection.md": "d128ab3c136e52089881bea9a610c123b4349aeb9c9969e0489723332096478c",
+      "coordination/shared-obligations/round-214-before.json": "505e3725b187c45fe6edd0353e366ed354695329ea25b2da520ff7935035d528",
+      "coordination/drafts/round-214-dependency-assessment.json": "17eaf0e05c6770fb3582fcdc9f883720a54148f121dbe514adee27a9c68b52d2",
+      "coordination/round-214-inflight.json": "51252121d7531154abdfd9894df61cbc2c21e698a2d2ece1eaaaee54e354c5ed",
+      "coordination/checkpoints/round-207-laurent-correction.md": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d",
+      "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600",
+      "research/paley-212-audit-independent.py": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f",
+      "research/paley-213-audit-independent.py": "2a0c668adc16ca8364ec4ec327097c0799d822d483509529ecfbaceb07cfb7f1",
+      "research/round-212-acceptance.json": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849",
+      "research/gpt-signed-translated-interval-columns-213.md": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf",
+      "research/gpt-isolated-audit-213.md": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5",
+      "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "references/mellin331.pdf": "af8a4d93b7795a046480949464621224424060e16d26a3fcca3bcecf12d0aa14",
+      "references/mellin331.txt": "d24074ed1a152ad4c13e5ea82e982850f53a0ddd2b9abf838e597a4ff75469ce",
+      "references/hanson-petridis.pdf": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f",
+      "references/hanson-petridis.txt": "361181f47d823210adf6a74733473440b2e4576674b9050fb21112f2453c4cdf",
+      "references/fkms-2511.09459v4.pdf": "c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be",
+      "references/heath-brown-pierce-1404.1677v1.pdf": "096200de37855a60aa428d1f81ceb5ad2066fac46bdc17e4634b4f46bde1dc28",
+      "references/pierce-xu-1907.03108v1.pdf": "8c6f2129d7d11e550a77c927454208c5d5603d886a25872ec01083848c5b3476"
+    },
+    "math_brief_sha256": "fdfd5b575e9a14b6a2b4fdaef2fda351414226a085f046f8436f88fec972e0d0",
+    "math_requested_utc_epoch": 1795634490.457887,
+    "raw_math_final_sha256": "0774492dddc010f3370b328e84b26d336fe7a7097361554f89536b72f796ffb3",
+    "math_report_transform": "The CLI output and raw final have the same report body. The CLI omits a single trailing memory citation footer, concerning prior project scope. No report text was removed.",
+    "actual_final_utc": "2026-11-25T19:27:13.564Z",
+    "completed_utc": "2026-11-25T19:27:13.638Z",
+    "final_report_sha256": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6",
+    "independent_program_sha256": {
+      "research/paley-214-audit-independent.py": "3a81381883fec4304390a05ced35230f57377571ad4ad17060a005687f37bc4f"
+    }
+  },
+  "research_replays": [
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-214-quadratic-occupancy.py",
+      "exit_code": 0,
+      "source_sha256": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e",
+      "log_local": "/tmp/paley-r214-paley-214-quadratic-occupancy-058c51cf2534-0.log",
+      "stdout_sha256": "3411d0318527d51acedaa23048815c23bb1ee837d9cb55b75fc62abe4fc662d0"
+    }
+  ],
+  "final_review": {
+    "coordinator": "01a213fb-b490-78a2-8bb1-28ba81f437a5",
+    "replays": [
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-214-quadratic-occupancy.py",
+        "exit_code": 0,
+        "source_sha256": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e",
+        "log_local": "/tmp/paley-r214-paley-214-quadratic-occupancy-058c51cf2534-0.log",
+        "stdout_sha256": "3411d0318527d51acedaa23048815c23bb1ee837d9cb55b75fc62abe4fc662d0"
+      },
+      {
+        "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-214-audit-independent.py",
+        "exit_code": 0,
+        "source_sha256": "3a81381883fec4304390a05ced35230f57377571ad4ad17060a005687f37bc4f",
+        "log_local": "/tmp/paley-r214-paley-214-audit-independent-3a81381883fe-1.log",
+        "stdout_sha256": "4519f5f7fcddce88b4711735dd9ce6ce4195e3e1367f6a0124b5a69894987487"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
+}

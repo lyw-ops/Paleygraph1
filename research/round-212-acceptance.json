@@ -1,0 +1,108 @@
+{
+  "round": 212,
+  "accepted_at_utc": "2026-11-25T18:56:58.640623+00:00",
+  "previous": "research/round-211-acceptance.json",
+  "previous_sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-211.json",
+    "sha256": "ef81ed6eb746ed9f8b1f7ef070217c8166be72c1571228c754c09a9d35530c8f"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a213fc-e65e-7390-bf06-7fb88ece7282"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21405-f6ae-77e0-92c5-a124078de55b"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+    "research/paley-212-tail-counts.py": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145",
+    "research/gpt-isolated-audit-212.md": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492",
+    "research/paley-212-audit-independent.py": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600"
+  },
+  "context_sha256": {
+    "research/round-211-acceptance.json": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+    "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/gpt-isolated-audit-211.md": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2",
+    "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-211.json": "ef81ed6eb746ed9f8b1f7ef070217c8166be72c1571228c754c09a9d35530c8f",
+    "coordination/checkpoints/round-211.md": "7c3f7ef03f863e083d676b785b0dba6868fd0d8b2c9bb2439be5010ab64d4a3d",
+    "coordination/missions/round-212/clique-trace-tail-counts.md": "4edd614c0a7179eb55fc659b516ca1d9fc311bb437e2304fe295184c0cd46d6b",
+    "coordination/shared-obligations/round-212-before.json": "1710563d02d90f6423c0451a67bd9fd71f8a4e7f8e643d102614346fc4c26cbb",
+    "coordination/shared-obligations/round-212-after.json": "72d1982e8990c89888c4ef6772e6f31c01932cf0d68ccd852bffae8ca8ef64a3",
+    "coordination/drafts/round-212-dependency-assessment.json": "7ef645cdf4836ce9fd0eb0b778a1b815fac90595c2fdae929d324cf56b3db0da",
+    "coordination/drafts/round-212-closeout-assessment.json": "308aeaa7c0509cd648028a01e762985296c3c1c2cd77a185b6d16cfaaa0a8751",
+    "coordination/round-212-inflight.json": "569327a8be10fd525965c4ac69c0aaa7567c0d42422b91e17ac3b63c6a04f13a"
+  },
+  "main_ranked_closeout": [
+    "Use the signed deletion estimate to exclude prime cliques whose uncovered residual size is at most (1/2−κ)sqrt(p) for fixed κ>0. For large HP-admissible cliques, fixed coverage greater than 1−1/sqrt(2) is sufficient.",
+    "Use the prime edge-mask tail bound with controlled excess quotient multiplicity only as a restricted count criterion. The square controls separate tail failure, a weighted failure and actual signed saturation.",
+    "Open a method-feasibility test for signed column deletion on uniformly translated prime short intervals, checking the collision estimate at the actual shift-and-average scale."
+  ],
+  "proof_scope": [
+    "For p prime, with local clique K, D=k(k−1) and H the sum of the three strict ordered offdiagonal counts at squared-trace cutoffs p,2p,3p, H ≤ L(p−5)(μ+o(1))/4 + 3B_L uniformly for each fixed positive integer L, where B_L=Σ_{a≠1}(m(a)−L)_+ and μ=3/2−(1+sqrt(3))/π. In particular k≥(3/5)sqrt(p) and B_2≤D/40 give H≤(1−1/25)D eventually. Combined with the exact HP constraint k(k+1)≤(p−1)/2, H≤(1−δ)D gives W≤(1−δ/2)p². The method uses smooth normalized fixed symmetric powers with Kummer twists on the true edge mask.",
+    "For q=r² with odd prime r in either residue class modulo 4, any K⊂F_r^× with k≥c₀r for fixed c₀>0 has quotient-weighted squared trace/q converging uniformly to the arcsine law on [0,4]. The three strict conditional proportions tend to 2/3,1/2,1/3. If k/r→c, then (D+H)/q→(5/2)c², W/q²→2c², || |T| ||op/q→4c/π and λmax(C_KK)/q→c/8. At c=2/3 the coarse size-adapted count fails despite W/q²→8/9. At c=1/sqrt(2) the weighted bound saturates, while both the entrywise-absolute and signed tests retain gaps. At full subfield size the signed witness saturates outside the numerical HP bound.",
+    "For p prime and k≥c₀sqrt(p), if U⊂K is covered by a fixed number of sets d_i{t^{e_i}:1≤t≤C₀sqrt(p)} with fixed C₀ and fixed bound on nonzero integer e_i, then ||T_{K,U}||op=O(p^{1−1/2000}) and 0≤λmax(C_KK)−λmax(C_{K∖U,K∖U})=O(p^{1−1/2000}). The signed rank-two argument applies FKMS arXiv:2511.09459v4 Thm 1.3(2) to arbitrary ℓ² coefficients. A residual size ≤(1/2−κ)sqrt(p) gives an asymptotic fixed signed deficit, with a sufficient coverage proportion ρ>1−1/sqrt(2) allowed by the HP size bound. The near-null nonsquare transform forces vanishing squared vector mass on each bounded cover, uniformly for fixed cover constants.",
+    "Exact related tests reproduce the nine censuses in the stated 0.45 sqrt(q) through numerical HP size window, including 125. The 229 and 457 cliques have H>D but W<2pD. The independent audit gives integer certificates for the four large-square spectral roundings and for the two actual prime blocks’ normalized nonsquare Gram minima. These are finite results."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No uniform H deficit has been proved for arbitrary large high-energy prime local cliques. Neither the fixed excess quotient bound nor high short-power coverage follows from large normalized multiplicative energy.",
+    "A cofinal failure at square orders does not decide the prime estimates. Large unsigned H or W is not a signed near-saturation witness. The finite tests cover only their recorded fields and supports.",
+    "The existence of an actual cofinal near-null vector for the nonsquare-row transform, a uniform bound for the residual signed top, the unrestricted prime free-completion saving and the ordinary ETH Problem 26 limit remain open."
+  ],
+  "independent_review": {
+    "authority": "A separate GPT Codex CLI session, gpt-6.2-astra, completed a zero-tool dispatch-blind phase and independently audited the mathematical claims after that answer was frozen. Coordinator verified both actual terminal messages and replays.",
+    "mathematics": "Endorses equations (2) through (5) with given hypotheses. Checked the pinned FKMS v4 theorem, Katz Legendre sheaf, Hanson–Petridis size bound, signs, threshold ties, Mellin and Type II ranges and arbitrary complex weights.",
+    "qualification": "Fixed positive cover mass can be enough below the explicit sufficient cardinality fraction 1−1/sqrt(2). It still entails a positive fraction of vertices for near-saturating top eigenvectors: ||v||∞²≤(2+o(1))/k, so ||v_U||²≤(2+o(1))|U|/k. The general inverse mass-capture assertion and the residual signed gap are open.",
+    "finite": "Independent FLINT checker reproduced nine finite censuses and all printed witnesses, including 125. It certified four 9-decimal square spectral diagnostics using integer inequalities, and the normalized minimum nonsquare-Gram eigenvalues at the selected p=229 and 457 blocks in (34216325,34216326]/10^8 and (35747110,35747111]/10^8, respectively. The stated finite enclosures are distinct from the asymptotic claims.",
+    "primary_inputs": [
+      {
+        "title": "Fouvry–Kowalski–Michel–Sawin arXiv:2511.09459v4",
+        "sha256": "c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be"
+      },
+      {
+        "title": "Katz manuscript, Convolution and Equidistribution",
+        "sha256": "af8a4d93b7795a046480949464621224424060e16d26a3fcca3bcecf12d0aa14"
+      },
+      {
+        "title": "Hanson–Petridis preprint",
+        "sha256": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f"
+      }
+    ]
+  },
+  "replay_checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-212-tail-counts.py",
+      "exit_code": 0,
+      "source_sha256": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145",
+      "log_local": "/tmp/paley-r212-paley-212-tail-counts-17323ef9aa11-0.log",
+      "stdout_sha256": "062281b564962f2f8ae34ea3426d10370371a43510da525e073c416f2ef6b471"
+    },
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-212-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f",
+      "log_local": "/tmp/paley-r212-paley-212-audit-independent-5748dcc1bace-1.log",
+      "stdout_sha256": "5af191c2083010c65f2650b3430168d8830d5bc620271e8e0bac990d39c27fcf"
+    }
+  ]
+}

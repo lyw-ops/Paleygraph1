@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "round": 214,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-213-acceptance.json",
+      "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+    },
+    "current": {
+      "path": "research/round-214-acceptance.json",
+      "sha256": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "new_obstruction",
+      "before": "R213 ruled out bounded affine pieces as a source of leading capture and left the first nonlinear short-image occupancy open.",
+      "after": "R214 proves uniform subcritical occupancy in fixed-length-coefficient quadratic images, using a genuine two-factor fourth-trace bound. The quadratic pieces cannot affect a leading signed deletion criterion. The auditor extension proves the same occupancy conclusion for every fixed bounded nonzero exponent, and therefore disposes of this entire type of bounded cover as a leading shrinkage mechanism.",
+      "remaining": "For general large actual high-energy prime local cliques, rule out cofinal unit vectors with nonsquare-row energy o(p). The new structural test is an actual quotient repeated on a fixed positive fraction of vertices, a stronger condition than divergence of normalized energy.",
+      "evidence": [
+        {
+          "path": "research/round-213-acceptance.json",
+          "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+        },
+        {
+          "path": "research/gpt-prime-quadratic-image-clique-intersection-214.md",
+          "sha256": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558"
+        },
+        {
+          "path": "research/gpt-isolated-audit-214.md",
+          "sha256": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "The unrestricted prime saving below p/8 is open.",
+      "after": "The R214 short-image result treats actual clique support geometry.",
+      "remaining": "cand:free-codegree-prime-saving. Obtain limsup c_free(p)/p<1/8 or actual asymptotic sharpness.",
+      "evidence": [
+        {
+          "path": "research/round-213-acceptance.json",
+          "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+        },
+        {
+          "path": "research/gpt-prime-quadratic-image-clique-intersection-214.md",
+          "sha256": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558"
+        },
+        {
+          "path": "research/gpt-isolated-audit-214.md",
+          "sha256": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta",
+      "effect": "unchanged",
+      "before": "Both leading-constant inequalities and the ordinary prime limit remain open.",
+      "after": "The R214 occupancy result gives no extension to all theta feasible rows.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes at leading constant one in sqrt(n), n=(p−1)/2.",
+      "evidence": [
+        {
+          "path": "research/round-213-acceptance.json",
+          "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+        },
+        {
+          "path": "research/gpt-prime-quadratic-image-clique-intersection-214.md",
+          "sha256": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558"
+        },
+        {
+          "path": "research/gpt-isolated-audit-214.md",
+          "sha256": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Short quadratic image occupancy is subcritical. Try the independent signed large-quotient overlap test against the actual nonsquare Gram, while retaining the dense diffuse and full PSD obligations.",
+  "next_calls": [
+    {
+      "id": "large-quotient-overlap-signed-deficit",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "For each fixed η>0, does a genuine repeated quotient on a large actual prime local clique, |K∩aK|≥η|K| for some square a≠1, force λ_min(M_{:,K}^* M_{:,K})≥c_η p on the residual size window, with c_η>0 independent of p?",
+      "why_now": "The R214 quadratic-image norm shows that bounded short quadratic covers cannot supply leading eigenvector mass. A large actual repeated quotient is a different structural test at the source of the R208 energy condition. The exact nonsquare Gram minimum directly distinguishes a signed witness from failure of an unsigned proxy.",
+      "scope": "Use primes p≡1 mod 4, K⊂Q an actual local clique, (1/2−ε)√p≤|K| with fixed small ε>0, and k(k+1)≤(p−1)/2. Use every nonsquare row M_{z,x}=χ(z−x), normalized minimum divided by p, and real unit vectors with arbitrary signs. Treat the fixed η and size-window parameters uniformly in p and a. R209–210 treat narrower fixed-subgroup structures. Check the exact behavior under multiplication by a and whether the genuine overlap supplies a new coercive inequality. Occupancy of many quotient pairs does not entail fixed mass there for the minimizing vector. If needing a mass hypothesis, state it explicitly and assess necessity. Check actual finite prime controls and square positive/saturating controls, with the full subfield and numerical prime size window distinct. Keep other high-energy classes open.",
+      "if_yes": "A positive uniform normalized minimum excludes signed near-saturation for the repeated-quotient class. If the proof needs additional structure, record its exact class and check it exceeds the R209–R210 results.",
+      "if_no": "A cofinal actual prime near-null sequence in this class gives a signed clique-supported witness by the R208 identity. A finite example or obstruction to one inequality decides only that narrower claim.",
+      "if_inconclusive": "Identify a precise missing multiplicative overlap or joint signed Gram estimate. Divergence of the normalized quotient energy alone does not prove the fixed-linear-overlap hypothesis. Do not turn this diagnostic into a necessary claim for ordinary theta.",
+      "inputs": [
+        {
+          "path": "research/round-214-acceptance.json",
+          "sha256": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8"
+        },
+        {
+          "path": "research/gpt-prime-quadratic-image-clique-intersection-214.md",
+          "sha256": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558"
+        },
+        {
+          "path": "research/gpt-isolated-audit-214.md",
+          "sha256": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6"
+        },
+        {
+          "path": "research/round-213-acceptance.json",
+          "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-odd-subgroup-indicator-deficit-209.md",
+          "sha256": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0"
+        },
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

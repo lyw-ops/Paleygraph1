@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "round": 212,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-211-acceptance.json",
+      "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+    },
+    "current": {
+      "path": "research/round-212-acceptance.json",
+      "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "weakened",
+      "before": "R211 used a short-power cover of proportion ρ>1−1/sqrt(3) to exclude signed saturation via the weighted second moment. Larger residual high-energy prime cliques lacked a signed test.",
+      "after": "R212 deletes all columns in a bounded short-power cover with O(p^{1−1/2000}) signed operator error for k≥c₀sqrt(p). Removing enough vertices to leave at most (1/2−κ)sqrt(p) gives a fixed gap. A distinct quotient-excess condition suffices for the coarse count. Dense square subfield controls quantify the successive losses.",
+      "remaining": "On actual square-root-size, high-energy prime local cliques outside the covered classes, rule out real unit near-null vectors for the nonsquare-row transform ||M_{:,K}v||²=o(p), equivalently cofinal signed top at p/8 within that clique class.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-clique-trace-tail-counts-212.md",
+          "sha256": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c"
+        },
+        {
+          "path": "research/gpt-isolated-audit-212.md",
+          "sha256": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "A fixed improvement below p/8 requires a bound for the unrestricted prime dual or a sharp primal certificate.",
+      "after": "The R212 signed analysis concerns clique-supported dual blocks; the unrestricted prime objective remains open.",
+      "remaining": "cand:free-codegree-prime-saving. Prove a limsup strictly below 1/8 for c_free(p)/p, or construct actual asymptotically sharp unrestricted witnesses.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-clique-trace-tail-counts-212.md",
+          "sha256": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c"
+        },
+        {
+          "path": "research/gpt-isolated-audit-212.md",
+          "sha256": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta",
+      "effect": "unchanged",
+      "before": "The ordinary prime target and both leading-constant inequalities remain open.",
+      "after": "No extension to full ordinary theta from the stated restricted signed witness tests.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, each at leading constant one in sqrt(n), n=(p−1)/2.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-clique-trace-tail-counts-212.md",
+          "sha256": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c"
+        },
+        {
+          "path": "research/gpt-isolated-audit-212.md",
+          "sha256": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The signed Type II deletion reduced the sufficient coverage fraction. Test translated supports by checking the exact analytic bottleneck and retain the remaining general signed, full PSD and ordinary theta obligations.",
+  "next_calls": [
+    {
+      "id": "signed-translated-interval-columns",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "Can the signed rectangular deletion estimate of R212 extend uniformly from bounded multiplicative short-power images anchored at zero to arbitrary affine intervals of the same length? Specifically, for fixed C,c>0, K an actual prime local clique with k≥c√p, and U⊂K∩d{a+t: 1≤t≤C√p}, d∈F_p^×, a∈F_p arbitrary, is the zero-diagonal signed block T_{K,U}, T_xy=τ_p(y/x), uniformly o(p)?",
+      "why_now": "R212 directly bounds signed columns and the mass of near-null vectors on each admitted cover. Passing from intervals starting at zero to arbitrary translates would enlarge the class without seeking a stricter unsigned moment. The published Type II statement retains the support n∼N, so audit the shift-and-average collision bound before applying it to translated supports. This is a method-feasibility check; the result is not required by the original theta target.",
+      "scope": "Use p prime with p≡1 mod 4, local cliques in the nonzero squares, k(k+1)≤(p−1)/2, and the signed Legendre cubic trace, with diagonal zero and exact centered block. First study affine intervals (exponent one) and a single shift; arbitrary shifts and multipliers vary with p. Check fixed FKMS arXiv:2511.09459v4, Theorem 1.3(2) and the proof of Proposition 7.1 against the actual parameter ranges and interval-dependent collision count; an interval-length substitution needs a proof. Bounded unions follow from the triangle inequality if constants are uniform. Demonstrate the geometric distinction from the R212 cover, check prime interval wrap and removal of zero, and verify a finite actual prime translated-interval block. Keep the R212 square and 125 controls for normalization and scope, with no use of the prime theorem in extensions. If a general shifted-support claim breaks, isolate an actual collision obstruction and distinguish loss of that argument from a counterexample to the signed estimate.",
+      "if_yes": "Every admitted affine interval has negligible mass for a signed near-null vector, and a bounded affine cover leaving fewer than (1/2−κ)√p vertices gives a gap for fixed κ>0. This is an enlarged sufficient signed class. It leaves arbitrary high-energy cliques and general PSD open.",
+      "if_no": "A cofinal actual prime violation refutes this deletion claim; evaluate whether it is a true signed top witness. Failure of the collision reduction alone scopes the method and can distinguish whether another estimator is needed.",
+      "if_inconclusive": "Record the exact translated collision or complete-sum estimate and scale at which the known argument fails. Do not repeat unsigned binning or infer localization from high multiplicative energy.",
+      "inputs": [
+        {
+          "path": "research/round-212-acceptance.json",
+          "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+        },
+        {
+          "path": "research/gpt-clique-trace-tail-counts-212.md",
+          "sha256": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c"
+        },
+        {
+          "path": "research/gpt-isolated-audit-212.md",
+          "sha256": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492"
+        },
+        {
+          "path": "research/gpt-weighted-clique-trace-second-moment-211.md",
+          "sha256": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

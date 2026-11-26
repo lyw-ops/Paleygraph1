@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "round": 210,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-209-acceptance.json",
+      "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+    },
+    "current": {
+      "path": "research/round-210-acceptance.json",
+      "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "Clique-supported duals of the free completion",
+      "effect": "weakened",
+      "before": "R209 excluded odd-order subgroup clique cosets. The R209 referee suggested a bounded union extension but it was not accepted.",
+      "after": "For p=5 mod 8 and any fixed orbit budget B, cliques with a clique square image and U=K∪(−K) a union of at most B subgroup cosets have strict uniform absolute normalized score limsup at most sqrt(1−1/(16B−1))/8. A prescribed square minor can fail even at the strengthened cutoff.",
+      "remaining": "General high-energy prime cliques without these hypotheses remain. Seek a uniform fixed deficit below p² for the squared Frobenius norm of the signed trace block, combining it with the existing small-clique bound.",
+      "evidence": [
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/gpt-bounded-coset-rectangular-audit-210.md",
+          "sha256": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282"
+        },
+        {
+          "path": "research/gpt-isolated-audit-210.md",
+          "sha256": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe"
+        },
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-isolated-audit-209.md",
+          "sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "Unrestricted prime completion",
+      "effect": "unchanged",
+      "before": "The general feasible PSD cone was not controlled by the clique cone.",
+      "after": "The new bound excludes a structured clique family, not even the entire clique cone, and gives no general PSD upper bound.",
+      "remaining": "cand:free-codegree-prime-saving still needs limsup c_free(p)/p<1/8 or an actual cofinal feasible sequence saturating that upper threshold.",
+      "evidence": [
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/gpt-bounded-coset-rectangular-audit-210.md",
+          "sha256": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282"
+        },
+        {
+          "path": "research/gpt-isolated-audit-210.md",
+          "sha256": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe"
+        },
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary theta of the local prime graph",
+      "effect": "unchanged",
+      "before": "The sharp ordinary local theta and matching milestones were open.",
+      "after": "The new restricted completion bound has not yielded either sharp theta side or a fixed-gain matching.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes both remain open, as do the matching and conflict-theta gains.",
+      "evidence": [
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/gpt-bounded-coset-rectangular-audit-210.md",
+          "sha256": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282"
+        },
+        {
+          "path": "research/gpt-isolated-audit-210.md",
+          "sha256": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe"
+        },
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Move beyond exact stabilizers and square-image closure: test the weighted trace squared Frobenius bound on general large local cliques, with the corrected R207 Mellin calculation as a possible input, not a substitute for a clique-weighted estimate.",
+  "next_calls": [
+    {
+      "id": "weighted-clique-trace-second-moment",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "Do there exist fixed positive epsilon, eta and finite A such that on all sufficiently large eligible prime local cliques K with k≥(1/2−epsilon)√p and unweighted multiplicative energy exceeding A k², the squared Frobenius norm of the off-diagonal signed cubic trace matrix is at most (1−eta)p²? Otherwise give a substantive obstruction or a new bound on a class not already ruled out.",
+      "why_now": "R208 reduced saturation to large supports and divergent normalized multiplicative energy; R209 closed the odd-order exact subgroup model. The weighted second moment can constrain arbitrary weights directly, without assuming closure under squaring, an exact stabilizer, bounded unweighted energy, or sign cancellation. R210 supplies a gap at each fixed orbit budget with square-image closure; the two structural restrictions are not consequences of high energy. R207 already computes the right symmetric-square trace function and its Mellin normalization; it does not estimate the clique-weighted average.",
+      "scope": "Use tau(a)=sum_t chi(t(t−1)(t−a)) for a≠1, m_K(a)=|K∩aK|, and the centered objective. Weighted sum Σ_{a≠1}m_K(a)tau(a)^2 equals the squared Frobenius norm of the zero-diagonal trace block; verify exact b+sqrt(1−eta)p/8 transfer and treat all k within the real prime clique bound. Try the actual clique difference constraints together with joint trace multiplicities/Legendre family symmetries, or an appropriate prime-field trace or incidence calculation; do not assume uniform distribution of tau(a) in the quotient multiset. Distinguish multiset repetitions m_K(a), signed spectrum, and weighted energy. Reproduce exact finite scores/weighted moments for mathematically informative actual prime cliques and both square controls plus 125; state which controls test prime necessity. No certification of the asymptotic target from exhaustive finite cases or from an unconstrained surrogate. Compare the actual functional with the corrected R207 symmetric-square Mellin traces, including the singular diagonal and trivial frequency; you may try a Fourier, additive incidence or trace-geometric approach, but record constants, surviving high-energy regimes, and every inherited input. If low energy is easier, do not present that as new uniform progress without a strictly stronger quantitative bound or subclass. Restrict the required estimate to the residual set above the fixed unweighted energy budget A, using the already accepted R208 fixed-budget loss on its complement. A stronger bound covering all large cliques is welcome but is not necessary to settle this sufficient test.",
+      "if_yes": "Together with the small-clique Hasse loss and the fixed energy budget loss from R208, a fixed deficit on the remaining supports excludes all clique mixtures as witnesses. The general PSD cone and ordinary theta remain open.",
+      "if_no": "Construct a cofinal actual Paley clique sequence violating the uniform Frobenius bound and test its actual signed top eigenvalue; violation alone does not supply a dual witness.",
+      "if_inconclusive": "Give a mathematical strength or obstruction for the weighted estimate itself, on a useful strictly enlarged class, or a precise unproved trace/quotient estimate with quantifiers; stop if the argument merely restates R208 or a false domain-general shortcut.",
+      "inputs": [
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/gpt-bounded-coset-rectangular-audit-210.md",
+          "sha256": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282"
+        },
+        {
+          "path": "research/gpt-isolated-audit-210.md",
+          "sha256": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe"
+        },
+        {
+          "path": "research/gpt-dense-codegree-square-207.md",
+          "sha256": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36"
+        },
+        {
+          "path": "coordination/checkpoints/round-207-laurent-correction.md",
+          "sha256": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d"
+        }
+      ]
+    }
+  ]
+}

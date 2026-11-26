@@ -1,7 +1,7 @@
 {
   "round": 209,
   "coordinator_chat": "01a213a7-0105-7cd0-bf48-66803a049473",
-  "dispatch_status": "Research final verified. Independent audit packet frozen.",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
   "accepted_checkpoint": {
     "path": "research/round-208-acceptance.json",
     "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
@@ -47,7 +47,7 @@
     "provider": "New GPT Codex CLI session, dedicated source packet",
     "model": "gpt-6.2-astra",
     "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r209-independent-jmi58sc_/sources",
-    "phase": "math requested",
+    "phase": "complete",
     "frozen_packet_sha256": {
       "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
       "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
@@ -86,7 +86,14 @@
       "references/shkredov-vyugin-1102.1172v1.pdf": "8a8368e912b16cd7ef8693014879c03dff2b5160e2af53c61fcd5aced9329080"
     },
     "math_brief_sha256": "0de09e2a4f69512fbc4d3528c07a815234f3b9a006e0a322a88ed90179149d1c",
-    "math_requested_utc_epoch": 1795627151.325696
+    "math_requested_utc_epoch": 1795627151.325696,
+    "actual_final_utc": "2026-11-25T17:28:30.620Z",
+    "completed_utc": "2026-11-25T17:28:30.698Z",
+    "final_report_sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8",
+    "independent_program_sha256": {
+      "research/paley-209-audit-algebra.py": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6",
+      "research/paley-209-audit-fields.py": "4a24f3ca127f0aa59ba4121a9d3e805495849f904fe11cfba6bea9a88181a92c"
+    }
   },
   "research_replays": [
     {
@@ -103,5 +110,39 @@
       "log_local": "/tmp/paley-r209-paley-209-subgroup-hankel-68bb7d227db0-1.log",
       "stdout_sha256": "fd13239b7d1b7eaa469bcb2870ee4f6d1284c12fd4c8564fa980d75524afde2c"
     }
-  ]
+  ],
+  "final_review": {
+    "coordinator": "01a213a7-0105-7cd0-bf48-66803a049473",
+    "replays": [
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-subgroup-check.py --prime-bound 1000000",
+        "exit_code": 0,
+        "source_sha256": "bd932ac67cf174575931841c55afc737a70244f9e94e9d03cca874c49cd63211",
+        "log_local": "/tmp/paley-r209-paley-209-subgroup-check-bd932ac67cf1-0.log",
+        "stdout_sha256": "5ef2a373fe7200ec553e266ec8806635d8ac4acecd12e15281a838017bde1af3"
+      },
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-subgroup-hankel.py",
+        "exit_code": 0,
+        "source_sha256": "68bb7d227db0bf8b15604346ec58421b151e8167cdac1261060091cfbaf92214",
+        "log_local": "/tmp/paley-r209-paley-209-subgroup-hankel-68bb7d227db0-1.log",
+        "stdout_sha256": "fd13239b7d1b7eaa469bcb2870ee4f6d1284c12fd4c8564fa980d75524afde2c"
+      },
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-audit-algebra.py",
+        "exit_code": 0,
+        "source_sha256": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6",
+        "log_local": "/tmp/paley-r209-paley-209-audit-algebra-8d09ff8812d7-2.log",
+        "stdout_sha256": "5c4d20f15024d59617ff9a130298ca7d8ad156aa3f7da73cb3a67a119db83445"
+      },
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-audit-fields.py --limit 1000000",
+        "exit_code": 0,
+        "source_sha256": "4a24f3ca127f0aa59ba4121a9d3e805495849f904fe11cfba6bea9a88181a92c",
+        "log_local": "/tmp/paley-r209-paley-209-audit-fields-4a24f3ca127f-3.log",
+        "stdout_sha256": "ad34210d419705c773c880b317202bd68913e9198b0877f520bff6e0f3b55cdd"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
 }

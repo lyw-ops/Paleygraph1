@@ -1,0 +1,136 @@
+{
+  "round": 215,
+  "coordinator_chat": "01a2142f-253a-7602-a1f2-e27efbf7cd9f",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-214-acceptance.json",
+    "sha256": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8"
+  },
+  "coordinator": {
+    "path": "coordination/round-214.json",
+    "sha256": "51299a992d11a92ec6edb3520923e9035d1e8bebdc5335fbd4028080eae6ff6e"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-214.md",
+    "sha256": "8bff6597ef79fc0c1f43d0e765306832301d7e0cf655eb56948c3426f8272491"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-215-before.json",
+    "sha256": "aba50759fe3319b940cff4d4a09861e484a2a8d9a1d4cfe75bd65c2212d48ca4"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-215-dependency-assessment.json",
+    "sha256": "1b2ead394b2bf6115ac831bc808710bfd3183ef2caccb320ac716c2305e36da8"
+  },
+  "lanes": [
+    {
+      "call_id": "large-quotient-overlap-signed-deficit",
+      "mission_file": {
+        "path": "coordination/missions/round-215/large-quotient-overlap-signed-deficit.md",
+        "sha256": "bcfcdeb0dbd38fd78db39860937383293832322832c1769617509c1e83527202"
+      },
+      "provider": "GPT Codex CLI, fresh independent research session",
+      "model": "gpt-6.2-astra",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r215-research-qyk18947/events.jsonl",
+      "brief_sha256": "9e9ff9c94d4049884d6b8a38c0e97dd585a6051169c4585642fb39321d3ee0f6",
+      "status": "completed",
+      "requested_utc_epoch": 1795670121.673326,
+      "codex_thread_id": "01a21647-9d03-72e0-a0e1-869292e6ea61",
+      "start_event_observed_utc_epoch": 1795670121.771391,
+      "actual_started_utc": "2026-11-26T05:15:23.318Z",
+      "started_utc_epoch": 1795670123.318,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/26/rollout-2026-11-26T13-15-21-01a21647-9d03-72e0-a0e1-869292e6ea61.jsonl",
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-26T05:28:11.199Z",
+      "completed_utc": "2026-11-26T05:28:11.255Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+    "research/paley-215-quotient-controls.py": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r215-independent-_6g5epyv/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+      "research/paley-215-quotient-controls.py": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8"
+    },
+    "blind_requested_utc_epoch": 1795687760.8794382,
+    "codex_thread_id": "01a21754-c43d-73a0-b858-0f710282e89d",
+    "blind_report": "research/gpt-isolated-audit-215.md",
+    "blind_prefix_bytes": 7986,
+    "blind_brief_sha256": "5eae105915685ac950773f09d4860b0a29f9f30dd0f537bc9cbaf9e965eda44c",
+    "blind_sha256": "11e406ffdbe7ecad851b67d2698b9ca0fad9fff98a96db5e72c678a222e8af23",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-26T10:11:11.266Z",
+      "completed_utc": "2026-11-26T10:11:11.508Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "research/round-214-acceptance.json": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8",
+      "coordination/round-214.json": "51299a992d11a92ec6edb3520923e9035d1e8bebdc5335fbd4028080eae6ff6e",
+      "coordination/checkpoints/round-214.md": "8bff6597ef79fc0c1f43d0e765306832301d7e0cf655eb56948c3426f8272491",
+      "coordination/missions/round-215/large-quotient-overlap-signed-deficit.md": "bcfcdeb0dbd38fd78db39860937383293832322832c1769617509c1e83527202",
+      "coordination/shared-obligations/round-215-before.json": "aba50759fe3319b940cff4d4a09861e484a2a8d9a1d4cfe75bd65c2212d48ca4",
+      "coordination/drafts/round-215-dependency-assessment.json": "1b2ead394b2bf6115ac831bc808710bfd3183ef2caccb320ac716c2305e36da8",
+      "coordination/round-215-inflight.json": "ce2b2c75d5704c54fd104221b932c47e1b6f4cd0a0acf372679db51086baa7f1",
+      "coordination/round-214-inflight.json": "dec086612f92a48983331ef7f716b2b422b59e90eca5127c8b0dc94fda3a2c61",
+      "research/round-208-acceptance.json": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3",
+      "research/round-211-acceptance.json": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+      "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+      "research/round-213-acceptance.json": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20",
+      "research/gpt-prime-quadratic-image-clique-intersection-214.md": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558",
+      "research/gpt-isolated-audit-214.md": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-odd-subgroup-indicator-deficit-209.md": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0",
+      "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    },
+    "math_brief_sha256": "668ceea45d4d94cb3149bd30e056a31f3dc870dd6c949ccdc9c6aa5c77a9321a",
+    "math_requested_utc_epoch": 1795687921.676598,
+    "actual_final_utc": "2026-11-26T10:19:45.642Z",
+    "completed_utc": "2026-11-26T10:19:45.748Z",
+    "final_report_sha256": "fd819d7db0338c28c37b3afa96d23c94f1802be5f0aadaf754b1b48b7d31ab5c",
+    "independent_program_sha256": {
+      "research/paley-215-audit-inertia.py": "09139e72986992a067e988b6d825d5fa9cb72fd28658451ce46f7a0782dcaeeb"
+    }
+  },
+  "research_replays": [
+    {
+      "command": ".venv/bin/python -B research/paley-215-quotient-controls.py",
+      "exit_code": 0,
+      "source_sha256": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8",
+      "log_local": "/tmp/paley-r215-research-replay-2e33665de0c9.log",
+      "stdout_sha256": "c203c4e81317fec14aef36e936dcee70de0864c6b93cc6cb29d6530033148026"
+    }
+  ],
+  "final_review": {
+    "coordinator": "01a2142f-253a-7602-a1f2-e27efbf7cd9f",
+    "replays": [
+      {
+        "command": ".venv/bin/python -B research/paley-215-quotient-controls.py",
+        "exit_code": 0,
+        "source_sha256": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8",
+        "log_local": "/tmp/paley-r215-research-replay-2e33665de0c9.log",
+        "stdout_sha256": "c203c4e81317fec14aef36e936dcee70de0864c6b93cc6cb29d6530033148026"
+      },
+      {
+        "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-215-audit-inertia.py",
+        "exit_code": 0,
+        "source_sha256": "09139e72986992a067e988b6d825d5fa9cb72fd28658451ce46f7a0782dcaeeb",
+        "log_local": "/tmp/paley-r215-paley-215-audit-inertia-09139e729869-1.log",
+        "stdout_sha256": "d2bbe6a102973490c0123e7ab801cae6c38e78e7abfdf1d0be1e3f316a0cfffd"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
+}

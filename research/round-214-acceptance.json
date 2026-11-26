@@ -1,0 +1,104 @@
+{
+  "round": 214,
+  "accepted_at_utc": "2026-11-25T19:28:36.185345+00:00",
+  "previous": "research/round-213-acceptance.json",
+  "previous_sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-213.json",
+    "sha256": "d7334c3b04ee9404b47ad4dedeae9f83f6ebcf05e2064d9c9b8726329b8403f4"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21422-460a-78e3-b900-cc1cc8c84986"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21426-f74d-7c71-acc8-f9a59eeaed9d"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-prime-quadratic-image-clique-intersection-214.md": "8b889cbfe7f43d1ed3992d82ed58a628bf864bb25795173d4bbf80ab6c998558",
+    "research/paley-214-quadratic-occupancy.py": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e",
+    "research/gpt-isolated-audit-214.md": "2a18cc21a22df827020efe8f44a1d66f81e3316a8debdf334afdd9213d427eb6",
+    "research/paley-214-audit-independent.py": "3a81381883fec4304390a05ced35230f57377571ad4ad17060a005687f37bc4f"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-213-audit-independent.py": "2a0c668adc16ca8364ec4ec327097c0799d822d483509529ecfbaceb07cfb7f1"
+  },
+  "context_sha256": {
+    "research/round-213-acceptance.json": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20",
+    "research/gpt-signed-translated-interval-columns-213.md": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf",
+    "research/gpt-isolated-audit-213.md": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5",
+    "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/gpt-odd-subgroup-indicator-deficit-209.md": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0",
+    "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-213.json": "d7334c3b04ee9404b47ad4dedeae9f83f6ebcf05e2064d9c9b8726329b8403f4",
+    "coordination/checkpoints/round-213.md": "724bd8f66cd17e4a7426d73b1214aafd79ce71b9d16436a133c1efd8c382b6bd",
+    "coordination/missions/round-214/prime-quadratic-image-clique-intersection.md": "d128ab3c136e52089881bea9a610c123b4349aeb9c9969e0489723332096478c",
+    "coordination/shared-obligations/round-214-before.json": "505e3725b187c45fe6edd0353e366ed354695329ea25b2da520ff7935035d528",
+    "coordination/shared-obligations/round-214-after.json": "ce9bdda636e806a8bd349266a698b3b96bb5595271b2195c6e3d9eb2486a2f3b",
+    "coordination/drafts/round-214-dependency-assessment.json": "17eaf0e05c6770fb3582fcdc9f883720a54148f121dbe514adee27a9c68b52d2",
+    "coordination/drafts/round-214-closeout-assessment.json": "2d940db4b65f5d1b2a1a316c8a775a3739c1df5b52e4a25d8ea9774eadc599b9",
+    "coordination/round-214-inflight.json": "dec086612f92a48983331ef7f716b2b422b59e90eca5127c8b0dc94fda3a2c61"
+  },
+  "main_ranked_closeout": [
+    "The four-cycle trace identity and Pierce–Xu give a genuine uniform power-saving bound on actual prime short quadratic-image occupancy. This excludes a fixed positive leading mass on bounded such covers.",
+    "The square-root subfield controls show field-general failure of the quadratic occupancy estimate at the prime numerical size threshold. Finite prime searches certify their individual maxima only.",
+    "Test the separate actual-clique structure of a quotient repeated on a fixed positive fraction of vertices using the full signed nonsquare Gram minimum."
+  ],
+  "proof_scope": [
+    "For every fixed C>0, p prime with p≡1 mod 4 and N=floor(C sqrt(p)), the real symmetric zero-diagonal matrix A_ts=χ(t−s)χ(t+s) on [1,N] has ||A||op=O_C(p^(1/2−1/224)(log p)^(5/4)). Squaring is eventually injective. For an actual local clique K, nonempty intersection with d[1,N]^2 forces d square and the preimage is an all-positive principal set. Thus its size is at most 1+||A||op.",
+    "The proof is the exact nonnegative trace(A^4) on the four-dimensional short box. The eight distinct linear factors of the four-cycle polynomial span all four variables; it is (2,p)-admissible. Pierce–Xu arXiv:1907.03108v1 Theorem 1.1 and Corollary 1.2 with n=4, r=7, Θ=2 give trace(A^4)=O_C(p^(2−1/56)(log p)^5). This controls arbitrary weighted vectors.",
+    "A bounded union of short quadratic pieces adds o(sqrt(p)) actual vertices uniformly. This changes no fixed residual-size margin in R212, and such pieces capture o(1) squared mass of near-saturating top eigenvectors by R208 delocalization. The actual quadratic occupancy problem has the desired subcritical bound.",
+    "At q=r² in either odd prime root class, a shrunk subfield clique at the numerical HP cutoff contains order-r distinct short square images already for t≤min(Cr,(r−1)/2). The corresponding subfield sign kernel is J−I and has norm of order sqrt(q). The R214 finite prime and square arithmetic controls do not decide general prime clique geometry.",
+    "Auditor-added extension, coordinator proof-checked: for each fixed positive exponent e≥2, use the degree-4e four-cycle form. For p not dividing e its distinct linear factors over the algebraic closure span all four variables, so the same bound holds on shifted root intervals of length O(sqrt(p)). For negative exponents omit zero and conjugate by diagonal signs. Select one root per distinct physical vertex and take the absolute value of its signed Rayleigh quotient for an arbitrary nonzero multiplier. The |e|=1 case uses R213. Thus bounded unions with fixed bounded nonzero exponents have o(sqrt(p)) actual occupancy and o(1) leading near-top mass. Uniformity with growing parameters is unproved.",
+    "Finite exact search includes p=457,N=21 with maximum five and maximum intersection four for the specified ten-vertex clique. At p=65537,N=256 the maximum is eleven. Independent finite trace and Gram checks corroborate these comparisons only on the stated supports."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The fixed-power argument requires prime modulus and fixed interval length coefficients, exponent bound and number of pieces. It does not infer high-energy inverse structure or a general clique bound.",
+    "A new signed witness still requires a cofinal near-null nonsquare transform on actual prime local cliques. Full PSD and the ordinary ETH Problem 26 limit remain open."
+  ],
+  "independent_review": {
+    "authority": "Independent GPT Codex CLI gpt-6.2-astra. Zero-tool dispatch-blind final was locked before revealing dispatch materials, pinned primary sources and earlier checks.",
+    "mathematics": "Confirmed the exact four-cycle identity with repeated labels, full-variable and squarefree condition of Pierce–Xu, p^(1/224) operator saving before logarithms, arbitrary vector weights, both square-root controls, and the signed near-null versus occupancy distinction.",
+    "finite": "Independent checker reproduced the finite prime occupancy maxima and fourth traces, the fixed-clique square-multiplier search at 457, square controls in both odd root classes, and the nonsquare Gram normalization. Both programs replayed from final bytes.",
+    "auditor_addendum": "The independent referee additionally generalized the short-box argument to fixed positive powers e≥2 and by conjugation to negative exponents. The coordinator checked the factor support and spanning conditions, sign and collisions in the physical labels, and the R213 difference-only estimate for |e|=1. This addition belongs to the referee, separate from the submitted quadratic paper.",
+    "primary_inputs": [
+      {
+        "title": "Pierce–Xu arXiv:1907.03108v1",
+        "sha256": "8c6f2129d7d11e550a77c927454208c5d5603d886a25872ec01083848c5b3476"
+      },
+      {
+        "title": "Heath-Brown–Pierce arXiv:1404.1677v1",
+        "sha256": "096200de37855a60aa428d1f81ceb5ad2066fac46bdc17e4634b4f46bde1dc28"
+      }
+    ]
+  },
+  "replay_checks": [
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-214-quadratic-occupancy.py",
+      "exit_code": 0,
+      "source_sha256": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e",
+      "log_local": "/tmp/paley-r214-paley-214-quadratic-occupancy-058c51cf2534-0.log",
+      "stdout_sha256": "3411d0318527d51acedaa23048815c23bb1ee837d9cb55b75fc62abe4fc662d0"
+    },
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-214-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "3a81381883fec4304390a05ced35230f57377571ad4ad17060a005687f37bc4f",
+      "log_local": "/tmp/paley-r214-paley-214-audit-independent-3a81381883fe-1.log",
+      "stdout_sha256": "4519f5f7fcddce88b4711735dd9ce6ce4195e3e1367f6a0124b5a69894987487"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T19:29:02.941173Z",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5",
+  "coordinator": "coordination/round-214.json#next_calls",
+  "coordinator_sha256": "51299a992d11a92ec6edb3520923e9035d1e8bebdc5335fbd4028080eae6ff6e",
+  "call_ids": [
+    "large-quotient-overlap-signed-deficit"
+  ],
+  "routes": {
+    "r215/large-quotient-overlap-signed-deficit": {
+      "question": "For each fixed η>0, does a genuine repeated quotient on a large actual prime local clique, |K∩aK|≥η|K| for some square a≠1, force λ_min(M_{:,K}^* M_{:,K})≥c_η p on the residual size window, with c_η>0 independent of p?",
+      "scope": "Use primes p≡1 mod 4, K⊂Q an actual local clique, (1/2−ε)√p≤|K| with fixed small ε>0, and k(k+1)≤(p−1)/2. Use every nonsquare row M_{z,x}=χ(z−x), normalized minimum divided by p, and real unit vectors with arbitrary signs. Treat the fixed η and size-window parameters uniformly in p and a. R209–210 treat narrower fixed-subgroup structures. Check the exact behavior under multiplication by a and whether the genuine overlap supplies a new coercive inequality. Occupancy of many quotient pairs does not entail fixed mass there for the minimizing vector. If needing a mass hypothesis, state it explicitly and assess necessity. Check actual finite prime controls and square positive/saturating controls, with the full subfield and numerical prime size window distinct. Keep other high-energy classes open.",
+      "remaining": "For general large actual high-energy prime local cliques, rule out cofinal unit vectors with nonsquare-row energy o(p). The new structural test is an actual quotient repeated on a fixed positive fraction of vertices, a stronger condition than divergence of normalized energy."
+    }
+  },
+  "candidate_ids_by_call": {
+    "large-quotient-overlap-signed-deficit": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research lane and no other active work. The new test is a uniform nonsquare-row Gram lower bound on actual residual large prime local cliques with a single quotient a≠1 repeated on a fixed fraction of vertices. The full nonsquare character transform and exact centered-score identity are inherited from R208. The results for an exact odd-order subgroup coset or a fixed union with the additional square-image clique hypothesis are recognized narrower R209–210 comparators. R214 disposes of bounded short-power mass capture. Prior finite prime and square controls are intentional. The unweighted energy bound, diffuse-multiplicity class and unrestricted PSD problem are separate open obligations without concurrent calls."
+}

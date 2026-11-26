@@ -1,0 +1,122 @@
+{
+  "round": 210,
+  "coordinator_chat": "01a213a7-0105-7cd0-bf48-66803a049473",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-209-acceptance.json",
+    "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+  },
+  "coordinator": {
+    "path": "coordination/round-209.json",
+    "sha256": "5ea8199f9ac1f12c5ecc6ac08d96f2bb1f5a5732a88b732b8747ffc20ca9e371"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-209.md",
+    "sha256": "feb48f5acf02c0309459c04ec4523cfa7c5efa6bf859e62df941d3f07ffc9ba9"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-210-before.json",
+    "sha256": "31a091fb4213e58521278bfcc0885caa531c3af8cae9e0291a2afa8fb03614cc"
+  },
+  "lanes": [
+    {
+      "call_id": "bounded-coset-rectangular-audit",
+      "mission_file": {
+        "path": "coordination/missions/round-210/bounded-coset-rectangular-audit.md",
+        "sha256": "998c70e518f53b6e619e3b9acb7741d9957d4d7ce55d70ee4c524a772e2dfe6a"
+      },
+      "pending_candidate": "research/gpt-bounded-coset-rectangular-audit-210.md",
+      "started_utc_epoch": 1795627845.5985222,
+      "timestamp_role": "Sampled after watchdog allowed launch, immediately before the spawn request.",
+      "session_id": "/root/bounded_coset_rectangular_210",
+      "codex_thread_id": "01a213c2-b32f-7e22-a8a5-28677ffa8529",
+      "session_meta_utc": "2026-11-25T17:30:56.706Z",
+      "model": "gpt-6.2-sol",
+      "context": "fresh fork, no parent turns requested",
+      "status": "completed",
+      "actual_final_utc": "2026-11-25T17:38:15.340Z",
+      "completed_utc": "2026-11-25T17:38:15.416Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-bounded-coset-rectangular-audit-210.md": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282",
+    "research/paley-210-coset-controls.py": "e7ecbe3063278e2f9f2f088a16b483e33762314a65d3fb92c83068d4631f446b"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r210-independent-rnqv62o1/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-bounded-coset-rectangular-audit-210.md": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282",
+      "research/paley-210-coset-controls.py": "e7ecbe3063278e2f9f2f088a16b483e33762314a65d3fb92c83068d4631f446b"
+    },
+    "blind_requested_utc_epoch": 1795628307.55089,
+    "codex_thread_id": "01a213c9-9494-7511-b461-abf799cfe8d2",
+    "blind_report": "research/gpt-isolated-audit-210.md",
+    "blind_prefix_bytes": 5770,
+    "blind_brief_sha256": "9b0c528a6d46f46a2ead03b82083e60f68a2ba2c9c970666f43011acfc89da1e",
+    "blind_sha256": "ffb41ede0865ffd36c7506057ab3fc0dd2948fd44f078d5df74451be40062f7a",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T17:39:28.980Z",
+      "completed_utc": "2026-11-25T17:39:29.079Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "research/round-209-acceptance.json": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d",
+      "coordination/round-209.json": "5ea8199f9ac1f12c5ecc6ac08d96f2bb1f5a5732a88b732b8747ffc20ca9e371",
+      "coordination/checkpoints/round-209.md": "feb48f5acf02c0309459c04ec4523cfa7c5efa6bf859e62df941d3f07ffc9ba9",
+      "coordination/missions/round-210/bounded-coset-rectangular-audit.md": "998c70e518f53b6e619e3b9acb7741d9957d4d7ce55d70ee4c524a772e2dfe6a",
+      "coordination/shared-obligations/round-210-before.json": "31a091fb4213e58521278bfcc0885caa531c3af8cae9e0291a2afa8fb03614cc",
+      "coordination/drafts/round-210-dependency-assessment.json": "e2ec8c69421265fe7c95c49f2ac6d7bd1ed0d2f3ca471a9294e79ca596e3ffe4",
+      "coordination/round-210-inflight.json": "516ee3be24e3ecb56662d7a3df1308006f019876ee439e433779cb8bcaa5860d",
+      "research/round-208-acceptance.json": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3",
+      "research/gpt-odd-subgroup-indicator-deficit-209.md": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0",
+      "research/gpt-isolated-audit-209.md": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8",
+      "research/paley-209-audit-algebra.py": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+      "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    },
+    "math_brief_sha256": "28afed035a19c2ebf1a592ebeb6e3750f19670799d5975cb7d99a3393f34c7dd",
+    "math_requested_utc_epoch": 1795628396.814293,
+    "actual_final_utc": "2026-11-25T18:04:49.739Z",
+    "completed_utc": "2026-11-25T18:04:49.896Z",
+    "final_report_sha256": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe",
+    "independent_program_sha256": {
+      "research/paley-210-audit-replay.py": "4055e01ec5804a9f8ea51db053bc6c4569b79465f97f06ec8c96bee640b9b067"
+    }
+  },
+  "research_replays": [
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-210-coset-controls.py",
+      "exit_code": 0,
+      "source_sha256": "e7ecbe3063278e2f9f2f088a16b483e33762314a65d3fb92c83068d4631f446b",
+      "log_local": "/tmp/paley-r210-paley-210-coset-controls-e7ecbe306327-0.log",
+      "stdout_sha256": "544549bf0b005da7e94852fcdcb9751a4cbf90d124ec82a7682f4686a3d460e6"
+    }
+  ],
+  "final_review": {
+    "coordinator": "01a213a7-0105-7cd0-bf48-66803a049473",
+    "replays": [
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-210-coset-controls.py",
+        "exit_code": 0,
+        "source_sha256": "e7ecbe3063278e2f9f2f088a16b483e33762314a65d3fb92c83068d4631f446b",
+        "log_local": "/tmp/paley-r210-paley-210-coset-controls-e7ecbe306327-0.log",
+        "stdout_sha256": "544549bf0b005da7e94852fcdcb9751a4cbf90d124ec82a7682f4686a3d460e6"
+      },
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-210-audit-replay.py",
+        "exit_code": 0,
+        "source_sha256": "4055e01ec5804a9f8ea51db053bc6c4569b79465f97f06ec8c96bee640b9b067",
+        "log_local": "/tmp/paley-r210-paley-210-audit-replay-4055e01ec580-1.log",
+        "stdout_sha256": "0ddbf35a27ff671cfa6ba3554eac0dfb1023315fde6e1a0d3f66ffbcf1ae7464"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
+}

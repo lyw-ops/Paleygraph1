@@ -1,0 +1,96 @@
+{
+  "round": 215,
+  "accepted_at_utc": "2026-11-26T10:28:57.575318+00:00",
+  "previous": "research/round-214-acceptance.json",
+  "previous_sha256": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-214.json",
+    "sha256": "51299a992d11a92ec6edb3520923e9035d1e8bebdc5335fbd4028080eae6ff6e"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a2142f-253a-7602-a1f2-e27efbf7cd9f following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21647-9d03-72e0-a0e1-869292e6ea61"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21754-c43d-73a0-b858-0f710282e89d"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+    "research/paley-215-quotient-controls.py": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8",
+    "research/gpt-isolated-audit-215.md": "fd819d7db0338c28c37b3afa96d23c94f1802be5f0aadaf754b1b48b7d31ab5c",
+    "research/paley-215-audit-inertia.py": "09139e72986992a067e988b6d825d5fa9cb72fd28658451ce46f7a0782dcaeeb"
+  },
+  "direct_replay_dependency_sha256": {},
+  "context_sha256": {
+    "research/round-214-acceptance.json": "4eb92e3f34d1f623dea0a3abd28b115bdc097f02efd992241b2087b9365fc3d8",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/round-208-acceptance.json": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3",
+    "research/gpt-odd-subgroup-indicator-deficit-209.md": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0",
+    "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/round-211-acceptance.json": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-214.json": "51299a992d11a92ec6edb3520923e9035d1e8bebdc5335fbd4028080eae6ff6e",
+    "coordination/checkpoints/round-214.md": "8bff6597ef79fc0c1f43d0e765306832301d7e0cf655eb56948c3426f8272491",
+    "coordination/missions/round-215/large-quotient-overlap-signed-deficit.md": "bcfcdeb0dbd38fd78db39860937383293832322832c1769617509c1e83527202",
+    "coordination/shared-obligations/round-215-before.json": "aba50759fe3319b940cff4d4a09861e484a2a8d9a1d4cfe75bd65c2212d48ca4",
+    "coordination/shared-obligations/round-215-after.json": "26eda5c01b0633c2c95bf17943bf96d1d4cb8d1e0f658827341399c5bd2a4262",
+    "coordination/drafts/round-215-dependency-assessment.json": "1b2ead394b2bf6115ac831bc808710bfd3183ef2caccb320ac716c2305e36da8",
+    "coordination/drafts/round-215-closeout-assessment.json": "4534454bab935e3444588740e5fcc41af95c5936dd9b8e2432df056f8cc66962",
+    "coordination/round-215-inflight.json": "512ae446413634cdcaaa6dcb86bcad2d3ed2956aa6260c4d05248fd8ff523ae7"
+  },
+  "main_ranked_closeout": [
+    "Keep the rank-two theorem and transport as a new reduction. They exclude a second small direction and establish a first minimum gap under the stated fixed margins.",
+    "Test the antipodal case a=−1 in primes p≡1 mod 8 on actual D=X∪(−X)⊂Q with unboundedly many pairs. Use the paired absolute row sums as the first discriminating test, then the true signed sectors or normalized cross-Gram if it fails.",
+    "Retain larger unions, other orbit orders, long chains, diffuse energy, and unrestricted completion as separate open obligations."
+  ],
+  "proof_scope": [
+    "For primes p≡1 mod 4, N the nonsquares, Q the nonzero squares, n=(p−1)/2, and M(z,x)=χ(z−x) on N×Q, let G_S=M_{:,S}^T M_{:,S}. For any S⊂Q with s≥2, the two smallest real eigenvalues sum to at least 2d_p(s), where d_p(s)=n−(2s/3−1)(1+√p). The sharp projection input is Σ_ij |P_ij|≤4s/3 for real rank-two orthogonal projections. Hence for actual cliques K in the mission window, liminf λ₂(G_K)/p≥1/2−√2/3.",
+    "Let (1/2−ε)√p≤k=|K|, k(k+1)≤n, with fixed small ε>0 and K⊂Q an actual local clique. For any square a≠1, S=K∪aK and any real unit v on K, E=||Mv||²≥[d_p(|S|)]₊(1−|⟨v,U_av⟩|). Under |S|≤(3/4−δ)√p with fixed δ>0, a cofinal near-null vector becomes invariant up to sign and concentrates on both overlaps. With a fixed integer L, if the total support on complete cycles or open chains longer than L is at most (1/2−κ)√p vertices for fixed κ>0, the first eigenvalue has a uniform positive gap after division by p. R208 full rank covers finitely many smaller eligible primes.",
+    "For bounded multiplier order d, under the same union margin, any near-null vector concentrates on complete orbits and the chosen real sign sector σ^d=1. With representatives x_i its exact Gram in the unit orbit basis is H^σ_ij=Σ_{t=0}^{d−1}σ^t G_{x_i,a^t x_j}. This is a reduction to the remaining sector minima, with arbitrary signs across orbits.",
+    "When an overlap complement has size at most (1/2−κ)√p, a near-null unit vector has asymptotic mass at least κ/(1+κ) on that overlap. The finite p=73 minimum eigenspace has a vector with zero overlap mass at η=1/2 and normalized eigenvalue 32/73. This disproves the all-minimizer finite proxy. Its minimum also has other vectors with positive overlap mass.",
+    "For B=nI−G_K and disjoint internal quotient pairs, subtracting the sum of determinant-over-trace of each two-row Gram from ||B||_F² gives an upper bound J_a on ||B||op². Exact examples at 61² and 71² distinguish this budget from raw Frobenius. No cofinal prime margin for J_a/n² is established.",
+    "Over q=r² for odd prime r, the full subfield clique has an exact null indicator outside the numerical prime upper window. Within the subfield, arbitrary subsets with k/r→c have normalized minimum tending uniformly to (1−c)/2 by the R211 signed operator estimate, in both odd root classes. The half-subgroup invariant example requires r≥5 for a nonidentity multiplier and meets the lower size cutoff once r≥1/(2ε).",
+    "Both exact checkers replayed. The finite census uses ε=1/20, η=1/2 and an additional m≥2 filter at nine listed primes. It is a census of that filtered class. At p=13 the independent audit gives the eligible m=1 example {1,4} with Gram spectrum (4,8). The independent inertia check at exact 16 settles the order-four q=49 endpoint."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The uniform first-eigenvalue gap for arbitrary fixed η>0 remains open. A linear quotient contributes order k² to the energy, and divergent normalized energy only implies unbounded maximum multiplicity from counting. No implication between the two regimes is established here.",
+    "The union two-smallest sum and the union λ₂ lower bound are equivalent up to constants because the Gram is PSD. Both remain open beyond the R215 cutoff, and even a larger union gap leaves near-invariant sign sectors. Bounded-order large cores and growing-order long chains remain open in general.",
+    "Editing only the two reciprocal quotient diagonals saves at most 2(1+√p)=o(p) in operator norm. Occupancy alone supplies neither a uniform loss in signed autocorrelation nor a determinant-over-trace saving on the other columns.",
+    "The general signed near-null problem for high-energy prime cliques, unrestricted prime PSD saving below p/8, and ordinary prime theta remain open."
+  ],
+  "independent_review": {
+    "authority": "Independent GPT Codex CLI gpt-6.2-astra, with the zero-tool assessment locked before dispatch disclosure, followed by a mathematical audit.",
+    "mathematics": "Confirmed the signed nonsquare Gram identity, Hasse normalization, real rank-two bound, transport and path estimates, bounded-order sector normalization, row budget and R211 shifted diagonal estimate.",
+    "finite": "Independent all-row Gram construction and integer symmetric inertia reproduced every displayed table and handled the exact q=49 endpoint. The extra finite m≥2 census filter and the r=3 singleton qualification are recorded separately.",
+    "strategic": "The antipodal case is distinct from the R209–R210 coset results. The audit identified the exact cross-Gram equivalence and a cheaper sufficient paired absolute row test. Compression alone supplies no new uniform estimate.",
+    "primary_input": "Andrew Sutherland, MIT 18.783 Fall 2023, Lecture 7, Theorem 7.3, https://math.mit.edu/classes/18.783/2023/LectureNotes7.pdf"
+  },
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-215-quotient-controls.py",
+      "exit_code": 0,
+      "source_sha256": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8",
+      "log_local": "/tmp/paley-r215-research-replay-2e33665de0c9.log",
+      "stdout_sha256": "c203c4e81317fec14aef36e936dcee70de0864c6b93cc6cb29d6530033148026"
+    },
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-215-audit-inertia.py",
+      "exit_code": 0,
+      "source_sha256": "09139e72986992a067e988b6d825d5fa9cb72fd28658451ce46f7a0782dcaeeb",
+      "log_local": "/tmp/paley-r215-paley-215-audit-inertia-09139e729869-1.log",
+      "stdout_sha256": "d2bbe6a102973490c0123e7ab801cae6c38e78e7abfdf1d0be1e3f316a0cfffd"
+    }
+  ]
+}

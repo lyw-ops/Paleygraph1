@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T18:06:32.706859Z",
+  "prepared_by": "Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473",
+  "coordinator": "coordination/round-210.json#next_calls",
+  "coordinator_sha256": "03ead7cb359c3a4509ebcec1bc6665e01a739d191fa2501440fab06228bb2f59",
+  "call_ids": [
+    "weighted-clique-trace-second-moment"
+  ],
+  "routes": {
+    "r211/weighted-clique-trace-second-moment": {
+      "question": "Do there exist fixed positive epsilon, eta and finite A such that on all sufficiently large eligible prime local cliques K with k≥(1/2−epsilon)√p and unweighted multiplicative energy exceeding A k², the squared Frobenius norm of the off-diagonal signed cubic trace matrix is at most (1−eta)p²? Otherwise give a substantive obstruction or a new bound on a class not already ruled out.",
+      "scope": "Use tau(a)=sum_t chi(t(t−1)(t−a)) for a≠1, m_K(a)=|K∩aK|, and the centered objective. Weighted sum Σ_{a≠1}m_K(a)tau(a)^2 equals the squared Frobenius norm of the zero-diagonal trace block; verify exact b+sqrt(1−eta)p/8 transfer and treat all k within the real prime clique bound. Try the actual clique difference constraints together with joint trace multiplicities/Legendre family symmetries, or an appropriate prime-field trace or incidence calculation; do not assume uniform distribution of tau(a) in the quotient multiset. Distinguish multiset repetitions m_K(a), signed spectrum, and weighted energy. Reproduce exact finite scores/weighted moments for mathematically informative actual prime cliques and both square controls plus 125; state which controls test prime necessity. No certification of the asymptotic target from exhaustive finite cases or from an unconstrained surrogate. Compare the actual functional with the corrected R207 symmetric-square Mellin traces, including the singular diagonal and trivial frequency; you may try a Fourier, additive incidence or trace-geometric approach, but record constants, surviving high-energy regimes, and every inherited input. If low energy is easier, do not present that as new uniform progress without a strictly stronger quantitative bound or subclass. Restrict the required estimate to the residual set above the fixed unweighted energy budget A, using the already accepted R208 fixed-budget loss on its complement. A stronger bound covering all large cliques is welcome but is not necessary to settle this sufficient test.",
+      "remaining": "General high-energy prime cliques without these hypotheses remain. Seek a uniform fixed deficit below p² for the squared Frobenius norm of the signed trace block, combining it with the existing small-clique bound."
+    }
+  },
+  "candidate_ids_by_call": {
+    "weighted-clique-trace-second-moment": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One selected research lane. R209 and R210 research and independent reviews are complete; no parallel route is active. The weighted Frobenius moment was already proposed but not proved in the R208 audit and recovered in R210 as the next test for supports outside the size and fixed energy gaps. Recognized predetermined inputs are the R208 Hasse and fixed budget exclusions, the R207 corrected symmetric-square trace and Mellin calculation, the R201 objective and square extremizers, and exact square and 125 comparators. R207 concerns an unweighted Mellin spectrum and not the clique-restricted moment. The unweighted quotient-energy bound and the unrestricted PSD objective are separate unresolved estimates; neither is separately dispatched. No shared cand ID across simultaneous lanes."
+}

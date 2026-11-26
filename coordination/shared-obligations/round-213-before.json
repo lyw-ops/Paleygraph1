@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T18:57:13.586838Z",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5",
+  "coordinator": "coordination/round-212.json#next_calls",
+  "coordinator_sha256": "84aef86a1688c29de38ad9e4824a27049db699dc5c2f74b2440e398fc8771904",
+  "call_ids": [
+    "signed-translated-interval-columns"
+  ],
+  "routes": {
+    "r213/signed-translated-interval-columns": {
+      "question": "Can the signed rectangular deletion estimate of R212 extend uniformly from bounded multiplicative short-power images anchored at zero to arbitrary affine intervals of the same length? Specifically, for fixed C,c>0, K an actual prime local clique with k≥c√p, and U⊂K∩d{a+t: 1≤t≤C√p}, d∈F_p^×, a∈F_p arbitrary, is the zero-diagonal signed block T_{K,U}, T_xy=τ_p(y/x), uniformly o(p)?",
+      "scope": "Use p prime with p≡1 mod 4, local cliques in the nonzero squares, k(k+1)≤(p−1)/2, and the signed Legendre cubic trace, with diagonal zero and exact centered block. First study affine intervals (exponent one) and a single shift; arbitrary shifts and multipliers vary with p. Check fixed FKMS arXiv:2511.09459v4, Theorem 1.3(2) and the proof of Proposition 7.1 against the actual parameter ranges and interval-dependent collision count; an interval-length substitution needs a proof. Bounded unions follow from the triangle inequality if constants are uniform. Demonstrate the geometric distinction from the R212 cover, check prime interval wrap and removal of zero, and verify a finite actual prime translated-interval block. Keep the R212 square and 125 controls for normalization and scope, with no use of the prime theorem in extensions. If a general shifted-support claim breaks, isolate an actual collision obstruction and distinguish loss of that argument from a counterexample to the signed estimate.",
+      "remaining": "On actual square-root-size, high-energy prime local cliques outside the covered classes, rule out real unit near-null vectors for the nonsquare-row transform ||M_{:,K}v||²=o(p), equivalently cofinal signed top at p/8 within that clique class."
+    }
+  },
+  "candidate_ids_by_call": {
+    "signed-translated-interval-columns": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One selected lane and no active earlier research or audit. The new obligation is the shifted-support bilinear estimate for a single affine prime interval and its interval-dependent collision count. It depends on the R212 rank-two signed deletion, mass-transfer and reused finite controls; the comparisons with R211 weighted coverage and R212 signed coverage will use their stated hypotheses. FKMS v4 as pinned proves its stated dyadic interval case. Arbitrary support shifts are unverified. The open arbitrary-clique nonsquare-transform lower bound and the unrestricted PSD criterion are not calls in this batch. No concurrent shared candidate."
+}

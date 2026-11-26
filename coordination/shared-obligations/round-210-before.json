@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T17:30:41.525853Z",
+  "prepared_by": "Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473",
+  "coordinator": "coordination/round-209.json#next_calls",
+  "coordinator_sha256": "5ea8199f9ac1f12c5ecc6ac08d96f2bb1f5a5732a88b732b8747ffc20ca9e371",
+  "call_ids": [
+    "bounded-coset-rectangular-audit"
+  ],
+  "routes": {
+    "r210/bounded-coset-rectangular-audit": {
+      "question": "Does the R209 referee’s rectangular-matrix argument give a uniform asymptotic size loss for each fixed orbit budget B on all p≡5 mod 8 prime local cliques K whose squaring image is a clique and whose disjoint doubling U=±K is a union of at most B cosets of G≤Q?",
+      "scope": "Start from the R209 independent audit section Referee extension and next task. With h≤B orbits, g=|G|, u=hg, N=(p−1)/g and M=h²g, verify the exact normalization of repetition energy for nonsquare c and the elements (u_i+cu_j a)^g, the degree bound in T=c^g, the root count, signs and coefficient-window indices, full column rank at T=0 for B(W)^(−u), and the rational zero-derivative step in prime characteristic. Address all fixed h (or explicitly a genuine subclass), both signs N−M, inclinations to use a prescribed minor, a uniform gap for fixed B versus a pointwise or subsequence statement, and any small-parameter exceptions. Prefer an explicit epsilon(B) if justified, but do not assume it. Independently reproduce the two-orbit actual control and the three-orbit singular-minor control; add an independently computed representative if useful. Explain why the accepted R209 bound and square/125 controls do not certify this extension. Distinguish squared-image closure and exact bounded orbits from divergent energy. Do not infer any conclusion for general PSD or the original theta problem.",
+      "remaining": "General high-energy large prime cliques and all witnesses outside the accepted odd-order coset class remain. Independently verify the referee’s proof for genuine bounded unions under square-image closure (p=5 mod 8); then test the weighted Frobenius norm on general large high-energy prime cliques. Unweighted quotient energy is a separate sufficient test."
+    }
+  },
+  "candidate_ids_by_call": {
+    "bounded-coset-rectangular-audit": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One proposed validation lane; R209 research and its two-stage independent audit are both complete and no other route is active. The source theorem is the R209 referee extension, not its already accepted one-orbit result. Mixed additive energy and the root-count certificate deliberately depend on R209; the derivative and rectangular full-column-rank argument are new. Exact actual two-coset (853,6,2) and algebraic singular first minor (397,6,3) are already attested by the R209 referee program, so R210 must reproduce them independently, not count them as new R210 discoveries; the former exercises genuine multiple orbits and the latter does not certify cliquehood. R208 square fields and 125 are inherited scope controls only. The later weighted Frobenius second moment depends on a different statement for general high-energy cliques, not on this proof or its computations, and is not being dispatched. No concurrent shared cand estimate."
+}

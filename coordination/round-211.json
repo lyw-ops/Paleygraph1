@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "round": 211,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-210-acceptance.json",
+      "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+    },
+    "current": {
+      "path": "research/round-211-acceptance.json",
+      "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "Clique-supported duals of the free completion",
+      "effect": "weakened",
+      "before": "Previously accepted losses applied below the size window, at fixed energy budgets or on specific multiplicative coset structures.",
+      "after": "A new subclass with enough vertices covered by bounded short-power images has a uniform trace moment loss even at divergent unweighted energy. Square fields disprove extension based on the numerical prime size bound alone.",
+      "remaining": "General large high-energy prime clique supports with insufficient short-power coverage remain; no theorem presently allows deduction of enough coverage from high energy.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-weighted-clique-trace-second-moment-211.md",
+          "sha256": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989"
+        },
+        {
+          "path": "research/gpt-isolated-audit-211.md",
+          "sha256": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2"
+        },
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "Unrestricted prime completion",
+      "effect": "unchanged",
+      "before": "Even gaps for specified clique families did not upper-bound general feasible PSD duals.",
+      "after": "The new moment controls a further proper clique family, and the square comparison shows a high absolute second moment need not imply a large signed score.",
+      "remaining": "cand:free-codegree-prime-saving requires a uniform bound for the full PSD cone or an actual cofinal prime saturating witness.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-weighted-clique-trace-second-moment-211.md",
+          "sha256": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989"
+        },
+        {
+          "path": "research/gpt-isolated-audit-211.md",
+          "sha256": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2"
+        },
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary theta of the local prime graph",
+      "effect": "unchanged",
+      "before": "Both sharp ordinary theta sides remained open.",
+      "after": "The above is a result for a witness class of a sufficient completion criterion; it proves neither theta side.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes remain open, as do fixed gain matching and conflict theta.",
+      "evidence": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/gpt-weighted-clique-trace-second-moment-211.md",
+          "sha256": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989"
+        },
+        {
+          "path": "research/gpt-isolated-audit-211.md",
+          "sha256": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2"
+        },
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test an auditable upper step-function bound for the high-energy prime clique trace distribution rather than reassigning the same centered moment. Use nested upper-tail counts with actual quotient multiplicities and preserve the within-bin moment and signed spectrum to diagnose a failure.",
+  "next_calls": [
+    {
+      "id": "clique-trace-tail-counts",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "For residual large, high-energy local prime cliques not already controlled by the R211 short-power cover (or R209–210), can the sum of the three ordered-pair counts N_j(K)=#{(x,y) in K²:x≠y, tau_p(y/x)²>j p}, j=1,2,3, be kept uniformly below (1−delta) k(k−1) for some fixed delta>0?",
+      "why_now": "The count bound is a concrete sufficient test for the weighted Frobenius gap, with observable stepwise losses. R211 distinguishes square-field obstruction, artificial Frobenius failure, and signed saturation. R211 Type II handles one structured input, not general clique-weighted tails. Do not treat this stronger discretization as necessary.",
+      "scope": "Use p prime with p≡1 mod 4, K a local clique, k≥(1/2−epsilon)√p and fixed normalized unweighted energy cutoff excluded by R208; preserve the exact HP upper size constraint k(k+1)≤(p−1)/2. Use ordered counts with full quotient multiplicity, strict thresholds, and tau as the signed Legendre cubic sum; no diagonal terms. Verify W/p≤k(k−1)+ΣN_j and its conversion into a uniform moment gap. Seek an estimate using actual clique constraints or precise admitted subfamilies, not unrestricted Sato–Tate or substitution of low-order Fourier moments. Include finite actual prime cliques, both square-root classes in the shrunk numerical size window and 125, and distinguish behavior at exact thresholds. If counts are large, compute exact within-bin sums and signed block top for actual meaningful comparisons. Numerical data cannot decide the cofinal prime claim.",
+      "if_yes": "The sufficient loss excludes the residual clique-supported witnesses when combined with R208–211, but does not control arbitrary feasible PSD rows or establish ordinary theta.",
+      "if_no": "An actual cofinal counterexample to the coarse count does not refute the weighted estimate. Distinguish within-bin slack, a real weighted obstruction, and the even stronger signed witness question before switching routes.",
+      "if_inconclusive": "Identify a precise missing joint estimate at the actual scale or a genuinely enlarged verified class. Do not repeat the same moment after failure of a strict tail estimate; if binning itself is weak, switch to a signed spectral test.",
+      "inputs": [
+        {
+          "path": "research/round-211-acceptance.json",
+          "sha256": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049"
+        },
+        {
+          "path": "research/round-210-acceptance.json",
+          "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+        },
+        {
+          "path": "research/gpt-weighted-clique-trace-second-moment-211.md",
+          "sha256": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989"
+        },
+        {
+          "path": "research/gpt-isolated-audit-211.md",
+          "sha256": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2"
+        },
+        {
+          "path": "research/paley-211-audit-exact.py",
+          "sha256": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

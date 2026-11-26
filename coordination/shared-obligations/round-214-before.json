@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-25T19:15:08.485069Z",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5",
+  "coordinator": "coordination/round-213.json#next_calls",
+  "coordinator_sha256": "d7334c3b04ee9404b47ad4dedeae9f83f6ebcf05e2064d9c9b8726329b8403f4",
+  "call_ids": [
+    "prime-quadratic-image-clique-intersection"
+  ],
+  "routes": {
+    "r214/prime-quadratic-image-clique-intersection": {
+      "question": "Fix C>0, N=⌊C√p⌋. For primes p≡1 mod 4, can an actual local clique K contain a fixed positive fraction of √p vertices from any d{t²:1≤t≤N}? Equivalently test uniform subcritical clique occupancy on the short quadratic image. A sufficient analytic test is λ_max(A_N)=o(√p) for the real symmetric matrix A_ts=χ(t−s)χ(t+s), t,s∈[1,N], with zero diagonal.",
+      "scope": "Use p prime, p≡1 mod 4, nonzero-square local clique, fixed C and arbitrary d; for large p, 2N<p, the quadratic map is injective on the range, and if the intersection is nonempty d must be square. Distinct captured vertices then have χ(t−s)χ(t+s)=1. Preserve weighted signs and the true two-variable range. R213 Fourier/linear-phase mixed Burgess only bounds the difference kernel, and FKMS requires a non-solvable sheaf. Seek either a valid fixed saving or a direct occupancy estimate independent of the operator bound. Compare an actual square-root subfield (t chosen from pairwise non-antipodal nonzero elements, in both odd-root classes) and finite actual primes; retain 125 only as a finite arithmetic comparator if used. A cofinal obstruction to the sufficient spectral estimate alone does not exhibit large occupied cliques. If unable to obtain a quantitative saving, identify the precise weighted sum and scale missing.",
+      "remaining": "For the signed general prime clique problem rule out cofinal near-null nonsquare transforms on actual residual high-energy cliques. For the bounded-cover method test if a first nonlinear short image can meet an actual clique in ≫sqrt(p) vertices. The latter is a method-feasibility question."
+    }
+  },
+  "candidate_ids_by_call": {
+    "prime-quadratic-image-clique-intersection": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "A single research lane. The R213 completed audit identifies the actual quadratic-image occupancy as the first nonlinear test. It inherits the R212 signed deletion and delocalization implication and the R213 affine occupancy proof as a contrast in analytic mechanism. Its finite p=457 starting point is an intentional inherited comparator. The new two-factor signed kernel and/or positive-principal-set estimate is a different obligation from the one-variable difference kernel and different from ruling out an actual cofinal near-null nonsquare Gram vector. No overlapping active research or shared candidate."
+}

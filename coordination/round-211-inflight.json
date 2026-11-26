@@ -1,0 +1,129 @@
+{
+  "round": 211,
+  "coordinator_chat": "01a213a7-0105-7cd0-bf48-66803a049473",
+  "dispatch_status": "Research and the two-stage independent audit completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-210-acceptance.json",
+    "sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163"
+  },
+  "coordinator": {
+    "path": "coordination/round-210.json",
+    "sha256": "03ead7cb359c3a4509ebcec1bc6665e01a739d191fa2501440fab06228bb2f59"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-210.md",
+    "sha256": "ce564d272b933f00c608dd2461a34e130f380b33eb36a998f82c556ace973de4"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-211-before.json",
+    "sha256": "95ac9fc7f61bb22f81e5befbb64f782c3533b77b743090227254370a590a55e7"
+  },
+  "lanes": [
+    {
+      "call_id": "weighted-clique-trace-second-moment",
+      "mission_file": {
+        "path": "coordination/missions/round-211/weighted-clique-trace-second-moment.md",
+        "sha256": "ee6f10999e0369da191d9d25dd4c2449fbc822bb46be760ddd91d9ee36d9bd14"
+      },
+      "pending_candidate": "research/gpt-weighted-clique-trace-second-moment-211.md",
+      "started_utc_epoch": 1795629997.192978,
+      "timestamp_role": "Sampled after watchdog allowed launch, immediately before the spawn request.",
+      "session_id": "/root/weighted_clique_trace_211",
+      "codex_thread_id": "01a213e3-9190-7620-9774-03a1b7c67dc8",
+      "session_meta_utc": "2026-11-25T18:06:50.787Z",
+      "model": "gpt-6.2-sol",
+      "context": "fresh fork, no parent turns requested",
+      "status": "completed",
+      "actual_final_utc": "2026-11-25T18:19:42.915Z",
+      "completed_utc": "2026-11-25T18:19:42.986Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/paley-211-weighted-check.py": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82"
+  },
+  "isolated_audit": {
+    "provider": "New GPT Codex CLI session, dedicated source packet",
+    "model": "gpt-6.2-astra",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r211-independent-vrqgyjb0/sources",
+    "phase": "complete",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+      "research/paley-211-weighted-check.py": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82"
+    },
+    "blind_requested_utc_epoch": 1795630801.024322,
+    "codex_thread_id": "01a213ef-a0b4-7c73-a3e9-73b25c8a6429",
+    "blind_report": "research/gpt-isolated-audit-211.md",
+    "blind_prefix_bytes": 5694,
+    "blind_brief_sha256": "d05b37eb93e05139673fc628ae4894d1fe34be80449fae54705b56721d64aae3",
+    "blind_sha256": "bbb4280bbe34d654d22a502c12f0b0282909df478436b54b8daef14bd5a53b4d",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-25T18:21:03.200Z",
+      "completed_utc": "2026-11-25T18:21:03.375Z"
+    },
+    "blind_input_check": "The phase-one user prompt reproduced only the project working instructions, workflow, and the frozen research files in frozen_packet_sha256. Actual rollout contains no tool call. No current dispatch materials were supplied.",
+    "unlocked_packet_sha256": {
+      "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+      "coordination/round-210.json": "03ead7cb359c3a4509ebcec1bc6665e01a739d191fa2501440fab06228bb2f59",
+      "coordination/checkpoints/round-210.md": "ce564d272b933f00c608dd2461a34e130f380b33eb36a998f82c556ace973de4",
+      "coordination/missions/round-211/weighted-clique-trace-second-moment.md": "ee6f10999e0369da191d9d25dd4c2449fbc822bb46be760ddd91d9ee36d9bd14",
+      "coordination/shared-obligations/round-211-before.json": "95ac9fc7f61bb22f81e5befbb64f782c3533b77b743090227254370a590a55e7",
+      "coordination/drafts/round-211-dependency-assessment.json": "2050cf74aa4f9fbed68e3d4a098c7f007e0555388d2252f176cdf940417952b0",
+      "coordination/round-211-inflight.json": "4ff44522ea1e5bd5bce7d9cc6502fe47460f07534f6ee6aeecd8b2e566a80882",
+      "research/round-209-acceptance.json": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+      "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+      "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "research/gpt-bounded-coset-rectangular-audit-210.md": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282",
+      "research/gpt-isolated-audit-210.md": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe",
+      "research/gpt-dense-codegree-square-207.md": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36",
+      "coordination/checkpoints/round-207-laurent-correction.md": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d",
+      "references/mellin331.pdf": "af8a4d93b7795a046480949464621224424060e16d26a3fcca3bcecf12d0aa14",
+      "references/mellin331.txt": "d24074ed1a152ad4c13e5ea82e982850f53a0ddd2b9abf838e597a4ff75469ce",
+      "references/hanson-petridis.pdf": "0533504dc1baf95fa23b3b365376641bd76de1fdd03e3d163f231b7539a1437f",
+      "references/hanson-petridis.txt": "361181f47d823210adf6a74733473440b2e4576674b9050fb21112f2453c4cdf",
+      "references/fkms-2511.09459v4.pdf": "c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be"
+    },
+    "math_brief_sha256": "ab7712c97be7dc458dd5f488f507a02cb8bf6791c69dddce358b9f2587c6d64c",
+    "math_requested_utc_epoch": 1795630880.432796,
+    "actual_final_utc": "2026-11-25T18:29:52.722Z",
+    "completed_utc": "2026-11-25T18:29:52.789Z",
+    "final_report_sha256": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2",
+    "independent_program_sha256": {
+      "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600"
+    }
+  },
+  "research_replays": [
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-211-weighted-check.py",
+      "exit_code": 0,
+      "source_sha256": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82",
+      "log_local": "/tmp/paley-r211-paley-211-weighted-check-aa043ce17f83-0.log",
+      "stdout_sha256": "11ca7e30bb275888712ec153640836f7ed0e4204be1e9f5a342360a92ed3ff13"
+    }
+  ],
+  "final_review": {
+    "coordinator": "01a213a7-0105-7cd0-bf48-66803a049473",
+    "replays": [
+      {
+        "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-211-weighted-check.py",
+        "exit_code": 0,
+        "source_sha256": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82",
+        "log_local": "/tmp/paley-r211-paley-211-weighted-check-aa043ce17f83-0.log",
+        "stdout_sha256": "11ca7e30bb275888712ec153640836f7ed0e4204be1e9f5a342360a92ed3ff13"
+      },
+      {
+        "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-211-audit-exact.py",
+        "exit_code": 0,
+        "source_sha256": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600",
+        "log_local": "/tmp/paley-r211-paley-211-audit-exact-26eaca807768-1.log",
+        "stdout_sha256": "1feede58a2aca14900dc265436c5bc660e74b49741dd5472ae58b7148d1eb00c"
+      }
+    ],
+    "evidence": "Actual final and task-complete events verified for research and both independent referee phases. The first audit output was locked verbatim without tool calls, before the dispatch records and prior sources were copied to the isolated packet. The finalized programs were replayed from their frozen bytes."
+  }
+}

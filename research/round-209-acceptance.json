@@ -1,0 +1,103 @@
+{
+  "round": 209,
+  "accepted_at_utc": "2026-11-25T17:29:55.872214+00:00",
+  "previous": "research/round-208-acceptance.json",
+  "previous_sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-208.json",
+    "sha256": "b1089b536ad5fa8a3704f63bb0aeb82639fd92a1785b5778219699f8ca9a0469"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473 following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-sol",
+      "thread": "01a213a7-eb53-7b23-8956-52e3e71365b3"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a213b6-5c44-7a93-ab7e-27625584d96e"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-odd-subgroup-indicator-deficit-209.md": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0",
+    "research/paley-209-subgroup-check.py": "bd932ac67cf174575931841c55afc737a70244f9e94e9d03cca874c49cd63211",
+    "research/paley-209-subgroup-hankel.py": "68bb7d227db0bf8b15604346ec58421b151e8167cdac1261060091cfbaf92214",
+    "research/gpt-isolated-audit-209.md": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8",
+    "research/paley-209-audit-algebra.py": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6",
+    "research/paley-209-audit-fields.py": "4a24f3ca127f0aa59ba4121a9d3e805495849f904fe11cfba6bea9a88181a92c"
+  },
+  "direct_replay_dependency_sha256": {},
+  "context_sha256": {
+    "research/round-208-acceptance.json": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3",
+    "research/round-207-acceptance.json": "cbe38511929ed938b0982d9d66b2d1e7fd5dd7dc322b42f51dfefb7e6d07a8ab",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/native-claude-weighted-hp-feasibility-195.md": "f838a5e41bd07fd77d3d4a0f12462afebcce08037f6abcba9017adfe50ed1bd7",
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-208.json": "b1089b536ad5fa8a3704f63bb0aeb82639fd92a1785b5778219699f8ca9a0469",
+    "coordination/checkpoints/round-208.md": "893ffea1b992e8e6734f4970998f1f70c18eeb85bcea816a002a81359e2c546d",
+    "coordination/missions/round-209/odd-subgroup-indicator-deficit.md": "c505499d38da7f7ab69eed0470bded992b76ce199f3b333f022d39ca7768b790",
+    "coordination/shared-obligations/round-209-before.json": "63333758ac59da6fac2f2a3a3e5a18008801234c02d5a21c89993505f16f1f99",
+    "coordination/shared-obligations/round-209-after.json": "ff40620226d5b50ff15d3b212d229ca5025f5858079b24b46d09df16b6f0af9f",
+    "coordination/drafts/round-209-dependency-assessment.json": "e6dbfef4b9872739ef55c93aea501a67d1c8daba789d1f53459728bfd221b4dd",
+    "coordination/drafts/round-209-closeout-assessment.json": "4a88d9839d44f8241f6d75882f59076d636e8ded679ed0fd3a94fa2193318fb1",
+    "coordination/round-209-inflight.json": "2f6c2bdda55a8e3105c775ed7475e6068f7a776c06c46a1b591a6465604ddd6c"
+  },
+  "main_ranked_closeout": [
+    "The remaining odd-order subgroup-clique coset obstruction is excluded for all eligible primes. The one-orbit proof gives a strict size coefficient at primes 5 mod 8 and therefore a fixed signed objective gap.",
+    "Independently audit the referee’s new rectangular-matrix extension to genuine bounded coset unions under square-image closure at primes 5 mod 8. Do not accept it by association with R209. Afterward prioritize the weighted trace second moment on general large high-energy cliques."
+  ],
+  "proof_scope": [
+    "For a prime p=5 mod 8 and odd-order multiplicative L⊂Q with square differences for distinct points, put m=2|L|, N=(p−1)/m. If p>13801, either m≤10 or 15m²≤14(p−1)+110m. For nonsquare c, the mixed additive collision energy of U=±L and cU is m²+m[r_U(2c)+r_U(2/c)]; exactly dichotomous nonsquare difference multiplicities give an average excess of at most 2(m−2)/N over the N/2 quotient parameters. The low-excess values are roots of a 4×4 Hankel determinant of degree at most 4(max(N−m,0)+7), nonzero at parameter zero over the prime field. Combining the lower and upper counts proves the finite inequality and rules out size m∼√p.",
+    "The normalized centered-codegree score of the indicator on L has limsup at most √(14/15)/8. The leakage identity yields liminf ||Mv||²/p ≥ (1−√(14/15))/2 for unit indicators. R208 separately controls arbitrary nontrivial character modes in the 5 mod 8 class and all odd-order subgroup clique cosets in the 1 mod 8 class. Combining the classes, odd-order subgroup clique cosets with arbitrary real or complex weights have a uniform asymptotic gap below 1/8.",
+    "Exact small-field scalar controls distinguish the p=37 indicator −28/333 (other modes 14/333) from the full completion. For the even-order subfield groups at 25 and 49 their leakage vanishes, with scores −1/100 and 19/1176 respectively; 49 full optimum 73/1176 is a different value. The p=5 extension of order 125 is not in prime scope. The exact scan through 10^6 covers 19,623 eligible primes; among 2,996 candidate orders reaching 0.4√p after the elementary size cutoff only (p,k)=(37,3) is a clique. Both genuine and synthetic cases separately test the collision and Hankel identities."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No bound for general large high-energy prime cliques, even-order subgroup models in the remaining residue class or general feasible PSD duals follows. Large energy does not force square-image closure or any exact stabilizer. The referee’s bounded-union extension uses full rectangular rank rather than one fixed minor and is a candidate awaiting separate review.",
+    "Free-completion prime saving, fixed-proportion matching and conflict-theta milestones, and the ordinary theta limit (ETH Problem 26) remain open. The finite scans are evidence only, not an all-prime proof."
+  ],
+  "independent_review": [
+    "The isolated GPT referee completed a no-tool dependency assessment before receiving mission, baseline checkpoints or launch data. Its output was verified against the actual final and locked by hash. In the second phase the same independent referee derived the centered signed score, mixed collision average, deterministic root count and exact uniform case split. It obtained a separate product-of-factorials formula for the 4×4 Hankel determinant at zero.",
+    "The referee independently reproduced the 10^6 prime scan and scalar controls with different prime sieving, subgroup tests, extension field presentations and exact polynomial methods. The two referee programs use no worker code. Both research programs and both referee programs were replayed by the coordinator. The R208 full SDP comparisons were inherited, not newly replayed by this audit.",
+    "The referee found no mathematical correction to the submitted theorem. The optional one-shift result is jointly due to Ilya Shkredov and Ilya Vyugin (arXiv:1102.1172, Corollary 1.2); the R209 size argument does not use it. The frozen worker report remains unchanged. The referee also proposed a distinct rectangular nonvanishing proof for a bounded union of cosets; it remains an independently unreviewed candidate, not accepted by this record."
+  ],
+  "replay_checks": [
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-subgroup-check.py --prime-bound 1000000",
+      "exit_code": 0,
+      "source_sha256": "bd932ac67cf174575931841c55afc737a70244f9e94e9d03cca874c49cd63211",
+      "log_local": "/tmp/paley-r209-paley-209-subgroup-check-bd932ac67cf1-0.log",
+      "stdout_sha256": "5ef2a373fe7200ec553e266ec8806635d8ac4acecd12e15281a838017bde1af3"
+    },
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-subgroup-hankel.py",
+      "exit_code": 0,
+      "source_sha256": "68bb7d227db0bf8b15604346ec58421b151e8167cdac1261060091cfbaf92214",
+      "log_local": "/tmp/paley-r209-paley-209-subgroup-hankel-68bb7d227db0-1.log",
+      "stdout_sha256": "fd13239b7d1b7eaa469bcb2870ee4f6d1284c12fd4c8564fa980d75524afde2c"
+    },
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-audit-algebra.py",
+      "exit_code": 0,
+      "source_sha256": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6",
+      "log_local": "/tmp/paley-r209-paley-209-audit-algebra-8d09ff8812d7-2.log",
+      "stdout_sha256": "5c4d20f15024d59617ff9a130298ca7d8ad156aa3f7da73cb3a67a119db83445"
+    },
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-209-audit-fields.py --limit 1000000",
+      "exit_code": 0,
+      "source_sha256": "4a24f3ca127f0aa59ba4121a9d3e805495849f904fe11cfba6bea9a88181a92c",
+      "log_local": "/tmp/paley-r209-paley-209-audit-fields-4a24f3ca127f-3.log",
+      "stdout_sha256": "ad34210d419705c773c880b317202bd68913e9198b0877f520bff6e0f3b55cdd"
+    }
+  ]
+}

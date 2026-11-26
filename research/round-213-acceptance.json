@@ -1,0 +1,102 @@
+{
+  "round": 213,
+  "accepted_at_utc": "2026-11-25T19:14:54.356791+00:00",
+  "previous": "research/round-212-acceptance.json",
+  "previous_sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-212.json",
+    "sha256": "84aef86a1688c29de38ad9e4824a27049db699dc5c2f74b2440e398fc8771904"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21411-e1de-7ee3-ae9c-13a739fe622d"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21418-76d0-7dc1-bcc8-2021dcd9a45b"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-signed-translated-interval-columns-213.md": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf",
+    "research/paley-213-translated-check.py": "cd3400e2a62bf63a0bb77a3ecab5fd3b741f79027cfa2a50823091e685e11b42",
+    "research/gpt-isolated-audit-213.md": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5",
+    "research/paley-213-audit-independent.py": "2a0c668adc16ca8364ec4ec327097c0799d822d483509529ecfbaceb07cfb7f1"
+  },
+  "direct_replay_dependency_sha256": {
+    "research/paley-212-audit-independent.py": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f"
+  },
+  "context_sha256": {
+    "research/round-212-acceptance.json": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849",
+    "research/round-211-acceptance.json": "4981d4a9236e0fbb9c172bf98a0ce40f67e169f8d7c6fc142c71f383bca45049",
+    "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+    "research/gpt-isolated-audit-212.md": "25a21d1fbe297a1d04c792ca8e3cd1d3e34ef84a3153b1a5d017391246e05492",
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "coordination_sha256": {
+    "coordination/round-212.json": "84aef86a1688c29de38ad9e4824a27049db699dc5c2f74b2440e398fc8771904",
+    "coordination/checkpoints/round-212.md": "30b30d1131432677ed3c3e360029d79ac12fe10b45b5a1175e618d32490f3f4b",
+    "coordination/missions/round-213/signed-translated-interval-columns.md": "b791654fda2476d6105a10f02426496b57bb15f556e4b1c07429891a6bb6061c",
+    "coordination/shared-obligations/round-213-before.json": "ee46ae9d559fe71e1528a0c185723f2f6ae067496541be4b44b0774abc07680a",
+    "coordination/shared-obligations/round-213-after.json": "2983cb98a8d2eba76521771ca630bdb2710fe28558a3f881498b0691478643c7",
+    "coordination/drafts/round-213-dependency-assessment.json": "e61d83aeedfa8b15e7866f22c42ff0c05d2a298c87f2c496f0914db4615450e2",
+    "coordination/drafts/round-213-closeout-assessment.json": "33ad3e57d2d40f88e8176310f51a6fd2bae34cd8e431d8e8464ece734134028f",
+    "coordination/round-213-inflight.json": "b04ab3f5705cde25b5af939c2260876f57cac7787d12499c6af734dae53c1089"
+  },
+  "main_ranked_closeout": [
+    "The centered determinant count recovers the weighted Type II bound uniformly on arbitrary translated prime intervals of the supported length. It proves a signed rectangle norm O(p^(1−1/288)) at the square-root scale with M and N comparable to sqrt(p).",
+    "A separate mixed Burgess bound forces O(p^(11/24+ε)) actual clique vertices per affine piece. This retires bounded affine pieces as a way to obtain fixed positive near-saturating mass or make a leading residual-size improvement.",
+    "Test whether a quadratic image can contain a fixed positive fraction of sqrt(p) vertices of an actual prime local clique, keeping the general signed and unrestricted problems open."
+  ],
+  "proof_scope": [
+    "For integer lifts J=A+[1,L], 1≤H≤L and 2H<p, the number of collisions n1/u1=n2/u2 mod p for u_i in [H,2H) and n_i in J is O((1+HL/p)HL log(2H)), uniformly in A. The proof centers n_i and counts bounded integer determinants using the gcd of the denominators. The earlier uncentered lift bound fails at A=(p−1)/2, which is a method counterexample, not a signed block counterexample.",
+    "The shifted-support argument retains both arbitrary ℓ² weights and the same FKMS complete moments and parameters in its supported range for exponent one. With the normalized ordinary rank-two Legendre sheaf, M,N comparable to sqrt(p), p prime and p≡1 mod 4, the zero-diagonal signed trace rectangle has norm O(p^(1−1/288)) for nonzero row labels and any columns supported in d(a+[1,N]), uniformly for shifts and nonzero multipliers. Finite unions inherit the saving with fixed piece count. Irrational-center intervals meet every fixed bounded union of the R212 anchored short powers in o(sqrt(p)) ambient vertices, uniformly in multipliers and the bounded signed powers.",
+    "For actual local cliques at prime order, each fixed-length-coefficient affine interval of length at most C sqrt(p) contains O_C,ε(p^(11/24+ε)) clique vertices uniformly in center and nonzero multiplier. By Hasse and HP the corresponding signed rectangle already has Frobenius norm O_C,ε(p^(47/48+ε)). The intersection proof uses Heath-Brown–Pierce arXiv:1404.1677v1 Theorem 1.4 with arbitrary real linear phase. Bounded affine covers delete only o(sqrt(p)) vertices, and capture o(1) squared mass of a near-saturating top eigenvector. They do not advance the asymptotic residual-size condition by any fixed margin.",
+    "The finite collision census, explicit failed integer lift, and two prime rectangles at p=457 were recomputed. The inherited square controls give an actual order-q rectangle on the shrunk subfield at q=r² in both odd-root classes, outside the use of the prime theorem, and order 125 is a finite nonsquare control.",
+    "At p=457 and N=21, exhaustive finite search finds maximum actual quadratic-image local clique size five, attained by roots 1,2,5,13,14. The largest intersection of a square dilate with the specified ten-vertex clique is four. This is motivation for the next occupancy test only."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The arbitrary affine interval theorem requires prime modulus. The ambient separation involves arbitrary ambient labels and is not an example of a cofinal large prime clique.",
+    "No occupancy result on non-affine bounded power images follows from the one-dimensional difference-kernel norm. A signed general prime clique deficit, unrestricted PSD saving, and ordinary ETH Problem 26 remain open."
+  ],
+  "independent_review": {
+    "authority": "Independent GPT Codex CLI session, gpt-6.2-astra; the dispatch-blind no-tool final was frozen before reopening the actual snapshot or pinned papers.",
+    "findings": "Endorsed (1)–(6). Verified the inverse-denominator congruence in the actual rendered FKMS page, expansion of support after the shifts, weighted Hölder exponents with one common frequency, the unchanged complete moments, uniform ambient geometry, and the mixed Burgess clique-intersection and spectral consequences.",
+    "qualification": "At p=65537 the length-344 interval is the chosen padded support. The smallest common hull has length 314 with energies 3214,2196,3208. The reported 3524,2402,3522 are correct for the larger range. This finite wording correction leaves the general proof and bounds intact.",
+    "finite": "Independent integer/rational checker for collisions, weighted counts, both translated 457 rectangles including wrap, additional nonsquare multiplier, and representative 25,49,125 blocks. Pinned R212 checker was also replayed by the independent auditor, including both square-root congruence classes.",
+    "primary_inputs": [
+      {
+        "title": "Fouvry–Kowalski–Michel–Sawin arXiv:2511.09459v4",
+        "sha256": "c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be"
+      },
+      {
+        "title": "Heath-Brown–Pierce arXiv:1404.1677v1",
+        "sha256": "096200de37855a60aa428d1f81ceb5ad2066fac46bdc17e4634b4f46bde1dc28"
+      }
+    ]
+  },
+  "replay_checks": [
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-213-translated-check.py",
+      "exit_code": 0,
+      "source_sha256": "cd3400e2a62bf63a0bb77a3ecab5fd3b741f79027cfa2a50823091e685e11b42",
+      "log_local": "/tmp/paley-r213-paley-213-translated-check-cd3400e2a62b-0.log",
+      "stdout_sha256": "e31c749088f58ef7de18b06ea9312c58f9ae0be421c06cbc682904b2dc2c6f8e"
+    },
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-213-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "2a0c668adc16ca8364ec4ec327097c0799d822d483509529ecfbaceb07cfb7f1",
+      "log_local": "/tmp/paley-r213-paley-213-audit-independent-2a0c668adc16-1.log",
+      "stdout_sha256": "466cddb5addbe105b53c85db423f99c9aff1094f8580d971f4e041ec617e4121"
+    }
+  ]
+}

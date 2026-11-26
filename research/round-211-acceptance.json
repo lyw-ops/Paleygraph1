@@ -1,0 +1,91 @@
+{
+  "round": 211,
+  "accepted_at_utc": "2026-11-25T18:31:04.503600+00:00",
+  "previous": "research/round-210-acceptance.json",
+  "previous_sha256": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-210.json",
+    "sha256": "03ead7cb359c3a4509ebcec1bc6665e01a739d191fa2501440fab06228bb2f59"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473 following independent GPT review and local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-sol",
+      "thread": "01a213e3-9190-7620-9774-03a1b7c67dc8"
+    },
+    {
+      "role": "isolated dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a213ef-a0b4-7c73-a3e9-73b25c8a6429"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/paley-211-weighted-check.py": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82",
+    "research/gpt-isolated-audit-211.md": "3aa1b241c8029c888029b2a8822d8dc995d28806de774178c09ece98d9b8ccd2",
+    "research/paley-211-audit-exact.py": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600"
+  },
+  "direct_replay_dependency_sha256": {},
+  "context_sha256": {
+    "research/round-210-acceptance.json": "6a8da5db83887ac37db3e4fc9ee7a5d02b6fcc8be86e07989372aff22d0d6163",
+    "research/round-209-acceptance.json": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/gpt-isolated-audit-208.md": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc",
+    "research/gpt-codegree-completion-test-201.md": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d",
+    "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/gpt-bounded-coset-rectangular-audit-210.md": "fc678fff23be24387c0a0defa6d0a09a960ed85dd601f9bb8cf976bd4ee78282",
+    "research/gpt-isolated-audit-210.md": "f49185e24ce49805e635c2009059c6c85f21d8b9089d1c27b1695b5be98860fe",
+    "research/gpt-dense-codegree-square-207.md": "30c1a473e6d1c5b952e1296420f7c4e885cdd99add1b0b60ecf5947db1e41c36",
+    "coordination/checkpoints/round-207-laurent-correction.md": "7ad2d7406133d8f7f770fdd23fa783a9fa5bb9ca4bfbf9009c01f3d4a6216d7d"
+  },
+  "coordination_sha256": {
+    "coordination/round-210.json": "03ead7cb359c3a4509ebcec1bc6665e01a739d191fa2501440fab06228bb2f59",
+    "coordination/checkpoints/round-210.md": "ce564d272b933f00c608dd2461a34e130f380b33eb36a998f82c556ace973de4",
+    "coordination/missions/round-211/weighted-clique-trace-second-moment.md": "ee6f10999e0369da191d9d25dd4c2449fbc822bb46be760ddd91d9ee36d9bd14",
+    "coordination/shared-obligations/round-211-before.json": "95ac9fc7f61bb22f81e5befbb64f782c3533b77b743090227254370a590a55e7",
+    "coordination/shared-obligations/round-211-after.json": "8555d71506cc31ad3503361bebc4f2c51f349c4fd20adb83e5bbdd6a568ef7a7",
+    "coordination/drafts/round-211-dependency-assessment.json": "2050cf74aa4f9fbed68e3d4a098c7f007e0555388d2252f176cdf940417952b0",
+    "coordination/drafts/round-211-closeout-assessment.json": "631308cb2aafeb0653a8e1bb0df2fb30b5e2e8964536d7d3c3568af5b96f4326",
+    "coordination/round-211-inflight.json": "3043fab47d156e7cf1f8839b5cce1c411def5151a2aa9a50edb5dba382654c54"
+  },
+  "main_ranked_closeout": [
+    "The weighted clique-trace moment has a uniform fixed deficit for primes on the short-power-cover class. It does not follow for arbitrary large high-energy prime cliques.",
+    "The corresponding field-general assertion fails even at the numerical prime clique size cutoff, for both square-root residue classes. Its failure is not a signed spectral obstruction.",
+    "For actual residual prime cliques test three nested squared-trace tail counts at thresholds p, 2p, 3p, as an explicitly sufficient diagnostic. If binning loses the result, record the exact weighted and signed values before moving away from that formulation."
+  ],
+  "proof_scope": [
+    "For p prime, K⊂Q a local clique of size at least c sqrt(p), suppose a proportion rho>1−1/sqrt(3) is covered by at most a fixed number of sets d_i{t^{e_i}:1≤t≤C sqrt(p)}, with fixed bounds on C and nonzero integer exponents, while multipliers can vary. On all ordered offdiagonal pairs meeting the cover, Type II estimates for the ordinary middle extension of the weight-zero Legendre symmetric square give normalized centered trace sum with power saving. The applicable primary theorem is Fouvry–Kowalski–Michel–Sawin arXiv:2511.09459v4, Theorem 1.3(2), frozen SHA-256 c27acc820915d0fe8de7e8b814b7940f4160adcd72a256a3217943d54abed3be. The uncovered pairs are bounded by Hasse. Hence W(K)/p²≤[1+3(1−rho)²]/2+o(1), uniformly with fixed class constants. In particular half coverage gives 7/8+o(1), even for divergent normalized multiplicative energy.",
+    "For square field order q=r², both r=1 and 3 mod 4: any subset K of the full multiplicative subfield clique, of maximum size compatible with k(k+1)≤(q−1)/2, has W/q²→1 and normalized multiplicative energy diverging, whereas the signed top eigenvalue tends to 1/(8sqrt(2)) after normalization by q. The relative normalized trace identities over the root field use symmetric powers 2 and 4; uniform multiplicative Fourier bounds control arbitrary chosen subfield subsets, not a sample of random subsets.",
+    "Exact prime, square and 125 checks distinguish Frobenius optimization from signed top optimization, including ties with different moments and energies. The independent program repeated exact normalized values at 25,37,41,49,97,125, the selected clique at 853 and square-root controls at 1009 and 1019. The worker and independent program ran successfully; execution is evidence only and does not replace the asymptotic proof."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Short-power coverage is a separate additional hypothesis, not known on arbitrary high-energy prime cliques. The retained moment remains open on the insufficiently covered prime residual class.",
+    "A high weighted moment is not itself a signed dual witness. Neither all clique PSD mixtures nor the unrestricted free PSD cone are controlled in the prime case; ordinary ETH Problem 26 remains open."
+  ],
+  "independent_review": [
+    "The isolated GPT referee delivered a locked no-tool blind answer before the current dispatch materials were disclosed. The actual final/task-complete timestamps were verified for both stages. The second stage matched 19 input/record hashes and independently checked the square and edge masks at diagonal and exceptional lifts.",
+    "The referee checked the fixed FKMS v4 PDF, the non-solvable weight-zero symmetric-square sheaf, the dyadic exponent conditions and the signed diagonal correction. It also verified both square-root residue controls using the normalized symmetric powers and Kummer coefficient bounds. It found no mathematical error in the restricted theorem or the square obstruction; all-large-high-energy prime scope is still open. FKMS and the cited algebraic or analytic inputs were verified as inherited theorems, not reproved.",
+    "The independent standard-library exact program reproduced the selected p=853 clique, the maxima through q=125 in evidence, arithmetic at larger prime-root squares, and signed witnesses or exact intervals. At q=125 signed-maximizing blocks can tie with different W and energy; R211 did not assert uniqueness. The worker and independent checkers passed coordinator replay from frozen bytes; stdout and source hashes match the recorded independent receipts."
+  ],
+  "replay_checks": [
+    {
+      "command": "/Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-211-weighted-check.py",
+      "exit_code": 0,
+      "source_sha256": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82",
+      "log_local": "/tmp/paley-r211-paley-211-weighted-check-aa043ce17f83-0.log",
+      "stdout_sha256": "11ca7e30bb275888712ec153640836f7ed0e4204be1e9f5a342360a92ed3ff13"
+    },
+    {
+      "command": "/opt/homebrew/opt/python@3.14/bin/python3.14 -B research/paley-211-audit-exact.py",
+      "exit_code": 0,
+      "source_sha256": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600",
+      "log_local": "/tmp/paley-r211-paley-211-audit-exact-26eaca807768-1.log",
+      "stdout_sha256": "1feede58a2aca14900dc265436c5bc660e74b49741dd5472ae58b7148d1eb00c"
+    }
+  ]
+}

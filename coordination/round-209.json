@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "round": 209,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213a7-0105-7cd0-bf48-66803a049473 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-208-acceptance.json",
+      "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+    },
+    "current": {
+      "path": "research/round-209-acceptance.json",
+      "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "Clique-supported duals of the free completion",
+      "effect": "weakened",
+      "before": "Fixed energy budgets and selected subgroup character modes were excluded. Odd-order subgroup clique indicators at primes 5 mod 8 could still have realized the threshold.",
+      "after": "The entire odd-order subgroup clique coset family is excluded at both prime classes, including real and complex weights. For p=5 mod 8, m=2|L| is at most (√(14/15)+o(1))√p, giving score/p at most √(14/15)/8+o(1).",
+      "remaining": "General high-energy large prime cliques and all witnesses outside the accepted odd-order coset class remain. Independently verify the referee’s proof for genuine bounded unions under square-image closure (p=5 mod 8); then test the weighted Frobenius norm on general large high-energy prime cliques. Unweighted quotient energy is a separate sufficient test.",
+      "evidence": [
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-odd-subgroup-indicator-deficit-209.md",
+          "sha256": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0"
+        },
+        {
+          "path": "research/gpt-isolated-audit-209.md",
+          "sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8"
+        },
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "Unrestricted prime completion",
+      "effect": "unchanged",
+      "before": "General feasible PSD matrices can strictly exceed the clique cone at finite fields; the unrestricted prime limsup was open.",
+      "after": "Excluding the odd-order subgroup clique cosets removes a specific candidate family, not the general clique cone or general PSD duals. The unrestricted prime limsup remains open.",
+      "remaining": "cand:free-codegree-prime-saving still needs a uniform upper limsup below 1/8, or an actual cofinal feasible prime sequence tending to 1/8 to refute that gain.",
+      "evidence": [
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-odd-subgroup-indicator-deficit-209.md",
+          "sha256": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0"
+        },
+        {
+          "path": "research/gpt-isolated-audit-209.md",
+          "sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8"
+        },
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Ordinary theta of the local prime graph",
+      "effect": "unchanged",
+      "before": "Both sharp one-letter bounds and a fixed upper-side proportional gain were open.",
+      "after": "R209 only excludes a witness class for a separate sufficient-completion criterion; it proves neither theta side.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes at exponent 1/2 with leading constant one in graph order n remain; matching gain routes remain open.",
+      "evidence": [
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/gpt-odd-subgroup-indicator-deficit-209.md",
+          "sha256": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0"
+        },
+        {
+          "path": "research/gpt-isolated-audit-209.md",
+          "sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8"
+        },
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Independently verify the referee’s rectangular-matrix extension for genuine bounded coset unions, including all index and characteristic bounds. If it survives, record the expanded witness exclusion without enlarging the scope to arbitrary high-energy cliques; then prioritize the weighted trace second moment.",
+  "next_calls": [
+    {
+      "id": "bounded-coset-rectangular-audit",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "Does the R209 referee’s rectangular-matrix argument give a uniform asymptotic size loss for each fixed orbit budget B on all p≡5 mod 8 prime local cliques K whose squaring image is a clique and whose disjoint doubling U=±K is a union of at most B cosets of G≤Q?",
+      "why_now": "The original fixed 4×4 minor works only for a single orbit. The R209 referee derived a new mixed collision averaging and replaces a fixed minor by full rectangular rank at T=0 via a formal derivative. An actual doubled clique at (p,g,h)=(853,6,2) and a singular first minor with full rectangular rank at (397,6,3) discriminate between the two formulations. The new proof was not independently reviewed in R209.",
+      "scope": "Start from the R209 independent audit section Referee extension and next task. With h≤B orbits, g=|G|, u=hg, N=(p−1)/g and M=h²g, verify the exact normalization of repetition energy for nonsquare c and the elements (u_i+cu_j a)^g, the degree bound in T=c^g, the root count, signs and coefficient-window indices, full column rank at T=0 for B(W)^(−u), and the rational zero-derivative step in prime characteristic. Address all fixed h (or explicitly a genuine subclass), both signs N−M, inclinations to use a prescribed minor, a uniform gap for fixed B versus a pointwise or subsequence statement, and any small-parameter exceptions. Prefer an explicit epsilon(B) if justified, but do not assume it. Independently reproduce the two-orbit actual control and the three-orbit singular-minor control; add an independently computed representative if useful. Explain why the accepted R209 bound and square/125 controls do not certify this extension. Distinguish squared-image closure and exact bounded orbits from divergent energy. Do not infer any conclusion for general PSD or the original theta problem.",
+      "if_yes": "Independently certify the extended gap for the verified bounded-orbit class and rank the weighted trace second moment next. It eliminates arbitrarily signed or complex clique-supported near-extremizers in that class via the existing entry bound.",
+      "if_no": "Pinpoint a genuine counterexample or missing hypothesis in the intermediate rectangular proof. Preserve R209 and choose a repair only if it closes the precise gap; otherwise change branch to the weighted trace second moment.",
+      "if_inconclusive": "Record which explicit collision, divisibility, characteristic or formal-series rank condition remains unproved and what subgroup/parameter scope was verified, without claiming that the whole extension holds.",
+      "inputs": [
+        {
+          "path": "research/round-209-acceptance.json",
+          "sha256": "ef870caffae95b1da26d3517eb5b88b91fa86421d53974b0810ff9a57109fd2d"
+        },
+        {
+          "path": "research/round-208-acceptance.json",
+          "sha256": "9304d49cc72fb51068d1462ad8def04e5ecfd7c526af458a707e69eb91c20ce3"
+        },
+        {
+          "path": "research/gpt-odd-subgroup-indicator-deficit-209.md",
+          "sha256": "49ce0d76f3452c04dea09f1a4184c6ca846413b7e0232968d795defc45db54c0"
+        },
+        {
+          "path": "research/gpt-isolated-audit-209.md",
+          "sha256": "7768ff3a27cf1b6d7703da6a57b80b2d9ea9f9be80203b5812aa113aab5124c8"
+        },
+        {
+          "path": "research/paley-209-audit-algebra.py",
+          "sha256": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/gpt-isolated-audit-208.md",
+          "sha256": "11baa933cb1798fc0af64883b7363c05ef4d956c40f5d9ef121573421ab979bc"
+        },
+        {
+          "path": "research/gpt-codegree-completion-test-201.md",
+          "sha256": "e1b04ebe4ed4ee309b2c7b4e48bc74d0e13fdb5632458c334e373ebfe8a3117d"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}

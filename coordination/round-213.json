@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "round": 213,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a213fb-b490-78a2-8bb1-28ba81f437a5 after independent GPT audit and local replays.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-212-acceptance.json",
+      "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+    },
+    "current": {
+      "path": "research/round-213-acceptance.json",
+      "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "new_obstruction",
+      "before": "R212 deleted bounded short-power columns with a signed norm saving, and left open whether new covers can capture positive mass.",
+      "after": "The signed norm saving extends to arbitrary affine intervals of length O(sqrt(p)) at prime order by the centered collision bound, but each such interval captures only O(p^(11/24+ε)) actual clique vertices. Finite unions cannot capture positive leading mass or shorten the residual leading size.",
+      "remaining": "For the signed general prime clique problem rule out cofinal near-null nonsquare transforms on actual residual high-energy cliques. For the bounded-cover method test if a first nonlinear short image can meet an actual clique in ≫sqrt(p) vertices. The latter is a method-feasibility question.",
+      "evidence": [
+        {
+          "path": "research/round-212-acceptance.json",
+          "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+        },
+        {
+          "path": "research/gpt-signed-translated-interval-columns-213.md",
+          "sha256": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf"
+        },
+        {
+          "path": "research/gpt-isolated-audit-213.md",
+          "sha256": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "The unrestricted prime completion saving below p/8 remains open.",
+      "after": "R213 only controls specified signed columns and actual clique intersections.",
+      "remaining": "cand:free-codegree-prime-saving. Prove limsup c_free(p)/p<1/8 or exhibit a sharp cofinal unrestricted witness.",
+      "evidence": [
+        {
+          "path": "research/round-212-acceptance.json",
+          "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+        },
+        {
+          "path": "research/gpt-signed-translated-interval-columns-213.md",
+          "sha256": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf"
+        },
+        {
+          "path": "research/gpt-isolated-audit-213.md",
+          "sha256": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta",
+      "effect": "unchanged",
+      "before": "The ordinary limit and both leading-constant sides remain open.",
+      "after": "The shifted interval refinement makes no implication for the full theta relaxation.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, both at leading constant one in sqrt(n), n=(p−1)/2.",
+      "evidence": [
+        {
+          "path": "research/round-212-acceptance.json",
+          "sha256": "ea2388188c696446c583a53211a1de8d7308bc07641817be1761b0cfd9ae1849"
+        },
+        {
+          "path": "research/gpt-signed-translated-interval-columns-213.md",
+          "sha256": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf"
+        },
+        {
+          "path": "research/gpt-isolated-audit-213.md",
+          "sha256": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "A bounded affine cover cannot capture positive leading mass. Test the occupancy of an actual clique in the first nonlinear short image, with the direct signed and unrestricted problems still open.",
+  "next_calls": [
+    {
+      "id": "prime-quadratic-image-clique-intersection",
+      "priority": 1,
+      "change_id": "clique-supported",
+      "question": "Fix C>0, N=⌊C√p⌋. For primes p≡1 mod 4, can an actual local clique K contain a fixed positive fraction of √p vertices from any d{t²:1≤t≤N}? Equivalently test uniform subcritical clique occupancy on the short quadratic image. A sufficient analytic test is λ_max(A_N)=o(√p) for the real symmetric matrix A_ts=χ(t−s)χ(t+s), t,s∈[1,N], with zero diagonal.",
+      "why_now": "R213 eliminates affine short intervals as a source of positive mass, while R212 permits bounded nonlinear images. The first nonlinear exponent isolates the next actual obstruction without asking for a result on all local cliques or introducing a new necessary condition on ordinary theta.",
+      "scope": "Use p prime, p≡1 mod 4, nonzero-square local clique, fixed C and arbitrary d; for large p, 2N<p, the quadratic map is injective on the range, and if the intersection is nonempty d must be square. Distinct captured vertices then have χ(t−s)χ(t+s)=1. Preserve weighted signs and the true two-variable range. R213 Fourier/linear-phase mixed Burgess only bounds the difference kernel, and FKMS requires a non-solvable sheaf. Seek either a valid fixed saving or a direct occupancy estimate independent of the operator bound. Compare an actual square-root subfield (t chosen from pairwise non-antipodal nonzero elements, in both odd-root classes) and finite actual primes; retain 125 only as a finite arithmetic comparator if used. A cofinal obstruction to the sufficient spectral estimate alone does not exhibit large occupied cliques. If unable to obtain a quantitative saving, identify the precise weighted sum and scale missing.",
+      "if_yes": "A bound o(√p) for actual occupancy rules out bounded quadratic-image pieces as a source of fixed positive vertex fraction or near-top eigenvector mass. It tightens the diagnosis of the coverage route without changing the general signed or ordinary theta problems.",
+      "if_no": "A verified cofinal prime family of actual large occupied cliques shows that the nonlinear cover may capture a nontrivial part of the support, and R212 then applies to test actual signed deletion. A mere large eigenvalue without actual clique structure changes only the candidate proof route.",
+      "if_inconclusive": "Record a sharp analytic bottleneck or exact finite comparison distinguishing the two-factor kernel from its linear proxy. Avoid repeating the affine analysis or treating a loss as a counterexample.",
+      "inputs": [
+        {
+          "path": "research/round-213-acceptance.json",
+          "sha256": "8318bd3f7ef271bb844e67a85240d5a08ee71f951b4df63baf91e39140db8b20"
+        },
+        {
+          "path": "research/gpt-signed-translated-interval-columns-213.md",
+          "sha256": "2151528b8d371e15234f1a4b46ea53cc46b3ecb19fe0b4c28d5cc3a4f5f845cf"
+        },
+        {
+          "path": "research/gpt-isolated-audit-213.md",
+          "sha256": "aa79b2a0f108e2c2c10eb54826d7b275a0ca1a780776c787294e92e5072d70a5"
+        },
+        {
+          "path": "research/gpt-clique-trace-tail-counts-212.md",
+          "sha256": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c"
+        },
+        {
+          "path": "research/gpt-clique-supported-completion-dual-208.md",
+          "sha256": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ]
+}
