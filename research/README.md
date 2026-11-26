@@ -6,22 +6,23 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **208** — [round-208-acceptance.json](round-208-acceptance.json).
+- Round: **215** — [round-215-acceptance.json](round-215-acceptance.json).
 - Target status reported by this record: `open`.
-- Acceptance timestamp in the record: `2026-11-25T16:59:13.939848+00:00`.
+- Acceptance timestamp in the record: `2026-11-26T10:28:57.575318+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [gpt-clique-supported-completion-dual-208.md](gpt-clique-supported-completion-dual-208.md)
-- [gpt-isolated-audit-208.md](gpt-isolated-audit-208.md)
+- [gpt-isolated-audit-215.md](gpt-isolated-audit-215.md)
+- [gpt-large-quotient-overlap-signed-deficit-215.md](gpt-large-quotient-overlap-signed-deficit-215.md)
 
 ### Priorities recorded by the research session
 
-1. Bounded normalized multiplicative energy excludes near saturation for clique-supported duals; retain high-energy large prime cliques and more general feasible matrices.
-2. Test the only surviving character mode on odd-order subgroup clique cosets at primes 5 mod 8: can their unit indicator approach normalized cost 1/8, or does prime arithmetic force a fixed loss? The referee already excluded every nontrivial character, and R208 excluded the 1 mod 8 prime class on these cosets.
+1. Keep the rank-two theorem and transport as a new reduction. They exclude a second small direction and establish a first minimum gap under the stated fixed margins.
+2. Test the antipodal case a=−1 in primes p≡1 mod 8 on actual D=X∪(−X)⊂Q with unboundedly many pairs. Use the paired absolute row sums as the first discriminating test, then the true signed sectors or normalized cross-Gram if it fails.
+3. Retain larger unions, other orbit orders, long chains, diffuse energy, and unrestricted completion as separate open obligations.
 
 ## Acceptance record archive
 
@@ -29,6 +30,13 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 215 | [round-215-acceptance.json](round-215-acceptance.json) |
+| 214 | [round-214-acceptance.json](round-214-acceptance.json) |
+| 213 | [round-213-acceptance.json](round-213-acceptance.json) |
+| 212 | [round-212-acceptance.json](round-212-acceptance.json) |
+| 211 | [round-211-acceptance.json](round-211-acceptance.json) |
+| 210 | [round-210-acceptance.json](round-210-acceptance.json) |
+| 209 | [round-209-acceptance.json](round-209-acceptance.json) |
 | 208 | [round-208-acceptance.json](round-208-acceptance.json) |
 | 207 | [round-207-acceptance.json](round-207-acceptance.json) |
 | 206 | [round-206-acceptance.json](round-206-acceptance.json) |

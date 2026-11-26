@@ -1,5 +1,49 @@
 # Paley 主脑交接
 
+> **R215 已完成 agent 验收，按用户指示在本轮结束后暂停。** 研究和两阶段独立审计实际终态均已核对，精确研究程序与独立惯性程序均重放通过。验收、协调与综合检查点见 `research/round-215-acceptance.json`、`coordination/round-215.json` 和 `coordination/checkpoints/round-215.md`。秩二界、带符号输运及固定大小条件下的最小特征值缺口已验收；任意固定比例重商、一般 PSD 和 ETH 26 仍开放。候选 `antipodal-core-signed-deficit` 保留为数学上的下一步，R216 未启动。
+
+> **第 16 代已登记，R215 已实派。** 主脑 `01a2142f-253a-7602-a1f2-e27efbf7cd9f`，唯一 R215 研究 GPT `01a21647-9d03-72e0-a0e1-869292e6ea61`，实际开始 2026-11-26T05:15:23.318Z，见 `coordination/round-215-inflight.json`。启动前查无同一任务的 worker，已通过额度门禁并绑定原任务书与派工前快照。R214 研究和审计均核实终态，仍为最新 agent 验收。接续该研究会话，完成后再审计。
+
+> **用户通知后复核。** 注册表仍指向前任，已有同一预约的接班聊天 `01a2142f-253a-7602-a1f2-e27efbf7cd9f` 待命令审批。R214 研究 `01a21422-460a-78e3-b900-cc1cc8c84986` 和独立审计 `01a21426-f74d-7c71-acc8-f9a59eeaed9d` 均已完成，实际终态及复算见 `coordination/round-214-inflight.json`。R215 未派工，当前无待接续的研究或审计进程。
+
+> **接班聊天已由自动化创建，登记待命令审批。** 预约 `85eb0483-a1d3-4464-9428-c9984d55910c` 的实际聊天 `01a2142f-253a-7602-a1f2-e27efbf7cd9f`，名称「Paley 主脑 16 · 85eb0483」。应用状态 waitingOnApproval，申请读取工作流和交接文件。当前主脑已到 50%，R215 仍未派工。审批后由这一个聊天使用同一预约登记并接续，优先检查已有在途状态。实际 checkout 是 `/Users/lyuyuwei/Paley`，项目登记路径是指向它的符号链接。
+
+> **本代达到 50.0%，R214 已完成 agent 验收，R215 已导出与 capture，尚未启动。** 最新入口 `research/round-214-acceptance.json`、`coordination/round-214.json`、`coordination/checkpoints/round-214.md`。两阶段独立审计、两套最终程序重放、shared closeout、22 个哈希与索引均通过。R214 采用 Pierce–Xu 四维短盒界得实际素域团的短平方像占据 `O_C(p^(1/2−1/224)(log p)^(5/4))`；审计员另给出固定非零幂推广，主脑核对了适用条件。现有固定复杂度短幂像覆盖不能捕获固定正质量。R215 正式任务 `coordination/missions/round-215/large-quotient-overlap-signed-deficit.md`，快照 `coordination/shared-obligations/round-215-before.json` SHA-256 `aba50759fe3319b940cff4d4a09861e484a2a8d9a1d4cfe75bd65c2212d48ca4`，无实际启动。检验固定比例重商是否在实际残余素数团上给出全非平方行 Gram 缺口。须过当前主脑门禁并核对此刻无新 inflight；一般高能团、完整 PSD 和 ETH 26 仍开放。
+
+> **R214 独立盲评已锁，数学审计在途。** R214 研究已实际结束，主脑从冻结字节重放程序。独立 GPT `01a21426-f74d-7c71-acc8-f9a59eeaed9d` 的零工具盲评 SHA-256 `0b807d113d7ac69b77bf1520fd3e5baf39b758d197bc20d23f94c7706d634989`，锁定后解锁派工和固定文献，包括 Pierce–Xu arXiv:1907.03108v1，过门禁后实际续审。候选用四阶迹与四维 Burgess，给短平方像占据 `O_C(p^(1/2−1/224)(log p)^(5/4))`；仅为待审研究。R213 仍是最新验收。见 `coordination/round-214-inflight.json`，勿重复派审。下一候选按独审核对重商覆盖或独审新增固定高次幂推广，均尚未导出。
+
+> **R213 已完成 agent 验收；R214 已实派。** 最新入口 `research/round-213-acceptance.json`、`coordination/round-213.json`、`coordination/checkpoints/round-213.md`。独立两阶段审计、两套最终程序重放、shared closeout、21 个哈希和索引齐备。任意平移短区间的带符号列估计成立，但实际素数团的交点只有 `Oε(p^(11/24+ε))`，固定个数的仿射片捕获的近饱和质量趋零。审计核对了 `p=65537` 的 344 为使用的填充区间，最小包络实际长度 314，不改变论证。R214 唯一独立 GPT 研究 `01a21422-460a-78e3-b900-cc1cc8c84986`，实际开始 2026-11-25T19:15:21.542Z，见 `coordination/round-214-inflight.json`；检验实际素数团在短平方像中能否有固定正比例的交点。已绑定正式任务和未修改的派工前快照，尚未审计，勿重复启动。一般高能素数团、完整 PSD 和 ETH 26 仍开放。无 Git 提交、推送或外发授权。
+
+> **R213 独立盲评已锁，数学审计在途。** R213 研究实际结束，主脑重放冻结程序。独立 GPT `01a21418-76d0-7dc1-bcc8-2021dcd9a45b` 的零工具盲评 SHA-256 `60b0da952faff973b1e5945a89a8ae1ca8d77f34309249a6cf26e80d409626e0`，锁定后解锁派工和固定 FKMS、Heath-Brown–Pierce 文献并过门禁续审。候选：平移后的碰撞计数把任意仿射区间纳入带符号列删除，但实际素数团与每个此类区间交点只有 `Oε(p^(11/24+ε))`，所以有限个仿射区间无法捕获固定正质量。最新正式验收仍是 R212；见 `coordination/round-213-inflight.json`，勿重复派审。若审计支持，候选下一步为短平方像的实际团交点，尚未导出。
+
+> **R212 已完成 agent 验收；R213 已实派。** 最新入口 `research/round-212-acceptance.json`、`coordination/round-212.json`、`coordination/checkpoints/round-212.md`。R212 完成两阶段隔离审计、可重放独立有限证书、shared closeout、23 个哈希及索引。带符号短幂像列删除把充分覆盖门槛降至 (1-1/√2)，且近饱和 top 向量若在一个 cover 有固定正质量，该 cover 必占固定正顶点比例。商重数条件和平方控制均为其记录中的精确范围。R213 唯一 GPT 研究线程 `01a21411-e1de-7ee3-ae9c-13a739fe622d`，真实启动 2026-11-25T18:57:27.379Z，带符号列删除是否能扩展到任意平移的短区间，见 `coordination/round-213-inflight.json`。已冻结任务书和派工前对照，未启动 R213 审计。一般素域高能团、完整 PSD 和 ETH 26 仍开放。无 Git 提交、推送或外发授权。
+
+> **R212 独立盲评已锁，数学审计在途。** R212 研究实际终态已核对，主脑从冻结字节重放研究程序。独立 GPT `01a21405-f6ae-77e0-92c5-a124078de55b` 在隔离目录完成首轮零工具盲评，冻结 SHA-256 `1b60dbca155d534c7fbd0ff23e02edde9f1549380720ad0005c37148e0ae796e`，随后才解锁派工材料、固定版本文献并重新过门禁续审。研究候选含商重数超限条件、平方阶分箱对照及带符号短幂像列删除。最新正式验收仍为 R211。见 `coordination/round-212-inflight.json`，勿重复派审。
+
+> **已接班，R212 已实派。** 当前主脑 `01a213fb-b490-78a2-8bb1-28ba81f437a5`，唯一 R212 研究 GPT `01a213fc-e65e-7390-bf06-7fb88ece7282`，真实开始 2026-11-25T18:34:32.200Z，见 `coordination/round-212-inflight.json`。沿用 R211 的正式任务与未修改的 R212-before 快照。R211 的 24 个哈希及索引核对通过，仍是最新验收。待研究终态、隔离盲评、数学复核和主脑复算，勿重复启动。
+
+> **本代达到 50.0%，自动交班；R212 已导出和 capture，绝未派工。** 前任主脑 `01a213a7-0105-7cd0-bf48-66803a049473`；最新验收 R211，`research/round-211-acceptance.json`、`coordination/round-211.json`、`coordination/checkpoints/round-211.md`、`coordination/round-211-inflight.json`。R209、R210、R211 均已独立盲评、数学审计、最终程序复算并完成 shared closeout/索引/ready。R212 唯一正式任务 `coordination/missions/round-212/clique-trace-tail-counts.md`；预评 `coordination/drafts/round-212-dependency-assessment.json`；快照 `coordination/shared-obligations/round-212-before.json` SHA-256 `1710563d02d90f6423c0451a67bd9fd71f8a4e7f8e643d102614346fc4c26cbb`。当前主脑 watchdog 拒绝启动（上下文 50.0%，自动轮换），不存在任何 R212 实际会话或 inflight。接班后核对并沿用已有快照，过门禁后实派并绑定真实会话。一般高能素数团、完整 PSD 与 ETH 26 仍开放。未授权 Git 提交、推送或外发。
+
+> **R211 已完成 agent 验收；R212 尚未实派。** 最新入口 `research/round-211-acceptance.json`、ready `coordination/round-211.json`、Nicolas `coordination/checkpoints/round-211.md`。两阶段隔离审计全部结束并通过，两套程序在主脑重放，24 个记录哈希、索引与 shared closeout 齐全。短幂像覆盖超过 1−1/√3 的素数子类具有加权矩固定缺口；半覆盖上界 7/8。两个平方根同余类在数值素数大小界内均可使 W/q²→1 但 signed top/q→1/(8√2)，不推翻素数命题。一般大高能团、完整 PSD 和 ETH 26 仍开放。下一 call `clique-trace-tail-counts` 仅检验一个严格充分的三阈值计数。
+
+> **R211 盲评已锁、独立数学审计在途。** 隔离审计 GPT `01a213ef-a0b4-7c73-a3e9-73b25c8a6429` 的首轮真实 final 无工具且未收到派工材料，盲评前缀 SHA-256 `bbb4280bbe34d654d22a502c12f0b0282909df478436b54b8daef14bd5a53b4d`。锁定后解锁任务、派工记录及版本固定的 FKMS/Katz/HP 文献，已过门禁实启第二阶段。主脑已用 `.venv/bin/python` 从最终字节重放研究程序，记录及隔离目录见 `coordination/round-211-inflight.json`。最新验收仍为 R210，勿重复派审。
+
+> **R211 研究已完，隔离盲评已实启。** 研究 GPT `01a213e3-9190-7620-9774-03a1b7c67dc8` 真实 final/task_complete 已核；独立 CLI GPT `01a213ef-a0b4-7c73-a3e9-73b25c8a6429` 在冻结盲包中。研究报告为 `research/gpt-weighted-clique-trace-second-moment-211.md`。候选：若固定短幂像覆盖比例超过 1−1/√3，则加权二阶矩有固定缺口；覆盖一半时 W≤(7/8+o(1))p²。两个平方根同余类均可在素数数值大小界内令 W/q²→1，但 signed top/q→1/(8√2)。一般素数高能团不知是否满足结构条件，R211 尚未验收。包哈希、重放和阶段见 `coordination/round-211-inflight.json`；R210 仍是最新验收。
+
+> **R211 已实派，R210 是最新验收。** 主脑 `01a213a7-0105-7cd0-bf48-66803a049473` 唯一 R211 研究 GPT `01a213e3-9190-7620-9774-03a1b7c67dc8`（`/root/weighted_clique_trace_211`）。检验一般大团残余高能类的加权迹二阶矩，不假设平方像成团或精确陪集结构。实际启动、原任务书和派工前快照已绑定 `coordination/round-211-inflight.json`。尚无独立审计，勿重复派工。
+
+> **R210 已完成 agent 验收；R211 尚未实派。** 最新正式入口 `research/round-210-acceptance.json`、ready 记录 `coordination/round-210.json`、Nicolas 综合 `coordination/checkpoints/round-210.md`。两阶段隔离审计支持统一有限界，只有“重复阈值为整数”的措辞更正，不改任何界。两套程序均重放，25 个哈希、索引和 shared closeout 已过。固定 B 的 5 mod 8 多陪集团在平方像也成团时有统一缺口；一般高能团、完整 PSD 与 ETH 26 未解决。下一 call 为 `weighted-clique-trace-second-moment`，从一般大团的残余高能类切入。
+
+> **R210 隔离盲评已冻结，数学审计已实启。** CLI GPT `01a213c9-9494-7511-b461-abf799cfe8d2` 的盲前缀在 `research/gpt-isolated-audit-210.md`，SHA-256 `ffb41ede0865ffd36c7506057ab3fc0dd2948fd44f078d5df74451be40062f7a`；真实前缀零工具、无派工材料。解锁后第二阶段已过门禁实启，未结束。主脑已重放研究程序。收尾脚本与 checked_final=false 事实草案见 `/tmp/paley-r210-close.py` 和 `/tmp/paley-r210-reviewed-facts.json`。最新验收仍是 R209。
+
+> **R210 研究已终态且复算通过；隔离盲评已实启。** 工作组 GPT `01a213c2-b32f-7e22-a8a5-28677ffa8529` 的真实 final/task_complete 已核，报告与 `paley-210-coset-controls.py` 已冻结；候选在固定陪集预算 B、p=5 mod 8、K 和平方像均成团时给出 `2|K|≤max(80B,√((1−1/(16B−1))(p−1))+5)`。独立 CLI GPT `01a213c9-9494-7511-b461-abf799cfe8d2` 初段只收到报告、程序及工作规则。未验收；所需真实 ID、阶段和日志见 `coordination/round-210-inflight.json`。下一备选任务为一般大团的加权迹二阶矩（草案 `/tmp/paley-r211-weighted-clique-proposal.json`，尚未导出）。
+
+> **R210 已实派，R209 是最新验收。** 主脑 `01a213a7-0105-7cd0-bf48-66803a049473` 的唯一 R210 研究 GPT `01a213c2-b32f-7e22-a8a5-28677ffa8529`（`/root/bounded_coset_rectangular_210`）核查 R209 审计另提的固定多陪集矩形论证，需独立重建 853 的真实双陪集团和 397 的奇异固定子式对照，研究方案、真实启动与快照见 `coordination/round-210-inflight.json`。R210 尚未终态或盲评；当前无需重派。
+
+> **R209 已完成 agent 验收；R210 尚未实派。** 正式入口 `research/round-209-acceptance.json`、ready 记录 `coordination/round-209.json`、Nicolas 综合 `coordination/checkpoints/round-209.md`。研究与两阶段隔离审计均真实结束，四套程序主脑从锁稿字节重放；shared closeout、23 个哈希及索引通过。素数 5 mod 8 上的奇数阶子群团指示向量归一化 limsup ≤ √(14/15)/8；结合 R208 排除两素数剩余类的全部奇数阶子群团陪集。一般高能团、完整 PSD 与 ETH 26 未解决。审计给出固定多陪集的矩形非零候选，须另行复核而不随 R209 验收。下一核查 call 为 `bounded-coset-rectangular-audit`。
+
+> **R209 首轮盲评已冻结，数学审计在途。** 研究员实际 final 和 task_complete 已核，研究员两套固定程序已由主脑重放。独立 GPT `01a213b6-5c44-7a93-ab7e-27625584d96e` 的真实首轮 final 无工具、无派工材料，原样写入 `research/gpt-isolated-audit-209.md`，SHA-256 `e7d14e9178d7ece9e22736c2f2158592cdd24c59fb2e2a5792e94af89147686a`。之后才解锁派工材料并过门禁续审。第二阶段真实终态及独立计算重放前不验收；见 `coordination/round-209-inflight.json`。收尾工具在 `/tmp/paley-r209-close.py`，事实草案 `/tmp/paley-r209-reviewed-facts.json` 的 checked_final 当前为 false。
+
 > **R209 研究终态已核，独立隔离盲评已实启。** GPT 研究员 `01a213a7-eb53-7b23-8956-52e3e71365b3` 交付 `research/gpt-odd-subgroup-indicator-deficit-209.md` 及两份精确程序。候选为 `p>13801` 时 `m=2|L|≤10` 或 `15m²≤14(p−1)+110m`，推出指定指示向量归一化 limsup ≤ √(14/15)/8；仍待审，不限制一般高能团或完整 PSD。独立 GPT CLI `01a213b6-5c44-7a93-ab7e-27625584d96e` 在隔离包进行首轮零工具盲评；包、时间与哈希见 `coordination/round-209-inflight.json`。R208 仍是最新验收。
 
 > **已接班，R209 已实派。** 主脑 `01a213a7-0105-7cd0-bf48-66803a049473`；唯一研究 GPT `01a213a7-eb53-7b23-8956-52e3e71365b3`（`/root/odd_subgroup_indicator_209`），启动时间、正式任务书和未改动的派工前快照见 `coordination/round-209-inflight.json`。接班时确认 R208 的最新 27 个哈希、索引和 ready 检查通过。R209 依然待研究终态、隔离盲评、数学复核与收尾，勿重复启动。
