@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "round": 219,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27 (agent assessment; not human acceptance or mathematical certification)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-218-acceptance.json",
+      "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+    },
+    "current": {
+      "path": "research/round-219-acceptance.json",
+      "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+    }
+  },
+  "changes": [
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta, delayed pinned Fourier window",
+      "effect": "reformulated",
+      "before": "After R218 the first user-specified estimate cand:delayed-window-negative-tail was open, with a sufficient form cand:zero-floor-negative-part (the hinge of the zero-floor state at time 4T is o(n^(7/6))) resting on a proposition only its author had checked, and a gap of √T against the energy bound.",
+      "after": "The reduction is confirmed by two further agent checks, one of them cross-model. The zero-floor fixed points are identified with the theta-optimal pairs, and a budget identity bounds the whole orbit, its mass deficits and the hinge by the squared norm D_p² of the smallest fixed point, so the tail holds wherever D_p²=o(n^(1/6)) (condition (S)); known bounds are 4−o(1) ≤ D_p² ≤ 2√p. In the other direction cand:zero-floor-negative-part implies limsup κ_p·ρ_b ≤ 1, and the audit derives the same necessary condition from the credited tail itself, so the first estimate together with liminf ρ_b ≥ 1 gives ϑ₋ ≤ (1+o(1))√n. Finite floating-point evidence on 20 primes up to 10,000,189: bounded mass deficits (3.34 to 3.74) and energies near 5.65 through 16T; long-time energies at four small primes equal the squared norms of their LP-optimal pairs; κ_p·ρ_b within 0.006 of one at eight primes up to 10,169.",
+      "remaining": "cand:delayed-window-negative-tail is open. The static sufficient condition is cand:optimal-pair-spread: an even theta-optimal pair with ∑_{a≠1}(F₊(a)²+F₋(a)²)=o(n^(1/6)) at all primes p≡1 mod 4; the gap to the entry bound is n^(1/3). The audit's derivation that the credited tail forces limsup κ_p·ρ_b ≤ 1 needs a second check. ρ_b→1 at primes is measured, not proved. Then the second user-specified estimate (nonzero-frequency Jacobi pairing ≥ g−h/√n−o(1)), and beyond both cand:theta-plus-upper-primes and cand:theta-minus-upper-primes with leading constant one in √n.",
+      "evidence": [
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        },
+        {
+          "path": "research/round-219-acceptance.json",
+          "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+        },
+        {
+          "path": "research/native-claude-zero-floor-negative-part-219.md",
+          "sha256": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253"
+        },
+        {
+          "path": "research/gpt-zero-floor-mass-trajectory-219.md",
+          "sha256": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18"
+        },
+        {
+          "path": "research/gpt-isolated-audit-219.md",
+          "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+        }
+      ]
+    },
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "unchanged",
+      "before": "As recorded after R217: the sufficient paired hinge budget is reduced to a signed triple average; termwise estimates leave constant-order uncertainty.",
+      "after": "Rounds 218 and 219 did not address this route.",
+      "remaining": "cand:antipodal-repeated-paired-tail, the sparse-quotient triangle deficit near the endpoint, and cand:antipodal-core-signed-gap.",
+      "evidence": [
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "As recorded after R217: the full feasible PSD dual requires dispersion away from the two spectral endpoints.",
+      "after": "Rounds 218 and 219 did not address this route.",
+      "remaining": "cand:free-codegree-prime-saving.",
+      "evidence": [
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The user's order of 2026-11-27 is the fixed-threshold negative tail first and the nonzero-frequency Jacobi pairing second. Round 219 leaves the first estimate open, confirms its reduction, and isolates one static statement about theta-optimal pairs that implies it, with finite evidence of a margin n^(1/6) at sampled primes and with a proved necessary condition whose violation on a cofinal family would refute the estimate. Round 220 therefore stays on the first estimate with two calls that share cand:optimal-pair-spread: a proof call, and a census over all small eligible primes and selected structured primes, because the ladders used so far cannot see a sparse exceptional family. The second estimate is not dispatched. No other route is reopened.",
+  "next_calls": [
+    {
+      "id": "optimal-pair-spread-proof",
+      "priority": 1,
+      "change_id": "prime-theta",
+      "question": "Prove, or obstruct on a cofinal family of primes p≡1 mod 4, the existence of an even theta-optimal pair with ∑_{a≠1}(F₊(a)²+F₋(a)²)=o(n^(1/6)) (cand:optimal-pair-spread). Which property of the prime Paley Fourier LP forces an optimizer to spread in l2, and where do the square-order subfield row and the Walsh planted block escape it?",
+      "why_now": "Round 219 proved that this one static statement implies the first user-specified estimate, and that it is equivalent to boundedness of the zero-floor orbit at the scale n^(1/6) for all time. The Schur-square identities of the proof report restate it as two autoconvolution deficits. The dynamic route at the single time 4T was found to reduce to the energy budget, which the failing comparison families also satisfy, so the static statement is the form in which a prime-specific input can enter. Sampled primes show D_p² near 5.0 to 5.7 against the needed o(n^(1/6)).",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, Q the nonzero squares, s(a)=χ(1−a) on Q. A feasible row for sign σ is a real even function F on Q with F(1)=1, support in {1}∪{s=σ} and nonnegative spectrum; ϑ_σ is the maximum of ∑_a F(a), with ϑ₊=ϑ(H̄), ϑ₋=ϑ(H) and ϑ₊ϑ₋=n. κ_p=ϑ₋/√n. Target: for each prime a choice of optimal rows with ∑_{a≠1}(F₊(a)²+F₋(a)²)=o(n^(1/6)); an obstruction must bound every optimal pair from below at the scale n^(1/6) on a cofinal family. Start from Sections 3 and 5 of research/native-claude-zero-floor-negative-part-219.md as corrected in research/gpt-isolated-audit-219.md: the fixed-point correspondence, the budget identity, the Schur-square bound D_p² ≤ ϑ₊+ϑ₋−2 and the identity ‖v‖²=κ_p(√n−∑_{k≠0}u*(k)(v∗v)(k)). Weaker statements that still give the tail may be proved instead and must be labelled: the approximate-pair criterion (a cone pair with ‖u−v‖²=o(√T) and relative duality gap o(n^(−1/2))), or a fixed point of the positive-floor map at τ=1/T with squared norm o(√T). Also recheck Section E of the audit, which derives from the credited tail itself that limsup κ_p·ρ_b ≤ 1 using m=ρ_b+o(1); only the auditor has checked it. Any proof must use an input that fails for the reverse side of square orders q=r² (where the subfield row has squared norm r−1) and for the Walsh five-cell reflection; name it. A result on a density-one or congruence subclass, or one that assumes a bound on κ_p, must be labelled as such. The census of small and structured primes is assigned to the other call of this round, and the second estimate (nonzero-frequency Jacobi pairing) is outside this call.",
+      "if_yes": "After independent audit, (S), cand:zero-floor-negative-part and the first user-specified estimate cand:delayed-window-negative-tail hold. The next call is the nonzero-frequency Jacobi pairing lower bound g−h/√n−o(1).",
+      "if_no": "A lower bound at the scale n^(1/6) for every optimal pair on a cofinal family closes the static route there and leaves the tail open on that family. The next step evaluates κ_p·ρ_b on it: a value above 1+ε refutes the tail there by Section E of the audit.",
+      "if_inconclusive": "State which of the two autoconvolution deficits remains uncontrolled, at what scale, and whether the weaker approximate-pair or positive-floor criteria are easier; say whether the obstacle is present on the comparison families.",
+      "inputs": [
+        {
+          "path": "research/round-219-acceptance.json",
+          "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+        },
+        {
+          "path": "research/gpt-isolated-audit-219.md",
+          "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+        },
+        {
+          "path": "research/native-claude-zero-floor-negative-part-219.md",
+          "sha256": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253"
+        },
+        {
+          "path": "research/gpt-zero-floor-mass-trajectory-219.md",
+          "sha256": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18"
+        },
+        {
+          "path": "research/native-claude-audit-218.md",
+          "sha256": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90"
+        },
+        {
+          "path": "research/smoothing.md",
+          "sha256": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+        },
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-negative-spectrum.md",
+          "sha256": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        }
+      ]
+    },
+    {
+      "id": "optimal-pair-spread-census",
+      "priority": 2,
+      "change_id": "prime-theta",
+      "question": "Over every prime p≡1 mod 4 up to a stated bound, and over primes selected for multiplicative structure, how large are the least squared norm of a theta-optimal pair, the product κ_p·ρ_b and the two autoconvolution deficits, and is there a family on which any of them grows or the product stays above one?",
+      "why_now": "Rounds 218 and 219 sampled primes on ladders with a few neighbours per size; both reports and both audits note that a sparse exceptional family would not be seen. The proved necessary condition makes the product κ_p·ρ_b a refutation test for the first estimate, and the trajectory CSV of round 219 cannot supply it because it stores no time-resolved root coordinate. The census is independent of the proof call and can run beside it.",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, Q the nonzero squares, s(a)=χ(1−a) on Q. A feasible row for sign σ is a real even function F on Q with F(1)=1, support in {1}∪{s=σ} and nonnegative spectrum; ϑ_σ is the maximum of ∑_a F(a), with ϑ₊=ϑ(H̄), ϑ₋=ϑ(H) and ϑ₊ϑ₋=n. κ_p=ϑ₋/√n. With T=⌈n^(1/3)⌉, b=4T and the zero-floor orbit z_0=0, z_{t+1}=(z_t+Kφ_t)/2 (root weight one, bulk weights zero), ρ_b is the mean of A_{+,t}(0)=(φ_t(0)+z_t(0))/2 over t<b. Compute, for every prime p≡1 mod 4 up to a bound of at least 20,000 (higher if the linear programs allow): ϑ₊, ϑ₋ and κ_p from the Fourier LPs with the duality gap reported; the least squared norm over the optimal face (a quadratic program on the LP-optimal face, or a stated upper bound from the orbit limit with its fixed-point residual); ρ_b and κ_p·ρ_b; the two deficits √n−∑_{k≠0}u*(k)(v*∗v*)(k) and its mirror; the energy at 4T and the hinge Z_η/n^(7/6) at η=0.005 and 0.1. Then the same quantities, with orbit-based proxies where no LP is feasible, on a ladder to at least 10⁷ and on structured primes: primes where a multiplicative subgroup of large order lies inside {1}∪{s=σ} for one sign, primes with 5-smooth n, primes just above squares, and any family the data suggest. Report the maximum and the largest outliers of each quantity as functions of p, the primes attaining them, and whether any family shows growth of the least squared norm or a product κ_p·ρ_b bounded away above one. The programs research/paley-219-zero-floor-proof-checks.py and research/paley-219-audit-orbit.py may be read; cross-check against their saved rows. All output is finite floating-point evidence unless an LP certificate is exact; a census to a bound proves nothing beyond that bound. The proof is assigned to the other call of this round.",
+      "if_yes": "If the least squared norm stays bounded and κ_p·ρ_b stays within a shrinking band around one on the full census and on the structured families, (S) remains the proof target with the measured margin, and the report gives the proof call the observed extremal primes.",
+      "if_no": "If some family shows the least squared norm growing like n^(1/6) or the product staying above 1+ε, the static route or the first estimate itself is in doubt on that family; the next call studies that family alone.",
+      "if_inconclusive": "Report the bound reached for the exact census, the largest outliers, and the size at which bounded and growing behaviour would separate.",
+      "inputs": [
+        {
+          "path": "research/round-219-acceptance.json",
+          "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+        },
+        {
+          "path": "research/gpt-isolated-audit-219.md",
+          "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+        },
+        {
+          "path": "research/native-claude-zero-floor-negative-part-219.md",
+          "sha256": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253"
+        },
+        {
+          "path": "research/gpt-zero-floor-mass-trajectory-219.md",
+          "sha256": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18"
+        },
+        {
+          "path": "research/native-claude-audit-218.md",
+          "sha256": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90"
+        },
+        {
+          "path": "research/smoothing.md",
+          "sha256": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95"
+        },
+        {
+          "path": "research/iteration-parity.md",
+          "sha256": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-negative-spectrum.md",
+          "sha256": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        },
+        {
+          "path": "research/paley-219-zero-floor-proof-checks.py",
+          "sha256": "9cf35c693bbaab60237309ca01052d4bce26c29c28c7d4171d221d53cb7ad9b6"
+        },
+        {
+          "path": "research/paley-219-audit-orbit.py",
+          "sha256": "968b64fb2cbdfcb4cd05b89ca64cac493068c07942ee39c99f75c7b7557590b6"
+        },
+        {
+          "path": "research/paley-219-zero-floor-proof-fixed.csv",
+          "sha256": "85f6fece4c683fadee7911f4d70add5b2dac67d6f70eaa3fb2d38037efbd6be2"
+        },
+        {
+          "path": "research/paley-219-mass-trajectory-endpoints.csv",
+          "sha256": "f0a6ded89d9ae77409757502543a9257ff7245ed8ed07a6a0fadc08f7a943e4b"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:optimal-pair-spread",
+      "statement": "Primes p≡1 mod 4, n=(p−1)/2, Q the nonzero squares, s(a)=χ(1−a) on Q. A feasible row for sign σ is a real even function F on Q with F(1)=1, support in {1}∪{s=σ} and nonnegative spectrum; ϑ_σ is the maximum of ∑_a F(a), with ϑ₊=ϑ(H̄), ϑ₋=ϑ(H) and ϑ₊ϑ₋=n. κ_p=ϑ₋/√n. There is a choice of optimal rows F₊, F₋ for each such prime with ∑_{a≠1}(F₊(a)²+F₋(a)²)=o(n^(1/6)) as p→∞ through all eligible primes. Equivalently the zero-floor orbit z_0=0, z_{t+1}=(z_t+Kφ_t)/2 with root weight one has sup_t‖z_t‖₂²=o(n^(1/6)).",
+      "calls": [
+        "optimal-pair-spread-proof",
+        "optimal-pair-spread-census"
+      ]
+    }
+  ]
+}

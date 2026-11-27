@@ -1,0 +1,93 @@
+== 1. audit recomputation against saved rows ==
+kind,q_or_m,side,n,columns_compared,max_abs_diff,max_rel_diff,worst_column,tail_0.005(audit),tail_0.005(saved)
+square,9409,1,4704,19,8.882e-16,8.134e-15,rho_linf,2.523550e-04,2.523550e-04
+square,9409,-1,4704,19,8.882e-16,5.149e-15,rho_linf,9.147609e-02,9.147609e-02
+square,97969,1,48984,19,2.309e-14,6.724e-15,rho_l2_ratio,1.343783e-05,1.343783e-05
+square,97969,-1,48984,19,2.309e-14,2.176e-14,xc_tail_0.1,1.044151e-01,1.044151e-01
+square,994009,1,497004,19,7.727e-14,1.972e-13,tail_0.005,2.107525e-07,2.107525e-07
+square,994009,-1,497004,19,7.727e-14,1.739e-13,rho_linf,1.107138e-01,1.107138e-01
+walsh-dense,4,1,32,19,8.882e-16,6.570e-15,tail_0.1,1.266872e-02,1.266872e-02
+walsh-dense,8,1,128,19,2.220e-15,4.151e-15,rho_linf,4.133227e-02,4.133227e-02
+walsh-dense,16,1,512,19,9.326e-15,2.603e-14,tail_0.1,6.526213e-02,6.526213e-02
+walsh-dense,32,1,2048,19,4.574e-14,7.725e-14,tail_0.1,8.355911e-02,8.355911e-02
+walsh-cells,16,1,512,19,1.332e-15,1.531e-15,tail_0.1,6.526213e-02,6.526213e-02
+walsh-cells,32,1,2048,19,3.109e-15,5.327e-15,tail_0.1,8.355911e-02,8.355911e-02
+walsh-cells,1024,1,2097152,19,1.688e-14,7.451e-13,rho_l2_ratio,1.133951e-01,1.133951e-01
+walsh-cells,262144,1,137438953472,19,3.886e-14,3.986e-10,rho_linf,1.179473e-01,1.179473e-01
+prime,1009,-1,504,19,1.332e-15,2.807e-14,tail_0.05,7.171035e-04,7.171035e-04
+prime,10009,-1,5004,19,1.554e-15,1.297e-14,xc_tail_0.02,1.731381e-04,1.731381e-04
+prime,100049,-1,50024,19,2.220e-15,2.242e-13,xc_tail_0.02,3.704999e-05,3.704999e-05
+prime-dense,1009,1,504,19,8.882e-16,1.259e-14,xc_tail_0.05,5.683397e-04,5.683397e-04
+prime-dense,1009,-1,504,19,8.882e-16,1.139e-14,tail_0.05,7.171035e-04,7.171035e-04
+prime-dense,1013,1,506,19,8.882e-16,6.119e-15,xc_tail_0.1,4.448762e-03,4.448762e-03
+prime-dense,1013,-1,506,19,3.331e-16,4.358e-14,tail_0.05,5.727838e-04,5.727838e-04
+prime-dense,5021,1,2510,no saved row
+prime-dense,5021,-1,2510,no saved row
+prime,3162317,1,1581158,19,3.775e-15,1.771e-13,xc_tail_0.005,1.192466e-09,1.192466e-09
+prime,1009,1,504,19,1.332e-15,5.755e-14,tail_0.05,5.683397e-04,5.683397e-04
+prime,1013,1,506,19,4.441e-16,1.068e-14,tail_0.1,4.448762e-03,4.448762e-03
+prime,10009,1,5004,19,1.221e-15,4.609e-14,tail_0.02,1.719742e-04,1.719742e-04
+prime,10037,1,5018,19,1.332e-15,2.253e-14,xc_tail_0.05,5.937274e-04,5.937274e-04
+prime,100049,1,50024,19,1.998e-15,1.213e-13,xc_tail_0.02,3.250802e-05,3.250802e-05
+prime,100069,1,50034,19,1.554e-15,3.287e-13,xc_tail_0.02,3.073565e-05,3.073565e-05
+prime,1000033,1,500016,19,1.332e-15,7.254e-14,xc_tail_0.005,2.886994e-07,2.886994e-07
+prime,1000037,1,500018,19,1.776e-15,1.162e-13,tail_0.005,3.120472e-07,3.120472e-07
+rows compared: 30; largest relative difference over all compared columns: 3.986e-10
+
+== 2. statements of the scaling report rechecked from its CSV files ==
+ladder rows 78 classes ['1', '5'] per class [39, 39] range 1009 56234209
+smooth rows 11 max 31492801 reverse rows 68 square rows 42 walsh rows 17
+ladder eta=0.005: largest order with nonzero tail 5623421 tail 8.51e-11; orders above 17
+ladder eta=0.02: largest order with nonzero tail 56269 tail 1.88e-07; orders above 47
+ladder eta=0.05: largest order with nonzero tail 5669 tail 3.47e-07; orders above 62
+ladder eta=0.1: largest order with nonzero tail 1013 tail 0.00012; orders above 76
+smooth eta=0.005: largest order with nonzero tail 995329 tail 4.8e-07; orders above 5
+smooth eta=0.02: largest order with nonzero tail 9721 tail 1.08e-05; orders above 9
+smooth eta=0.05: none nonzero; rows 11
+smooth eta=0.1: none nonzero; rows 11
+reverse eta=0.005: largest order with nonzero tail 3162529 tail 2.41e-10; orders above 8
+reverse eta=0.02: largest order with nonzero tail 177841 tail 5.45e-11; orders above 31
+reverse eta=0.05: largest order with nonzero tail 5641 tail 1.51e-06; orders above 55
+reverse eta=0.1: none nonzero; rows 68
+quantity,sample,points,exponent,stderr,prefactor,rms
+max deficit,p>=1000,78,-0.338,0.006,0.663,0.176
+max deficit,p>=100000,46,-0.377,0.007,1.16,0.0871
+tail eta=0,p>=1000,78,-0.538,0.012,0.0595,0.329
+tail eta=0,p>=100000,46,-0.631,0.012,0.223,0.147
+tail eta=0.005 nonzero,p>=1000,61,-1.601,0.094,205,1.82
+tail eta=0.005 nonzero,p>=100000,29,-3.170,0.194,9.34e+10,1.22
+W_l2/(d n^1/4),p>=1000,78,-0.083,0.001,0.353,0.0213
+W_l2/(d n^1/4),p>=100000,46,-0.090,0.000,0.393,0.00408
+W_l1/(d sqrt n),p>=1000,78,+0.169,0.001,0.191,0.0243
+W_l1/(d sqrt n),p>=100000,46,+0.158,0.000,0.222,0.00425
+S sqrt p/n,p>=1000,78,+0.501,0.000,0.612,0.0115
+S sqrt p/n,p>=100000,46,+0.496,0.000,0.652,0.00225
+gap,p>=1000,78,-0.019,0.006,0.0102,0.173
+gap,p>=100000,46,+0.051,0.002,0.00382,0.031
+gap log,p>=1000,78,+0.064,0.005,0.0151,0.154
+gap log,p>=100000,46,+0.122,0.002,0.00662,0.0258
+1+RQ,p>=1000,78,-0.001,0.001,0.655,0.0231
+1+RQ,p>=100000,46,-0.003,0.000,0.67,0.0035
+y0_l2/sqrt n,p>=1000,78,+0.003,0.000,2.29,0.00983
+y0_l2/sqrt n,p>=100000,46,+0.000,0.000,2.36,0.00109
+max(-y0)/d,p>=1000,78,-0.292,0.003,1.19,0.0713
+max(-y0)/d,p>=100000,46,-0.302,0.003,1.37,0.0352
+(I+K)W/(d n^1/4),p>=1000,78,-0.084,0.001,0.357,0.0181
+(I+K)W/(d n^1/4),p>=100000,46,-0.091,0.000,0.397,0.00396
+rho_l2/n^1/4,p>=1000,78,-0.232,0.001,0.361,0.0385
+rho_l2/n^1/4,p>=100000,46,-0.240,0.001,0.406,0.0135
+rho_inf,p>=1000,78,-0.419,0.003,0.795,0.0895
+rho_inf,p>=100000,46,-0.444,0.004,1.13,0.0535
+d*max(E-U): all 1.19..4.09; p>=1e5 1.86..3.19
+||W_-||^2/n for p>=1e5: 1.899..2.035
+max(-y_b^0) over the ladder: 4.72..9.47
+||y_b^0||^2/n for p>=1e5: 5.6014..5.6660; 4*sqrt(2) = 5.6569
+|S|/n over the ladder: 0.421..0.445
+gap/free gap for p>=1e5: 0.974..1.034
+gap*log(2+T) over the ladder: 0.0189..0.0558
+1+RQ for p>=1e5: 0.639..0.654
+flatness ||W||_1^2/(n||W||_2^2) for p>=1e5: 0.298..0.307
+Section 4.2 inequality: cases 793, violations 0, largest lhs/rhs 0.982
+max residuals over prime and square rows: {'res_UE': '3.19e-13', 'res_terminal': '5.68e-14', 'res_sector': '3.67e-12', 'res_K2': '1.77e-14', 'res_Kpad': '1.6e-14', 'lanczos_resid': '0.000386'}
+square reverse side: tail_0.005 0.058..0.114 W ratio 0.363..0.394 W^2/(d^2 sqrt n) 0.132..0.155
+walsh: tail_0.005 0.0127..0.1179 limit 0.1184 tail_0.1 last 0.069458 limit 0.0698

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-26T10:44:26.324705Z",
+  "prepared_by": "Codex coordinator 01a2176e-cf57-79e2-86a7-b18772ea68ed",
+  "coordinator": "coordination/round-215.json#next_calls",
+  "coordinator_sha256": "7da4face433ec080caec335d0a89e501f57679a936261e5594bfbfa9c1905bc7",
+  "call_ids": [
+    "antipodal-core-signed-deficit"
+  ],
+  "routes": {
+    "r216/antipodal-core-signed-deficit": {
+      "question": "Can the paired trace row test give a uniform signed Gram gap on actual antipodal prime local cliques D=X∪(−X), or can an exact obstruction distinguish it from the true sector minima? This tests cand:antipodal-core-signed-gap.",
+      "scope": "Let p≡1 mod 8 be prime and D=X⊔(−X)⊂Q an actual local clique, h=|X|, k=2h, k(k+1)≤(p−1)/2. H^±=G_{X,X}±G_{X,−X} in paired order, with all nonsquare rows and real vectors. Focus on h≥(1/4−ξ)√p for fixed small ξ>0, as the smaller window already has an entrywise gap. Test whether max_{i,σ=±1} Σ_{j≠i}|τ(x_j/x_i)+σ τ(−x_j/x_i)|≤(1−γ)p uniformly for a fixed γ>0. If sharp or circular, use a concrete mechanism for ||A^(−1/2) F A^(−1/2)||≤1−ρ or a precise obstruction before extending the search. D squared is automatically a clique; no closure assumption on the original partly invariant K. Check actual prime and both square-root residue class controls with window and full subfield distinguished. Keep exact finite checks, asymptotic statements, and arbitrary sector signs distinct.",
+      "remaining": "General signed near-nullity on actual prime cliques remains open. The tractable next obligation cand:antipodal-core-signed-gap is a uniform positive minimum in the two sectors of an actual antipodal core. The larger-union second-eigenvalue gap, long chains and diffuse multiplicities remain separate."
+    }
+  },
+  "candidate_ids_by_call": {
+    "antipodal-core-signed-deficit": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research lane. No R216 worker was active before capture. This is an order-two sector test under the R215 union reduction with the R208 Gram identity; R209 odd subgroups and R210 fixed coset budgets do not cover the selected family. Finite prime and square controls are intentional. The unrestricted PSD completion, diffuse quotient energy and both sharp ordinary theta bounds are separate open obligations."
+}

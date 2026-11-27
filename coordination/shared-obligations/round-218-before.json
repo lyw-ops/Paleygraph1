@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-27T06:05:23.149562Z",
+  "prepared_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27 (agent assessment)",
+  "coordinator": "coordination/round-217.json#next_calls",
+  "coordinator_sha256": "b2b6679bb718049c436cf43e6bf82ea713bbc41707e219c80e6feb896ecf1be1",
+  "call_ids": [
+    "delayed-window-tail-prime-input",
+    "delayed-window-tail-scaling"
+  ],
+  "routes": {
+    "r218/delayed-window-tail-prime-input": {
+      "question": "Which estimate specific to the prime Paley multiplier proves cand:delayed-window-negative-tail, or which actual prime mechanism obstructs it? The draft sufficient condition is the compression gap log(2+T)·(1+λ_min(K_{S,S}))→∞ on S=supp W_−, the above-cutoff negative part of the zero-floor terminal state.",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. Target: for every fixed η>0, ∑_i(E_i−U_i−η)_+²=o(√n) through all eligible primes, with the original window, floor, zero start and marked weight. The reductions in coordination/roadmaps/delayed-window-negative-spectrum.md, delayed-window-terminal-occupation.md, delayed-window-zero-floor-transport.md and delayed-window-signed-sector-obstruction.md (with their checkers in the same directory and coordination/roadmaps/delayed-pinned-fourier-check.py) are unreviewed coordinator drafts of 2026-11-27. No acceptance record binds them. Verify each step you use, and report any error you find in them. Keep the actual positive occupation where a step needs it. A result on a density-one or congruence subclass of primes, at a different window, or at fixed depth must be labelled as such. Square orders q=r² are field-class controls: on the opposite side the repair mean stays above √2−1 there, so state which step of any proof fails at square order. The second estimate (nonzero-frequency Jacobi pairing) is outside this call.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, both with leading constant one in √n for n=(p−1)/2 and primes p≡1 mod 4."
+    },
+    "r218/delayed-window-tail-scaling": {
+      "question": "Across eligible primes from about 10³ to the largest feasible order, how do n^(−1/2)∑_i(E_i−U_i−η)_+² at fixed η, the support ratio |S|√p/n, 1+λ_min(K_{S,S}) and ‖W_−‖₂/(d·n^(1/4)) scale, and do they separate primes from square orders and from the Walsh five-cell comparison?",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. Compute at fixed thresholds η∈{0.005,0.02,0.05,0.1} on a geometric ladder of eligible primes in both residue classes mod 8, with several neighbouring primes per decade to show fluctuation, and at square orders on both sides as controls. Use FFT evaluation of K and avoid dense linear programs. The reductions in coordination/roadmaps/delayed-window-negative-spectrum.md, delayed-window-terminal-occupation.md, delayed-window-zero-floor-transport.md and delayed-window-signed-sector-obstruction.md (with their checkers in the same directory and coordination/roadmaps/delayed-pinned-fourier-check.py) are unreviewed coordinator drafts of 2026-11-27. No acceptance record binds them. Verify each step you use, and report any error you find in them. Report floating-point diagnostics as finite evidence with the residual of each identity used. A fitted exponent is a description of the sample and proves no limit. Do not extend to the second estimate.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, both with leading constant one in √n for n=(p−1)/2 and primes p≡1 mod 4."
+    }
+  },
+  "candidate_ids_by_call": {
+    "delayed-window-tail-prime-input": [
+      "cand:delayed-window-negative-tail"
+    ],
+    "delayed-window-tail-scaling": [
+      "cand:delayed-window-negative-tail"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:delayed-window-negative-tail",
+      "statement": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. For every fixed η>0, ∑_i(E_i−U_i−η)_+²=o(√n) as p→∞ through all eligible primes.",
+      "routes": [
+        "r218/delayed-window-tail-prime-input",
+        "r218/delayed-window-tail-scaling"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Two round-218 lanes and no active earlier worker, audit or computation (process list checked before capture). Both lanes concern the single estimate cand:delayed-window-negative-tail at the original window T=⌈n^(1/3)⌉, floor 1/T, a=⌊√T⌋, b=4T, registered once in shared_candidates. Recognized data dependency: delayed-window-tail-prime-input proposes a sufficient condition in the quantities 1+λ_min(K_{S,S}), |S| and ‖W_−‖₂, and delayed-window-tail-scaling measures those same quantities. The proof lane is asymptotic over all eligible primes; the scaling lane reaches finite orders from about 10³ to the largest feasible prime, with saved diagnostics so far only to 10⁶. A measured value therefore tests a proposed mechanism at finite order and cannot confirm a limit. The lanes are launched together because the proof search does not need the measurements to start; the audit brief requires checking any candidate statement of the proof lane against the scaling lane's output. Both lanes rest on the same four unreviewed coordinator drafts of 2026-11-27 in coordination/roadmaps; an error there affects both, and each lane is told to verify the steps it uses. Intentional comparators: square orders on both sides and the Walsh five-cell reflection. The second user-specified estimate (nonzero-frequency Jacobi pairing), cand:free-codegree-prime-saving and the clique-supported obligations are distinct and not dispatched. cand:theta-plus-upper-primes is the parent objective of both lanes."
+}

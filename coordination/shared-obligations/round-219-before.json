@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-27T09:54:11.876466Z",
+  "prepared_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27 (agent assessment)",
+  "coordinator": "coordination/round-218.json#next_calls",
+  "coordinator_sha256": "b182a4ab3d462e4d89a572dc245465856bd175ab7afeb3f78d0dec8d2536e819",
+  "call_ids": [
+    "zero-floor-negative-part-proof",
+    "zero-floor-mass-trajectory"
+  ],
+  "routes": {
+    "r219/zero-floor-negative-part-proof": {
+      "question": "Prove or refute cand:zero-floor-negative-part for all primes p≡1 mod 4: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+² = o(n^(7/6)). Which property of the prime Paley multiplier keeps the negative part of the zero-floor state bounded in energy, and where do the reverse side of square orders and the Walsh five-cell family lose it?",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). First recheck the audit's proposition D2 in research/native-claude-audit-218.md (off the root E_i−U_i=(x_i−C_i)/d+ρ_i with x=(−y_{4T}⁰)_+, C≥0, ‖ρ‖₂=O(n^(1/6)log n)); it was proved by the auditing agent and no second party has checked it. Report any error. Then work on the target. Each of these implies it: (a) ‖(z_{4T}⁰)_−‖₂² = o(√T) off the root; (b) max_{i≠0}(−y_{4T}⁰(i)) = o(T); (c) ‖z_{4T}⁰‖₂² = o(√T), which by the energy identity ‖z_{t+1}‖²+‖z_{t+1}−z_t‖²=‖z_t‖²+2−2g_t² is a statement about ∑_{t<4T}(1−g_t²). Any proof must use an input that fails for the Walsh five-cell reflection of coordination/roadmaps/delayed-window-signed-sector-obstruction.md (which has K²=I−J, K1=0 and the entry bound) and on the reverse side of square orders q=r² (research/square-order-control.md); name that input and the step where each comparison family breaks. A result on a density-one or congruence subclass of primes, at another terminal time, or with an unspecified constant must be labelled as such. Numerical checks are welcome as checks of identities; they do not replace a proof. The trajectory measurements are assigned to the other call of this round, and the second estimate (nonzero-frequency Jacobi pairing) is outside this call.",
+      "remaining": "cand:delayed-window-negative-tail is open. Its sharpened sufficient form is cand:zero-floor-negative-part: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+²=o(n^(7/6)) at all primes p≡1 mod 4; the energy bound gives O(n^(4/3)) and the missing factor is √T. The audit proposition that links the two needs a second check. Then the second user-specified estimate (nonzero-frequency Jacobi pairing ≥ g−h/√n−o(1)), and beyond both cand:theta-plus-upper-primes and cand:theta-minus-upper-primes with leading constant one in √n."
+    },
+    "r219/zero-floor-mass-trajectory": {
+      "question": "How do the zero-floor masses g_t, the energy ‖z_t⁰‖₂², its negative part and the largest negative entry evolve in t, up to and beyond 4T, on primes p≡1 mod 4 compared with the reverse side of square orders and the Walsh five-cell family? At what rate does 1−g_t² decay on primes, is ∑_{t<4T}(1−g_t²) bounded in n, and does the distribution of the bulk entries of y_t⁰ settle to a law that does not depend on n?",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). Record for every t up to at least 16T: g_t, ‖z_t⁰‖₂², ‖(z_t⁰)_−‖₂² off the root, ‖z_{t+1}⁰−z_t⁰‖₂², max and min of the bulk entries of y_t⁰, the partial sums ∑_{s<t}(1−g_s²), and at t=4T the left side of the target for η=0.005, 0.02, 0.05, 0.1. Orders: a ladder of primes in both classes 1 and 5 mod 8 from 10³ to at least 10⁷, with neighbouring primes at each size; square orders q=r² on both sides; the Walsh five-cell family of coordination/roadmaps/delayed-window-signed-sector-obstruction.md. The R218 programs research/paley-218-tail-scaling-run.py and research/paley-218-audit-recompute.py may be read, and an independent implementation should be cross-checked against saved R218 rows at t=4T. Report the fitted decay of 1−g_t² in t and its dependence on n, the time at which each comparison family departs from the primes, and quantiles and low moments of the bulk entries of y_t⁰ at several t and n, with a statement of whether they stabilize. Test the value 4√2 for ‖z_t⁰‖₂² and say whether it is a limit in t, in n, or neither. All output is finite floating-point evidence: a fitted rate describes the sample and proves no bound over all primes. The proof of the target is assigned to the other call of this round.",
+      "remaining": "cand:delayed-window-negative-tail is open. Its sharpened sufficient form is cand:zero-floor-negative-part: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+²=o(n^(7/6)) at all primes p≡1 mod 4; the energy bound gives O(n^(4/3)) and the missing factor is √T. The audit proposition that links the two needs a second check. Then the second user-specified estimate (nonzero-frequency Jacobi pairing ≥ g−h/√n−o(1)), and beyond both cand:theta-plus-upper-primes and cand:theta-minus-upper-primes with leading constant one in √n."
+    }
+  },
+  "candidate_ids_by_call": {
+    "zero-floor-negative-part-proof": [
+      "cand:zero-floor-negative-part"
+    ],
+    "zero-floor-mass-trajectory": [
+      "cand:zero-floor-negative-part"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:zero-floor-negative-part",
+      "statement": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). For every fixed η>0, ∑_{i≠0}((−y_{4T}(i))_+−ηd)_+² = o(n^(7/6)) as p→∞ through all eligible primes.",
+      "routes": [
+        "r219/zero-floor-negative-part-proof",
+        "r219/zero-floor-mass-trajectory"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Two round-219 lanes and no active earlier worker, audit or computation (process list checked before capture). Both concern the single estimate cand:zero-floor-negative-part, registered once in shared_candidates: for the zero-floor orbit at primes p≡1 mod 4, ∑_{i≠0}((−y_{4T}(i))_+−ηd)_+² = o(n^(7/6)) for every fixed η>0. It is the sufficient form of cand:delayed-window-negative-tail given by proposition D2 of research/native-claude-audit-218.md, which only the auditing agent has checked. zero-floor-negative-part-proof (Claude) rechecks D2 and attempts a proof for all eligible primes. zero-floor-mass-trajectory (GPT) measures t ↦ (g_t, ‖z_t‖₂², negative part, extreme entries) up to at least 16T on primes, square orders and the Walsh five-cell family. Recognized data dependency: form (c) of the target is a statement about ∑_{t<4T}(1−g_t²), which the trajectory lane measures; a measured rate tests a proposed mechanism at finite order and cannot confirm a bound over all primes. The lanes start together because the proof search does not need the trajectory to begin; each lane is told not to read the other's files, and the audit compares the proof lane's statements with the trajectory output. Both lanes rest on D2 and on the four round-218 drafts as audited; an error in D2 affects the relevance of both, and the proof lane rechecks it first. Inherited inputs: the R8 logarithmic mass bound, research/square-order-control.md, and the round-218 programs and CSV files that the trajectory lane cross-checks at t=4T. Intentional comparators: square orders on both sides and the Walsh five-cell reflection. Not dispatched and distinct: the second user-specified estimate (nonzero-frequency Jacobi pairing), cand:free-codegree-prime-saving and the clique-supported obligations. cand:theta-plus-upper-primes is the parent objective of both lanes."
+}

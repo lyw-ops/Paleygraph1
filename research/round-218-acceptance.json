@@ -1,0 +1,139 @@
+{
+  "round": 218,
+  "accepted_at_utc": "2026-11-27T09:51:09.423824+00:00",
+  "previous": "research/round-217-acceptance.json",
+  "previous_sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-217.json",
+    "sha256": "b2b6679bb718049c436cf43e6bf82ea713bbc41707e219c80e6feb896ecf1be1"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by the Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27, after a separate independent Claude audit and coordinator replays of the research and audit programs. No human or formal certification. The coordinator is not the one registered in MacOps.",
+  "research_agents": [
+    {
+      "role": "research, proof lane delayed-window-tail-prime-input",
+      "provider": "gpt-6.2-astra, reasoning high, Codex CLI",
+      "thread": "01a21b9c-a81c-7242-a929-daaf775c44c4"
+    },
+    {
+      "role": "research, scaling lane delayed-window-tail-scaling",
+      "provider": "Claude Fable 5.2, Claude Code session",
+      "session": "local_3eb9978e-3811-482f-a521-385cba8a321d"
+    },
+    {
+      "role": "independent blind overlap and mathematical audit",
+      "provider": "Claude Fable 5.2, fresh background subagent of the coordinator session",
+      "agent": "a2af650b53ecef561"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-delayed-window-tail-prime-input-218.md": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f",
+    "research/paley-218-tail-prime-adjoint.py": "096e7a85acb684893ac170d575f98d65f603761e62ff6a3136929943f80d18e7",
+    "research/native-claude-delayed-window-tail-scaling-218.md": "c4bc5ad02a88c488f959b1c52b707f2be59493483e3c97530d25f75a3104c916",
+    "research/paley-218-tail-scaling-primes-ext.csv": "1b498348de1598bbc35f1a9577b058570c7ca9354a1b7b532ef3354046ab52e2",
+    "research/paley-218-tail-scaling-primes-minus.csv": "2ce978364a2c9d3101b6addd6a03241b2b97bd1d9ab46feee0b3aef7462c974c",
+    "research/paley-218-tail-scaling-primes-smooth.csv": "9342fecbbfd01db103bb7a035d9d92d1cc09ede1b65da10fb5a3bf96727a8496",
+    "research/paley-218-tail-scaling-primes.csv": "6e7c0e89bcdb81ac3f1d769b350a52374a098acbe33d0129bda03287126e37c0",
+    "research/paley-218-tail-scaling-run.py": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c",
+    "research/paley-218-tail-scaling-squares.csv": "1a6e23fc392513fcbb6cc3d9ce7cce88a2d0049310bfea5967e1c5162dd12d2c",
+    "research/paley-218-tail-scaling-summary.py": "1ab3d29e0f7302943356ca8d21871795f5bfc772eaf5768a5579ede2cc838192",
+    "research/paley-218-tail-scaling-verify.csv": "d1fe78d37b1259f67af8d22772b800610fc55c87f8e75f29be4907fca57e8cb8",
+    "research/paley-218-tail-scaling-verify.py": "a841351fc0427aee8eb7db737c9aa796b6c84a5438f3f2669d7207b1bcb36491",
+    "research/paley-218-tail-scaling-walsh.csv": "ce03d6665a70c1752b78897b82916a25dea339ee72b595a1817b2c466e1bcff1",
+    "research/paley-218-tail-scaling-walsh.py": "6f855bda97232b6bdaec1d9cc0afeaf67e188a97f5322f369334f7f63a42723f",
+    "research/native-claude-audit-218.md": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90",
+    "research/paley-218-audit-compare.py": "b5bffcd39cb9312d1a4f9a75b969aba3831659d01824045989e46e7cfae65aad",
+    "research/paley-218-audit-compare.txt": "fd1525bbbd36d3cb951f8eddafc3ea4edc7f8f6fba72e9c44f4a159c36d00fe4",
+    "research/paley-218-audit-controls.jsonl": "9a1b120ab4280d0bc2a22d813b792741eab2472270d4f0e4c106ed5074b369a3",
+    "research/paley-218-audit-prime3m.jsonl": "9ba045d836dcc6441cc376eb796161badad3b4ca88cde2e22df1c851be8172d3",
+    "research/paley-218-audit-primes.jsonl": "0013d309ac73d9f39b43b0ebfd21ebd14e45e4c37d0384b6f49033c5737ec6fb",
+    "research/paley-218-audit-recompute.py": "1b00759dbddca46bfd5573b2d4180d8406c1db9a4d3cc3b7f288becd188c0980",
+    "research/paley-218-audit-unpinned.py": "ce479a4673b19fe3d14ba9dc17ddb2c7c6d1f9b4e1aca633298bd086adb79aa5",
+    "coordination/roadmaps/delayed-window-negative-spectrum.md": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e",
+    "coordination/roadmaps/delayed-window-terminal-occupation.md": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7",
+    "coordination/roadmaps/delayed-window-zero-floor-transport.md": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab",
+    "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366",
+    "coordination/roadmaps/delayed-pinned-fourier-check.py": "ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b",
+    "coordination/roadmaps/delayed-window-zero-floor-transport-check.py": "a36ff09136acc7f3104475c26374456d227d6c5c516c747acce73176184c17e7",
+    "coordination/roadmaps/delayed-window-signed-sector-check.py": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b"
+  },
+  "direct_replay_dependency_sha256": {
+    "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "iterate_majorants.py": "65426831bcfb1c570383f5cecd5a961045eb684a3d13fe94679b57399e1288c7",
+    "square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122"
+  },
+  "context_sha256": {
+    "research/round-216-acceptance.json": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d"
+  },
+  "coordination_sha256": {
+    "coordination/round-217.json": "b2b6679bb718049c436cf43e6bf82ea713bbc41707e219c80e6feb896ecf1be1",
+    "coordination/drafts/round-217-coordinator-hold-version.json": "59fe8912d79ed63d3c5fd79e718ddab8153504fdd26826c1252a8557d12fd3de",
+    "coordination/checkpoints/round-217.md": "d58eae9f6d970ca676b57c66cc3a8618876f2b95802ce76772bf90f8b01b9dad",
+    "coordination/missions/round-218/delayed-window-tail-prime-input.md": "f240c5dd66cbfc4a45bc7063e50a1b2e59369cc97f076b6e9c9bd7030b2cccc2",
+    "coordination/missions/round-218/delayed-window-tail-prime-input.brief.md": "0dd4236c625aa289ff2868c3185b252bdb9783f699bbe23a30553749df8935c1",
+    "coordination/missions/round-218/delayed-window-tail-scaling.md": "829a4b865d44b49e343235fee5ae4119f24f63e45905fd429f42b5e569724a91",
+    "coordination/missions/round-218/independent-audit.blind-brief.md": "fe61f9985f6cf0da738e830d90e744d8b6f432abd58031a051f808100ea9fcbb",
+    "coordination/missions/round-218/independent-audit.math-brief.md": "0b6a8ef7b96c0c26e681ccd3ba74b648d3fd8a3d25cdc42c01a510cf855ccedc",
+    "coordination/missions/round-218/independent-audit.blind-report.md": "a9a72ae91f77354e4598811f38901170d5424e6ffcbbb18b152f066804fe047e",
+    "coordination/drafts/round-218-dependency-assessment.json": "6b41311c4ad93d9555b14f98e1ca86f9f738bf96ae7b46cf8823286ed3408734",
+    "coordination/shared-obligations/round-218-before.json": "f82efa0d8a660bdce0b3207bc3a36223014015e081aced597392593a097305d8",
+    "coordination/shared-obligations/round-218-after.json": "ef0d439bfdb86e0b53f4cbf38b6d973e06096ec2458c6258e2ecd67384730adb",
+    "coordination/drafts/round-218-closeout-assessment.json": "dab998cd680632163038538f929ef8646f3565f1d9a364ec89e2240b9fd6826e",
+    "coordination/round-218-inflight.json": "c2b53c21eecd145513eb5efa4a0419a81de39ca1dd646b6dbf3d7adaf6b79b91"
+  },
+  "main_ranked_closeout": [
+    "Retain, at their exact hypotheses and with the audit's corrections: the four delayed-window reductions written by the earlier coordinator (negative spectrum, terminal occupation, zero-floor transport, signed-sector obstruction with the Walsh five-cell family); statements (A)–(J) of the GPT report; the measurements of the scaling report as finite floating-point evidence; and the audit's proposition D2, which was proved by the auditing agent and has not been checked by a second party.",
+    "Continue the first estimate cand:delayed-window-negative-tail with one sharper proof target taken from D2: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+² = o(n^(7/6)) for the zero-floor orbit at all primes p≡1 mod 4. Sufficient forms: ‖(z_{4T}⁰)_−‖₂² = o(√T), or max_{i≠0}(−y_{4T}⁰(i)) = o(T), or ‖z_{4T}⁰‖₂² = o(√T). The energy bound gives O(T). The first task of the call is to recheck D2.",
+    "Do not pursue further the compression-gap criterion log(2+T)(1+λ_min(K_{S,S}))→∞ (not measurable below about n=10²² and at the free-compression value in the sample) or the affine-block statements (G)–(I) of the GPT report as a route to the tail (they hold at every large prime and do not separate failure).",
+    "The second user-specified estimate (nonzero-frequency Jacobi pairing) stays undispatched until the first is settled or the user reorders."
+  ],
+  "proof_scope": [
+    "Setting throughout: primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a, zero start, marked weight w_0=1 and w_i=τ/n otherwise, K the Paley symbol multiplier with K²=I−J. The estimate under study is: for every fixed η>0, ∑_i(E_i−U_i−η)_+² = o(√n). It is not proved and not refuted.",
+    "Audited as correct (agent audit): R₊=U−E; the mark bound m ≥ 1/√2−O(n^(−1/6)); the terminal speed bound ‖δ_t‖² ≤ 4W/h+2W(h−1)/N; the exact terminal formula for E−U; the equivalence of the tail with the H-form at all fixed thresholds; the restriction to the persistently negative set; the cross-floor identity and ‖z_t^τ−z_t⁰‖² ≤ 2tτ; equations (1)–(8) of the zero-floor transport draft; equations (1)–(5) of the signed-sector draft; for the Walsh five-cell family K=Kᵀ, K1=0, K²=I−J, the entry bound, and liminf tail ≥ (√2−1−η)²/√2.",
+    "GPT report, audited as correct: the endpoint reduction (A); the single Legendre-sum form (B) of the marked input; (C); the Burgess steps (D), (E) and the affine-ordering statement (G), given the cited Burgess inequality (Treviño, arXiv:1412.3062, Corollary 1, primes p ≥ 10⁷) and Weil's bound; (H); (I); and the equivalence of (F) and (J) with (A). The audit adds that (I) holds at every large prime whether or not the tail fails, and that (J) is an exact rewriting of the tail whose signed sum carries the whole quantity.",
+    "Audit proposition D2 (agent-proved, not reviewed by a second party): off the root E_i−U_i=(x_i−C_i)/d+ρ_i with x_i=(−y_{4T}⁰(i))_+, C_i ≥ 0 and ‖ρ‖₂ ≤ c·n^(1/6)·log(2+T); hence the tail estimate follows from ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+² = o(n^(7/6)) for every fixed η>0. The condition is sufficient only, because it drops the credit C. It uses the terminal formula, the cross-floor bound, the R8 logarithmic bound at the positive floor and the mark bound.",
+    "Scaling report, audited as correct: √tail(η) ≤ ‖W_−‖₂/(d·n^(1/4))+‖ρ‖₂/n^(1/4) when B ≤ ηd; log(2+T)·(1+RQ(W_−))→∞ is sufficient for the tail and 1+RQ(W_−) ≥ ‖W_−‖₁²/(n‖W_−‖₂²); K_{S,S} has the eigenvalue −1 whenever |S|>n/2.",
+    "Finite floating-point evidence only: on 78 primes from 1,009 to 56,234,209 (both classes mod 8) and 11 primes with 5-smooth n up to 31,492,801, the tail at η=0.005, 0.02, 0.05, 0.1 decays and is exactly zero in double precision above 5,623,421, 56,269, 5,669 and 1,013; d·max_{i≠0}(E_i−U_i) lies in [1.86, 3.19] from 10⁵ on; ‖W_−‖₂² is 1.90 to 2.04 times n; ‖z_{4T}⁰‖₂² is 5.60 to 5.67 from 10⁵ on. On the reverse side of square orders r² (r up to 3167) and in the Walsh family (m up to 2¹⁸) the tail at η=0.005 stays at 0.11 to 0.12 and ‖(−y_b⁰)_+‖₂² is of order n^(7/6). The forward side of square orders behaves like the primes."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Open: cand:delayed-window-negative-tail for all eligible primes. The proved energy bound gives ‖z_{4T}⁰‖₂² ≤ 8T, that is O(n^(4/3)) for the quantity in D2 against the needed o(n^(7/6)); the missing factor is √T. Both failing comparison families sit at the order n^(7/6).",
+    "The prime-field inputs of the proof lane (Burgess cancellation on boundedly many Haar details, equidistribution of the positive sector in affine blocks) do not reach that factor. The unsigned sum of the detail products in (J) is about 1.3·n^(1/4) at every tested order while the signed sum is 50 to 5·10⁴ times smaller; no bound for the signed sum was found.",
+    "The compression-gap criterion of the signed-sector draft is a correct implication with a hypothesis that cannot be examined at feasible orders: the measured gap equals the free-compression value 1−2√(ρ(1−ρ)) to within 4% and log(2+T) times it stays below 0.06.",
+    "Corrections recorded, source files left unchanged: the padding 1−ℓ/ℓ₀ of the negative-spectrum draft is undefined at p=5, its table's first column is not divided by m while the third is, and delayed-pinned-fourier-check.py prints only the middle column; ',qquad' appears twice in the signed-sector draft; the Walsh tail limit is proved as a liminf lower bound and its convergence is finite evidence; 'equivalently' in Section 4.3 of the scaling report is a one-way implication.",
+    "Not examined: the second estimate (nonzero-frequency Jacobi pairing). Not recomputed by the audit: orders above 3.2·10⁶ and λ_min(K_{S,S}). Not replayed by the coordinator: forward primes above 1,000,117 and the other orders listed in coordination/round-218-inflight.json.",
+    "Nothing in this round proves or refutes the ordinary theta limit at primes."
+  ],
+  "independent_review": {
+    "authority": "Independent fresh-context Claude Fable 5.2 subagent. Its blind overlap report was written from a frozen packet and saved (SHA-256 a9a72ae91f77354e4598811f38901170d5424e6ffcbbb18b152f066804fe047e) before the manifest, dependency assessment and snapshot were released to it. The isolation was by instruction; the coordinator did not inspect the auditor's tool log. The auditor reports that all 40 SHA-256 values in the manifest matched.",
+    "mathematics": "Rederived the displayed identities and estimates of the four coordinator drafts and statements (A)–(J) of the GPT report; found no mathematical error in either; listed the corrections above; proved proposition D2. Same-model caveat: the auditor and the scaling worker are both Claude Fable 5.2; the GPT report and the drafts (written by a GPT coordinator) were audited across models.",
+    "finite": "Own implementation sharing no code with the workers or the repository (direct length-n transform, unscaled variables, a different primitive root, dense K at small orders, dense Walsh matrix): 30 saved rows reproduced in 19 columns each to relative 4·10⁻¹⁰, and 4·10⁻¹³ on primes and squares; all tables and the 28 fitted exponents recomputed from the CSV files.",
+    "primary_inputs": [
+      "https://arxiv.org/abs/1412.3062"
+    ]
+  },
+  "replay_checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/paley-218-tail-prime-adjoint.py",
+      "exit_code": 0,
+      "source_sha256": "096e7a85acb684893ac170d575f98d65f603761e62ff6a3136929943f80d18e7",
+      "stdout_sha256": "d299912c64011fbbc95afeee463b7f159819991f2cdd7a6dde7255b6a6d74652"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/paley-218-tail-scaling-run.py (subset: forward ladder 0..12, reverse ladder 0..10, 14 square roots on both sides, six smooth-n primes), -walsh.py (full), -verify.py (full), -summary.py",
+      "exit_code": 0,
+      "result": "130 prime and square rows equal the saved rows except the seconds column; verify CSV byte-identical; Walsh CSV equal except seconds",
+      "summary_stdout_sha256": "8bdf48ec7b46f0074e984bafe180731411bb0c7a72632f3fc67ec486b54d6bd5"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/paley-218-audit-compare.py; paley-218-audit-recompute.py (all audit commands except p=3162317); paley-218-audit-unpinned.py 1000033 1000037",
+      "exit_code": 0,
+      "result": "compare stdout equals research/paley-218-audit-compare.txt; 31 recomputed rows equal the saved rows except seconds",
+      "stdout_sha256": "fd1525bbbd36d3cb951f8eddafc3ea4edc7f8f6fba72e9c44f4a159c36d00fe4"
+    }
+  ]
+}

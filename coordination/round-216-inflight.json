@@ -1,0 +1,132 @@
+{
+  "round": 216,
+  "coordinator_chat": "01a2176e-cf57-79e2-86a7-b18772ea68ed",
+  "dispatch_status": "Research, independent blind and mathematical audit, and both coordinator replays completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-215-acceptance.json",
+    "sha256": "0904a003bcc865c2e8d200f819d609dfeeafdbcba1acf8ecacca8faed100c7ed"
+  },
+  "coordinator": {
+    "path": "coordination/round-215.json",
+    "sha256": "7da4face433ec080caec335d0a89e501f57679a936261e5594bfbfa9c1905bc7"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-215.md",
+    "sha256": "7c4ef9c9ec80921c79f4bc9a4fc09baa9be1b535ab176e785738c01826673b9a"
+  },
+  "roadmap_review": {
+    "path": "coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md",
+    "sha256": "df0be3f26e7efe1f7d3f015261cbe00ec3d162d6881b330edf7daca00ddd435a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-216-before.json",
+    "sha256": "752010a1bdd18368b6d4d1da816906cf46f00ff3f3c464796e594caa50ef6d70"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-216-dependency-assessment.json",
+    "sha256": "9b6c39a0ea6e3b79a4b9a476426d998318fa05f9a9468c198b36220e25e8a266"
+  },
+  "lanes": [
+    {
+      "call_id": "antipodal-core-signed-deficit",
+      "mission_file": {
+        "path": "coordination/missions/round-216/antipodal-core-signed-deficit.md",
+        "sha256": "434bf2d74ecd1d4c399b0699e3259b62a2aa91aef3a5cfd12ac568364ce5405d"
+      },
+      "provider": "GPT Codex CLI, fresh independent research session",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r216-research-24fqulv8/events.jsonl",
+      "brief_sha256": "3507f7cf0628e2bc63cfe085f81a52de2745942132f6d2c0c7605edf6505b065",
+      "status": "completed",
+      "requested_utc_epoch": 1795689891.233363,
+      "codex_thread_id": "01a21775-45f9-7a53-8e6d-ec6c67b9e493",
+      "actual_started_utc": "2026-11-26T10:44:52.880Z",
+      "started_utc_epoch": 1795689892.88,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/26/rollout-2026-11-26T18-44-51-01a21775-45f9-7a53-8e6d-ec6c67b9e493.jsonl",
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-26T10:57:01.900Z",
+      "completed_utc": "2026-11-26T10:57:01.991Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-antipodal-core-signed-deficit-216.md": "640b4f0c81342341ea5b0329649358eb30a08d722fad89d0194085e3a598fb45",
+    "research/paley-216-antipodal-controls.py": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856"
+  },
+  "isolated_audit": {
+    "provider": "Fresh GPT Codex CLI, isolated context. Claude's local quota telemetry is stale and the live Fable-specific weekly use is 87%.",
+    "model": "gpt-6.2-astra",
+    "phase": "complete",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r216-independent-jhti8hfn/sources",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-antipodal-core-signed-deficit-216.md": "640b4f0c81342341ea5b0329649358eb30a08d722fad89d0194085e3a598fb45",
+      "research/paley-216-antipodal-controls.py": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856"
+    },
+    "blind_brief_sha256": "b1e935b25d9a70ff2a0c178097831aea4e3f1cf69375cb5f31aaba0a20ae1ca2",
+    "blind_events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r216-independent-jhti8hfn/blind-events.jsonl",
+    "blind_requested_utc_epoch": 1795690661.374479,
+    "codex_thread_id": "01a21781-065d-7270-9e22-6dedc4d6a4af",
+    "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/26/rollout-2026-11-26T18-57-41-01a21781-065d-7270-9e22-6dedc4d6a4af.jsonl",
+    "blind_report": "research/gpt-isolated-audit-216.md",
+    "blind_prefix_bytes": 1893,
+    "blind_sha256": "b8d08e446a43bb6b7981d74d3f7bd3927b1248db669d30b9d1aef6efa0b056b1",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-26T10:57:59.068Z",
+      "completed_utc": "2026-11-26T10:57:59.165Z"
+    },
+    "blind_input_check": "Frozen report, candidate checker, work instructions and workflow only. No tool calls in the blind rollout before actual final.",
+    "unlocked_packet_sha256": {
+      "coordination/round-215.json": "7da4face433ec080caec335d0a89e501f57679a936261e5594bfbfa9c1905bc7",
+      "coordination/checkpoints/round-215.md": "7c4ef9c9ec80921c79f4bc9a4fc09baa9be1b535ab176e785738c01826673b9a",
+      "coordination/missions/round-216/antipodal-core-signed-deficit.md": "434bf2d74ecd1d4c399b0699e3259b62a2aa91aef3a5cfd12ac568364ce5405d",
+      "coordination/round-216-inflight.json": "2f765ace1e472a78bc6899f89d4b618d0cdcd3fea1623d65d4c57b5befd16db5",
+      "coordination/shared-obligations/round-216-before.json": "752010a1bdd18368b6d4d1da816906cf46f00ff3f3c464796e594caa50ef6d70",
+      "coordination/drafts/round-216-dependency-assessment.json": "9b6c39a0ea6e3b79a4b9a476426d998318fa05f9a9468c198b36220e25e8a266",
+      "research/round-215-acceptance.json": "0904a003bcc865c2e8d200f819d609dfeeafdbcba1acf8ecacca8faed100c7ed",
+      "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+      "research/gpt-isolated-audit-215.md": "fd819d7db0338c28c37b3afa96d23c94f1802be5f0aadaf754b1b48b7d31ab5c",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+      "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    },
+    "math_brief_sha256": "f7ae8a8333ad79e2567a1384f3b30a3221007a04356d22ade6582534b79d4539",
+    "math_requested_utc_epoch": 1795690744.764618,
+    "math_events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r216-independent-jhti8hfn/audit-events.jsonl",
+    "math_actual_started_utc": "2026-11-26T10:59:06.662Z",
+    "actual_final_utc": "2026-11-26T11:05:29.299Z",
+    "completed_utc": "2026-11-26T11:05:29.378Z",
+    "final_report_sha256": "b1b61d1ba62e9de31ede06fdeb4bbbe3cd45d3cc343eb5207721f3e949780cec",
+    "addendum_sha256": "e2cdb849f626ec92f13b7d3daecd79328f8e8e14972090408f7740c0c1cfd15b",
+    "independent_program_sha256": {
+      "research/paley-216-audit-independent.py": "13df4fee73e0f4467a9820aba864fd8a7a3a9aa6e7d4d1938f486c0a0dea7a5b"
+    },
+    "audit_scope": "Auditor checked six copied mission inputs. Coordinator separately verified every recorded input hash."
+  },
+  "research_replays": [
+    {
+      "command": ".venv/bin/python -B research/paley-216-antipodal-controls.py",
+      "exit_code": 0,
+      "source_sha256": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856",
+      "stdout_sha256": "6d06d0d05affd6e12d52452ac31f957a1f21340ac077472ed26470a2ac741dea",
+      "log_local": "/tmp/paley-r216-research-replay.out"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-216-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "13df4fee73e0f4467a9820aba864fd8a7a3a9aa6e7d4d1938f486c0a0dea7a5b",
+      "stdout_sha256": "12cdfd920d7e85ed2b87c969598a09faf463b36f3f3c1c9d7fbb7f27f6d89cd1",
+      "log_local": "/tmp/paley-r216-coordinator-audit-replay.out"
+    }
+  ],
+  "final_review": {
+    "authority": "Codex agent assessment after independent GPT review and exact replays",
+    "disposition": "Accept the scoped conditional advance. General prime sectors and ordinary theta open."
+  }
+}

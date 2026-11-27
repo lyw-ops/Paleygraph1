@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "round": 217,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2176e-cf57-79e2-86a7-b18772ea68ed after independent blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-216-acceptance.json",
+      "sha256": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c"
+    },
+    "current": {
+      "path": "research/round-217-acceptance.json",
+      "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "reformulated",
+      "before": "R216 gives a sufficient paired hinge budget and leaves the repeated paired tail on actual antipodal prime cliques open.",
+      "after": "R217 uses all mutual adjacency by matched-source saturation and reduces the sufficient budget to a signed triple average with an explicit diagonal and cap credit. Individual square-root estimates leave constant-order uncertainty at the target sizes. In-window square subfields exhibit cofinal hinge overshoot in both signs while the actual signed gaps remain positive.",
+      "remaining": "cand:antipodal-repeated-paired-tail is the actual size-adapted Jσ bound with fixed slack for both signs. In the R217 sufficient route control the signed aggregate α_{p,h}K̄σ−Cσ after the diagonal. Near the endpoint the sparse-quotient triangle deficit and throughout the window cand:antipodal-core-signed-gap remain open.",
+      "evidence": [
+        {
+          "path": "research/round-216-acceptance.json",
+          "sha256": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c"
+        },
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-antipodal-repeated-paired-tail-217.md",
+          "sha256": "2c56725cb290da1ec8f121a33adedf6993c52666b67f5a96b814bf575428adc6"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "Full feasible PSD dual requires dispersion away from the two spectral endpoints; the clique mixture bound has narrower scope.",
+      "after": "R217 recovers the existing R202 all-PSD criterion, including its zero-mode term. The dense masked squared-codegree perturbation was already tested in R207.",
+      "remaining": "cand:free-codegree-prime-saving. Require a new constraint from the full simultaneous positional zeros, a separating function exploiting those zeros, or an actual cofinal feasible near-threshold family.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "coordination/checkpoints/round-207.md",
+          "sha256": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f"
+        },
+        {
+          "path": "coordination/checkpoints/round-208.md",
+          "sha256": "893ffea1b992e8e6734f4970998f1f70c18eeb85bcea816a002a81359e2c546d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta",
+      "effect": "unchanged",
+      "before": "The two ordinary leading-constant estimates remain open for all eligible primes.",
+      "after": "R217 deals with one clique-supported subclass of an intermediate completion approach. The codegree formula itself has a linear lower barrier in the relevant completion cost.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, both with leading constant one in √n for n=(p−1)/2 and primes p≡1 mod 4.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md",
+          "sha256": "df0be3f26e7efe1f7d3f015261cbe00ec3d162d6881b330edf7daca00ddd435a"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "An individual complete-sum bound of square-root scale leaves constant-order error. No concrete one-sided triple estimate using the clique-level selection emerged. The full-PSD proposal repeats R202 and its dense-column test was already settled by R207. Admit a new dispatch for an actionable signed aggregate, a separator using simultaneous nonedge zeros on the full feasible cone, or a prime-specific direct Fourier step at the sharp constant.",
+  "next_calls": []
+}

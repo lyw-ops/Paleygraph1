@@ -1,0 +1,313 @@
+{
+  "round": 219,
+  "coordinator_chat": "Claude Fable 5.2 coordinator session in Claude Desktop, appointed by the user on 2026-11-27 (\"你来当大脑控制我的GPT和Claude接着做项目\"). It is not the coordinator registered in MacOps; the registered Codex coordinator 01a218f7-707a-7da2-a9e3-f7cf5d261c75 (generation 19) is unchanged.",
+  "dispatch_status": "Both research lanes and the isolated audit are complete and replayed by the coordinator. Shared-obligation closeout saved. Acceptance record: research/round-219-acceptance.json (agent assessment).",
+  "gate": {
+    "brain_watchdog": "not applicable to a Claude coordinator: scripts/brain_watchdog.py accepts only the registered Codex thread",
+    "manual_readings_utc": "2026-11-27T09:53Z",
+    "claude_five_hour_pct": 24,
+    "claude_weekly_pct": 35,
+    "claude_fable_weekly_pct": 39,
+    "codex_weekly_pct": 54.0,
+    "codex_sampled_at": "2026-11-27T09:49:39.999Z",
+    "coordinator_context_pct": 28,
+    "other_paley_processes": "none found by ps before capture"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-218-acceptance.json",
+    "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+  },
+  "coordinator": {
+    "path": "coordination/round-218.json",
+    "sha256": "b182a4ab3d462e4d89a572dc245465856bd175ab7afeb3f78d0dec8d2536e819"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-218.md",
+    "sha256": "c5099b630a1879f179defaab95dcc698b549ed27089c3d10750eac5070b7348d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-219-before.json",
+    "sha256": "0d1e8cbda77e22738aeccf70571b5b6a8e02006b92340cea676a844fbb09f93c"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-219-dependency-assessment.json",
+    "sha256": "729f429d4ae884ab65c82ede1976281d18e4fe8e9c0bd60359ff678e0a8dc0e3"
+  },
+  "lanes": [
+    {
+      "call_id": "zero-floor-mass-trajectory",
+      "mission_file": {
+        "path": "coordination/missions/round-219/zero-floor-mass-trajectory.md",
+        "sha256": "dbc6a58332172fbc93bbbad5a866287aefe1cd57b5e15f15ce102fbfd38e1527"
+      },
+      "brief_file": {
+        "path": "coordination/missions/round-219/zero-floor-mass-trajectory.brief.md",
+        "sha256": "451b233ca2111f8c128b4614e6636c684a91a7c9a7478a36f029b889370dc169"
+      },
+      "provider": "Fresh GPT Codex CLI session (codex exec, workspace-write, working directory the main checkout)",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "requested_utc_epoch": 1795773260.241601,
+      "codex_thread_id": "01a21c6d-6224-76f3-a886-6243d591e5cb",
+      "started_utc_epoch": 1795773260.241601,
+      "launch_evidence": "First event of the JSON stream: thread.started with this thread_id.",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/27/rollout-2026-11-27T17-54-20-01a21c6d-6224-76f3-a886-6243d591e5cb.jsonl",
+      "events_local": "/private/tmp/claude-501/-Users-lyuyuwei--claude-spares-spare-bojmKS/9f8fc7a7-5c55-419b-bc2f-a1ccde9fe55b/scratchpad/r219/gpt-research-events.jsonl",
+      "final_message_local": "/private/tmp/claude-501/-Users-lyuyuwei--claude-spares-spare-bojmKS/9f8fc7a7-5c55-419b-bc2f-a1ccde9fe55b/scratchpad/r219/gpt-research-final.md",
+      "owned_files": [
+        "research/gpt-zero-floor-mass-trajectory-219.md",
+        "research/paley-219-mass-trajectory-*"
+      ],
+      "status": "completed",
+      "exit_code": 0,
+      "actual_started_utc": "2026-11-27T09:54:21.995Z",
+      "actual_final_utc": "2026-11-27T10:07:48.154Z",
+      "completed_utc": "2026-11-27T10:07:52Z",
+      "completion_evidence": "codex exec exited 0; one turn.completed event in the JSON stream; last rollout timestamp as actual_final_utc; ps shows no paley-219-mass process.",
+      "worker_verdict": "Supported as finite floating-point evidence: on 20 primes from 1,009 to 10,000,189 the signed partial sums of 1−g_t² through 4T stay between 3.336 and 3.739 and every order reached 16T; the reverse square side and the Walsh family depart by t≈30–37. The report states that the all-prime estimate stays open.",
+      "final_hashes": {
+        "research/gpt-zero-floor-mass-trajectory-219.md": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18",
+        "research/paley-219-mass-trajectory-analyse.py": "ed160274958989d417e53aa397d2a02be2da573e38d7feaa70e3f89fc30e5d28",
+        "research/paley-219-mass-trajectory-bulk.csv": "a90fd0968984d46db4fe2d853db60e25cc1ab0f7a108d72db1ae4f8a0666e878",
+        "research/paley-219-mass-trajectory-endpoints.csv": "f0a6ded89d9ae77409757502543a9257ff7245ed8ed07a6a0fadc08f7a943e4b",
+        "research/paley-219-mass-trajectory-long.csv": "5e3f6ef2c4fa36d67d037db95358dcd85e41efbf5f53a22948f171841ceed419",
+        "research/paley-219-mass-trajectory-long.py": "6bf8726ddddb94169936384a199b671569fab1d98857f56d5a2f8ff46aeb0649",
+        "research/paley-219-mass-trajectory-run.py": "b0fef42e07ad4cd4044af5752bc3dc04ba0df05315fa1d56140835133e8d908c",
+        "research/paley-219-mass-trajectory-steps.csv": "f1f981aba7fc3b416d618e5ae0824fc775bd1829e626f599390855eac91d6cfc"
+      },
+      "final_message_sha256": "ad1866e81caabcfe1299e346b411030c0d6c2858faf34c0887a55985b227b505",
+      "coordinator_replay": {
+        "started_utc": "2026-11-27T10:08:26Z",
+        "finished_utc": "2026-11-27T10:15:23Z",
+        "environment": "A scratch mirror holding copies of the three programs, research/paley-218-audit-recompute.py, the round-218 CSV and JSONL inputs and the four root modules, run with the repository .venv and OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1; saved outputs untouched.",
+        "commands": [
+          "paley-219-mass-trajectory-run.py",
+          "paley-219-mass-trajectory-long.py",
+          "paley-219-mass-trajectory-analyse.py"
+        ],
+        "exit_codes": [
+          "run exit 0",
+          "long exit 0",
+          "analyse exit 0"
+        ],
+        "csv_byte_identical": {
+          "bulk": true,
+          "endpoints": true,
+          "long": true,
+          "steps": true
+        },
+        "analyse_stdout_sha256": "aeb8bdb6a9804b0fb8dfcba43b8ce8c00a1d85834f4cfe42cb6494965a419dcc"
+      }
+    },
+    {
+      "call_id": "zero-floor-negative-part-proof",
+      "mission_file": {
+        "path": "coordination/missions/round-219/zero-floor-negative-part-proof.md",
+        "sha256": "6e7d3c8a9f02361e8e5781e221cdb0ef5f62506954bf46df0003475ab114a6f0"
+      },
+      "brief_file": {
+        "path": "coordination/missions/round-219/zero-floor-negative-part-proof.brief.md",
+        "sha256": "2c4805579da1ae6e07c3f3403e6f5062f586dedf6976931e0a74e1b0b6865461"
+      },
+      "provider": "Fresh Claude Code background subagent (general-purpose, fresh context) started by the coordinator with the Agent tool. start_session was refused because this turn was begun by an automated event, not by the user's own message.",
+      "model": "inherits the coordinator model, Claude Fable 5.2",
+      "agent_id": "a2f32289aaabfcd0a",
+      "started_utc_epoch": 1795773318.766747,
+      "started_note": "The Agent call returned between the GPT request epoch and this value; the tool reports no exact start time.",
+      "brief": "The Agent prompt restates the brief file and points to it.",
+      "owned_files": [
+        "research/native-claude-zero-floor-negative-part-219.md",
+        "research/paley-219-zero-floor-proof-*"
+      ],
+      "status": "completed",
+      "completed_note": "The subagent handed back its final report; the harness reports 51 tool uses and 3,015,732 ms. ps shows no paley-219 process. The tool reports no exit code.",
+      "duration_ms_reported_by_harness": 3015732,
+      "worker_verdict": "Inconclusive. D2 holds as written. New agent-proved statements, unreviewed: a necessary condition (the target implies limsup κ_p·ρ_b ≤ 1) and a sufficient static condition (the target holds where D_p² = o(n^(1/6)), D_p the least norm of a zero-floor fixed point, i.e. of a theta-optimal pair).",
+      "final_hashes": {
+        "research/native-claude-zero-floor-negative-part-219.md": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253",
+        "research/paley-219-zero-floor-proof-checks.py": "9cf35c693bbaab60237309ca01052d4bce26c29c28c7d4171d221d53cb7ad9b6",
+        "research/paley-219-zero-floor-proof-cone.csv": "20065a04787ac6366f26e84cfa44e711c3034b539cf1b1d77331233e2f1b8d5e",
+        "research/paley-219-zero-floor-proof-d2.csv": "f79f194848a74e71f10c4bbbbde88220d9c55fd4a134a9fcc03c88fa161a71d9",
+        "research/paley-219-zero-floor-proof-fixed.csv": "85f6fece4c683fadee7911f4d70add5b2dac67d6f70eaa3fb2d38037efbd6be2",
+        "research/paley-219-zero-floor-proof-schur.csv": "473fc751551c91deeb83a30667c4dd5735ac8fb6057ccb2fe7ce9f23ac4d2df9",
+        "research/paley-219-zero-floor-proof-schur.py": "a34cc7c330ac02953db5a0861d7888212ef34eb8342301c4f13276cdc48a9486"
+      },
+      "coordinator_replay": {
+        "started_utc": "2026-11-27T10:45:44Z",
+        "finished_utc": "2026-11-27T11:15:52Z",
+        "environment": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B, outputs to the coordinator scratchpad, saved files untouched",
+        "commands": [
+          "paley-219-zero-floor-proof-checks.py d2 (the ten primes up to 1000037; 3162317 not replayed)",
+          "paley-219-zero-floor-proof-checks.py cone (as in the report)",
+          "paley-219-zero-floor-proof-schur.py (as in the report)",
+          "paley-219-zero-floor-proof-checks.py fixed (as in the report)"
+        ],
+        "exit_codes": [
+          "d2 exit 0",
+          "cone exit 0",
+          "schur exit 0",
+          "fixed exit 0"
+        ],
+        "result": "d2: 10 rows, cone: 37 rows, schur: 8 rows, all equal to the saved rows except the seconds column. fixed: 18 rows replayed of 18 saved, differing fields 0, worst relative difference 0."
+      }
+    }
+  ],
+  "audit_plan": "After both lanes end and ps shows no paley-219 process: freeze report and program hashes, replay the programs, then one independent fresh-context audit with a blind overlap section written before it sees coordination/shared-obligations, coordination/drafts and this manifest. The proof lane is Claude, so the audit goes to a fresh GPT Codex session in an isolated packet. The audit rechecks proposition D2 of the round-218 audit as well, and compares the proof lane's statements with the trajectory output.",
+  "isolated_audit": {
+    "provider": "Fresh GPT Codex CLI in an isolated packet under /tmp (not the main checkout). Blind stage: codex exec, read-only sandbox, empty working directory, the brief embeds the frozen files. Mathematical stage: codex exec resume of the same thread with workspace-write in the packet.",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "phase": "complete",
+    "packet_dir_local": "/tmp/paley-r219-independent-152QPj/sources",
+    "codex_thread_id": "01a21c9d-1806-7991-b246-ad0fd8ddcc8e",
+    "blind_brief": {
+      "path": "coordination/missions/round-219/independent-audit.blind-brief.md",
+      "sha256": "376e38bca9a492ac7a85b0b8c74d5dfd69d930fcb4f26a30fd4f53dd76de6ae4",
+      "embedded_files": [
+        "AGENTS.md",
+        "docs/WORKFLOW.md",
+        "research/native-claude-zero-floor-negative-part-219.md",
+        "research/gpt-zero-floor-mass-trajectory-219.md"
+      ]
+    },
+    "blind_requested_utc_epoch": 1795776387.000447,
+    "blind_events_local": "/tmp/paley-r219-independent-152QPj/blind-events.jsonl",
+    "blind_report": {
+      "path": "coordination/missions/round-219/independent-audit.blind-report.md",
+      "sha256": "ca0996787073ea643a575c68bcad61b26d7e6b182f5f5d6ca4c75c5abb78d142",
+      "bytes": 3474
+    },
+    "blind_input_check": "The blind JSON stream has one agent_message, one turn.completed and no command_execution item: zero tool calls. The working directory was empty during the blind turn.",
+    "unlocked_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "coordination/checkpoints/round-218.md": "c5099b630a1879f179defaab95dcc698b549ed27089c3d10750eac5070b7348d",
+      "coordination/drafts/round-219-dependency-assessment.json": "729f429d4ae884ab65c82ede1976281d18e4fe8e9c0bd60359ff678e0a8dc0e3",
+      "coordination/missions/round-219/zero-floor-mass-trajectory.brief.md": "451b233ca2111f8c128b4614e6636c684a91a7c9a7478a36f029b889370dc169",
+      "coordination/missions/round-219/zero-floor-mass-trajectory.md": "dbc6a58332172fbc93bbbad5a866287aefe1cd57b5e15f15ce102fbfd38e1527",
+      "coordination/missions/round-219/zero-floor-negative-part-proof.brief.md": "2c4805579da1ae6e07c3f3403e6f5062f586dedf6976931e0a74e1b0b6865461",
+      "coordination/missions/round-219/zero-floor-negative-part-proof.md": "6e7d3c8a9f02361e8e5781e221cdb0ef5f62506954bf46df0003475ab114a6f0",
+      "coordination/roadmaps/delayed-pinned-fourier-check.py": "ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b",
+      "coordination/roadmaps/delayed-window-negative-spectrum.md": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e",
+      "coordination/roadmaps/delayed-window-signed-sector-check.py": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b",
+      "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366",
+      "coordination/roadmaps/delayed-window-terminal-occupation.md": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7",
+      "coordination/roadmaps/delayed-window-zero-floor-transport-check.py": "a36ff09136acc7f3104475c26374456d227d6c5c516c747acce73176184c17e7",
+      "coordination/roadmaps/delayed-window-zero-floor-transport.md": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab",
+      "coordination/round-218.json": "b182a4ab3d462e4d89a572dc245465856bd175ab7afeb3f78d0dec8d2536e819",
+      "coordination/round-219-inflight.json": "29680b717f0384247964ea594c378ac94f9219a31b2e0c5f65890541a7e45e86",
+      "coordination/shared-obligations/round-219-before.json": "0d1e8cbda77e22738aeccf70571b5b6a8e02006b92340cea676a844fbb09f93c",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "iterate_majorants.py": "65426831bcfb1c570383f5cecd5a961045eb684a3d13fe94679b57399e1288c7",
+      "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+      "research/gpt-delayed-window-tail-prime-input-218.md": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f",
+      "research/gpt-zero-floor-mass-trajectory-219.md": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18",
+      "research/iteration-parity.md": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf",
+      "research/native-claude-audit-218.md": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90",
+      "research/native-claude-delayed-window-tail-scaling-218.md": "c4bc5ad02a88c488f959b1c52b707f2be59493483e3c97530d25f75a3104c916",
+      "research/native-claude-zero-floor-negative-part-219.md": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253",
+      "research/paley-218-audit-compare.py": "b5bffcd39cb9312d1a4f9a75b969aba3831659d01824045989e46e7cfae65aad",
+      "research/paley-218-audit-compare.txt": "fd1525bbbd36d3cb951f8eddafc3ea4edc7f8f6fba72e9c44f4a159c36d00fe4",
+      "research/paley-218-audit-controls.jsonl": "9a1b120ab4280d0bc2a22d813b792741eab2472270d4f0e4c106ed5074b369a3",
+      "research/paley-218-audit-prime3m.jsonl": "9ba045d836dcc6441cc376eb796161badad3b4ca88cde2e22df1c851be8172d3",
+      "research/paley-218-audit-primes.jsonl": "0013d309ac73d9f39b43b0ebfd21ebd14e45e4c37d0384b6f49033c5737ec6fb",
+      "research/paley-218-audit-recompute.py": "1b00759dbddca46bfd5573b2d4180d8406c1db9a4d3cc3b7f288becd188c0980",
+      "research/paley-218-audit-unpinned.py": "ce479a4673b19fe3d14ba9dc17ddb2c7c6d1f9b4e1aca633298bd086adb79aa5",
+      "research/paley-218-tail-prime-adjoint.py": "096e7a85acb684893ac170d575f98d65f603761e62ff6a3136929943f80d18e7",
+      "research/paley-218-tail-scaling-primes-ext.csv": "1b498348de1598bbc35f1a9577b058570c7ca9354a1b7b532ef3354046ab52e2",
+      "research/paley-218-tail-scaling-primes-minus.csv": "2ce978364a2c9d3101b6addd6a03241b2b97bd1d9ab46feee0b3aef7462c974c",
+      "research/paley-218-tail-scaling-primes-smooth.csv": "9342fecbbfd01db103bb7a035d9d92d1cc09ede1b65da10fb5a3bf96727a8496",
+      "research/paley-218-tail-scaling-primes.csv": "6e7c0e89bcdb81ac3f1d769b350a52374a098acbe33d0129bda03287126e37c0",
+      "research/paley-218-tail-scaling-run.py": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c",
+      "research/paley-218-tail-scaling-squares.csv": "1a6e23fc392513fcbb6cc3d9ce7cce88a2d0049310bfea5967e1c5162dd12d2c",
+      "research/paley-218-tail-scaling-summary.py": "1ab3d29e0f7302943356ca8d21871795f5bfc772eaf5768a5579ede2cc838192",
+      "research/paley-218-tail-scaling-verify.csv": "d1fe78d37b1259f67af8d22772b800610fc55c87f8e75f29be4907fca57e8cb8",
+      "research/paley-218-tail-scaling-verify.py": "a841351fc0427aee8eb7db737c9aa796b6c84a5438f3f2669d7207b1bcb36491",
+      "research/paley-218-tail-scaling-walsh.csv": "ce03d6665a70c1752b78897b82916a25dea339ee72b595a1817b2c466e1bcff1",
+      "research/paley-218-tail-scaling-walsh.py": "6f855bda97232b6bdaec1d9cc0afeaf67e188a97f5322f369334f7f63a42723f",
+      "research/paley-219-mass-trajectory-analyse.py": "ed160274958989d417e53aa397d2a02be2da573e38d7feaa70e3f89fc30e5d28",
+      "research/paley-219-mass-trajectory-bulk.csv": "a90fd0968984d46db4fe2d853db60e25cc1ab0f7a108d72db1ae4f8a0666e878",
+      "research/paley-219-mass-trajectory-endpoints.csv": "f0a6ded89d9ae77409757502543a9257ff7245ed8ed07a6a0fadc08f7a943e4b",
+      "research/paley-219-mass-trajectory-long.csv": "5e3f6ef2c4fa36d67d037db95358dcd85e41efbf5f53a22948f171841ceed419",
+      "research/paley-219-mass-trajectory-long.py": "6bf8726ddddb94169936384a199b671569fab1d98857f56d5a2f8ff46aeb0649",
+      "research/paley-219-mass-trajectory-run.py": "b0fef42e07ad4cd4044af5752bc3dc04ba0df05315fa1d56140835133e8d908c",
+      "research/paley-219-mass-trajectory-steps.csv": "f1f981aba7fc3b416d618e5ae0824fc775bd1829e626f599390855eac91d6cfc",
+      "research/paley-219-zero-floor-proof-checks.py": "9cf35c693bbaab60237309ca01052d4bce26c29c28c7d4171d221d53cb7ad9b6",
+      "research/paley-219-zero-floor-proof-cone.csv": "20065a04787ac6366f26e84cfa44e711c3034b539cf1b1d77331233e2f1b8d5e",
+      "research/paley-219-zero-floor-proof-d2.csv": "f79f194848a74e71f10c4bbbbde88220d9c55fd4a134a9fcc03c88fa161a71d9",
+      "research/paley-219-zero-floor-proof-fixed.csv": "85f6fece4c683fadee7911f4d70add5b2dac67d6f70eaa3fb2d38037efbd6be2",
+      "research/paley-219-zero-floor-proof-schur.csv": "473fc751551c91deeb83a30667c4dd5735ac8fb6057ccb2fe7ce9f23ac4d2df9",
+      "research/paley-219-zero-floor-proof-schur.py": "a34cc7c330ac02953db5a0861d7888212ef34eb8342301c4f13276cdc48a9486",
+      "research/round-217-acceptance.json": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9",
+      "research/round-218-acceptance.json": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561",
+      "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+      "square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+      "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+    },
+    "unlocked_packet_note": "coordination/round-219-inflight.json in the packet is the manifest as it stood before this isolated_audit block was added.",
+    "math_brief": {
+      "path": "coordination/missions/round-219/independent-audit.math-brief.md",
+      "sha256": "16d2883d8b199c364f6b2c849add397c583029070c5f34a1698520fd65904108"
+    },
+    "math_requested_utc_epoch": 1795776485.322208,
+    "math_events_local": "/tmp/paley-r219-independent-152QPj/audit-events.jsonl",
+    "owned_files": [
+      "research/gpt-isolated-audit-219.md",
+      "research/paley-219-audit-*"
+    ],
+    "math_actual_final_utc": "2026-11-27T11:01:28.393Z",
+    "math_completed_utc": "2026-11-27T11:01:33Z",
+    "math_exit_code": 0,
+    "blind_exit_code": 0,
+    "rollout_local": [
+      "/Users/lyuyuwei/.codex/sessions/2026/11/27/rollout-2026-11-27T18-46-27-01a21c9d-1806-7991-b246-ad0fd8ddcc8e.jsonl"
+    ],
+    "packet_inputs_unchanged": "After the mathematical stage every one of the 65 packet input files has its pre-stage SHA-256; the stage added the report and 14 files with the prefix research/paley-219-audit-.",
+    "copied_to_repository": "The report and the 14 audit files were copied byte for byte from the packet to research/ by the coordinator.",
+    "final_hashes": {
+      "research/gpt-isolated-audit-219.md": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60",
+      "research/paley-219-audit-analysis.txt": "aeb8bdb6a9804b0fb8dfcba43b8ce8c00a1d85834f4cfe42cb6494965a419dcc",
+      "research/paley-219-audit-compare.py": "50146a3fd61ce595333a741468bdf7137764f048b3ac34ce5fff7eb25f7a6c82",
+      "research/paley-219-audit-comparison.txt": "00f48e54e07078f8cdea6d0f86263fb1c1c5a913ef81015a2a52a223fc68b181",
+      "research/paley-219-audit-cone.csv": "a55ba4093a2bc0bef09933da52b1556380e6de698614e2f6b45a94ab8651be3a",
+      "research/paley-219-audit-d2.csv": "90591abaff63db3345dc5ef4fca9e76c6261d3df56c646de6a6cac6f6c8687e8",
+      "research/paley-219-audit-fixed.csv": "0820925dd4ac9bc50ba57cbda8489a11b2fda5ad881c39ec57707cbcc53d863a",
+      "research/paley-219-audit-orbit-large.txt": "f3252e1116c2669e9317a04ca1461f28c351b2cedc73fa6bba6d7e90a4cef473",
+      "research/paley-219-audit-orbit.py": "968b64fb2cbdfcb4cd05b89ca64cac493068c07942ee39c99f75c7b7557590b6",
+      "research/paley-219-audit-orbit.txt": "339c73447c442a1c51c0ae8e6419614f5f9d75702ca6822f6b788e42b1dc7289",
+      "research/paley-219-audit-root.py": "cef39c1bc7b59ab175014c2a8af95406fdf143ace9a8d94326af0be79723a355",
+      "research/paley-219-audit-root.txt": "2737b7c061e035486045831a0bac2fdb33ea1b7893ec146ab4881df56562a491",
+      "research/paley-219-audit-schur.csv": "473fc751551c91deeb83a30667c4dd5735ac8fb6057ccb2fe7ce9f23ac4d2df9",
+      "research/paley-219-audit-tables.py": "b837263bb4bc234a1ff11e2921e9259c182d23e97e0296684b75b51c391484d2",
+      "research/paley-219-audit-tables.txt": "4111c68bf08d568d5d50614d2d8c850d3d18cb1f11293994f3da56f297badba3"
+    },
+    "web_use": "The JSON stream shows 4 web_search items; the report says two primary papers were consulted (Lovász 1979, Theorem 8; Hanson–Petridis, Corollary 1.5).",
+    "auditor_verdicts": {
+      "proposition D2 of the round-218 audit": "Correct as stated (first cross-model check; c=4 for p≥13).",
+      "research/native-claude-zero-floor-negative-part-219.md": "Correct with listed corrections: the Walsh lower bound needs the positive part or η≤√2−1 and is a liminf; sharpness on reverse squares is numerical under a measured root premise; (S) is existential over optimal pairs; computed endpoints are numerical approximations; the optimizer pairing identity is not the ordered second estimate.",
+      "research/gpt-zero-floor-mass-trajectory-219.md": "Correct with listed corrections: one quartile last digit at p=1009, two outward-rounded endpoints; the range 3.33577–3.73939 is the signed sum at 4T."
+    },
+    "coordinator_replay": {
+      "started_utc": "2026-11-27T11:02:47Z",
+      "finished_utc": "2026-11-27T11:08:47Z",
+      "commands": [
+        "paley-219-audit-compare.py",
+        "paley-219-audit-tables.py",
+        "paley-219-audit-root.py",
+        "paley-219-audit-orbit.py"
+      ],
+      "exit_codes": "all 0",
+      "result": "tables, root and orbit stdout are byte-identical to the saved text files. compare stdout differs from the saved file only in listing three more manifest hashes, which the coordinator added to the manifest after the packet was frozen.",
+      "not_replayed": "paley-219-audit-orbit.py --large and the audit copies of the proof-lane runs."
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-219-after.json",
+    "sha256": "39666a0a495f88bb3470125e17eba6c37c235bfee2978ee1837f04c5b6518f00",
+    "assessment": {
+      "path": "coordination/drafts/round-219-closeout-assessment.json",
+      "sha256": "4398dc5db5329b4cc279b048a91e72cca11379714d687ac00fa29b0f4d59552c"
+    }
+  }
+}

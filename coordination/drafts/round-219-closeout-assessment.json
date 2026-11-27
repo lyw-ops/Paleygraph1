@@ -1,0 +1,15 @@
+{
+  "reviewed_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27, after the isolated GPT audit research/gpt-isolated-audit-219.md (agent assessment)",
+  "groups": [
+    {
+      "id": "cand:zero-floor-negative-part",
+      "routes": ["r219/zero-floor-negative-part-proof", "r219/zero-floor-mass-trajectory"],
+      "classification": "recognized",
+      "math_evidence": "Both reports study the same statement at the same time, floor, sign and scale: for the zero-floor orbit at primes p≡1 mod 4 with T=⌈n^(1/3)⌉, b=4T, d=b−⌊√T⌋, ∑_{i≠0}((−y_b(i))_+−ηd)_+²=o(n^(7/6)) for every fixed η>0, together with the three sufficient forms of proposition D2 of the round-218 audit. The proof report bounds it from both sides (cone drift and fixed-point distance); the trajectory report measures the same endpoint hinge, energies and mass deficits through 16T. The audit's zero-tool blind section identifies the same single shared estimate.",
+      "prior_evidence": "The before snapshot lists this ID in known_shared for exactly these two routes, and the preserved comparison coordination/drafts/round-219-dependency-assessment.json states the shared estimate, the common dependence on D2 and the intended proof/measurement split.",
+      "dispatch_effect": "same",
+      "effect_reason": "The split into a proof search and a trajectory measurement was intended, each brief forbids reading the other lane, and the audit found no reason to merge them. The calls would be dispatched again as they were."
+    }
+  ],
+  "comparison": "Two actual research lanes launched together against one snapshot, and no other active worker. The audit's blind report came from a fresh GPT session with a read-only sandbox, an empty working directory and zero tool calls, before the manifest, dependency assessment and snapshot were released. One shared estimate, recognized before dispatch. The data dependency named before dispatch did occur: the proof lane's budget bounds in terms of a fixed-point norm (total squared speed, mass deficits, signed partial sums, orbit norm) are exactly the quantities the trajectory lane recorded, and the audit tested them against each other without finding a violation. New contacts that arose from the completed work and were not foreseen: the long-time energies at p=1009, 1013, 1021, 1033 in the trajectory report equal the proof lane's orbit limits and LP optima, and the product κ_p·ρ_b, which the trajectory CSV cannot supply because it stores no time-resolved root coordinate. Inherited inputs: proposition D2 and the round-218 programs and saved rows, the R8 identities, research/square-order-control.md and research/iteration-parity.md. Unknown: the Claude lane's exact start and end times and its read history (it ran as a background subagent whose tool log the coordinator did not inspect); whether either lane opened the other's files (each report says it did not, and neither shows the other's content). No missed dependency was found."
+}

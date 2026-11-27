@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "round": 218,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27 (agent assessment; not human acceptance or mathematical certification)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-217-acceptance.json",
+      "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+    },
+    "current": {
+      "path": "research/round-218-acceptance.json",
+      "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+    }
+  },
+  "changes": [
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta, delayed pinned Fourier window",
+      "effect": "reformulated",
+      "before": "After R217 the two ordinary leading-constant estimates were open. For the delayed pinned window the first user-specified estimate cand:delayed-window-negative-tail (for every fixed η>0, ∑_i(E_i−U_i−η)_+²=o(√n) at T=⌈n^(1/3)⌉, floor 1/T, a=⌊√T⌋, b=4T) rested on four unreviewed coordinator drafts. Their only named sufficient condition was the compression gap log(2+T)(1+λ_min(K_{S,S}))→∞, and a Walsh five-cell reflection with K²=I−J, K1=0 and the same entry bound violated the tail.",
+      "after": "An independent agent audit rederived the four drafts and found them correct with minor corrections, and found no error in statements (A)–(J) of the GPT proof report, which is inconclusive: its prime-field inputs (Burgess on boundedly many Haar details, affine-block equidistribution) hold at every large prime and do not separate failure, and (J) is an exact rewriting of the tail. The audit proved (unreviewed by a second party) that off the root E−U=(x−C)/d+ρ with x=(−y_{4T}⁰)_+, C≥0 and ‖ρ‖₂=O(n^(1/6)log n), so the tail follows from a bound on the negative part of the zero-floor terminal state alone: ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+²=o(n^(7/6)). Finite floating-point evidence on 78 primes up to 56,234,209 and 11 primes with 5-smooth n: the tail decays and vanishes in double precision above a threshold-dependent order; ‖z_{4T}⁰‖₂² is 5.60 to 5.67 from 10⁵ on and ∑_{t<4T}(1−g_t²) is 3.3 to 3.7; the reverse side of square orders and the Walsh family sit at the critical order n^(7/6). The compression gap equals the free-compression value in the sample and its hypothesis cannot be examined below about n=10²².",
+      "remaining": "cand:delayed-window-negative-tail is open. Its sharpened sufficient form is cand:zero-floor-negative-part: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+²=o(n^(7/6)) at all primes p≡1 mod 4; the energy bound gives O(n^(4/3)) and the missing factor is √T. The audit proposition that links the two needs a second check. Then the second user-specified estimate (nonzero-frequency Jacobi pairing ≥ g−h/√n−o(1)), and beyond both cand:theta-plus-upper-primes and cand:theta-minus-upper-primes with leading constant one in √n.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        },
+        {
+          "path": "research/native-claude-delayed-window-tail-scaling-218.md",
+          "sha256": "c4bc5ad02a88c488f959b1c52b707f2be59493483e3c97530d25f75a3104c916"
+        },
+        {
+          "path": "research/native-claude-audit-218.md",
+          "sha256": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-negative-spectrum.md",
+          "sha256": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-terminal-occupation.md",
+          "sha256": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-zero-floor-transport.md",
+          "sha256": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        }
+      ]
+    },
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "unchanged",
+      "before": "R217 reduces the sufficient paired hinge budget to a signed triple average with a diagonal and cap credit; individual square-root estimates leave constant-order uncertainty at the target sizes.",
+      "after": "Round 218 did not address this route.",
+      "remaining": "cand:antipodal-repeated-paired-tail, the sparse-quotient triangle deficit near the endpoint, and cand:antipodal-core-signed-gap, as recorded after R217.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "The full feasible PSD dual requires dispersion away from the two spectral endpoints (the R202 criterion); the dense masked squared-codegree perturbation was tested in R207.",
+      "after": "Round 218 did not address this route.",
+      "remaining": "cand:free-codegree-prime-saving, as recorded after R217.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The user's order of 2026-11-27 is the fixed-threshold negative tail first and the nonzero-frequency Jacobi pairing second. Round 218 leaves the first estimate open and replaces its target by a sharper sufficient one in the zero-floor state alone, with finite evidence that primes have a margin of √T there while both failing comparison families sit at the critical order. Round 219 therefore stays on the first estimate with two calls that share cand:zero-floor-negative-part: a proof call, and a trajectory measurement that the audit named as the information missing if the proof call is inconclusive. The second estimate is not dispatched. No other route is reopened.",
+  "next_calls": [
+    {
+      "id": "zero-floor-negative-part-proof",
+      "priority": 1,
+      "change_id": "prime-theta",
+      "question": "Prove or refute cand:zero-floor-negative-part for all primes p≡1 mod 4: for every fixed η>0, ∑_{i≠0}((−y_{4T}⁰(i))_+−ηd)_+² = o(n^(7/6)). Which property of the prime Paley multiplier keeps the negative part of the zero-floor state bounded in energy, and where do the reverse side of square orders and the Walsh five-cell family lose it?",
+      "why_now": "The R218 audit reduced the first user-specified estimate to this statement about one explicit orbit, with no cutoff, no positive floor and no occupation term. The proved energy bound ‖z_{4T}⁰‖₂² ≤ 8T misses it by a factor √T. On 78 sampled primes ‖z_{4T}⁰‖₂² stays near 5.66 and ∑_{t<4T}(1−g_t²) between 3.3 and 3.7, while both failing comparison families have ‖(z_{4T}⁰)_−‖₂² of order √T. The prime-field inputs tried in R218 (Burgess on few Haar details, block equidistribution) do not reach this factor, so a different mechanism is needed.",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). First recheck the audit's proposition D2 in research/native-claude-audit-218.md (off the root E_i−U_i=(x_i−C_i)/d+ρ_i with x=(−y_{4T}⁰)_+, C≥0, ‖ρ‖₂=O(n^(1/6)log n)); it was proved by the auditing agent and no second party has checked it. Report any error. Then work on the target. Each of these implies it: (a) ‖(z_{4T}⁰)_−‖₂² = o(√T) off the root; (b) max_{i≠0}(−y_{4T}⁰(i)) = o(T); (c) ‖z_{4T}⁰‖₂² = o(√T), which by the energy identity ‖z_{t+1}‖²+‖z_{t+1}−z_t‖²=‖z_t‖²+2−2g_t² is a statement about ∑_{t<4T}(1−g_t²). Any proof must use an input that fails for the Walsh five-cell reflection of coordination/roadmaps/delayed-window-signed-sector-obstruction.md (which has K²=I−J, K1=0 and the entry bound) and on the reverse side of square orders q=r² (research/square-order-control.md); name that input and the step where each comparison family breaks. A result on a density-one or congruence subclass of primes, at another terminal time, or with an unspecified constant must be labelled as such. Numerical checks are welcome as checks of identities; they do not replace a proof. The trajectory measurements are assigned to the other call of this round, and the second estimate (nonzero-frequency Jacobi pairing) is outside this call.",
+      "if_yes": "After independent audit of the proof and of D2, the first user-specified estimate cand:delayed-window-negative-tail holds. The next call is the nonzero-frequency Jacobi pairing lower bound g−h/√n−o(1).",
+      "if_no": "A proved cofinal family of eligible primes violating the target does not refute the tail, because the target drops the credit C. The next step is to evaluate C on that family and decide whether the tail survives there.",
+      "if_inconclusive": "State the least open estimate with its exact scale, say whether it separates primes from both comparison families, and say which of the forms (a), (b), (c) it serves.",
+      "inputs": [
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        },
+        {
+          "path": "research/native-claude-audit-218.md",
+          "sha256": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90"
+        },
+        {
+          "path": "research/native-claude-delayed-window-tail-scaling-218.md",
+          "sha256": "c4bc5ad02a88c488f959b1c52b707f2be59493483e3c97530d25f75a3104c916"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-negative-spectrum.md",
+          "sha256": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-terminal-occupation.md",
+          "sha256": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-zero-floor-transport.md",
+          "sha256": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        },
+        {
+          "path": "research/astra-iterate-8.md",
+          "sha256": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    },
+    {
+      "id": "zero-floor-mass-trajectory",
+      "priority": 2,
+      "change_id": "prime-theta",
+      "question": "How do the zero-floor masses g_t, the energy ‖z_t⁰‖₂², its negative part and the largest negative entry evolve in t, up to and beyond 4T, on primes p≡1 mod 4 compared with the reverse side of square orders and the Walsh five-cell family? At what rate does 1−g_t² decay on primes, is ∑_{t<4T}(1−g_t²) bounded in n, and does the distribution of the bulk entries of y_t⁰ settle to a law that does not depend on n?",
+      "why_now": "R218 measured only the terminal state at t=4T. The audit found ‖z_{4T}⁰‖₂² within 1% of 4√2 on primes and of order √T on both failing families, and named the trajectory t ↦ (g_t, ‖z_t⁰‖₂²) as the information missing for deciding which sufficient form of cand:zero-floor-negative-part to attack. The measurement does not depend on the proof call and can run beside it.",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). Record for every t up to at least 16T: g_t, ‖z_t⁰‖₂², ‖(z_t⁰)_−‖₂² off the root, ‖z_{t+1}⁰−z_t⁰‖₂², max and min of the bulk entries of y_t⁰, the partial sums ∑_{s<t}(1−g_s²), and at t=4T the left side of the target for η=0.005, 0.02, 0.05, 0.1. Orders: a ladder of primes in both classes 1 and 5 mod 8 from 10³ to at least 10⁷, with neighbouring primes at each size; square orders q=r² on both sides; the Walsh five-cell family of coordination/roadmaps/delayed-window-signed-sector-obstruction.md. The R218 programs research/paley-218-tail-scaling-run.py and research/paley-218-audit-recompute.py may be read, and an independent implementation should be cross-checked against saved R218 rows at t=4T. Report the fitted decay of 1−g_t² in t and its dependence on n, the time at which each comparison family departs from the primes, and quantiles and low moments of the bulk entries of y_t⁰ at several t and n, with a statement of whether they stabilize. Test the value 4√2 for ‖z_t⁰‖₂² and say whether it is a limit in t, in n, or neither. All output is finite floating-point evidence: a fitted rate describes the sample and proves no bound over all primes. The proof of the target is assigned to the other call of this round.",
+      "if_yes": "Bounded partial sums with a stable rate on primes, and a visible departure time for both comparison families, support form (c) of the target and give the proof call a concrete quantity and time scale to bound.",
+      "if_no": "If ∑_{t<4T}(1−g_t²) grows like √T or faster on some family of primes, form (c) is false there in the sample; the report then says whether forms (a) or (b) still hold on those primes.",
+      "if_inconclusive": "Report the range reached, the fluctuation between neighbouring primes, and the order at which bounded and growing behaviour would separate.",
+      "inputs": [
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        },
+        {
+          "path": "research/native-claude-audit-218.md",
+          "sha256": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90"
+        },
+        {
+          "path": "research/native-claude-delayed-window-tail-scaling-218.md",
+          "sha256": "c4bc5ad02a88c488f959b1c52b707f2be59493483e3c97530d25f75a3104c916"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-negative-spectrum.md",
+          "sha256": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-terminal-occupation.md",
+          "sha256": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-zero-floor-transport.md",
+          "sha256": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        },
+        {
+          "path": "research/astra-iterate-8.md",
+          "sha256": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        },
+        {
+          "path": "research/paley-218-tail-scaling-run.py",
+          "sha256": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c"
+        },
+        {
+          "path": "research/paley-218-audit-recompute.py",
+          "sha256": "1b00759dbddca46bfd5573b2d4180d8406c1db9a4d3cc3b7f288becd188c0980"
+        },
+        {
+          "path": "research/paley-218-tail-scaling-primes.csv",
+          "sha256": "6e7c0e89bcdb81ac3f1d769b350a52374a098acbe33d0129bda03287126e37c0"
+        },
+        {
+          "path": "research/paley-218-tail-scaling-squares.csv",
+          "sha256": "1a6e23fc392513fcbb6cc3d9ce7cce88a2d0049310bfea5967e1c5162dd12d2c"
+        },
+        {
+          "path": "research/paley-218-tail-scaling-walsh.csv",
+          "sha256": "ce03d6665a70c1752b78897b82916a25dea339ee72b595a1817b2c466e1bcff1"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:zero-floor-negative-part",
+      "statement": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. Zero-floor orbit: z_0=0, weights w_0=1 and w_i=0 for i≠0, φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, y_t=√n·z_t, g_t=‖φ_t‖₁/(2√n). For every fixed η>0, ∑_{i≠0}((−y_{4T}(i))_+−ηd)_+² = o(n^(7/6)) as p→∞ through all eligible primes.",
+      "calls": [
+        "zero-floor-negative-part-proof",
+        "zero-floor-mass-trajectory"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "round": 217,
+  "coordinator_chat": "01a2176e-cf57-79e2-86a7-b18772ea68ed",
+  "dispatch_status": "Research, blind audit, detailed independent audit and two coordinator replays completed.",
+  "accepted_checkpoint": {
+    "path": "research/round-216-acceptance.json",
+    "sha256": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c"
+  },
+  "coordinator": {
+    "path": "coordination/round-216.json",
+    "sha256": "c984ffe8d4802c93ce62ba4cc5c1a37678da29e4bd5056b1e52954c3e50ff0b6"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-216.md",
+    "sha256": "caf6982ae9a6912583d25009206fad6b9cbf6ee557c36228c790f9b9245c49ef"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-217-before.json",
+    "sha256": "2b1621c945ae878b8881d96cba5a14c870dff09cda76ce69cfbe64ed48fb0f15"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-217-dependency-assessment.json",
+    "sha256": "a57d257796ca9f309b2f535f590c996fd831a1e96309dbe595e2c4fe9601428b"
+  },
+  "lanes": [
+    {
+      "call_id": "antipodal-repeated-paired-tail",
+      "mission_file": {
+        "path": "coordination/missions/round-217/antipodal-repeated-paired-tail.md",
+        "sha256": "1e461cb61e877f7aaaabe836ffd40ce0ad25a947e9af9d534243a81ea4847bcd"
+      },
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "provider": "Fresh GPT Codex CLI",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r217-research-6idlfuw8/events.jsonl",
+      "brief_sha256": "3edfd01631d6e2412c707ee2766406453d2015e65e34a6b8f0cfdf2642383688",
+      "status": "completed",
+      "requested_utc_epoch": 1795691347.4139252,
+      "codex_thread_id": "01a2178b-7e61-7a73-b36b-48410dc44b38",
+      "actual_started_utc": "2026-11-26T11:09:09.105Z",
+      "started_utc_epoch": 1795691349.105,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/26/rollout-2026-11-26T19-09-07-01a2178b-7e61-7a73-b36b-48410dc44b38.jsonl",
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-26T11:21:25.406Z",
+      "completed_utc": "2026-11-26T11:21:25.528Z"
+    }
+  ],
+  "research_final_hashes": {
+    "research/gpt-antipodal-repeated-paired-tail-217.md": "2c56725cb290da1ec8f121a33adedf6993c52666b67f5a96b814bf575428adc6",
+    "research/paley-217-paired-tail-check.py": "bda68a9d388e7b89dd5abedc5400fb6c8a7de29bbc0cd26ec76782da94c25a33"
+  },
+  "research_replays": [
+    {
+      "command": "python3 -B research/paley-217-paired-tail-check.py",
+      "exit_code": 0,
+      "source_sha256": "bda68a9d388e7b89dd5abedc5400fb6c8a7de29bbc0cd26ec76782da94c25a33",
+      "stdout_sha256": "29c6c8ab9f966fadfd4122cf0e0c81358df4cb6dbbfc5786f1c49e60a3139a53",
+      "log_local": "/tmp/paley-r217-coordinator-research-Ee2NlD"
+    },
+    {
+      "command": "python3 -B research/paley-217-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "686e047d8e78ed9c17c2c882de93a40e4e844f908a7b5839dabc54a5bb24a882",
+      "stdout_sha256": "af07aaad414ddeb91623a49e038c2b05b7745542d237542022581c209efbdbb4",
+      "log_local": "/tmp/paley-r217-coordinator-audit-RQUvaG"
+    }
+  ],
+  "isolated_audit": {
+    "provider": "Fresh GPT Codex CLI in an isolated packet. Claude dispatch gate reports quota telemetry older than 120 minutes.",
+    "model": "gpt-6.2-astra",
+    "phase": "complete",
+    "packet_dir_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r217-independent-yz46soze/sources",
+    "frozen_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "research/gpt-antipodal-repeated-paired-tail-217.md": "2c56725cb290da1ec8f121a33adedf6993c52666b67f5a96b814bf575428adc6",
+      "research/paley-217-paired-tail-check.py": "bda68a9d388e7b89dd5abedc5400fb6c8a7de29bbc0cd26ec76782da94c25a33"
+    },
+    "blind_brief_sha256": "912a51ab034b624e597753c502bf24ca805849834678e4fd601d699b733dcab5",
+    "blind_events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r217-independent-yz46soze/blind-events.jsonl",
+    "blind_requested_utc_epoch": 1795695644.653043,
+    "codex_thread_id": "01a217cd-104b-7a02-824d-4edbdb7c86d1",
+    "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/26/rollout-2026-11-26T20-20-44-01a217cd-104b-7a02-824d-4edbdb7c86d1.jsonl",
+    "blind_report": "research/gpt-isolated-audit-217.md",
+    "blind_prefix_bytes": 2737,
+    "blind_sha256": "21b92596d80895ab32e2c4e6d0c82533a6ffd684528b156cca09011abca1a606",
+    "blind_phase_ended": {
+      "actual_final_utc": "2026-11-26T12:21:05.766Z",
+      "completed_utc": "2026-11-26T12:21:05.856Z"
+    },
+    "blind_input_check": "Exactly the frozen work instructions, workflow, research report and checker. Zero tool calls in the actual blind turn.",
+    "unlocked_packet_sha256": {
+      "coordination/checkpoints/round-207.md": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f",
+      "coordination/checkpoints/round-208.md": "893ffea1b992e8e6734f4970998f1f70c18eeb85bcea816a002a81359e2c546d",
+      "coordination/checkpoints/round-216.md": "caf6982ae9a6912583d25009206fad6b9cbf6ee557c36228c790f9b9245c49ef",
+      "coordination/drafts/round-217-dependency-assessment.json": "a57d257796ca9f309b2f535f590c996fd831a1e96309dbe595e2c4fe9601428b",
+      "coordination/missions/round-217/antipodal-repeated-paired-tail.md": "1e461cb61e877f7aaaabe836ffd40ce0ad25a947e9af9d534243a81ea4847bcd",
+      "coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md": "df0be3f26e7efe1f7d3f015261cbe00ec3d162d6881b330edf7daca00ddd435a",
+      "coordination/round-216.json": "c984ffe8d4802c93ce62ba4cc5c1a37678da29e4bd5056b1e52954c3e50ff0b6",
+      "coordination/round-217-inflight.json": "2747af2f007ec33b70a2172d98ff44cb5bdf13f342e8f1056114fc73677ebd65",
+      "coordination/shared-obligations/round-217-before.json": "2b1621c945ae878b8881d96cba5a14c870dff09cda76ce69cfbe64ed48fb0f15",
+      "research/gpt-antipodal-core-signed-deficit-216.md": "640b4f0c81342341ea5b0329649358eb30a08d722fad89d0194085e3a598fb45",
+      "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+      "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+      "research/gpt-isolated-audit-216.md": "b1b61d1ba62e9de31ede06fdeb4bbbe3cd45d3cc343eb5207721f3e949780cec",
+      "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+      "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+      "research/round-215-acceptance.json": "0904a003bcc865c2e8d200f819d609dfeeafdbcba1acf8ecacca8faed100c7ed",
+      "research/round-216-acceptance.json": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    },
+    "math_brief_sha256": "a0f8937d92cee766561a39574b5a740786b06f52f10d6233eb5606e6d88eef96",
+    "math_requested_utc_epoch": 1795695705.022717,
+    "math_events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r217-independent-yz46soze/audit-events.jsonl",
+    "math_actual_started_utc": "2026-11-26T12:21:46.870Z",
+    "actual_final_utc": "2026-11-26T12:28:18.444Z",
+    "completed_utc": "2026-11-26T12:28:18.519Z",
+    "exit_code": 0,
+    "final_report_sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8",
+    "addendum_sha256": "a71d7b42cc2de3ab52442fb843eef2c18b3e659a2783182cb89731d77771356a",
+    "independent_program_sha256": {
+      "research/paley-217-audit-independent.py": "686e047d8e78ed9c17c2c882de93a40e4e844f908a7b5839dabc54a5bb24a882"
+    }
+  },
+  "final_review": {
+    "authority": "Codex agent assessment after independent GPT review and exact replays",
+    "disposition": "Accept the exact reduction and the square-subfield theorem. The general prime estimate is open. Hold R218 on the present proposals."
+  }
+}

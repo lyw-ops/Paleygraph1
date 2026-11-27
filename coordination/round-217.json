@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "round": 217,
+  "record_status": "ready",
+  "prepared_by": "Claude Fable 5.2 coordinator session appointed by the user on 2026-11-27; it revises decision, decision_reason, next_calls and shared_candidates only. The three assessments are unchanged from the Codex coordinator 01a2176e-cf57-79e2-86a7-b18772ea68ed record prepared after independent blind and mathematical audit. The superseded hold version is retained at coordination/drafts/round-217-coordinator-hold-version.json, SHA-256 59fe8912d79ed63d3c5fd79e718ddab8153504fdd26826c1252a8557d12fd3de. Agent assessment, not human acceptance.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-216-acceptance.json",
+      "sha256": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c"
+    },
+    "current": {
+      "path": "research/round-217-acceptance.json",
+      "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+    }
+  },
+  "changes": [
+    {
+      "id": "clique-supported",
+      "route": "clique-supported completion witnesses",
+      "effect": "reformulated",
+      "before": "R216 gives a sufficient paired hinge budget and leaves the repeated paired tail on actual antipodal prime cliques open.",
+      "after": "R217 uses all mutual adjacency by matched-source saturation and reduces the sufficient budget to a signed triple average with an explicit diagonal and cap credit. Individual square-root estimates leave constant-order uncertainty at the target sizes. In-window square subfields exhibit cofinal hinge overshoot in both signs while the actual signed gaps remain positive.",
+      "remaining": "cand:antipodal-repeated-paired-tail is the actual size-adapted Jσ bound with fixed slack for both signs. In the R217 sufficient route control the signed aggregate α_{p,h}K̄σ−Cσ after the diagonal. Near the endpoint the sparse-quotient triangle deficit and throughout the window cand:antipodal-core-signed-gap remain open.",
+      "evidence": [
+        {
+          "path": "research/round-216-acceptance.json",
+          "sha256": "9e339301714b7bb39e6cf73d0c80c90e6d7235b9337d48027b9bbd747b64177c"
+        },
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-antipodal-repeated-paired-tail-217.md",
+          "sha256": "2c56725cb290da1ec8f121a33adedf6993c52666b67f5a96b814bf575428adc6"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        }
+      ]
+    },
+    {
+      "id": "free-completion",
+      "route": "unrestricted prime codegree completion",
+      "effect": "unchanged",
+      "before": "Full feasible PSD dual requires dispersion away from the two spectral endpoints; the clique mixture bound has narrower scope.",
+      "after": "R217 recovers the existing R202 all-PSD criterion, including its zero-mode term. The dense masked squared-codegree perturbation was already tested in R207.",
+      "remaining": "cand:free-codegree-prime-saving. Require a new constraint from the full simultaneous positional zeros, a separating function exploiting those zeros, or an actual cofinal feasible near-threshold family.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        },
+        {
+          "path": "research/native-claude-audit-202.md",
+          "sha256": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93"
+        },
+        {
+          "path": "coordination/checkpoints/round-207.md",
+          "sha256": "96e758104e89fdc43642430a362d4475884a47f3bd28d8f95693d77989c3253f"
+        },
+        {
+          "path": "coordination/checkpoints/round-208.md",
+          "sha256": "893ffea1b992e8e6734f4970998f1f70c18eeb85bcea816a002a81359e2c546d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "ordinary prime Lovász theta",
+      "effect": "unchanged",
+      "before": "The two ordinary leading-constant estimates remain open for all eligible primes.",
+      "after": "R217 deals with one clique-supported subclass of an intermediate completion approach. The codegree formula itself has a linear lower barrier in the relevant completion cost.",
+      "remaining": "cand:theta-plus-upper-primes and cand:theta-minus-upper-primes, both with leading constant one in √n for n=(p−1)/2 and primes p≡1 mod 4.",
+      "evidence": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/gpt-isolated-audit-217.md",
+          "sha256": "932e02836f9010da01f367f041f3276a17bbe7c199ea2df5e757413b43982ce8"
+        },
+        {
+          "path": "coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md",
+          "sha256": "df0be3f26e7efe1f7d3f015261cbe00ec3d162d6881b330edf7daca00ddd435a"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "On 2026-11-27 the user asked for two uniform delayed-window estimates on all primes p≡1 mod 4, in order: first the fixed-threshold negative tail cand:delayed-window-negative-tail, then the nonzero-frequency Jacobi pairing. On the same day the user asked this coordinator to direct GPT and Claude on the project. The delayed pinned window is a direct Fourier certificate with a specified side and a named leading-constant estimate, which is the third reopening condition of the R217 closeout. Round 218 addresses the first estimate only. The post-R217 coordinator drafts give reductions and one field-general obstruction; they are unreviewed and the estimate is open. The earlier coordinator note that round 218 waits for both estimates is superseded only in that the round now carries the first estimate itself; no other route is dispatched.",
+  "next_calls": [
+    {
+      "id": "delayed-window-tail-prime-input",
+      "priority": 1,
+      "change_id": "prime-theta",
+      "question": "Which estimate specific to the prime Paley multiplier proves cand:delayed-window-negative-tail, or which actual prime mechanism obstructs it? The draft sufficient condition is the compression gap log(2+T)·(1+λ_min(K_{S,S}))→∞ on S=supp W_−, the above-cutoff negative part of the zero-floor terminal state.",
+      "why_now": "The drafts reduce the tail to one signed convolution against a sparse terminal source and exhibit a Walsh-based coherent reflection with K²=I−J, K𝟏=0 and the same entry bound whose actual damped orbit violates the tail. A proof therefore needs an input that the comparison family lacks. Energy and contraction alone give O(n/T).",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. Target: for every fixed η>0, ∑_i(E_i−U_i−η)_+²=o(√n) through all eligible primes, with the original window, floor, zero start and marked weight. The reductions in coordination/roadmaps/delayed-window-negative-spectrum.md, delayed-window-terminal-occupation.md, delayed-window-zero-floor-transport.md and delayed-window-signed-sector-obstruction.md (with their checkers in the same directory and coordination/roadmaps/delayed-pinned-fourier-check.py) are unreviewed coordinator drafts of 2026-11-27. No acceptance record binds them. Verify each step you use, and report any error you find in them. Keep the actual positive occupation where a step needs it. A result on a density-one or congruence subclass of primes, at a different window, or at fixed depth must be labelled as such. Square orders q=r² are field-class controls: on the opposite side the repair mean stays above √2−1 there, so state which step of any proof fails at square order. The second estimate (nonzero-frequency Jacobi pairing) is outside this call.",
+      "if_yes": "The first user-specified estimate holds after independent audit. The next call is the nonzero-frequency Jacobi pairing lower bound g−h/√n−o(1).",
+      "if_no": "A proved cofinal prime family with tail ≫√n ends the delayed-window repair at this window and floor. The synthesis then compares another window or returns the direct Fourier route to hold.",
+      "if_inconclusive": "State the least open arithmetic estimate with its exact scale, say whether it separates primes from the Walsh comparison and from square orders, and name one test that would decide it.",
+      "inputs": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    },
+    {
+      "id": "delayed-window-tail-scaling",
+      "priority": 2,
+      "change_id": "prime-theta",
+      "question": "Across eligible primes from about 10³ to the largest feasible order, how do n^(−1/2)∑_i(E_i−U_i−η)_+² at fixed η, the support ratio |S|√p/n, 1+λ_min(K_{S,S}) and ‖W_−‖₂/(d·n^(1/4)) scale, and do they separate primes from square orders and from the Walsh five-cell comparison?",
+      "why_now": "The saved window check covers two primes in each decade from 10³ to 10⁶ and the square orders 97² and 193². The coordinator notes quote repair means only at the two primes near 10⁶ (about 0.0051 before pinning and 0.0096 to 0.0099 after) and record neither the fixed-threshold tail nor its trend in p. A measured decay or plateau decides whether the tail estimate is plausible on primes before more proof effort is spent, and shows which of the draft quantities carries the decay.",
+      "scope": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. Compute at fixed thresholds η∈{0.005,0.02,0.05,0.1} on a geometric ladder of eligible primes in both residue classes mod 8, with several neighbouring primes per decade to show fluctuation, and at square orders on both sides as controls. Use FFT evaluation of K and avoid dense linear programs. The reductions in coordination/roadmaps/delayed-window-negative-spectrum.md, delayed-window-terminal-occupation.md, delayed-window-zero-floor-transport.md and delayed-window-signed-sector-obstruction.md (with their checkers in the same directory and coordination/roadmaps/delayed-pinned-fourier-check.py) are unreviewed coordinator drafts of 2026-11-27. No acceptance record binds them. Verify each step you use, and report any error you find in them. Report floating-point diagnostics as finite evidence with the residual of each identity used. A fitted exponent is a description of the sample and proves no limit. Do not extend to the second estimate.",
+      "if_yes": "A clear decay on primes with the compression gap growing supports the proof search and identifies the quantity an arithmetic estimate must control.",
+      "if_no": "A plateau or growth of the normalized tail on primes at fixed η is finite evidence against the estimate at this window; the proof call is then redirected to an obstruction or to a changed window.",
+      "if_inconclusive": "Report the range reached, the fluctuation between neighbouring primes and the order at which the two behaviours would separate.",
+      "inputs": [
+        {
+          "path": "research/round-217-acceptance.json",
+          "sha256": "75d5c444b4bfac93ca8eb6eb265ba78cf8d105ef2b7c4c8cb6d86a3eeed67ed9"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:delayed-window-negative-tail",
+      "statement": "Primes p≡1 mod 4, n=(p−1)/2, T=⌈n^(1/3)⌉, τ=1/T, a=⌊√T⌋, b=4T, d=b−a. K is the Paley symbol multiplier on frequencies with K²=I−J. From z_0=0: φ_t(i)=√(z_t(i)²+4w_i), z_{t+1}=(z_t+Kφ_t)/2, A_{σ,t}=(φ_t+σz_t)/2, w_0=1 and w_i=τ/n otherwise. U=(√n/d)∑_{t=a+1}^{b}A_{+,t}, E=(√n/(2d))(KΔz+φ_b−φ_a), Δz=z_b−z_a. For every fixed η>0, ∑_i(E_i−U_i−η)_+²=o(√n) as p→∞ through all eligible primes.",
+      "calls": [
+        "delayed-window-tail-prime-input",
+        "delayed-window-tail-scaling"
+      ]
+    }
+  ]
+}

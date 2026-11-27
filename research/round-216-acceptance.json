@@ -1,0 +1,94 @@
+{
+  "round": 216,
+  "accepted_at_utc": "2026-11-26T11:07:07.850081+00:00",
+  "previous": "research/round-215-acceptance.json",
+  "previous_sha256": "0904a003bcc865c2e8d200f819d609dfeeafdbcba1acf8ecacca8faed100c7ed",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-215.json",
+    "sha256": "7da4face433ec080caec335d0a89e501f57679a936261e5594bfbfa9c1905bc7"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a2176e-cf57-79e2-86a7-b18772ea68ed after independent fresh GPT audit and both exact local replays. No human or formal certification.",
+  "research_agents": [
+    {
+      "role": "research",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21775-45f9-7a53-8e6d-ec6c67b9e493"
+    },
+    {
+      "role": "isolated blind dependency and mathematical audit",
+      "provider": "gpt-6.2-astra",
+      "thread": "01a21781-065d-7270-9e22-6dedc4d6a4af"
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-antipodal-core-signed-deficit-216.md": "640b4f0c81342341ea5b0329649358eb30a08d722fad89d0194085e3a598fb45",
+    "research/paley-216-antipodal-controls.py": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856",
+    "research/gpt-isolated-audit-216.md": "b1b61d1ba62e9de31ede06fdeb4bbbe3cd45d3cc343eb5207721f3e949780cec",
+    "research/paley-216-audit-independent.py": "13df4fee73e0f4467a9820aba864fd8a7a3a9aa6e7d4d1938f486c0a0dea7a5b"
+  },
+  "direct_replay_dependency_sha256": {},
+  "context_sha256": {
+    "research/gpt-large-quotient-overlap-signed-deficit-215.md": "a2644323ee15059b003b97abe3bbfb0ad79f9f1d548455e91cffd5e20d706a45",
+    "research/gpt-isolated-audit-215.md": "fd819d7db0338c28c37b3afa96d23c94f1802be5f0aadaf754b1b48b7d31ab5c",
+    "research/gpt-clique-supported-completion-dual-208.md": "6d90ea47792c8ab6563e7158042276a1af9fa3fbc4e7f37e16fbf17112c66dbc",
+    "research/gpt-weighted-clique-trace-second-moment-211.md": "507e74e01b1f87a189b21114e3828f3e315820edc75b5f4ade34dc1626b10989",
+    "research/gpt-clique-trace-tail-counts-212.md": "428039bef65b3430991e0a131365f937b098cb61deb9a7318a85ba5a129b588c",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md": "df0be3f26e7efe1f7d3f015261cbe00ec3d162d6881b330edf7daca00ddd435a"
+  },
+  "coordination_sha256": {
+    "coordination/round-215.json": "7da4face433ec080caec335d0a89e501f57679a936261e5594bfbfa9c1905bc7",
+    "coordination/checkpoints/round-215.md": "7c4ef9c9ec80921c79f4bc9a4fc09baa9be1b535ab176e785738c01826673b9a",
+    "coordination/missions/round-216/antipodal-core-signed-deficit.md": "434bf2d74ecd1d4c399b0699e3259b62a2aa91aef3a5cfd12ac568364ce5405d",
+    "coordination/drafts/round-216-dependency-assessment.json": "9b6c39a0ea6e3b79a4b9a476426d998318fa05f9a9468c198b36220e25e8a266",
+    "coordination/shared-obligations/round-216-before.json": "752010a1bdd18368b6d4d1da816906cf46f00ff3f3c464796e594caa50ef6d70",
+    "coordination/shared-obligations/round-216-after.json": "3c3386bd9c993a17888e01cc0a89551f99f9291af70c6b1b3769ced8810442ae",
+    "coordination/drafts/round-216-closeout-assessment.json": "2e457d675f0fca9348af8e57ee9bdc78864107baabdd57938f27271672dd1b72",
+    "coordination/round-216-inflight.json": "d019493e48d664520abaa964736b25829fd75989ed189bd4bd39caa4898d6bd5"
+  },
+  "main_ranked_closeout": [
+    "Accept the paired conditional sector bound and the endpoint restrictions at their stated prime scopes.",
+    "Test the repeated paired trace tail on actual antipodal prime cliques using mutual adjacency. At L=20 and t=11/2, an eventual fixed margin below 3/400 in the normalized excess-weighted hinge suffices, with size-adapted thresholds also admitted.",
+    "If this yields only a complete mask bound or an anchor-adjacent surrogate, end this subroute and reassess a concrete full-PSD or direct Fourier step with its exact scope."
+  ],
+  "proof_scope": [
+    "For p≡1 mod 8 prime, Q the nonzero squares and D=X⊔(−X)⊂Q an actual local clique with h=|X| and 2h(2h+1)≤(p−1)/2, consider all nonsquare rows and real Gram sectors H^σ=A+σF. The complete joint normalized Legendre trace law at u and −u is the product semicircle law on the smooth line and under the three square masks, the latter with mass 1/8. Pairing by sign gives class mass 1/16. The conditional law is for the full mask.",
+    "For each fixed cap L and hinge cutoff t, the Frobenius bound charges the capped copies with the complete hinge mean I(t)/16 and retains the actual weighted hinge on the excess. In particular with L=20 and t=11/2, ≤397/400+(21/2)limsup B20/p. Thus limsup B20/p<1/1400 gives a uniform order-p gap in both signed sectors. The sharper sufficient hypothesis is limsup of p^−1∑(m(b)−20)_+ (Zσ(b)^2−11/2)_+ below 3/400 in both signs.",
+    "At h/√p→1/4, any near-null sector forces B_L/(h(h−1))→1 for every fixed L, |D/D|=o(p), and t_3(P^σ/4)→1 for the signed normalized triangle moment. Any fixed positive density of distinct quotient classes gives a uniform gap in a density-dependent strip above h=√p/4. R212 single-trace marginal can replace the product law for the qualitative sparsity and strip conclusions.",
+    "If an actual eligible cofinal family has an absolute row at least (1+δ)p with fixed δ>0, R215 rank two and deletion of high-mass pairs give actual cores with a persistent overshoot and both sector gaps. The square-root-size prime reservoir relaxes mutual adjacency while imposing anchor adjacency. Actual prime cliques with simultaneous extremal anchor edges were constructed only at logarithmic size.",
+    "On q=r² with odd prime r in both residue classes, the in-window subfield controls pass the paired absolute row test. The full subfield gives an exact even indicator null outside the numerical window. Fixed-fraction removals can maintain row overshoot with a fixed positive spectral gap, whereas one-pair omissions have asymptotically vanishing normalized even minimum. R215 partial-invariance transfer retains its fixed union-size margin."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Uniform prime paired row saving and the uniform actual-core spectral gap remain open. Quadruple-occurrence or subgroup restrictions require a justified reduction. The repeated paired tail is stronger than comparing global marginals alone.",
+    "The anchor-adjacent relaxation and square controls do not furnish eligible actual-prime near-null sequences. Larger unions, other period orders, long chains and diffuse multiplicities remain open.",
+    "Unrestricted prime codegree completion below p/8 and both ordinary theta leading-constant bounds remain open."
+  ],
+  "independent_review": {
+    "mathematics": "Confirmed masked product law, full-window bounds and constants, endpoint and strip quantifiers, signed triangle test, deletion, relaxation and R215 transfer. Qualified the fixed-fraction versus one-pair square comparison and attribution of the R212 marginal.",
+    "finite": "Independent field arithmetic and integer symmetric elimination reproduce all nine rows, missing edge at 12289, full-subfield even nulls and both rational Bernstein bounds.",
+    "authority": "Separate fresh GPT conversation with blinded overlap report locked before disclosure. Six mission sources checked in audit; all ten recorded source hashes checked by coordinator.",
+    "primary_inputs": [
+      "https://web.math.princeton.edu/~nmk/mellin331.pdf#page=73",
+      "https://publications.ias.edu/sites/default/files/Number40.pdf"
+    ]
+  },
+  "replay_checks": [
+    {
+      "command": ".venv/bin/python -B research/paley-216-antipodal-controls.py",
+      "exit_code": 0,
+      "source_sha256": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856",
+      "stdout_sha256": "6d06d0d05affd6e12d52452ac31f957a1f21340ac077472ed26470a2ac741dea",
+      "log_local": "/tmp/paley-r216-research-replay.out"
+    },
+    {
+      "command": ".venv/bin/python -B research/paley-216-audit-independent.py",
+      "exit_code": 0,
+      "source_sha256": "13df4fee73e0f4467a9820aba864fd8a7a3a9aa6e7d4d1938f486c0a0dea7a5b",
+      "stdout_sha256": "12cdfd920d7e85ed2b87c969598a09faf463b36f3f3c1c9d7fbb7f27f6d89cd1",
+      "log_local": "/tmp/paley-r216-coordinator-audit-replay.out"
+    }
+  ]
+}
