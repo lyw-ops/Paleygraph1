@@ -6,23 +6,26 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **215** — [round-215-acceptance.json](round-215-acceptance.json).
+- Round: **219** — [round-219-acceptance.json](round-219-acceptance.json).
 - Target status reported by this record: `open`.
-- Acceptance timestamp in the record: `2026-11-26T10:28:57.575318+00:00`.
+- Acceptance timestamp in the record: `2026-11-27T11:17:03.002258+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [gpt-isolated-audit-215.md](gpt-isolated-audit-215.md)
-- [gpt-large-quotient-overlap-signed-deficit-215.md](gpt-large-quotient-overlap-signed-deficit-215.md)
+- [gpt-isolated-audit-219.md](gpt-isolated-audit-219.md)
+- [gpt-zero-floor-mass-trajectory-219.md](gpt-zero-floor-mass-trajectory-219.md)
+- [native-claude-zero-floor-negative-part-219.md](native-claude-zero-floor-negative-part-219.md)
 
 ### Priorities recorded by the research session
 
-1. Keep the rank-two theorem and transport as a new reduction. They exclude a second small direction and establish a first minimum gap under the stated fixed margins.
-2. Test the antipodal case a=−1 in primes p≡1 mod 8 on actual D=X∪(−X)⊂Q with unboundedly many pairs. Use the paired absolute row sums as the first discriminating test, then the true signed sectors or normalized cross-Gram if it fails.
-3. Retain larger unions, other orbit orders, long chains, diffuse energy, and unrestricted completion as separate open obligations.
+1. Retain, with the audit's corrections: proposition D2 of the round-218 audit (now rederived by three agents of two models); the correspondence between zero-floor fixed points and theta-optimal pairs; the fixed-point budget identity (Theorem 5.1 of the proof report) and the bound hinge ≤ 4n·D_p²; the cone drift identity and the necessary condition limsup κ_p·ρ_b ≤ 1 for cand:zero-floor-negative-part; the Schur-square identities; the trajectory measurements as finite floating-point evidence.
+2. Retain as derived by the GPT auditor and unchecked by a second party: the credited tail cand:delayed-window-negative-tail itself implies limsup κ_p·ρ_b ≤ 1, because the positive-floor mark m equals ρ_b+o(1) at this floor and window. Hence the first estimate together with liminf ρ_b ≥ 1 gives ϑ₋ ≤ (1+o(1))√n. A next call that relies on this should recheck it.
+3. Continue the first estimate through the static condition (S), recorded as cand:optimal-pair-spread: existence of an even theta-optimal pair with ∑_{a≠1}(F₊(a)²+F₋(a)²)=o(n^(1/6)) at all primes p≡1 mod 4. It implies cand:zero-floor-negative-part and the tail and asks more than the tail needs.
+4. Do not pursue the dynamic bound at time 4T from energy identities alone: every unconditional identity found reduces to the energy budget, which both failing comparison families also satisfy at the critical order.
+5. The second user-specified estimate (nonzero-frequency Jacobi pairing) stays undispatched until the first is settled or the user reorders. The audit notes that it would supply the lower mark ρ_b ≥ 1−o(1).
 
 ## Acceptance record archive
 
@@ -30,6 +33,10 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 219 | [round-219-acceptance.json](round-219-acceptance.json) |
+| 218 | [round-218-acceptance.json](round-218-acceptance.json) |
+| 217 | [round-217-acceptance.json](round-217-acceptance.json) |
+| 216 | [round-216-acceptance.json](round-216-acceptance.json) |
 | 215 | [round-215-acceptance.json](round-215-acceptance.json) |
 | 214 | [round-214-acceptance.json](round-214-acceptance.json) |
 | 213 | [round-213-acceptance.json](round-213-acceptance.json) |

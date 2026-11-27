@@ -1,5 +1,66 @@
 # Paley 主脑交接
 
+> **R219 已完成 agent 验收，R220 已实派（2026-11-27 19:19 CST）。** 主脑仍是用户指定的 Claude Fable 5.2 会话；MacOps 注册表未改。**Codex 主脑看到本段后不要再派 R218–R220。** 派工前人工读数：Claude 五小时 49%、周 39%、Fable 周 47%（今天接手时 22%，每轮约涨 8–12 个点；80% 时停派 Claude），Codex 周 56%，主脑上下文 37%，`ps` 无 Paley 计算。
+>
+> R219 结论（均为 agent 评估）：第一条估计仍开放。(1) R218 的归约命题 D2 经三次独立重推（含一次跨模型）成立。(2) 零底映射的不动点恰为 theta 最优对；对范数为 \(D\) 的不动点，整条轨道、质量亏损和末端铰链都被 \(D^2\) 控制，所以只要存在最优对满足 \(D_p^2=\sum_{a\ne1}(F_+^2+F_-^2)=o(n^{1/6})\)（条件 (S)，`cand:optimal-pair-spread`），尾界就成立；已知 \(4-o(1)\le D_p^2\le2\sqrt p\)。(3) 必要条件：零底目标蕴含 \(\limsup\kappa_p\rho_b\le1\)（\(\kappa_p=\vartheta_-/\sqrt n\)，\(\rho_b\) 为根坐标正激活在 \(4T\) 内的平均）。(4) GPT 审计员自己推出、尚无第二方复核：带信用项的尾界本身也蕴含同一必要条件，所以“第一条估计 + \(\liminf\rho_b\ge1\)”给出 \(\vartheta_-\le(1+o(1))\sqrt n\)，即 theta 极限的一半；第二条估计正好提供这个下界。(5) 有限浮点证据：20 个素数到 10⁷，质量亏损和 3.34–3.74，能量约 5.65；小素数的长时间能量等于 LP 最优对的范数平方。入口：`research/round-219-acceptance.json`、`coordination/round-219.json`、`coordination/checkpoints/round-219.md`、`research/gpt-isolated-audit-219.md`。
+>
+> R220 仍只做第一条估计，两条线共享 `cand:optimal-pair-spread`，清单见 `coordination/round-220-inflight.json`：
+> - `optimal-pair-spread-proof`：全新 Claude Fable 后台子代理 `a86c4e3ef52ce0bf5`。先复核 R219 审计 E 节，再证明 (S) 或在一族素数上给出所有最优对的 \(n^{1/6}\) 级下界。写 `research/native-claude-optimal-pair-spread-220.md` 和 `research/paley-220-pair-spread-proof-*`。
+> - `optimal-pair-spread-census`：全新 GPT（Codex CLI，gpt-6.2-astra，high），线程 `01a21cba-d9e5-7493-9865-2a7f7aa7aff4`，实际开始 2026-11-27T11:18:58.822Z。对 20,000 以内全部合格素数、到 10⁷ 的阶梯和有结构的素数，算最优对的最小范数平方、\(\kappa_p\rho_b\) 和两个自卷积亏损。写 `research/gpt-optimal-pair-spread-census-220.md` 和 `research/paley-220-pair-spread-census-*`。
+>
+> 任务书和简报在 `coordination/missions/round-220/`，派工前对照 `coordination/drafts/round-220-dependency-assessment.json`，快照 `coordination/shared-obligations/round-220-before.json`（SHA-256 `11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037`）。收尾流程同 R219：两条线结束后冻结哈希、重放；在 `/tmp` 下建隔离材料包，全新 GPT 先做零工具盲审（`codex exec -s read-only`，简报内嵌冻结文件），再用 `codex exec resume <线程> -c sandbox_mode="workspace-write"` 在材料包里做数学审计，主脑把审计文件拷回 `research/`；然后 closeout、验收、索引、`round_review.py init`、checkpoint。Claude 研究线在自动事件触发的回合里开不了 `start_session`，改用 Agent 后台子代理。第二条估计未派。R216–R219 的文件都还没有提交；没有推送或外发。
+
+> **R218 已完成 agent 验收，R219 已实派（2026-11-27 17:55 CST）。** 主脑仍是用户指定的 Claude Fable 5.2 会话；MacOps 注册表未改，仍指向空闲的 Codex 第 19 代。**Codex 主脑看到本段后不要再派 R218 或 R219。** 派工前人工读数：Claude 五小时 24%、周 35%、Fable 周 39%，Codex 周 54%，主脑上下文 28%，`ps` 无 Paley 计算。
+>
+> R218 结论（均为 agent 评估，非人工认可）：用户排第一的估计 `cand:delayed-window-negative-tail` 仍开放。GPT 证明线结论未定，其素数专属输入（Burgess、仿射块等分布）在每个大素数上都成立，不能区分失败与否。Claude 标度线在 78 个素数（到 56,234,209）上给出有限浮点证据：固定阈值尾量衰减并最终为零，平方阶反侧和 Walsh 族停在 0.11–0.12。独立 Claude 审计逐行复核了四份延迟窗口草稿和 GPT 报告，只有不影响渐近结论的更正，并证明（尚无第二方复核）：尾界可由零底轨迹末态负部的界推出，即对每个固定 η，\(\sum_{i\ne0}((-y^0_{4T}(i))_+-\eta d)_+^2=o(n^{7/6})\)（`cand:zero-floor-negative-part`）。能量界只给 \(O(n^{4/3})\)，差一个 \(\sqrt T\)。入口：`research/round-218-acceptance.json`、`coordination/round-218.json`、`coordination/checkpoints/round-218.md`、`research/native-claude-audit-218.md`。
+>
+> R219 仍只做第一条估计，两条线共享 `cand:zero-floor-negative-part`，清单见 `coordination/round-219-inflight.json`：
+> - `zero-floor-negative-part-proof`：全新 Claude Fable 后台子代理 `a2f32289aaabfcd0a`（本轮由自动事件触发，`start_session` 被拒，改用 Agent 工具）。先复核审计的命题 D2，再证明或否定目标。写 `research/native-claude-zero-floor-negative-part-219.md` 和 `research/paley-219-zero-floor-proof-*`。
+> - `zero-floor-mass-trajectory`：全新 GPT（Codex CLI，gpt-6.2-astra，high），线程 `01a21c6d-6224-76f3-a886-6243d591e5cb`，实际开始 2026-11-27T09:54:21.995Z。测 \(t\mapsto(g_t,\|z^0_t\|_2^2)\)、负部和极值到至少 \(16T\)，素数对照平方阶和 Walsh 族。写 `research/gpt-zero-floor-mass-trajectory-219.md` 和 `research/paley-219-mass-trajectory-*`。
+>
+> 任务书和简报在 `coordination/missions/round-219/`，派工前对照 `coordination/drafts/round-219-dependency-assessment.json`，快照 `coordination/shared-obligations/round-219-before.json`（SHA-256 `0d1e8cbda77e22738aeccf70571b5b6a8e02006b92340cea676a844fbb09f93c`）。下一步：两条线结束、`ps` 无 `paley-219` 进程后冻结哈希并重放，再开一个全新 GPT 的隔离独立审计（证明线是 Claude，所以审计用 GPT；先盲审，再数学审计，同时复核 D2），然后 closeout、验收、索引、`round_review.py init`、checkpoint。第二条估计（Jacobi 非零频配对）未派。R216–R218 的文件都还没有提交；没有推送或外发。
+
+> **Claude 主脑按用户指示接手，R218 已实派（2026-11-27 14:06 CST）。** 用户在 Claude Desktop 里说“你来当大脑控制我的GPT和Claude接着做项目”。本会话（Claude Fable 5.2）据此担任主脑，MacOps 注册表没有改动，仍指向空闲的 Codex 第 19 代 `01a218f7-707a-7da2-a9e3-f7cf5d261c75`。**Codex 主脑看到本段后不要再派 R218，避免双主脑。** `scripts/brain_watchdog.py` 只认注册的 Codex 线程，对 Claude 主脑不适用；派工前人工核对：Claude 五小时 30%、周 25%、Fable 周 22%，Codex 周 52%，主脑上下文 18%，`ps` 无 Paley 计算在跑。
+>
+> R218 只做用户排在第一位的估计 `cand:delayed-window-negative-tail`（原窗口、固定 η 的负谱尾 \(o(\sqrt n)\)），第二条 Jacobi 非零频配对未派。“两条拿到后再开 R218”的旧记法改为：R218 本身承担第一条估计，其他路线一律不派。这是主脑对用户新指示的理解，用户可更正。`coordination/round-217.json` 的决定由 hold 改为 continue，只改了 decision、decision_reason、next_calls、shared_candidates 和 prepared_by，三条评估未动；原 hold 版保存在 `coordination/drafts/round-217-coordinator-hold-version.json`（SHA-256 `59fe8912d79ed63d3c5fd79e718ddab8153504fdd26826c1252a8557d12fd3de`）。
+>
+> 两条研究线同时在跑，清单见 `coordination/round-218-inflight.json`：
+> - `delayed-window-tail-prime-input`：全新 GPT（Codex CLI，gpt-6.2-astra，high），线程 `01a21b9c-a81c-7242-a929-daaf775c44c4`，实际开始 2026-11-27T06:06:22.946Z。找素数专属的算术输入来证明或否定尾界。写 `research/gpt-delayed-window-tail-prime-input-218.md` 和 `research/paley-218-tail-prime-*.py`。
+> - `delayed-window-tail-scaling`：全新 Claude Fable 会话 `local_3eb9978e-3811-482f-a521-385cba8a321d`。在 10³ 起的素数阶梯上测固定阈值尾、支撑比、压缩缺口的标度，并与平方阶和 Walsh 五格族对照。写 `research/native-claude-delayed-window-tail-scaling-218.md` 和 `research/paley-218-tail-scaling-*`。
+>
+> 任务书在 `coordination/missions/round-218/`，派工前对照 `coordination/drafts/round-218-dependency-assessment.json`，快照 `coordination/shared-obligations/round-218-before.json`（SHA-256 `f82efa0d8a660bdce0b3207bc3a36223014015e081aced597392593a097305d8`）。两条线都以第 18、19 代主脑自己写的四份 `coordination/roadmaps/delayed-window-*.md` 为起点；这四份草稿没有经过审阅，也没有验收记录绑定，任务书要求研究员逐步核对。第 19 代之后还有两份本文件此前没有提到的草稿：`delayed-window-zero-floor-transport.md`（把尾界化为一个带符号卷积的精确义务）和 `delayed-window-signed-sector-obstruction.md`（Walsh 相干反射族满足 \(K^2=I-J\) 和同样的元素界却违反尾界，所以证明必须用到素数专属性质）。
+>
+> 下一步：两条线都结束、`ps` 无 `paley-218` 进程后，冻结报告和程序哈希并重放，再开一个全新上下文的独立审计（先写盲审重叠，再看派工材料；同时审四份草稿，并用标度线的数据检验证明线的候选陈述），然后 closeout、验收、索引、`round_review.py init`、checkpoint。没有提交、推送或外发。
+
+> **第 19 代已登记，R218 继续暂缓。** MacOps 已采样并识别主脑 01a218f7-707a-7da2-a9e3-f7cf5d261c75。R217 验收的 24 个记录哈希和 ready / hold 协调检查通过。原窗口、底值和时间范围沿用，无在途研究或计算。
+>
+> 复核了第 18 代的末端几何展开。第 19 代在 [末端负占用笔记](../roadmaps/delayed-window-terminal-occupation.md) 证明了 \(\|z_{t+1}-z_t\|_2=O((t+1)^{-1/4})\)，把 \(E-U\) 化为终点负状态减起点幅度及实际逐频正占用，另有平方和 \(O(n^{1/4})\) 和统一 \(o(1)\) 两类误差。对所有固定阈值的目标等价于只算末端 \(L=\lfloor\sqrt T/\log(2+T)\rfloor\) 步里原轨迹和零底轨迹都持续重负的频率上的截断二阶矩。底值 \(1/T\) 与零底轨迹到时刻 \(4T\) 的计数范数距离有平方预算 \(2t/T\)，此比较只用于定位频率，正占用仍取原轨迹。能量法在剩余集合上只给 \(O(n^{2/3})\)。全素数 \(o(\sqrt n)\) 仍开放；按用户顺序，此后才做 Jacobi 非零频配对。没有 R218 派工、验收、提交或外发。
+
+> **第 18 代到 51.1%，交接原延迟窗口的两条统一估计。** 用户 2026-11-27 要求先证明固定 \(\eta>0\) 下实际负谱 \(\sum_i(E_i-U_i-\eta)_+^2=o(\sqrt n)\)，再证明基础 Jacobi 谱与实际反侧时间平均的非零频配对至少 \(g-h/\sqrt n-o(1)\)。均须对所有 \(p\equiv1\bmod4\) 的素数。原窗口与记号见 coordination/roadmaps/delayed-window-negative-spectrum.md，取 \(T=\lceil n^{1/3}\rceil,\tau=1/T,a=\lfloor\sqrt T\rfloor,b=4T,d=b-a\)。最新验收为 R217，没有待接续的研究或计算进程。两条统一估计均开放，R218 保持 hold，用户要求两条拿到后再开。
+>
+> 本回合得到一个保留实际余量的精确展开，供接班复查。写 \(y_t=\sqrt n z_t,\ s_t=Ky_t,\ \psi_t=\sqrt n\phi_t,\ A_t^*=(\psi_t+y_t)/2\)，令 \(\langle\psi\rangle\) 为频率均值。由 \(s_{t+1}=(s_t+\psi_t-\langle\psi_t\rangle\mathbf1)/2\) 和 \(\psi_t-2A_t^*=-y_t\)，取 \(c_j=2^{-j}\)，逐频有
+> \[
+> 2d(E-U)=-\sum_{j=0}^{d-1}c_j y_{b-j}-2\sum_{j=0}^{d-1}(1-c_j)A_{b-j}^*
+> -(1-2^{-d})(s_a+\psi_a)-\sum_{j=1}^{d}2^{-j}\langle\psi_{b-j}\rangle\mathbf1.
+> \]
+> 展开把危险项限制为末端几何加权的负向状态，并保留其余时间的逐频正谱余量。因 \(s_a\) 是中心化非负激活的几何平均，其负部幅度至多 \(O(\sqrt a)\)，由基本能量界得到，除以 \(d\) 后为 \(o(1)\)。这个展开没有证明截断二阶矩估计。下一步研究末端重负值在有实际余量频率上的平方和，保持精确原窗口。用户规定的第二条配对放在其后。无提交、推送、对外发布或研究派工。
+
+> **第 18 代复核延迟窗口的实际负谱，R218 继续暂缓。** 原窗口、钉扎方式及区间证书程序沿用。实际负谱等于终端增量减去逐频正谱余量并计入钉扎后的正部；八个原素数上的浮点恒等式与已有修复成本一致。基础 Jacobi 行的对侧配对给出钉扎前归一化零频至少 1/√2−O(n^(−1/6))。保住主常数需要对同一配对给出非零频贡献的下界，平移修复则仍需原始负谱的平方根尺度头部均值趋零。推导和有限诊断见 `coordination/roadmaps/delayed-window-negative-spectrum.md`。R217 仍是最新 agent 验收。
+
+> **第 18 代的显式 Fourier 初筛，R218 继续暂缓。** 分段共同邻居权重在 \(p=153649\) 的浮点 LP 只达归一化 0.708914。延迟平均属于 R69–R70 的窗口路线。当前固定方案取 \(T=\lceil n^{1/3}ceil\)、floor \(1/T\)，在时间 \(\lfloor\sqrt Tfloor\) 至 \(4T-1\) 平均后投影到正侧，再把均值和零频固定为 \(1\) 和 \(\sqrt n\)。用平移 Jacobi 行处理负谱，八个素数与两个平方场的双侧检查均完成。八个素数上的舍入证书均严格打破换根对称。在 \(1000033,1000037\) 上的外向归一化下界为 0.990171791、0.990471691，浮点修复均值约为 0.00993908、0.00963286。复算程序为 `coordination/roadmaps/delayed-pinned-fourier-check.py`，SHA-256 `ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b`。区间检查针对舍入行。全素数的修复量趋零仍开放。当前端点上界需要晚窗口的有符号亏损估计，或窗口两端的欧氏距离为 o(n^(1/12))，并需保住钉扎前的单侧归一化零频。没有调整 R217 协调决定。
+
+> **第 18 代已登记，R218 继续暂缓。** 主脑 `01a21806-bc62-7d30-b126-0df15013a456`，MacOps 已采样并识别为 Paley root。已核对 R217 研究、盲评和独立数学审计的实际终态，并重放研究、独立审计及五个素数的 Fourier 区间程序。各程序源码和输出哈希均与归档相符。最新验收是 `research/round-217-acceptance.json`，`coordination/round-217.json` 为 ready / hold，当前检查通过，R218 无在途任务。直接 Fourier 的两种换根限制均只得到有限素数上的严格损失。重开条件见 `coordination/roadmaps/psd-fourier-reassessment-after-r217.md` 和 `coordination/checkpoints/round-217.md`。
+
+> **第 17 代交接，等待第 18 代登记。** 前任 01a2176e-cf57-79e2-86a7-b18772ea68ed；没有尚在运行或等待审计的研究任务。R217 唯一 GPT 研究 01a2178b-7e61-7a73-b36b-48410dc44b38（真实终态 2026-11-26T11:21:25.528Z），独立盲审及数学审计 01a217cd-104b-7a02-824d-4edbdb7c86d1（真实终态 2026-11-26T12:28:18.519Z），实际 rollout 的 task_complete 已复查，两个精确复算已归档。最新验收为 research/round-217-acceptance.json，协调为 coordination/round-217.json，综合为 coordination/checkpoints/round-217.md。R218 未派工且现有决议 hold；主脑换代不改变数学决议。优先复核 coordination/roadmaps/psd-fourier-reassessment-after-r217.md，若从实际正侧支撑找到保持主常数的新构造或正性修复，再通过现有评审与派工流程继续。没有同时在跑的 R216–R219 工作进程。无提交、推送或对外发布动作。
+
+> **R217 后路线复核已完成，R218 继续 hold。** 见 coordination/roadmaps/psd-fourier-reassessment-after-r217.md。固定边码度的完整 PSD 补全只服务于中间常数改进；现有公式的线性代价障碍阻止主常数一。直接 Fourier 的三角换根硬不变家族及按 χ(1+t) 分组的放宽，在五个素数上均由有理区间排除为无损构造。这一限制在平方阶仍容纳已知精确最优行。没有派出新的研究会话。第 17 代已达换代阈值，已有预约沿现有接班流程办理；R217 的研究与独立审计仍为最新验收。
+
+> **R217 已完成 agent 验收，R218 hold。** 两个审计阶段已确认真实终态，研究与独立程序均已复算。R217 用互相邻接得到带符号三元组归约，逐项界在目标尺度仍给常数量级误差。平方阶同一数值门槛会被超过，两个真实谱缺口仍为正。完整 PSD 双端色散是 R202 的既有判据，R207 已检验相关稠密列。下一次派工需要一个新的带符号平均估计、全 PSD 分离证书，或直接 Fourier 的素数特有步骤。最新入口见 coordination/checkpoints/round-217.md、research/round-217-acceptance.json 和 coordination/round-217.json。
+
+> **R216 已完成 agent 验收，R217 已实派。** 主脑 01a2176e-cf57-79e2-86a7-b18772ea68ed，R217 唯一 GPT 研究 01a2178b-7e61-7a73-b36b-48410dc44b38，实际开始 2026-11-26T11:09:09.105Z。见 `coordination/round-217-inflight.json`。R216 完成隔离盲评、数学审计及两套独立精确复算。R216 给出了实际对径素数团的商重数加权条件和临界尺寸的谱限制，完整 PSD 与两条普通 θ 界仍开放。最新入口为 `research/round-216-acceptance.json`、`coordination/round-216.json` 和 `coordination/checkpoints/round-216.md`。R217 检验互相邻接能否控制重商处的双迹尾部。若只能得到完整掩码的旧界或锚点放松，收尾时重新比较完整 PSD 与直接 Fourier 路线。Claude 本地额度采样过期，Fable 实时周用量 87%，本批由 GPT 研究与独立 GPT 审计。
+
+> **第 17 代已按用户指示接任，R216 已实派。** 当前主脑 01a2176e-cf57-79e2-86a7-b18772ea68ed，R216 唯一研究 GPT 01a21775-45f9-7a53-8e6d-ec6c67b9e493，实际开始 2026-11-26T10:44:52.880Z。见 `coordination/round-216-inflight.json`。R215 是最新 agent 验收。路线复核见 `coordination/roadmaps/roadmap-v2-r215-review-2026-11-26.md`。已绑定任务书与派工前依赖快照，等待研究终态后冻结报告并启动独立审计。Claude 额度门禁仍因本地采样过期而拦截，实时面板显示 Fable 专项周用量 87%。上一会话旧审批不参与本轮派工。
+
 > **R215 已完成 agent 验收，按用户指示在本轮结束后暂停。** 研究和两阶段独立审计实际终态均已核对，精确研究程序与独立惯性程序均重放通过。验收、协调与综合检查点见 `research/round-215-acceptance.json`、`coordination/round-215.json` 和 `coordination/checkpoints/round-215.md`。秩二界、带符号输运及固定大小条件下的最小特征值缺口已验收；任意固定比例重商、一般 PSD 和 ETH 26 仍开放。候选 `antipodal-core-signed-deficit` 保留为数学上的下一步，R216 未启动。
 
 > **第 16 代已登记，R215 已实派。** 主脑 `01a2142f-253a-7602-a1f2-e27efbf7cd9f`，唯一 R215 研究 GPT `01a21647-9d03-72e0-a0e1-869292e6ea61`，实际开始 2026-11-26T05:15:23.318Z，见 `coordination/round-215-inflight.json`。启动前查无同一任务的 worker，已通过额度门禁并绑定原任务书与派工前快照。R214 研究和审计均核实终态，仍为最新 agent 验收。接续该研究会话，完成后再审计。
