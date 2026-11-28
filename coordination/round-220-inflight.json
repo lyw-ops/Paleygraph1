@@ -1,0 +1,251 @@
+{
+  "round": 220,
+  "coordinator_chat": "Claude Fable 5.2 coordinator session in Claude Desktop, appointed by the user on 2026-11-27 (\"你来当大脑控制我的GPT和Claude接着做项目\"). It is not the coordinator registered in MacOps; the registered Codex coordinator 01a218f7-707a-7da2-a9e3-f7cf5d261c75 (generation 19) is unchanged.",
+  "dispatch_status": "Both research lanes completed. Census lane replayed; proof-lane replay running. Independent audit: blind report locked, mathematical stage running. Nothing accepted.",
+  "gate": {
+    "brain_watchdog": "not applicable to a Claude coordinator: scripts/brain_watchdog.py accepts only the registered Codex thread",
+    "manual_readings_utc": "2026-11-27T11:17Z",
+    "claude_five_hour_pct": 49,
+    "claude_weekly_pct": 39,
+    "claude_fable_weekly_pct": 47,
+    "claude_read_utc": "2026-11-27T11:02Z",
+    "codex_weekly_pct": 56.0,
+    "codex_sampled_at": "2026-11-27T11:09:42.105Z",
+    "coordinator_context_pct": 37,
+    "other_paley_processes": "none found by ps before capture"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-219-acceptance.json",
+    "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+  },
+  "coordinator": {
+    "path": "coordination/round-219.json",
+    "sha256": "ae4e0d6924848950f9426afd445c747ba4f9218aeceda1591a775be652dc1227"
+  },
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-219.md",
+    "sha256": "a8e9c7146f770ba40c468626358be81b343ef63d247c6c9f1f271457db404c1a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-220-before.json",
+    "sha256": "11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-220-dependency-assessment.json",
+    "sha256": "6faa846998b8097cdf246ae28414f3db6e4b774607d08f827add937d8f5fd4d7"
+  },
+  "lanes": [
+    {
+      "call_id": "optimal-pair-spread-census",
+      "mission_file": {
+        "path": "coordination/missions/round-220/optimal-pair-spread-census.md",
+        "sha256": "082d97e1e19e9bbb938a4e1bb9da92e6d44e9ca603ca7cf840b1e362e3898a49"
+      },
+      "brief_file": {
+        "path": "coordination/missions/round-220/optimal-pair-spread-census.brief.md",
+        "sha256": "4dee8ec6b8a50758941d277f5456f6343e519984a787b1ab940df7dadef96ee4"
+      },
+      "provider": "Fresh GPT Codex CLI session (codex exec, workspace-write, working directory the main checkout)",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "requested_utc_epoch": 1795778337.166867,
+      "codex_thread_id": "01a21cba-d9e5-7493-9865-2a7f7aa7aff4",
+      "started_utc_epoch": 1795778337.166867,
+      "actual_started_utc": "2026-11-27T11:18:58.822Z",
+      "launch_evidence": "First event of the JSON stream: thread.started with this thread_id.",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/27/rollout-2026-11-27T19-18-57-01a21cba-d9e5-7493-9865-2a7f7aa7aff4.jsonl",
+      "events_local": "/private/tmp/claude-501/-Users-lyuyuwei--claude-spares-spare-bojmKS/9f8fc7a7-5c55-419b-bc2f-a1ccde9fe55b/scratchpad/r220/gpt-research-events.jsonl",
+      "final_message_local": "/private/tmp/claude-501/-Users-lyuyuwei--claude-spares-spare-bojmKS/9f8fc7a7-5c55-419b-bc2f-a1ccde9fe55b/scratchpad/r220/gpt-research-final.md",
+      "owned_files": [
+        "research/gpt-optimal-pair-spread-census-220.md",
+        "research/paley-220-pair-spread-census-*"
+      ],
+      "status": "completed",
+      "exit_code": 0,
+      "actual_final_utc": "2026-11-27T11:34:41.655Z",
+      "completed_utc": "2026-11-27T11:34:45Z",
+      "completion_evidence": "codex exec exited 0; one turn.completed event; last rollout timestamp as actual_final_utc; ps shows no paley-220-pair-spread-census process.",
+      "worker_verdict": "Supported as finite floating-point evidence: over all 1,372 eligible primes through 25,000 the largest computed least squared norm of an optimal pair is 6.02841823 (p=1213) and κ_p·ρ_b peaks at 1.11136891 (p=13), staying within 0.000861 of one over the last 431 census primes; nine further LP solves to 130,969 and orbit proxies to 10,125,001 show no family with growth at the scale n^(1/6) or a persistent product excess. The report states that the all-prime statements stay open.",
+      "final_hashes": {
+        "research/gpt-optimal-pair-spread-census-220.md": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc",
+        "research/paley-220-pair-spread-census-audit.csv": "896d7bbbfc50f9bb1cea30af262ad6254545c1ff8f395d7fa9195e51329d601b",
+        "research/paley-220-pair-spread-census-audit.py": "b6a73ef6e2ba258a63b6479bb35e91063a88e5d7a4871567c4061cdc54f4c309",
+        "research/paley-220-pair-spread-census-crosscheck.csv": "c68ec3f4c0ba64ba3d7ca3076e7c2e1f65e17bf1b219b243df0b7d4a442b003d",
+        "research/paley-220-pair-spread-census-extended.jsonl": "eff6b033a661bcbd7a8fc4794c2d965bfca7175b7c4b05ee7f3a229584171e61",
+        "research/paley-220-pair-spread-census-extended.py": "41ebe49c234b56309ee488dd9c51d1b28185c00ce5ed57a5a987e0fd4e41954d",
+        "research/paley-220-pair-spread-census-ladder.jsonl": "c37ea13fc3e5bc8dbd68593e6dd32abf7e2b0e1c9813b3b92562207fb1037341",
+        "research/paley-220-pair-spread-census-lp.py": "d55b916dd6f4c0e756284ae5c21312630439b9afcb9bba625ab3eda8fa0d724c",
+        "research/paley-220-pair-spread-census-orbit.py": "eb5664024b069c258c9fd10b2587e5eb6415b0ac57b9e66ff1f2aad660204747",
+        "research/paley-220-pair-spread-census-outlier.jsonl": "4faf63c6ca459e50d0ac822094713e237005f4091fe4a0d16f19fc0e2e3f3d28",
+        "research/paley-220-pair-spread-census-rows.csv": "9c75f3f85dd1ea2103bd9a5121ff1d7183354d1563c4bef35cb47cb49b153fda",
+        "research/paley-220-pair-spread-census-selected.jsonl": "32b3da7cb0982d78bdfc2eee6513658a65c8899d1cfada7a995e4865823d181b",
+        "research/paley-220-pair-spread-census-small.jsonl": "35847071f725123f262fefa24140bfd615dfc5fe73ac824bf96873f8a7451849",
+        "research/paley-220-pair-spread-census-structure.jsonl": "d638a3d61f9039b0929526fc8835e2e2334764291e9cac2ec3f5fa3a471ce9f2",
+        "research/paley-220-pair-spread-census-structure.py": "48cc8d2b50611f21325e00eb799f744d992c48dd33964a3e1277600916e83411",
+        "research/paley-220-pair-spread-census-summary.py": "edcfb7c6d3c482441117ab782b0c0c8ba57eed12c37ef7c094aba36a2c49e5e6",
+        "research/paley-220-pair-spread-census-summary.txt": "fe7a26597c73cf27c3b659036279ab9181fedc3ef973f8f386e876b4c5dc836c"
+      },
+      "final_message_sha256": "1ed7d65340da300236c090b1900ae526675ab5b0593cadbbdaa17a5ebc0ec992",
+      "coordinator_replay": {
+        "started_utc": "2026-11-27T11:35:12Z",
+        "finished_utc": "2026-11-27T11:51:13Z",
+        "environment": "A scratch mirror holding the six census programs, the four root modules and the two round-219 input CSV files, with no generated round-220 output, run with the repository .venv and OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1.",
+        "commands": "The eight commands of the report, in order (full census to 25,000, orbit ladder, both structure runs, selected 51913, extended, audit, summary).",
+        "exit_codes": "all 0",
+        "result": "All ten generated files (five JSONL, three CSV including rows.csv, the summary text and the audit CSV) are byte-identical to the saved ones."
+      }
+    },
+    {
+      "call_id": "optimal-pair-spread-proof",
+      "mission_file": {
+        "path": "coordination/missions/round-220/optimal-pair-spread-proof.md",
+        "sha256": "1fa8a02fd4d7957e2914a5dcef902aab11a3626b8eed68267fbc1b741454296a"
+      },
+      "brief_file": {
+        "path": "coordination/missions/round-220/optimal-pair-spread-proof.brief.md",
+        "sha256": "c183aad7aa66eb2dc0edffc9120230d2493161a57deac8f68825096f2994708b"
+      },
+      "provider": "Fresh Claude Code background subagent (general-purpose, fresh context) started by the coordinator with the Agent tool; this turn was begun by an automated event, so start_session was not available.",
+      "model": "inherits the coordinator model, Claude Fable 5.2",
+      "agent_id": "a86c4e3ef52ce0bf5",
+      "started_utc_epoch": 1795778354.3956149,
+      "started_note": "The Agent call returned between the GPT request epoch and this value; the tool reports no exact start time.",
+      "brief": "The Agent prompt restates the brief file and points to it.",
+      "owned_files": [
+        "research/native-claude-optimal-pair-spread-220.md",
+        "research/paley-220-pair-spread-proof-*"
+      ],
+      "status": "completed",
+      "completed_note": "The subagent handed back its final report; the harness reports 85 tool uses and 3,592,080 ms. ps shows no paley-220 process. The tool reports no exit code. The worker reports that census file names appeared in a directory listing and that it opened none of them, that it stopped and deleted one slow capped-LP run, and that it twice briefly exceeded the three-process limit.",
+      "duration_ms_reported_by_harness": 3592080,
+      "worker_verdict": "Inconclusive. Section E of the round-219 audit holds as written. New agent-proved statements, unreviewed: an exact distance identity to an arbitrary cone pair; the approximate-pair criterion needs a relative duality gap o(n^(-1/6)) only; a rate for κ_p·ρ_N; the least open estimate (S⁻), with gap n^(1/6) instead of n^(1/3).",
+      "final_hashes": {
+        "research/native-claude-optimal-pair-spread-220.md": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437",
+        "research/paley-220-pair-spread-proof-capped.csv": "707ecf5379e69c225dd4047828661909bf4dcd7ae1721ceb805604f395a0648a",
+        "research/paley-220-pair-spread-proof-capped.py": "65203bad6356c5639c24ab8aa4107998479ae8aa196b9a13b94bb487ed663f48",
+        "research/paley-220-pair-spread-proof-checks.py": "75d19283942b16855c71a00add37451abc9ed7b9d977f0e26598d644fedccc7f",
+        "research/paley-220-pair-spread-proof-cocliques.csv": "e78ef0c601362a196f1595a506be0de1b2c1a931a9fb85b797ec6623facc6e41",
+        "research/paley-220-pair-spread-proof-cocliques.py": "0b40653ae1f9c3eaaf7922b30cb5f5fb1ff26ffa6daa61c94388667471079760",
+        "research/paley-220-pair-spread-proof-pairs.csv": "fb189796096266f05bc24246453d86ab72c9c54929c0fbb0b69634bb7af56386",
+        "research/paley-220-pair-spread-proof-peaks.csv": "389f788b16b81c2083e1126f066327fb6b314673ecacc805b2f210f7f0e6383a",
+        "research/paley-220-pair-spread-proof-planted.csv": "859ad7a5e773b72d660c6f1968fe012aa5f8d6b91616947e63c2e7b9dcf077aa",
+        "research/paley-220-pair-spread-proof-profile.csv": "464dbcc4e0566f96053d785124c2c7070ef86f620f747fa8a23735a8e4a39d11",
+        "research/paley-220-pair-spread-proof-profile.py": "106555bcbd81b7155d0e5646c6a489c3e5cac32132d4d8d4ddf86100d05a8094",
+        "research/paley-220-pair-spread-proof-sectionE.csv": "5aaa1bd95d1ccb43fe885d5b4d776fa3194a7d73f833d81616c082ba9742fd8c",
+        "research/paley-220-pair-spread-proof-squares.csv": "cddd699b673a7a26d09eb0b6794c175ab6ea194808c24410562aed88190bb7b4"
+      }
+    }
+  ],
+  "audit_plan": "After both lanes end and ps shows no paley-220 process: freeze hashes, replay the programs, then one fresh GPT Codex audit in an isolated packet, with a zero-tool blind overlap stage before the manifest, dependency assessment and snapshot are released. The audit also rechecks Section E of the round-219 audit, checks the census against older theta data in the repository for unacknowledged reuse, and compares the proof lane's statements with the census output.",
+  "isolated_audit": {
+    "provider": "Fresh GPT Codex CLI in an isolated packet under /tmp (not the main checkout). Blind stage: codex exec, read-only sandbox, empty working directory, the brief embeds the frozen files. Mathematical stage: codex exec resume of the same thread with workspace-write in the packet.",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "phase": "blind stage complete; mathematical stage running",
+    "packet_dir_local": "/tmp/paley-r220-independent-m7n4dH/sources",
+    "codex_thread_id": "01a21cf2-0c77-7242-b5a0-44067041cb86",
+    "blind_brief": {
+      "path": "coordination/missions/round-220/independent-audit.blind-brief.md",
+      "sha256": "3e0c08a439ab7243abf562fb95446505f82d608e227dbe80a007bc63cbda55bf",
+      "embedded_files": [
+        "AGENTS.md",
+        "docs/WORKFLOW.md",
+        "research/native-claude-optimal-pair-spread-220.md",
+        "research/gpt-optimal-pair-spread-census-220.md"
+      ]
+    },
+    "blind_requested_utc_epoch": 1795781954.562677,
+    "blind_events_local": "/tmp/paley-r220-independent-m7n4dH/blind-events.jsonl",
+    "blind_exit_code": 0,
+    "blind_report": {
+      "path": "coordination/missions/round-220/independent-audit.blind-report.md",
+      "sha256": "0a7f6e465a41341257dfe71b247e4fccc0643e47987d18ae73809dd7bf8ee943",
+      "bytes": 3722
+    },
+    "blind_input_check": "The blind JSON stream has one agent_message, one turn.completed and no command_execution item: zero tool calls. The working directory was empty during the blind turn.",
+    "unlocked_packet_sha256": {
+      "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+      "coordination/checkpoints/round-219.md": "a8e9c7146f770ba40c468626358be81b343ef63d247c6c9f1f271457db404c1a",
+      "coordination/drafts/round-220-dependency-assessment.json": "6faa846998b8097cdf246ae28414f3db6e4b774607d08f827add937d8f5fd4d7",
+      "coordination/missions/round-220/optimal-pair-spread-census.brief.md": "4dee8ec6b8a50758941d277f5456f6343e519984a787b1ab940df7dadef96ee4",
+      "coordination/missions/round-220/optimal-pair-spread-census.md": "082d97e1e19e9bbb938a4e1bb9da92e6d44e9ca603ca7cf840b1e362e3898a49",
+      "coordination/missions/round-220/optimal-pair-spread-proof.brief.md": "c183aad7aa66eb2dc0edffc9120230d2493161a57deac8f68825096f2994708b",
+      "coordination/missions/round-220/optimal-pair-spread-proof.md": "1fa8a02fd4d7957e2914a5dcef902aab11a3626b8eed68267fbc1b741454296a",
+      "coordination/roadmaps/delayed-window-negative-spectrum.md": "cb0e29bd59d347317599700382569e328f2710bcee0e6175f313584f76ba5f8e",
+      "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366",
+      "coordination/roadmaps/delayed-window-terminal-occupation.md": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7",
+      "coordination/roadmaps/delayed-window-zero-floor-transport.md": "ffd47fccbb578c5c0525924869ccdaca2f14653c52e5fe01a3f007f96823a7ab",
+      "coordination/round-219.json": "ae4e0d6924848950f9426afd445c747ba4f9218aeceda1591a775be652dc1227",
+      "coordination/round-220-inflight.json": "8af440384c8bfe777c15230dcc091e07f236895dc0adb94addb0c9a2427f439f",
+      "coordination/shared-obligations/round-220-before.json": "11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037",
+      "docs/WORKFLOW.md": "1b35dc7003b634c064980f872ba2995cd27f7cd52f93bd932b0b6afd79facc27",
+      "iterate_majorants.py": "65426831bcfb1c570383f5cecd5a961045eb684a3d13fe94679b57399e1288c7",
+      "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+      "research/gpt-isolated-audit-219.md": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60",
+      "research/gpt-optimal-pair-spread-census-220.md": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc",
+      "research/gpt-zero-floor-mass-trajectory-219.md": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18",
+      "research/iteration-parity.md": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf",
+      "research/native-claude-audit-218.md": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90",
+      "research/native-claude-optimal-pair-spread-220.md": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437",
+      "research/native-claude-zero-floor-negative-part-219.md": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253",
+      "research/paley-219-audit-compare.py": "50146a3fd61ce595333a741468bdf7137764f048b3ac34ce5fff7eb25f7a6c82",
+      "research/paley-219-audit-orbit.py": "968b64fb2cbdfcb4cd05b89ca64cac493068c07942ee39c99f75c7b7557590b6",
+      "research/paley-219-audit-root.py": "cef39c1bc7b59ab175014c2a8af95406fdf143ace9a8d94326af0be79723a355",
+      "research/paley-219-audit-tables.py": "b837263bb4bc234a1ff11e2921e9259c182d23e97e0296684b75b51c391484d2",
+      "research/paley-219-mass-trajectory-endpoints.csv": "f0a6ded89d9ae77409757502543a9257ff7245ed8ed07a6a0fadc08f7a943e4b",
+      "research/paley-219-zero-floor-proof-checks.py": "9cf35c693bbaab60237309ca01052d4bce26c29c28c7d4171d221d53cb7ad9b6",
+      "research/paley-219-zero-floor-proof-cone.csv": "20065a04787ac6366f26e84cfa44e711c3034b539cf1b1d77331233e2f1b8d5e",
+      "research/paley-219-zero-floor-proof-d2.csv": "f79f194848a74e71f10c4bbbbde88220d9c55fd4a134a9fcc03c88fa161a71d9",
+      "research/paley-219-zero-floor-proof-fixed.csv": "85f6fece4c683fadee7911f4d70add5b2dac67d6f70eaa3fb2d38037efbd6be2",
+      "research/paley-219-zero-floor-proof-schur.csv": "473fc751551c91deeb83a30667c4dd5735ac8fb6057ccb2fe7ce9f23ac4d2df9",
+      "research/paley-219-zero-floor-proof-schur.py": "a34cc7c330ac02953db5a0861d7888212ef34eb8342301c4f13276cdc48a9486",
+      "research/paley-220-pair-spread-census-audit.csv": "896d7bbbfc50f9bb1cea30af262ad6254545c1ff8f395d7fa9195e51329d601b",
+      "research/paley-220-pair-spread-census-audit.py": "b6a73ef6e2ba258a63b6479bb35e91063a88e5d7a4871567c4061cdc54f4c309",
+      "research/paley-220-pair-spread-census-crosscheck.csv": "c68ec3f4c0ba64ba3d7ca3076e7c2e1f65e17bf1b219b243df0b7d4a442b003d",
+      "research/paley-220-pair-spread-census-extended.jsonl": "eff6b033a661bcbd7a8fc4794c2d965bfca7175b7c4b05ee7f3a229584171e61",
+      "research/paley-220-pair-spread-census-extended.py": "41ebe49c234b56309ee488dd9c51d1b28185c00ce5ed57a5a987e0fd4e41954d",
+      "research/paley-220-pair-spread-census-ladder.jsonl": "c37ea13fc3e5bc8dbd68593e6dd32abf7e2b0e1c9813b3b92562207fb1037341",
+      "research/paley-220-pair-spread-census-lp.py": "d55b916dd6f4c0e756284ae5c21312630439b9afcb9bba625ab3eda8fa0d724c",
+      "research/paley-220-pair-spread-census-orbit.py": "eb5664024b069c258c9fd10b2587e5eb6415b0ac57b9e66ff1f2aad660204747",
+      "research/paley-220-pair-spread-census-outlier.jsonl": "4faf63c6ca459e50d0ac822094713e237005f4091fe4a0d16f19fc0e2e3f3d28",
+      "research/paley-220-pair-spread-census-rows.csv": "9c75f3f85dd1ea2103bd9a5121ff1d7183354d1563c4bef35cb47cb49b153fda",
+      "research/paley-220-pair-spread-census-selected.jsonl": "32b3da7cb0982d78bdfc2eee6513658a65c8899d1cfada7a995e4865823d181b",
+      "research/paley-220-pair-spread-census-small.jsonl": "35847071f725123f262fefa24140bfd615dfc5fe73ac824bf96873f8a7451849",
+      "research/paley-220-pair-spread-census-structure.jsonl": "d638a3d61f9039b0929526fc8835e2e2334764291e9cac2ec3f5fa3a471ce9f2",
+      "research/paley-220-pair-spread-census-structure.py": "48cc8d2b50611f21325e00eb799f744d992c48dd33964a3e1277600916e83411",
+      "research/paley-220-pair-spread-census-summary.py": "edcfb7c6d3c482441117ab782b0c0c8ba57eed12c37ef7c094aba36a2c49e5e6",
+      "research/paley-220-pair-spread-census-summary.txt": "fe7a26597c73cf27c3b659036279ab9181fedc3ef973f8f386e876b4c5dc836c",
+      "research/paley-220-pair-spread-proof-capped.csv": "707ecf5379e69c225dd4047828661909bf4dcd7ae1721ceb805604f395a0648a",
+      "research/paley-220-pair-spread-proof-capped.py": "65203bad6356c5639c24ab8aa4107998479ae8aa196b9a13b94bb487ed663f48",
+      "research/paley-220-pair-spread-proof-checks.py": "75d19283942b16855c71a00add37451abc9ed7b9d977f0e26598d644fedccc7f",
+      "research/paley-220-pair-spread-proof-cocliques.csv": "e78ef0c601362a196f1595a506be0de1b2c1a931a9fb85b797ec6623facc6e41",
+      "research/paley-220-pair-spread-proof-cocliques.py": "0b40653ae1f9c3eaaf7922b30cb5f5fb1ff26ffa6daa61c94388667471079760",
+      "research/paley-220-pair-spread-proof-pairs.csv": "fb189796096266f05bc24246453d86ab72c9c54929c0fbb0b69634bb7af56386",
+      "research/paley-220-pair-spread-proof-peaks.csv": "389f788b16b81c2083e1126f066327fb6b314673ecacc805b2f210f7f0e6383a",
+      "research/paley-220-pair-spread-proof-planted.csv": "859ad7a5e773b72d660c6f1968fe012aa5f8d6b91616947e63c2e7b9dcf077aa",
+      "research/paley-220-pair-spread-proof-profile.csv": "464dbcc4e0566f96053d785124c2c7070ef86f620f747fa8a23735a8e4a39d11",
+      "research/paley-220-pair-spread-proof-profile.py": "106555bcbd81b7155d0e5646c6a489c3e5cac32132d4d8d4ddf86100d05a8094",
+      "research/paley-220-pair-spread-proof-sectionE.csv": "5aaa1bd95d1ccb43fe885d5b4d776fa3194a7d73f833d81616c082ba9742fd8c",
+      "research/paley-220-pair-spread-proof-squares.csv": "cddd699b673a7a26d09eb0b6794c175ab6ea194808c24410562aed88190bb7b4",
+      "research/round-218-acceptance.json": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561",
+      "research/round-219-acceptance.json": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b",
+      "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95",
+      "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+      "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+      "square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+      "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+    },
+    "unlocked_packet_note": "coordination/round-220-inflight.json in the packet is the manifest as it stood before this isolated_audit block was added.",
+    "math_brief": {
+      "path": "coordination/missions/round-220/independent-audit.math-brief.md",
+      "sha256": "c566bdec2c73cd2f40175b0eefaf34877883a195f9b906498e350045e0983804"
+    },
+    "math_requested_utc_epoch": 1795782043.9561138,
+    "math_events_local": "/tmp/paley-r220-independent-m7n4dH/audit-events.jsonl",
+    "owned_files": [
+      "research/gpt-isolated-audit-220.md",
+      "research/paley-220-audit-*"
+    ]
+  },
+  "user_instruction": "On 2026-11-27 at about 11:55Z the user told the coordinator to pause after this round (\"这轮跑完先暂停\"). The coordinator finishes the audit and closeout of round 220 and dispatches nothing further."
+}

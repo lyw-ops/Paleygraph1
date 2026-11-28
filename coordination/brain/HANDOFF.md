@@ -1,5 +1,7 @@
 # Paley 主脑交接
 
+> **用户指示：R220 跑完后暂停（2026-11-27 约 19:55 CST，原话“这轮跑完先暂停”）。** 主脑的理解：R220 照常做完证明线、独立审计、重放和收尾验收，之后不派 R221，也不派第二条估计，等用户下一步指示。任何主脑（Claude 或 Codex）在用户重新开口之前都不要开新一轮。
+
 > **R219 已完成 agent 验收，R220 已实派（2026-11-27 19:19 CST）。** 主脑仍是用户指定的 Claude Fable 5.2 会话；MacOps 注册表未改。**Codex 主脑看到本段后不要再派 R218–R220。** 派工前人工读数：Claude 五小时 49%、周 39%、Fable 周 47%（今天接手时 22%，每轮约涨 8–12 个点；80% 时停派 Claude），Codex 周 56%，主脑上下文 37%，`ps` 无 Paley 计算。
 >
 > R219 结论（均为 agent 评估）：第一条估计仍开放。(1) R218 的归约命题 D2 经三次独立重推（含一次跨模型）成立。(2) 零底映射的不动点恰为 theta 最优对；对范数为 \(D\) 的不动点，整条轨道、质量亏损和末端铰链都被 \(D^2\) 控制，所以只要存在最优对满足 \(D_p^2=\sum_{a\ne1}(F_+^2+F_-^2)=o(n^{1/6})\)（条件 (S)，`cand:optimal-pair-spread`），尾界就成立；已知 \(4-o(1)\le D_p^2\le2\sqrt p\)。(3) 必要条件：零底目标蕴含 \(\limsup\kappa_p\rho_b\le1\)（\(\kappa_p=\vartheta_-/\sqrt n\)，\(\rho_b\) 为根坐标正激活在 \(4T\) 内的平均）。(4) GPT 审计员自己推出、尚无第二方复核：带信用项的尾界本身也蕴含同一必要条件，所以“第一条估计 + \(\liminf\rho_b\ge1\)”给出 \(\vartheta_-\le(1+o(1))\sqrt n\)，即 theta 极限的一半；第二条估计正好提供这个下界。(5) 有限浮点证据：20 个素数到 10⁷，质量亏损和 3.34–3.74，能量约 5.65；小素数的长时间能量等于 LP 最优对的范数平方。入口：`research/round-219-acceptance.json`、`coordination/round-219.json`、`coordination/checkpoints/round-219.md`、`research/gpt-isolated-audit-219.md`。
@@ -8,7 +10,7 @@
 > - `optimal-pair-spread-proof`：全新 Claude Fable 后台子代理 `a86c4e3ef52ce0bf5`。先复核 R219 审计 E 节，再证明 (S) 或在一族素数上给出所有最优对的 \(n^{1/6}\) 级下界。写 `research/native-claude-optimal-pair-spread-220.md` 和 `research/paley-220-pair-spread-proof-*`。
 > - `optimal-pair-spread-census`：全新 GPT（Codex CLI，gpt-6.2-astra，high），线程 `01a21cba-d9e5-7493-9865-2a7f7aa7aff4`，实际开始 2026-11-27T11:18:58.822Z。对 20,000 以内全部合格素数、到 10⁷ 的阶梯和有结构的素数，算最优对的最小范数平方、\(\kappa_p\rho_b\) 和两个自卷积亏损。写 `research/gpt-optimal-pair-spread-census-220.md` 和 `research/paley-220-pair-spread-census-*`。
 >
-> 任务书和简报在 `coordination/missions/round-220/`，派工前对照 `coordination/drafts/round-220-dependency-assessment.json`，快照 `coordination/shared-obligations/round-220-before.json`（SHA-256 `11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037`）。收尾流程同 R219：两条线结束后冻结哈希、重放；在 `/tmp` 下建隔离材料包，全新 GPT 先做零工具盲审（`codex exec -s read-only`，简报内嵌冻结文件），再用 `codex exec resume <线程> -c sandbox_mode="workspace-write"` 在材料包里做数学审计，主脑把审计文件拷回 `research/`；然后 closeout、验收、索引、`round_review.py init`、checkpoint。Claude 研究线在自动事件触发的回合里开不了 `start_session`，改用 Agent 后台子代理。第二条估计未派。R216–R219 的文件都还没有提交；没有推送或外发。
+> 任务书和简报在 `coordination/missions/round-220/`，派工前对照 `coordination/drafts/round-220-dependency-assessment.json`，快照 `coordination/shared-obligations/round-220-before.json`（SHA-256 `11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037`）。收尾流程同 R219：两条线结束后冻结哈希、重放；在 `/tmp` 下建隔离材料包，全新 GPT 先做零工具盲审（`codex exec -s read-only`，简报内嵌冻结文件），再用 `codex exec resume <线程> -c sandbox_mode="workspace-write"` 在材料包里做数学审计，主脑把审计文件拷回 `research/`；然后 closeout、验收、索引、`round_review.py init`、checkpoint。Claude 研究线在自动事件触发的回合里开不了 `start_session`，改用 Agent 后台子代理。第二条估计未派。R216–R219 的文件已于 2026-11-27 经用户同意提交（`15b4c42`、`839e1a3`），R220 的文件未提交；没有推送或外发。
 
 > **R218 已完成 agent 验收，R219 已实派（2026-11-27 17:55 CST）。** 主脑仍是用户指定的 Claude Fable 5.2 会话；MacOps 注册表未改，仍指向空闲的 Codex 第 19 代。**Codex 主脑看到本段后不要再派 R218 或 R219。** 派工前人工读数：Claude 五小时 24%、周 35%、Fable 周 39%，Codex 周 54%，主脑上下文 28%，`ps` 无 Paley 计算。
 >
@@ -47,7 +49,7 @@
 
 > **第 18 代复核延迟窗口的实际负谱，R218 继续暂缓。** 原窗口、钉扎方式及区间证书程序沿用。实际负谱等于终端增量减去逐频正谱余量并计入钉扎后的正部；八个原素数上的浮点恒等式与已有修复成本一致。基础 Jacobi 行的对侧配对给出钉扎前归一化零频至少 1/√2−O(n^(−1/6))。保住主常数需要对同一配对给出非零频贡献的下界，平移修复则仍需原始负谱的平方根尺度头部均值趋零。推导和有限诊断见 `coordination/roadmaps/delayed-window-negative-spectrum.md`。R217 仍是最新 agent 验收。
 
-> **第 18 代的显式 Fourier 初筛，R218 继续暂缓。** 分段共同邻居权重在 \(p=153649\) 的浮点 LP 只达归一化 0.708914。延迟平均属于 R69–R70 的窗口路线。当前固定方案取 \(T=\lceil n^{1/3}ceil\)、floor \(1/T\)，在时间 \(\lfloor\sqrt Tfloor\) 至 \(4T-1\) 平均后投影到正侧，再把均值和零频固定为 \(1\) 和 \(\sqrt n\)。用平移 Jacobi 行处理负谱，八个素数与两个平方场的双侧检查均完成。八个素数上的舍入证书均严格打破换根对称。在 \(1000033,1000037\) 上的外向归一化下界为 0.990171791、0.990471691，浮点修复均值约为 0.00993908、0.00963286。复算程序为 `coordination/roadmaps/delayed-pinned-fourier-check.py`，SHA-256 `ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b`。区间检查针对舍入行。全素数的修复量趋零仍开放。当前端点上界需要晚窗口的有符号亏损估计，或窗口两端的欧氏距离为 o(n^(1/12))，并需保住钉扎前的单侧归一化零频。没有调整 R217 协调决定。
+> **第 18 代的显式 Fourier 初筛，R218 继续暂缓。** 分段共同邻居权重在 \(p=153649\) 的浮点 LP 只达归一化 0.708914。延迟平均属于 R69–R70 的窗口路线。当前固定方案取 \(T=\lceil n^{1/3}\rceil\)、floor \(1/T\)，在时间 \(\lfloor\sqrt T\rfloor\) 至 \(4T-1\) 平均后投影到正侧，再把均值和零频固定为 \(1\) 和 \(\sqrt n\)。用平移 Jacobi 行处理负谱，八个素数与两个平方场的双侧检查均完成。八个素数上的舍入证书均严格打破换根对称。在 \(1000033,1000037\) 上的外向归一化下界为 0.990171791、0.990471691，浮点修复均值约为 0.00993908、0.00963286。复算程序为 `coordination/roadmaps/delayed-pinned-fourier-check.py`，SHA-256 `ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b`。区间检查针对舍入行。全素数的修复量趋零仍开放。当前端点上界需要晚窗口的有符号亏损估计，或窗口两端的欧氏距离为 o(n^(1/12))，并需保住钉扎前的单侧归一化零频。没有调整 R217 协调决定。
 
 > **第 18 代已登记，R218 继续暂缓。** 主脑 `01a21806-bc62-7d30-b126-0df15013a456`，MacOps 已采样并识别为 Paley root。已核对 R217 研究、盲评和独立数学审计的实际终态，并重放研究、独立审计及五个素数的 Fourier 区间程序。各程序源码和输出哈希均与归档相符。最新验收是 `research/round-217-acceptance.json`，`coordination/round-217.json` 为 ready / hold，当前检查通过，R218 无在途任务。直接 Fourier 的两种换根限制均只得到有限素数上的严格损失。重开条件见 `coordination/roadmaps/psd-fourier-reassessment-after-r217.md` 和 `coordination/checkpoints/round-217.md`。
 

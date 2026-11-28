@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "round": 220,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator resuming the user’s Paley goal (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-219-acceptance.json",
+      "sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b"
+    },
+    "current": {
+      "path": "research/round-220-acceptance.json",
+      "sha256": "fe48291c8c7115817be1f903f7f93de5cab78e48eedf477a721970c38f58de9a"
+    }
+  },
+  "changes": [
+    {
+      "id": "prime-theta",
+      "route": "Delayed-window credited negative tail",
+      "effect": "weakened",
+      "before": "R219 reduced the first ordered tail to the single-time zero-floor hinge and used the stronger static sufficient estimate (S): an even theta-optimal pair of squared off-identity position norm o(n^(1/6)).",
+      "after": "R220 audited the arbitrary cone-pair distance identity and found that squared norm o(n^(1/6)) with relative product gap o(n^(−1/6)) already suffices. The direct static minimum E_p(8T) separates this from exact optimal-face spread. The credited tail also implies limsup κ_pρ_b≤1, with a new independent |m−ρ_b|≤11/√T comparison for T≥4.",
+      "remaining": "For every fixed η>0 and primes p≡1 mod 4, prove ∑(E_i−U_i−η)_+²=o(√n) at n=(p−1)/2, T=⌈n^(1/3)⌉, floor 1/T and window a=⌊√T⌋, b=4T. Equivalently retain the actual credit and prove ∑_{i≠0}(x_i−C_i−η(b−a))_+²=o(n^(7/6)). The uncredited hinge and E_p(8T)=o(n^(1/6)) are sufficient.",
+      "evidence": [
+        {
+          "path": "research/gpt-isolated-audit-219.md",
+          "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/native-claude-optimal-pair-spread-220.md",
+          "sha256": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437"
+        }
+      ]
+    },
+    {
+      "id": "uncapping",
+      "route": "Near-optimal capped cone pair",
+      "effect": "reformulated",
+      "before": "R219 had a sufficient exact-optimal spread bound and no prime-specific comparison between restricted and unrestricted theta optima.",
+      "after": "R220 derived a signed opposite-subspace dual for the capped LP. The cap yields an explicit static sufficient bound; finite cap-8 losses appeared at 997 and 22,769. Walsh E(8T)≈T excludes a field-general proof of the static criterion.",
+      "remaining": "Show that inf_{c≥1} max{c/n^(1/6), n^(1/6)(1−ϑ_+(c)ϑ_−(c)/n)} tends to zero over all target primes, or give a cofinal lower obstruction to that construction.",
+      "evidence": [
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/native-claude-optimal-pair-spread-220.md",
+          "sha256": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437"
+        },
+        {
+          "path": "research/gpt-optimal-pair-spread-census-220.md",
+          "sha256": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc"
+        }
+      ]
+    },
+    {
+      "id": "theta-halves",
+      "route": "Ordinary theta and the ordered Jacobi estimate",
+      "effect": "unchanged",
+      "before": "Both leading-constant theta upper bounds remain unresolved. The nonzero-frequency Jacobi estimate follows the first ordered estimate.",
+      "after": "Both leading-constant theta upper bounds remain unresolved. The nonzero-frequency Jacobi estimate follows the first ordered estimate.",
+      "remaining": "Prove the credited tail before pursuing the nonzero-frequency Jacobi pairing. A unit lower mark together with the tail would provide the minus-theta upper half. Prove the plus-theta upper half as well for the ordinary target.",
+      "evidence": [
+        {
+          "path": "research/gpt-isolated-audit-219.md",
+          "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The resumed work stays on the first ordered estimate. R220 found a weaker sufficient statement with an exact comparison and no cofinal prime obstruction. The cap8 finite losses can test claims about the proposed proof at concrete primes.",
+  "next_calls": [
+    {
+      "id": "uncapping-comparison",
+      "priority": 1,
+      "change_id": "uncapping",
+      "question": "Prove (U), or establish a cofinal prime subsequence on which the infimum of the maximum in the remaining obligation is bounded below by a positive constant.",
+      "why_now": "R220 identifies the precise mean versus negative-mass bound in the capped dual. It avoids exact optimal-face norm control and preserves the first ordered tail through the audited pair-distance estimate.",
+      "scope": "All primes p≡1 mod 4, n=(p−1)/2, both signs and real even supported position rows with F(1)=1. Cap c applies only to the nonzero unnormalized Fourier coefficients. Preserve the actual uncapped optima and the rate o(n^(−1/6)). Numerical and certified finite checks are diagnostic. Record the sign and rate of any surviving obstruction. No second ordered Jacobi estimate is assigned.",
+      "if_yes": "Audit the inequality, then apply (U)→(S−)→uncredited zero-floor hinge→credited delayed tail in the R220 window. Reassess the next ordered estimate after review.",
+      "if_no": "Retire the capped sufficient construction on the demonstrated subsequence. Test whether direct (S−) or the credited tail is affected, and ask Astra for a replacement route once a mathematical obstruction to the active route is established.",
+      "if_inconclusive": "Name the uncontrolled dual sign, negative-mass range and any failed sufficient argument. Keep the first ordered estimate open.",
+      "inputs": [
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/native-claude-optimal-pair-spread-220.md",
+          "sha256": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437"
+        },
+        {
+          "path": "research/gpt-optimal-pair-spread-census-220.md",
+          "sha256": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc"
+        }
+      ]
+    },
+    {
+      "id": "uncapping-certified-diagnostics",
+      "priority": 2,
+      "change_id": "uncapping",
+      "question": "Produce outward finite cap-loss brackets at the R220 cap-8 diagnostics and compare the sign-specific decay as the cap varies.",
+      "why_now": "Reported cap-8 losses at p=997 and 22769 were floating-point. A certified witness is a stronger counterexample to free fixed-cap truncation and lets the proof search test its signed-dual hypotheses.",
+      "scope": "Use the same unnormalized spectra, both sign supports and exact prime orders. Verify feasibility of rounded primal rows and the signed support of rounded dual rows. Treat the bounds as finite diagnostics for (U).",
+      "if_yes": "Record the certified interval and determine which sign loses value at each tested cap. Use the corresponding signed dual as a test of uncapping arguments.",
+      "if_no": "Trace which rounding, normalization, or feasibility estimate vacates the strict loss, and improve the certificate before drawing a mathematical conclusion.",
+      "if_inconclusive": "Keep the reported cap-8 losses at finite floating-point status wherever an interval does not separate the objectives.",
+      "inputs": [
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/native-claude-optimal-pair-spread-220.md",
+          "sha256": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437"
+        },
+        {
+          "path": "research/gpt-optimal-pair-spread-census-220.md",
+          "sha256": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:optimal-pair-uncapping",
+      "statement": "For primes p≡1 mod 4, n=(p−1)/2, there exist real c_p≥1 with c_p=o(n^(1/6)) and 1−ϑ_+(c_p)ϑ_−(c_p)/n=o(n^(−1/6)), with the cap on nonzero coefficients of the unnormalized spectra of the two even position rows.",
+      "calls": [
+        "uncapping-comparison",
+        "uncapping-certified-diagnostics"
+      ]
+    }
+  ]
+}

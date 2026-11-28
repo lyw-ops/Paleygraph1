@@ -1,0 +1,152 @@
+{
+  "round": 220,
+  "accepted_at_utc": "2026-11-27T18:42:00.071187+00:00",
+  "previous": "research/round-219-acceptance.json",
+  "previous_sha256": "9c1975e6a2d595758649e838d6c6ae91ac4ae9b356f2560a0b39768fea65ca5b",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-219.json",
+    "sha256": "ae4e0d6924848950f9426afd445c747ba4f9218aeceda1591a775be652dc1227"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by the resuming Codex coordinator, following the isolated GPT audit and the two replays performed by the R220 Claude coordinator. This does not record human acceptance or formal certification.",
+  "research_agents": 3,
+  "proof_and_code_sha256": {
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-optimal-pair-spread-census-220.md": "609e7fddbf4c2b75320bbbdb89ab54b87328ebd22707b9e1e9bc157b3d6175bc",
+    "research/native-claude-optimal-pair-spread-220.md": "9c938d9fd031ec1a90a62df6c066560d94a08f69fba4d7350ced938c079a9437",
+    "research/paley-220-audit-cap.py": "4b63af34776aeef7fc507aa08a19eb20901989730780a8b2ca3b85bde153545e",
+    "research/paley-220-audit-cap.txt": "a3fb2e7b5b515362952f368621c1f68072c1a0de710d57d4a17dee6fdf329061",
+    "research/paley-220-audit-capped.csv": "55fd7fe0125468cc4111bfd492b0f328ebbb50e18d8e19c97f9b57146c0d5744",
+    "research/paley-220-audit-cocliques.csv": "e78ef0c601362a196f1595a506be0de1b2c1a931a9fb85b797ec6623facc6e41",
+    "research/paley-220-audit-critical-floor.csv": "3f56249aa85205c4b0f53335a6d38e3a6883588e43f7cc03253a93496bbd2331",
+    "research/paley-220-audit-dual.py": "e3654066047e9773b284575d3ffbbca7035815749c753a96379b0ea006529336",
+    "research/paley-220-audit-dual.txt": "8dd3d8c93c41148d6b9737b663f2ed7ce09adc4cdd5e6d07f98b7babc73ba473",
+    "research/paley-220-audit-energy.txt": "d9c5bdad7711f44b456f14f442e16ec768e1f93d1b00033e6b4856f795598523",
+    "research/paley-220-audit-final-checks.py": "a783a4025ed02142226151bec3bf2689298be77f4b4c887907bff8d11fc10ae2",
+    "research/paley-220-audit-final-checks.txt": "dd5ad5e988b2757e0508bfa09b715e3828fbdf9ffffbbc0ca13b28bc5eb7d013",
+    "research/paley-220-audit-independent.py": "8611157eec61c34ae2b7ae4fed2d8998d96dba5944c09bec9194f99be5b9de88",
+    "research/paley-220-audit-large-peaks.csv": "2a5aa25fb6c888387ab378eff002842a2b751552d5e841e1322e1ae036b2a318",
+    "research/paley-220-audit-pairs.csv": "fb189796096266f05bc24246453d86ab72c9c54929c0fbb0b69634bb7af56386",
+    "research/paley-220-audit-peaks.csv": "a4537d18660734a3e5d4f734aafd1bdf77cd89fea9336a3756b2743fdb7e8336",
+    "research/paley-220-audit-planted.csv": "6630ba3eff22cf034b2f6ce668d190451fdab929444ff75a4a91dca64a68ba6b",
+    "research/paley-220-audit-profile.csv": "4538a6678c266397cf37c1b7aafda0da39c2fb8e9c6ae2bd0acea2bf583129bf",
+    "research/paley-220-audit-proxies.txt": "8c31e4aeb3443b1875d79ca76f21258dfd53167a779416e53deea3dbd71250f8",
+    "research/paley-220-audit-rankings.txt": "fe7a26597c73cf27c3b659036279ab9181fedc3ef973f8f386e876b4c5dc836c",
+    "research/paley-220-audit-sectionE.csv": "0c5d50b4a13d82a346386f03521b19533e36210c15a92b8f7cd13f8484c052a1",
+    "research/paley-220-audit-small.txt": "3ba4f23f1dab38705b299374770b883f70cecfcc983ad3797126c1aa60022770",
+    "research/paley-220-audit-squares.csv": "1d435b24b764b9b16500dc34e047d93bef950e5854784887fb37c4845e283bdd",
+    "research/paley-220-audit-structure.txt": "3839ffee55bd2788e45a985dcc15183aca95ce0fe1ea23d9bf788812c639d605",
+    "research/paley-220-audit-subgroups.py": "0e814a2a97aa40ae0b68f504b5aa5da8b1ca22ba261afd497499072f85f6e736",
+    "research/paley-220-audit-subgroups.txt": "f87ed039966595dbcb88fb2ca22c6a1fe8aa09ff80c9d8f4f672dc90d02f3482",
+    "research/paley-220-audit-tables.py": "d84dd8c7851d8295ea2afcff73a9a3ab2887951b0a6b8682f784d5ace096315a",
+    "research/paley-220-audit-tables.txt": "ad8bcd13e0b923065176bbd324c353b4e43d8e6b190775b14a43d4d4c409e2e9",
+    "research/paley-220-audit-transition.csv": "5602a9055b0eefb150f107fb1bcfdb7d9e534a02c4da76e6dd53a7cc31ac9aa2",
+    "research/paley-220-audit-upper.txt": "c7d67b59212df245b709749ca46c229f1a2eb962e797ba877b3d3be029ef7fbe",
+    "research/paley-220-pair-spread-census-audit.csv": "896d7bbbfc50f9bb1cea30af262ad6254545c1ff8f395d7fa9195e51329d601b",
+    "research/paley-220-pair-spread-census-audit.py": "b6a73ef6e2ba258a63b6479bb35e91063a88e5d7a4871567c4061cdc54f4c309",
+    "research/paley-220-pair-spread-census-crosscheck.csv": "c68ec3f4c0ba64ba3d7ca3076e7c2e1f65e17bf1b219b243df0b7d4a442b003d",
+    "research/paley-220-pair-spread-census-extended.jsonl": "eff6b033a661bcbd7a8fc4794c2d965bfca7175b7c4b05ee7f3a229584171e61",
+    "research/paley-220-pair-spread-census-extended.py": "41ebe49c234b56309ee488dd9c51d1b28185c00ce5ed57a5a987e0fd4e41954d",
+    "research/paley-220-pair-spread-census-ladder.jsonl": "c37ea13fc3e5bc8dbd68593e6dd32abf7e2b0e1c9813b3b92562207fb1037341",
+    "research/paley-220-pair-spread-census-lp.py": "d55b916dd6f4c0e756284ae5c21312630439b9afcb9bba625ab3eda8fa0d724c",
+    "research/paley-220-pair-spread-census-orbit.py": "eb5664024b069c258c9fd10b2587e5eb6415b0ac57b9e66ff1f2aad660204747",
+    "research/paley-220-pair-spread-census-outlier.jsonl": "4faf63c6ca459e50d0ac822094713e237005f4091fe4a0d16f19fc0e2e3f3d28",
+    "research/paley-220-pair-spread-census-rows.csv": "9c75f3f85dd1ea2103bd9a5121ff1d7183354d1563c4bef35cb47cb49b153fda",
+    "research/paley-220-pair-spread-census-selected.jsonl": "32b3da7cb0982d78bdfc2eee6513658a65c8899d1cfada7a995e4865823d181b",
+    "research/paley-220-pair-spread-census-small.jsonl": "35847071f725123f262fefa24140bfd615dfc5fe73ac824bf96873f8a7451849",
+    "research/paley-220-pair-spread-census-structure.jsonl": "d638a3d61f9039b0929526fc8835e2e2334764291e9cac2ec3f5fa3a471ce9f2",
+    "research/paley-220-pair-spread-census-structure.py": "48cc8d2b50611f21325e00eb799f744d992c48dd33964a3e1277600916e83411",
+    "research/paley-220-pair-spread-census-summary.py": "edcfb7c6d3c482441117ab782b0c0c8ba57eed12c37ef7c094aba36a2c49e5e6",
+    "research/paley-220-pair-spread-census-summary.txt": "fe7a26597c73cf27c3b659036279ab9181fedc3ef973f8f386e876b4c5dc836c",
+    "research/paley-220-pair-spread-proof-capped.csv": "707ecf5379e69c225dd4047828661909bf4dcd7ae1721ceb805604f395a0648a",
+    "research/paley-220-pair-spread-proof-capped.py": "65203bad6356c5639c24ab8aa4107998479ae8aa196b9a13b94bb487ed663f48",
+    "research/paley-220-pair-spread-proof-checks.py": "75d19283942b16855c71a00add37451abc9ed7b9d977f0e26598d644fedccc7f",
+    "research/paley-220-pair-spread-proof-cocliques.csv": "e78ef0c601362a196f1595a506be0de1b2c1a931a9fb85b797ec6623facc6e41",
+    "research/paley-220-pair-spread-proof-cocliques.py": "0b40653ae1f9c3eaaf7922b30cb5f5fb1ff26ffa6daa61c94388667471079760",
+    "research/paley-220-pair-spread-proof-pairs.csv": "fb189796096266f05bc24246453d86ab72c9c54929c0fbb0b69634bb7af56386",
+    "research/paley-220-pair-spread-proof-peaks.csv": "389f788b16b81c2083e1126f066327fb6b314673ecacc805b2f210f7f0e6383a",
+    "research/paley-220-pair-spread-proof-planted.csv": "859ad7a5e773b72d660c6f1968fe012aa5f8d6b91616947e63c2e7b9dcf077aa",
+    "research/paley-220-pair-spread-proof-profile.csv": "464dbcc4e0566f96053d785124c2c7070ef86f620f747fa8a23735a8e4a39d11",
+    "research/paley-220-pair-spread-proof-profile.py": "106555bcbd81b7155d0e5646c6a489c3e5cac32132d4d8d4ddf86100d05a8094",
+    "research/paley-220-pair-spread-proof-sectionE.csv": "5aaa1bd95d1ccb43fe885d5b4d776fa3194a7d73f833d81616c082ba9742fd8c",
+    "research/paley-220-pair-spread-proof-squares.csv": "cddd699b673a7a26d09eb0b6794c175ab6ea194808c24410562aed88190bb7b4"
+  },
+  "direct_replay_dependency_sha256": {
+    "iterate_majorants.py": "65426831bcfb1c570383f5cecd5a961045eb684a3d13fe94679b57399e1288c7",
+    "research/paley-219-mass-trajectory-endpoints.csv": "f0a6ded89d9ae77409757502543a9257ff7245ed8ed07a6a0fadc08f7a943e4b",
+    "research/paley-219-zero-floor-proof-fixed.csv": "85f6fece4c683fadee7911f4d70add5b2dac67d6f70eaa3fb2d38037efbd6be2",
+    "smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "context_sha256": {
+    "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366",
+    "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+    "research/gpt-isolated-audit-219.md": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60",
+    "research/iteration-parity.md": "9b33ce2acc86cb09e27b7d7272dfe784d9faed99708d989c1c4c2908d83f2ccf",
+    "research/native-claude-audit-218.md": "8d4939bd57e6f395a3c2b474a3f35e3c3b936af048108c34146f96b761a7ca90",
+    "research/native-claude-zero-floor-negative-part-219.md": "c61f12a1a6f439ac65e665c7d4e7a0c0f582d55c6cd83cf0e18123b2aafe0253"
+  },
+  "coordination_sha256": {
+    "coordination/checkpoints/round-219.md": "a8e9c7146f770ba40c468626358be81b343ef63d247c6c9f1f271457db404c1a",
+    "coordination/drafts/round-220-closeout-assessment.json": "48d6fb56a1e44506cfba2cce46f36f91b07446c201c768684753e2f428b45db0",
+    "coordination/drafts/round-220-dependency-assessment.json": "6faa846998b8097cdf246ae28414f3db6e4b774607d08f827add937d8f5fd4d7",
+    "coordination/missions/round-220/independent-audit.blind-brief.md": "3e0c08a439ab7243abf562fb95446505f82d608e227dbe80a007bc63cbda55bf",
+    "coordination/missions/round-220/independent-audit.blind-report.md": "0a7f6e465a41341257dfe71b247e4fccc0643e47987d18ae73809dd7bf8ee943",
+    "coordination/missions/round-220/independent-audit.math-brief.md": "c566bdec2c73cd2f40175b0eefaf34877883a195f9b906498e350045e0983804",
+    "coordination/missions/round-220/optimal-pair-spread-census.brief.md": "4dee8ec6b8a50758941d277f5456f6343e519984a787b1ab940df7dadef96ee4",
+    "coordination/missions/round-220/optimal-pair-spread-census.md": "082d97e1e19e9bbb938a4e1bb9da92e6d44e9ca603ca7cf840b1e362e3898a49",
+    "coordination/missions/round-220/optimal-pair-spread-proof.brief.md": "c183aad7aa66eb2dc0edffc9120230d2493161a57deac8f68825096f2994708b",
+    "coordination/missions/round-220/optimal-pair-spread-proof.md": "1fa8a02fd4d7957e2914a5dcef902aab11a3626b8eed68267fbc1b741454296a",
+    "coordination/round-219.json": "ae4e0d6924848950f9426afd445c747ba4f9218aeceda1591a775be652dc1227",
+    "coordination/round-220-inflight.json": "ae4a3d09c9f5bdf51a6e270bbc7ce1980325c802f769ca098826e4512ad8d9d7",
+    "coordination/shared-obligations/round-220-after.json": "185967a9ccf4123547518026c816df46c524c649ee5798f6611f733a042c843a",
+    "coordination/shared-obligations/round-220-before.json": "11487c5fc12ec92b1f2929c047bad04ba7a4815053defd6d790119e77eef3037"
+  },
+  "main_ranked_closeout": [
+    "Continue on the first ordered estimate. Test the uncapping comparison (U) on both theta signs: for primes p≡1 mod 4, n=(p−1)/2, find c_p≥1 with c_p=o(n^(1/6)) and 1−ϑ_+(c_p)ϑ_-(c_p)/n=o(n^(−1/6)), where the unnormalized spectra are capped off the root only. A cofinal obstruction rules out this sufficient construction and calls for returning to the direct pair program or the credited tail.",
+    "The weaker direct static sufficient target (S−) is E_p(8T)=o(n^(1/6)) with T=⌈n^(1/3)⌉. Track the actual credited tail separately. Neither cap loss at a finite prime nor an abstract reflection countermodel refutes the prime tail.",
+    "The second ordered estimate (nonzero-frequency Jacobi pairing) remains behind the first. The credited tail and a lower root mark give the minus-theta upper half; the plus-theta upper half remains a separate obligation."
+  ],
+  "proof_scope": [
+    "The arbitrary-pair distance identity is algebraic for a real symmetric reflection K with K1=0 and K²=I−J. For nonnegative opposite cone vectors u,v of mass √n, put π=u(0)v(0)∈[0,1]. The zero-floor squared energy at b=4T is at most 4E_p(8T), where E_p(λ)=min[‖u−v‖²+λ(1−√π)].",
+    "A pair of squared norm o(n^(1/6)) and relative product gap o(n^(−1/6)), the capped criterion (U), or an actual positive-floor fixed point with norm squared o(n^(1/6)) at floor o(n^(−1/6)) each suffices for (S−). D2 transfers its zero-floor hinge bound to the fixed-threshold credited tail at floor 1/T, a=⌊√T⌋ and b=4T.",
+    "Capped LP duality charges c/√n times the off-root negative mass of a signed opposite-cone-subspace row of root one. Its coefficient depends on the chosen cap. The clique bound, truncation inequalities and Schur deficits have the hypotheses and corrections in independent audit B.",
+    "R219 audit Section E was independently rechecked. The marked-window comparison satisfies |m−ρ_b|≤11/√T for T≥4 without R8. The credited tail implies limsup_p κ_pρ_b≤1. An exact fixed point of norm D gives root-product tracking with error at most 2D²/N by the centered drift bound.",
+    "The Walsh comparison has E(8T) of order T, and is an obstruction to abstract reflection arguments at the required scale. It is not a prime Paley family. The triangle-bound and control qualifications are in audit B.",
+    "All optimizer, orbit, cap-loss and fit data are floating point. The census covers all 1,372 eligible primes through 25,000, nine additional LP solves and 18 larger-order proxies. Maximum computed minimum pair norm squared in the full census is 6.02841823 at 1213. At cap 8 positive losses were observed numerically at 997 and 22,769."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Open: cand:optimal-pair-spread (S), the weaker (S−), the capped criterion (U), cand:zero-floor-negative-part, and the original cand:delayed-window-negative-tail for every fixed η>0 over the target primes.",
+    "With a=⌊√T⌋, b=4T and d=b−a, the credited equivalence is ∑_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), x_i=(−√n z_b^0(i))_+ and C_i=|√n z_a^0(i)|+∑_{a<t<b}√n A_{+,t}^τ(i) at τ=1/T. A persistent positive excess in κ_pρ_b refutes it; the necessary limsup alone does not imply it.",
+    "Open: prime unit root mean, both leading-constant theta upper halves, and the second ordered Jacobi estimate. The clique-supported and free-completion obligations were outside R220.",
+    "Square optimal-face rigidity and the planted transition beyond the finite checks are unproved. The claimed Walsh n^(1/6) lower bound is valid, but not the static order. The audit corrects the subgroup peak quotient, bulk inequality and stated quantifiers."
+  ],
+  "independent_review": {
+    "authority": "Fresh gpt-6.2-astra high session 01a21cf2-0c77-7242-b5a0-44067041cb86 in a frozen isolated source packet. The saved blind-stage text is reproduced verbatim in the report. Both stages have turn.completed and exit 0. The final report is byte-matched to the terminal receipt.",
+    "math_completed_at_utc": "2026-11-27T12:39:09Z",
+    "mathematics": "Checked the distance identity, gap threshold, capped dual, normalized drift rate and R219 Section E. Proved a stronger Walsh static obstruction. See the report for its corrections, including small-order and sign qualifications.",
+    "finite": "Independent LPs at 50 census primes agreed within 2.60e−11 on the minimum squared norms. Four larger orbit proxies were re-evolved. Ten independent static programs were solved numerically. The proof-lane replay subset and normalization checks are in report D."
+  },
+  "replay_checks": [
+    {
+      "command": "The eight census commands in the report, with single-thread BLAS in a clean scratch mirror.",
+      "exit_code": 0,
+      "result": "All ten generated output files (six JSONL, three CSV and one text summary) are byte-identical.",
+      "log_sha256": "90b74f7bec388e51b9d231bddecd4859bb7205096cf906d0755e4d3d6cb4e30b"
+    },
+    {
+      "command": "The eight proof commands in the report, with single-thread BLAS and scratch output paths.",
+      "exit_code": 0,
+      "result": "All eight replayed CSVs match row for row after excluding the seconds field, with counts 11 Section E, 60 pairs, 40 planted, 16 squares, seven peaks, 54 capped, 36 profile and three coclique.",
+      "log_sha256": "4ab483241b24d03143b9d55b5200b8b141f97e850dcf1efb2a2e5d0f126a6da2"
+    },
+    {
+      "command": "The independent audit commands and integrity checks in the audit report, using the frozen source packet.",
+      "exit_code": 0,
+      "result": "Verified the 70 packet digests, 30 frozen worker artifacts, the blind section and all 29 copied audit digests including the report."
+    }
+  ]
+}
