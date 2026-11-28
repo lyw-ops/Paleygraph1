@@ -1,6 +1,6 @@
 # Python tools
 
-This catalogue covers **822 Python files** from published snapshot [5d1e3d0](https://github.com/lyw-ops/Paleygraph1/tree/5d1e3d02d501052e6c87643de292683946ef55ad). It is built from Git objects, so uncommitted files are excluded.
+This catalogue covers **823 Python files** from published snapshot [62a48c6](https://github.com/lyw-ops/Paleygraph1/tree/62a48c62f45961e407e1272cdd4446bafb3db766). It is built from Git objects, so uncommitted files are excluded.
 
 ## One entry point
 
@@ -17,9 +17,9 @@ python3 scripts/paley.py show theta
 
 `list` shows the shared tools and maintenance utilities by default; `--all` includes the round archive. Tool selectors accept a catalogue path, or a unique filename or stem. `show` reads catalogue metadata without importing the selected program.
 
-`run` uses the interpreter that invoked this entry point, executes the existing file from the repository root and adds that root to `PYTHONPATH`. Arguments, stdout, stderr and exit status belong to the selected program. Relative input/output paths are resolved from the repository root. A run uses this checkout, including any local modifications; the catalogue is not a frozen execution environment.
+`run` uses the interpreter that invoked this entry point, executes the existing file from the repository root and adds `python/` and the root to `PYTHONPATH`. Arguments, stdout, stderr and exit status belong to the selected program. Relative input/output paths are resolved from the repository root. A run uses this checkout, including any local modifications; the catalogue is not a frozen execution environment.
 
-Original paths, imports and direct commands remain available. Some round scripts have fixed parameters and run immediately; use `show` to inspect their description before execution.
+Shared sources live in [`python/`](../python/). See the [replay guide](REPLAY.md) for commands from the original root layout. Some round scripts have fixed parameters and run immediately; use `show` to inspect their description before execution.
 
 ## Shared tools by function
 
@@ -29,8 +29,8 @@ The ordinary theta programs and explicit witness families.
 
 | Source | Purpose |
 | --- | --- |
-| [theta.py](../theta.py) | Compute and certify ordinary theta for both Paley localization supports. |
-| [witnesses.py](../witnesses.py) | Compare low-dimensional, edge-supported theta witness families. |
+| [theta.py](../python/theta.py) | Compute and certify ordinary theta for both Paley localization supports. |
+| [witnesses.py](../python/witnesses.py) | Compare low-dimensional, edge-supported theta witness families. |
 
 ### Smoothing and signed iterates
 
@@ -38,11 +38,11 @@ Fourier smoothing, mixed feedback and signed drift.
 
 | Source | Purpose |
 | --- | --- |
-| [feedback.py](../feedback.py) | Measure mixed correlations and fourth-update terms in Fourier smoothing. |
-| [log_means.py](../log_means.py) | Probe the mean bulk logarithm along the Paley smoothing path. |
-| [signed_drift.py](../signed_drift.py) | Compare signed iterate correlations with stationary and LP spectra. |
-| [smoothing.py](../smoothing.py) | Probe the marked coordinate in complementary Fourier smoothing. |
-| [square_control.py](../square_control.py) | Compare smoothing over prime and prime-square field orders. |
+| [feedback.py](../python/feedback.py) | Measure mixed correlations and fourth-update terms in Fourier smoothing. |
+| [log_means.py](../python/log_means.py) | Probe the mean bulk logarithm along the Paley smoothing path. |
+| [signed_drift.py](../python/signed_drift.py) | Compare signed iterate correlations with stationary and LP spectra. |
+| [smoothing.py](../python/smoothing.py) | Probe the marked coordinate in complementary Fourier smoothing. |
+| [square_control.py](../python/square_control.py) | Compare smoothing over prime and prime-square field orders. |
 
 ### Stationary response
 
@@ -50,18 +50,18 @@ Marked response, resolvents, stationary modes and sitewise changes.
 
 | Source | Purpose |
 | --- | --- |
-| [coset_activation_probe.py](../coset_activation_probe.py) | Compare marked inverses after splitting the stationary diagonal by cosets. |
-| [exterior_focus.py](../exterior_focus.py) | Compare an exterior chosen by Jacobi products with a stationary reference. |
-| [response_shift.py](../response_shift.py) | Replay the marked response for a prescribed, nearly saturated frequency set. |
-| [response_windows.py](../response_windows.py) | Compare signed resolvent windows and the mixed stationary tail at the mark. |
-| [sensitivity.py](../sensitivity.py) | Measure the theta certificate's response to the marked smoothing weight. |
-| [stationary_attenuation.py](../stationary_attenuation.py) | Check the weighted transfer identities for sitewise diagonal changes. |
-| [stationary_defect_tail.py](../stationary_defect_tail.py) | Separate the low dissipation modes in the averaged half-angle tail. |
-| [stationary_mark_constant.py](../stationary_mark_constant.py) | Compare marked and constant responses in each stationary sign block. |
-| [stationary_modes.py](../stationary_modes.py) | Probe the coupling of a near-zero direction to the stationary Paley iterate. |
-| [stationary_ordered.py](../stationary_ordered.py) | Replay the one-sided weighted bulk identities at a stationary pair. |
-| [stationary_secant.py](../stationary_secant.py) | Compare a half-angle inverse and weighted trial residuals at Paley orders. |
-| [subgroup_modes.py](../subgroup_modes.py) | Compare Paley subgroup compressions with the stationary marked response. |
+| [coset_activation_probe.py](../python/coset_activation_probe.py) | Compare marked inverses after splitting the stationary diagonal by cosets. |
+| [exterior_focus.py](../python/exterior_focus.py) | Compare an exterior chosen by Jacobi products with a stationary reference. |
+| [response_shift.py](../python/response_shift.py) | Replay the marked response for a prescribed, nearly saturated frequency set. |
+| [response_windows.py](../python/response_windows.py) | Compare signed resolvent windows and the mixed stationary tail at the mark. |
+| [sensitivity.py](../python/sensitivity.py) | Measure the theta certificate's response to the marked smoothing weight. |
+| [stationary_attenuation.py](../python/stationary_attenuation.py) | Check the weighted transfer identities for sitewise diagonal changes. |
+| [stationary_defect_tail.py](../python/stationary_defect_tail.py) | Separate the low dissipation modes in the averaged half-angle tail. |
+| [stationary_mark_constant.py](../python/stationary_mark_constant.py) | Compare marked and constant responses in each stationary sign block. |
+| [stationary_modes.py](../python/stationary_modes.py) | Probe the coupling of a near-zero direction to the stationary Paley iterate. |
+| [stationary_ordered.py](../python/stationary_ordered.py) | Replay the one-sided weighted bulk identities at a stationary pair. |
+| [stationary_secant.py](../python/stationary_secant.py) | Compare a half-angle inverse and weighted trial residuals at Paley orders. |
+| [subgroup_modes.py](../python/subgroup_modes.py) | Compare Paley subgroup compressions with the stationary marked response. |
 
 ### Witness repair
 
@@ -69,11 +69,11 @@ Point, coset and negative-part repairs of proposed witnesses.
 
 | Source | Purpose |
 | --- | --- |
-| [bulk_caps.py](../bulk_caps.py) | Compare capped stationary Fourier mass with fixed-depth smoothing. |
-| [coset_majorants.py](../coset_majorants.py) | Compare Fourier repairs that combine point and subgroup-coset witnesses. |
-| [endpoint_mixture.py](../endpoint_mixture.py) | Combine projected reference trials and selected Fourier tests at the theta endpoint. |
-| [iterate_majorants.py](../iterate_majorants.py) | Build Fourier certificates from averaged iterates and translated witnesses. |
-| [negative_pairing.py](../negative_pairing.py) | Compare the projected-iterate negative pairing with stationary-free bounds. |
+| [bulk_caps.py](../python/bulk_caps.py) | Compare capped stationary Fourier mass with fixed-depth smoothing. |
+| [coset_majorants.py](../python/coset_majorants.py) | Compare Fourier repairs that combine point and subgroup-coset witnesses. |
+| [endpoint_mixture.py](../python/endpoint_mixture.py) | Combine projected reference trials and selected Fourier tests at the theta endpoint. |
+| [iterate_majorants.py](../python/iterate_majorants.py) | Build Fourier certificates from averaged iterates and translated witnesses. |
+| [negative_pairing.py](../python/negative_pairing.py) | Compare the projected-iterate negative pairing with stationary-free bounds. |
 
 ### Quadratic regularization
 
@@ -81,13 +81,13 @@ Regularized programs, energy bounds and one-sided penalties.
 
 | Source | Purpose |
 | --- | --- |
-| [one_sided_penalty.py](../one_sided_penalty.py) | Measure and enclose marks at fixed inverse penalties along the one-sided path. |
-| [quadratic_angle.py](../quadratic_angle.py) | Certify normalized sector energies using a single larger-width trial. |
-| [quadratic_compression.py](../quadratic_compression.py) | Measure the two marked compression costs on the actual quadratic support. |
-| [quadratic_fourth.py](../quadratic_fourth.py) | Enclose the reciprocal theta path's fourth moments and signed derivative. |
-| [quadratic_gap.py](../quadratic_gap.py) | Bound one sign's energy at a width from a nonnegative larger-width trial. |
-| [quadratic_theta.py](../quadratic_theta.py) | Evaluate reciprocal regularized Paley theta programs by FFT. |
-| [rational_endpoint.py](../rational_endpoint.py) | Test rational rooted Paley spectra using exact primitive-layer resultants. |
+| [one_sided_penalty.py](../python/one_sided_penalty.py) | Measure and enclose marks at fixed inverse penalties along the one-sided path. |
+| [quadratic_angle.py](../python/quadratic_angle.py) | Certify normalized sector energies using a single larger-width trial. |
+| [quadratic_compression.py](../python/quadratic_compression.py) | Measure the two marked compression costs on the actual quadratic support. |
+| [quadratic_fourth.py](../python/quadratic_fourth.py) | Enclose the reciprocal theta path's fourth moments and signed derivative. |
+| [quadratic_gap.py](../python/quadratic_gap.py) | Bound one sign's energy at a width from a nonnegative larger-width trial. |
+| [quadratic_theta.py](../python/quadratic_theta.py) | Evaluate reciprocal regularized Paley theta programs by FFT. |
+| [rational_endpoint.py](../python/rational_endpoint.py) | Test rational rooted Paley spectra using exact primitive-layer resultants. |
 
 ### Endpoint geometry
 
@@ -95,13 +95,13 @@ Endpoint supports, tangents, extensions and exact finite checks.
 
 | Source | Purpose |
 | --- | --- |
-| [endpoint_extension_certificate.py](../endpoint_extension_certificate.py) | Check an endpoint extension with a genuinely active nonnegativity constraint at p=97. |
-| [endpoint_norm.py](../endpoint_norm.py) | Probe least-norm theta endpoints and marked support compressions. |
-| [endpoint_tangent.py](../endpoint_tangent.py) | Compare the first one-sided penalty switch and its mark sensitivity. |
-| [endpoint_tangent_certificate.py](../endpoint_tangent_certificate.py) | Certify the first one-sided switch on the larger theta side at p=809. |
-| [parallel_kernel_11.py](../parallel_kernel_11.py) | Replay marked endpoint norm bounds using the paired-support linear programs. |
-| [parallel_sampling_12.py](../parallel_sampling_12.py) | Replay folded support counts and centered leakage on Paley interval samples. |
-| [square_endpoint_rank.py](../square_endpoint_rank.py) | Certify the finite cases in square-endpoint uniqueness by exact modular rank. |
+| [endpoint_extension_certificate.py](../python/endpoint_extension_certificate.py) | Check an endpoint extension with a genuinely active nonnegativity constraint at p=97. |
+| [endpoint_norm.py](../python/endpoint_norm.py) | Probe least-norm theta endpoints and marked support compressions. |
+| [endpoint_tangent.py](../python/endpoint_tangent.py) | Compare the first one-sided penalty switch and its mark sensitivity. |
+| [endpoint_tangent_certificate.py](../python/endpoint_tangent_certificate.py) | Certify the first one-sided switch on the larger theta side at p=809. |
+| [parallel_kernel_11.py](../python/parallel_kernel_11.py) | Replay marked endpoint norm bounds using the paired-support linear programs. |
+| [parallel_sampling_12.py](../python/parallel_sampling_12.py) | Replay folded support counts and centered leakage on Paley interval samples. |
+| [square_endpoint_rank.py](../python/square_endpoint_rank.py) | Certify the finite cases in square-endpoint uniqueness by exact modular rank. |
 
 ### Cosets, ranks and sparse geometry
 
@@ -109,20 +109,20 @@ Subgroups, phase profiles, ranks and sparse frequency models.
 
 | Source | Purpose |
 | --- | --- |
-| [coset_bands.py](../coset_bands.py) | Compare signed spectral gaps on unions of frequency cosets. |
-| [coset_defects.py](../coset_defects.py) | Enumerate sign defects on self-inverse cosets at near-square prime orders. |
-| [coset_phase_certificate.py](../coset_phase_certificate.py) | Exhaust the necessary Fourier profiles for a critical coset cover. |
-| [coset_phase_check.py](../coset_phase_check.py) | Check difference cliques for cyclic sums of equally weighted characters. |
-| [critical_sets.py](../critical_sets.py) | Search for critical-size frequency sets with small mean Jacobi deficit. |
-| [face_ranks.py](../face_ranks.py) | Check the two-label rank integral for small Paley localizations. |
-| [mobius_probe.py](../mobius_probe.py) | Count overlaps of subgroups under the Möbius map on square roots. |
-| [neighbor_compression.py](../neighbor_compression.py) | Measure the largest signed additive Paley eigenvalue on common neighbors. |
-| [parallel_sparse_check.py](../parallel_sparse_check.py) | Recheck the collision comparison and deterministic sparse square control. |
-| [poisson_weights.py](../poisson_weights.py) | Probe random sparse frequency weights with the FFT log certificate. |
-| [progression_boxes.py](../progression_boxes.py) | Compare critical-size frequency boxes, intervals, and subfield controls. |
-| [rank_partitions.py](../rank_partitions.py) | Measure the exterior signs and localized eigenspaces at random weights. |
-| [two_mark_frontier.py](../two_mark_frontier.py) | Enclose two-mark rank integrals using several linear Fourier LP costs. |
-| [two_mark_geometry.py](../two_mark_geometry.py) | Compute the diagonal of the two-frequency projected Fourier polytopes. |
+| [coset_bands.py](../python/coset_bands.py) | Compare signed spectral gaps on unions of frequency cosets. |
+| [coset_defects.py](../python/coset_defects.py) | Enumerate sign defects on self-inverse cosets at near-square prime orders. |
+| [coset_phase_certificate.py](../python/coset_phase_certificate.py) | Exhaust the necessary Fourier profiles for a critical coset cover. |
+| [coset_phase_check.py](../python/coset_phase_check.py) | Check difference cliques for cyclic sums of equally weighted characters. |
+| [critical_sets.py](../python/critical_sets.py) | Search for critical-size frequency sets with small mean Jacobi deficit. |
+| [face_ranks.py](../python/face_ranks.py) | Check the two-label rank integral for small Paley localizations. |
+| [mobius_probe.py](../python/mobius_probe.py) | Count overlaps of subgroups under the Möbius map on square roots. |
+| [neighbor_compression.py](../python/neighbor_compression.py) | Measure the largest signed additive Paley eigenvalue on common neighbors. |
+| [parallel_sparse_check.py](../python/parallel_sparse_check.py) | Recheck the collision comparison and deterministic sparse square control. |
+| [poisson_weights.py](../python/poisson_weights.py) | Probe random sparse frequency weights with the FFT log certificate. |
+| [progression_boxes.py](../python/progression_boxes.py) | Compare critical-size frequency boxes, intervals, and subfield controls. |
+| [rank_partitions.py](../python/rank_partitions.py) | Measure the exterior signs and localized eigenspaces at random weights. |
+| [two_mark_frontier.py](../python/two_mark_frontier.py) | Enclose two-mark rank integrals using several linear Fourier LP costs. |
+| [two_mark_geometry.py](../python/two_mark_geometry.py) | Compute the diagonal of the two-frequency projected Fourier polytopes. |
 
 ### Repository maintenance
 
@@ -132,10 +132,11 @@ Navigation, catalogue generation and maintenance tests.
 | --- | --- |
 | [brain_rotation.py](../scripts/brain_rotation.py) | Reserve one desktop-chat handoff per Paley coordinator, then register its successor. |
 | [brain_watchdog.py](../scripts/brain_watchdog.py) | Gate new Paley assignments against the registered coordinator and MacOps samples. |
-| [paley.py](../scripts/paley.py) | Browse and run published Paley Python tools without moving their source files. |
+| [paley.py](../scripts/paley.py) | Browse and run published Paley Python tools. |
 | [research_index.py](../scripts/research_index.py) | Summarize acceptance records and maintain the research navigation page. |
 | [round_review.py](../scripts/round_review.py) | Record proof-plan changes and export justified research missions. |
 | [shared_obligations.py](../scripts/shared_obligations.py) | Capture launch evidence and summarize prospective shared-obligation reviews. |
+| [source_paths.py](../scripts/source_paths.py) | Resolve current and pre-move paths for the shared Python sources. |
 | [test_brain_rotation.py](../tests/test_brain_rotation.py) | See the source file. |
 | [test_brain_watchdog.py](../tests/test_brain_watchdog.py) | See the source file. |
 | [test_python_tools.py](../tests/test_python_tools.py) | Exercise the published-code boundary and transparent program launcher. |
