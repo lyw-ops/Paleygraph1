@@ -104,6 +104,42 @@ raise SystemExit(7 if "--fail" in sys.argv else 0)
         result = self.invoke('run', 'research/example-91-check.py', check=True)
         self.assertEqual(result.stdout, 'root import succeeded\n')
 
+    def test_research_archive_preserves_direct_replay_and_source_bytes(self):
+        replay = 'research/location-91-check.py'
+        archive = 'research/rounds/round-091/location-91-check.py'
+        source = (
+            '"""Fixture that opens evidence relative to the original script."""\n'
+            'from pathlib import Path\n'
+            'print(Path(__file__).resolve().with_name("saved.txt").read_text())\n'
+        )
+        (self.root / 'research' / 'saved.txt').write_text('evidence')
+        (self.root / replay).write_text(source)
+        (self.root / archive).parent.mkdir(parents=True)
+        (self.root / archive).write_text(source)
+        self.git('add', '--', replay, archive)
+        self.git('commit', '-qm', 'Archive research source')
+        self.invoke('index', '--ref', 'HEAD', '--write', check=True)
+        catalogue = json.loads((self.root / 'scripts' / 'python-tools.json').read_text())
+        entries = {tool['path']: tool for tool in catalogue['tools']}
+        self.assertNotIn(replay, entries)
+        self.assertEqual(entries[archive]['replay_path'], replay)
+        self.assertEqual(entries[archive]['round'], 91)
+        self.assertEqual(entries[archive]['sha256'], hashlib.sha256(source.encode()).hexdigest())
+        self.assertIn(archive, self.invoke('list', '--round', '91', check=True).stdout)
+
+        direct = subprocess.run([sys.executable, '-B', replay], cwd=self.root,
+                                capture_output=True, text=True, check=True)
+        self.assertEqual(direct.stdout, 'evidence\n')
+        for selector in (replay, archive, 'location-91-check'):
+            self.assertEqual(self.invoke('run', selector, check=True).stdout, direct.stdout)
+        self.invoke('index', '--check', check=True)
+
+        (self.root / archive).write_text(source + '# changed\n')
+        for command in [('index', '--check'), ('run', archive)]:
+            result = self.invoke(*command)
+            self.assertEqual(result.returncode, 2)
+            self.assertIn('Research archive differs from its replay copy', result.stderr)
+
     def test_unknown_and_ambiguous_selectors_are_not_executed(self):
         marker = self.root / 'should-not-exist'
         (self.root / 'research' / 'unpublished-92.py').write_text(

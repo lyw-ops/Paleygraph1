@@ -11,12 +11,11 @@ import io
 import json
 import os
 from pathlib import Path
-import re
 import subprocess
 import sys
 from urllib.parse import quote
 
-from source_paths import PYTHON_DIRECTORY, resolve_source
+from source_paths import PYTHON_DIRECTORY, research_archive_path, resolve_source, round_number
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'scripts' / 'python-tools.json'
@@ -80,11 +79,24 @@ def published_sources(ref: str) -> tuple[str, dict[str, bytes]]:
 
 def build_catalog(ref: str) -> dict:
     revision, sources = published_sources(ref)
+    archive_by_replay = {}
+    for name, content in sources.items():
+        archive = research_archive_path(Path(name))
+        if archive is None or archive.as_posix() not in sources:
+            continue
+        target = archive.as_posix()
+        if sources[target] != content:
+            raise ValueError(f'Research archive differs from its replay copy: {name}')
+        archive_by_replay[name] = target
+    replay_by_archive = {archive: replay for replay, archive in archive_by_replay.items()}
+
     tools = []
-    for name, content in sorted(sources.items()):
+    for name in sorted(sources.keys() - archive_by_replay.keys()):
+        content = sources[name]
         source = Path(name)
         tree = ast.parse(content, filename=name)
         description = ast.get_docstring(tree) or ''
+        replay = replay_by_archive.get(name)
         if name.startswith('research/'):
             group = 'rounds'
         elif name.startswith(('scripts/', 'tests/')):
@@ -93,7 +105,7 @@ def build_catalog(ref: str) -> dict:
             group = CLASSIFICATION.get(source.name, 'other')
         else:
             group = 'other'
-        match = re.search(r'[-_](\d+)(?=[-_]|\.py$)', source.name)
+        execution_directory = Path(replay or name).parent
         imports = set()
         for node in ast.walk(tree):
             modules = []
@@ -103,19 +115,22 @@ def build_catalog(ref: str) -> dict:
                 modules = [node.module]
             for module in modules:
                 relative = module.replace('.', '/') + '.py'
-                for directory in (source.parent, Path(PYTHON_DIRECTORY), Path('.')):
+                for directory in (execution_directory, Path(PYTHON_DIRECTORY), Path('.')):
                     candidate = (directory / relative).as_posix()
                     if candidate in sources:
-                        imports.add(candidate)
+                        imports.add(archive_by_replay.get(candidate, candidate))
                         break
-        tools.append({
+        tool = {
             'path': name,
             'group': group,
-            'round': int(match[1]) if match else None,
+            'round': round_number(source.name),
             'description': description.splitlines()[0].strip() if description else '',
             'static_imports': sorted(imports),
             'sha256': hashlib.sha256(content).hexdigest(),
-        })
+        }
+        if replay is not None:
+            tool['replay_path'] = replay
+        tools.append(tool)
     return {'schema_version': 1, 'source_revision': revision, 'tools': tools}
 
 
@@ -128,6 +143,9 @@ def render_guide(catalog: dict) -> str:
     for tool in catalog['tools']:
         grouped[tool['group']].append(tool)
     revision = catalog['source_revision']
+    replay_example = 'research/real-two-marks-91-check.py'
+    example = next((tool['path'] for tool in grouped['rounds']
+                    if tool.get('replay_path') == replay_example), replay_example)
     lines = [
         '# Python tools', '',
         f'This catalogue covers **{len(catalog["tools"])} Python files** from published snapshot '
@@ -142,7 +160,7 @@ def render_guide(catalog: dict) -> str:
         'python3 scripts/paley.py list --round 91',
         'python3 scripts/paley.py show theta',
         '.venv/bin/python -B scripts/paley.py run theta --certify 5 13 41',
-        '.venv/bin/python -B scripts/paley.py run research/real-two-marks-91-check.py',
+        f'.venv/bin/python -B scripts/paley.py run {example}',
         '```', '',
         '`list` shows the shared tools and maintenance utilities by default; `--all` includes the round '
         'archive. Tool selectors accept a catalogue path, or a unique filename or stem. `show` reads '
@@ -168,8 +186,12 @@ def render_guide(catalog: dict) -> str:
         lines += ['']
     lines += [
         '## Research-round archive', '',
-        'Round labels below come from filenames. They do not establish acceptance or proof status; '
+        'Browse [round folders](../research/rounds/). Round labels come from filenames. '
+        'Scripts without a round in the filename are collected in '
+        '[unnumbered](../research/rounds/unnumbered/). For acceptance and proof scope, '
         'consult the [acceptance-record index](../research/README.md) and the associated notes.', '',
+        'The runner launches archived scripts from their original replay paths in `research/`. '
+        'Each replay copy has the same bytes as its archived source. Select either path with `run`.', '',
         '| Round | Scripts |', '| --- | --- |',
     ]
     rounds = defaultdict(list)
@@ -189,7 +211,8 @@ def render_guide(catalog: dict) -> str:
         'python3 scripts/paley.py index --ref origin/main --write',
         'python3 scripts/paley.py index --check',
         '```', '',
-        '`index --check` compares the catalogue and this guide with their recorded source revision. '
+        '`index --check` compares the catalogue and this guide with their recorded source revision '
+        'and checks that the archived sources match their replay copies in this checkout. '
         'It does not infer a newer published version or certify a mathematical result. Supplying '
         '`--ref` explicitly compares with that revision instead. No source program or acceptance '
         'record is rewritten.', '',
@@ -206,7 +229,7 @@ def load_catalog() -> dict:
 
 def resolve_tool(catalog: dict, selector: str) -> dict:
     # A full path wins over basename aliases; ambiguous aliases are never guessed.
-    matches = [tool for tool in catalog['tools'] if selector == tool['path']]
+    matches = [tool for tool in catalog['tools'] if selector in (tool['path'], tool.get('replay_path'))]
     if not matches:
         matches = [tool for tool in catalog['tools'] if selector in (Path(tool['path']).name, Path(tool['path']).stem)]
     if not matches:
@@ -214,6 +237,17 @@ def resolve_tool(catalog: dict, selector: str) -> dict:
     if len(matches) > 1:
         raise ValueError('Ambiguous tool; use a full catalogue path: ' + ', '.join(tool['path'] for tool in matches))
     return matches[0]
+
+
+def executable_source(tool: dict) -> Path:
+    path = resolve_source(ROOT, tool['path'])
+    replay = tool.get('replay_path')
+    if replay is None:
+        return path
+    legacy = resolve_source(ROOT, replay)
+    if path.read_bytes() != legacy.read_bytes():
+        raise ValueError(f'Research archive differs from its replay copy: {replay}')
+    return legacy
 
 
 def main() -> int:
@@ -252,6 +286,9 @@ def main() -> int:
                 print('Python catalogue or guide is stale. Refresh with index --ref <published-revision> --write.')
                 return 1
             else:
+                for tool in catalog['tools']:
+                    if tool.get('replay_path'):
+                        executable_source(tool)
                 print(f'Python catalogue and guide match {catalog["source_revision"][:7]} ({len(catalog["tools"])} files).')
             return 0
         catalog = load_catalog()
@@ -271,6 +308,8 @@ def main() -> int:
         if args.command == 'show':
             print(tool['description'] or tool['path'])
             print('Source:', tool['path'])
+            if tool.get('replay_path'):
+                print('Replay path:', tool['replay_path'])
             print('Group:', GROUPS[tool['group']][0])
             print('Catalogue revision:', catalog['source_revision'])
             print('Recorded source SHA-256:', tool['sha256'])
@@ -278,7 +317,7 @@ def main() -> int:
             callers = [item['path'] for item in catalog['tools'] if tool['path'] in item['static_imports']]
             print('Statically imported by:', ', '.join(callers) or '(none recorded)')
             return 0
-        path = resolve_source(ROOT, tool['path'])
+        path = executable_source(tool)
         if not path.is_file():
             raise ValueError(f'Tool source is not available inside this checkout: {tool["path"]}')
         forwarded = args.arguments[1:] if args.arguments[:1] == ['--'] else args.arguments

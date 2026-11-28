@@ -87,4 +87,5 @@ PYTHONPATH=python:. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
 | Current and earlier approaches, including obstructions | [Route map](coordination/roadmaps/README.md) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
 | Computation scripts and archived outputs | [Python catalogue](docs/PYTHON.md) · [Replay guide](docs/REPLAY.md) · [Data tables](data/) |
 | Shared mathematical Python sources | [`python/`](python/) |
+| Research Python sources by round | [`research/rounds/`](research/rounds/) |
 | Assessments, checkpoints and research workflow | [Coordination records](coordination/) · [Round review guide](docs/ROUND_REVIEW.md) · [Workflow](docs/WORKFLOW.md) |

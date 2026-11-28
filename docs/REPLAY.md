@@ -20,10 +20,12 @@ The [Python catalogue](PYTHON.md) groups the published scripts and provides a co
 python3 scripts/paley.py list --group quadratic
 python3 scripts/paley.py show real-two-marks-91-check
 .venv/bin/python -B scripts/paley.py run theta --certify 5 13 41
-.venv/bin/python -B scripts/paley.py run research/real-two-marks-91-check.py
+.venv/bin/python -B scripts/paley.py run research/rounds/round-091/real-two-marks-91-check.py
 ```
 
 The runner uses the invoking interpreter, runs from the repository root and adds `python/` and the root to `PYTHONPATH`. It preserves the selected script's arguments, output and exit status. Listing and inspection read metadata. The catalogue comes from a published Git snapshot.
+
+The [round folders](../research/rounds/) contain the archived Python sources. Direct commands using the original `research/<filename>.py` paths continue to execute byte-identical copies at those paths. Saved data and cross-round dependencies can be resolved relative to that original location. The runner accepts either the archive path or the replay path and runs from the original location.
 
 ## Replaying an accepted record
 
