@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 
 import research_index
+from source_paths import resolve_source
 
 ROOT = Path(__file__).resolve().parents[1]
 EFFECTS = {'removed', 'weakened', 'new_obstruction', 'reformulated', 'evidence_only', 'unchanged'}
@@ -22,10 +23,7 @@ def digest(path: Path) -> str:
 def inside(name: str) -> Path:
     if not isinstance(name, str) or not name or Path(name).is_absolute() or '..' in Path(name).parts:
         raise ValueError(f'Expected a repository-relative path: {name!r}')
-    path = (ROOT / name).resolve()
-    if not path.is_relative_to(ROOT):
-        raise ValueError(f'Reference is outside the repository: {name}')
-    return path
+    return resolve_source(ROOT, name)
 
 
 def reference(path: Path) -> dict:

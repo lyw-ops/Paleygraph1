@@ -56,20 +56,20 @@ python3.12 -m venv .venv
 **Small theta certificates.** The command prints both theta values and rational lower and upper bounds. At $p=5$, the bounds coincide at $\vartheta_+=1$ and $\vartheta_-=2$.
 
 ```sh
-.venv/bin/python -B theta.py --certify 5 13 41
+.venv/bin/python -B python/theta.py --certify 5 13 41
 ```
 
 **Fixed-cap interval replay.** This verifies the saved integer rows with Arb interval arithmetic. For cap 8, the printed `theta_minus_loss` lower endpoints at $997$ and $22{,}769$ are respectively `0.0010962763816` and `0.0284556609135`. [Witnesses](research/paley-uncapping-cap-loss-witnesses.json) · [Certificate derivation](coordination/roadmaps/optimal-pair-uncapping-signed-defect.md#certified-fixed-cap-losses)
 
 ```sh
-PYTHONPATH=. .venv/bin/python -B research/paley-uncapping-cap-loss.py \
+PYTHONPATH=python:. .venv/bin/python -B research/paley-uncapping-cap-loss.py \
   --verify research/paley-uncapping-cap-loss-witnesses.json
 ```
 
 **One row of the R220 floating-point census.** The fourth output column at $p=1213$ is the computed minimum squared distance, about `6.02841823`. The census report gives the full run commands and links to the saved results. [Census replay](research/gpt-optimal-pair-spread-census-220.md#replay-and-integrity) · [Saved table](research/paley-220-pair-spread-census-rows.csv)
 
 ```sh
-PYTHONPATH=. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+PYTHONPATH=python:. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
   .venv/bin/python -B research/paley-220-pair-spread-census-lp.py --test 1213
 ```
 
@@ -86,4 +86,5 @@ PYTHONPATH=. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
 | Accepted rounds, scopes and evidence | [Research index](research/README.md) |
 | Current and earlier approaches, including obstructions | [Route map](coordination/roadmaps/README.md) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
 | Computation scripts and archived outputs | [Python catalogue](docs/PYTHON.md) · [Replay guide](docs/REPLAY.md) · [Data tables](data/) |
+| Shared mathematical Python sources | [`python/`](python/) |
 | Assessments, checkpoints and research workflow | [Coordination records](coordination/) · [Round review guide](docs/ROUND_REVIEW.md) · [Workflow](docs/WORKFLOW.md) |

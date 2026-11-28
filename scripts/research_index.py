@@ -11,6 +11,8 @@ from pathlib import Path
 import re
 from urllib.parse import quote
 
+from source_paths import resolve_source
+
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'research' / 'README.md'
 
@@ -135,9 +137,7 @@ def verify_latest(record: Record) -> int:
     for name, expected in entries:
         if not isinstance(expected, str) or not re.fullmatch(r'[0-9a-fA-F]{64}', expected):
             raise ValueError(f'{name}: invalid SHA-256 value')
-        path = (ROOT / name).resolve()
-        if not path.is_relative_to(ROOT):
-            raise ValueError(f'{name}: reference is outside the repository')
+        path = resolve_source(ROOT, name)
         digest = hashlib.sha256()
         with path.open('rb') as source:
             for block in iter(lambda: source.read(1024 * 1024), b''):

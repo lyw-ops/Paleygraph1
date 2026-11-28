@@ -21,6 +21,7 @@ class PythonToolsTest(unittest.TestCase):
         (self.root / 'scripts').mkdir()
         (self.root / 'research').mkdir()
         shutil.copy2(ENTRY_POINT, self.root / 'scripts' / 'paley.py')
+        shutil.copy2(ENTRY_POINT.with_name('source_paths.py'), self.root / 'scripts' / 'source_paths.py')
         self.theta_source = '''"""Fixture theta program."""
 import json
 from pathlib import Path
@@ -81,6 +82,26 @@ raise SystemExit(7 if "--fail" in sys.argv else 0)
     def test_round_script_can_import_root_modules_from_another_cwd(self):
         result = self.invoke('run', 'research/example-91-check.py')
         self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout, 'root import succeeded\n')
+
+    def test_shared_sources_keep_their_groups_and_imports_after_move(self):
+        shared = self.root / 'python'
+        shared.mkdir()
+        for path in self.root.glob('*.py'):
+            path.rename(shared / path.name)
+
+        # A catalogue pinned before the move can still launch the relocated source.
+        self.invoke('run', 'theta.py', check=True)
+        self.git('add', '-A', '--', '*.py')
+        self.git('commit', '-qm', 'Move shared sources')
+        self.invoke('index', '--ref', 'HEAD', '--write', check=True)
+        catalogue = json.loads((self.root / 'scripts' / 'python-tools.json').read_text())
+        tools = {entry['path']: entry for entry in catalogue['tools']}
+        self.assertEqual(tools['python/theta.py']['group'], 'theta')
+        self.assertNotIn('theta.py', tools)
+        self.assertEqual(tools['research/example-91-check.py']['static_imports'], ['python/smoothing.py'])
+        self.invoke('run', 'theta', check=True)
+        result = self.invoke('run', 'research/example-91-check.py', check=True)
         self.assertEqual(result.stdout, 'root import succeeded\n')
 
     def test_unknown_and_ambiguous_selectors_are_not_executed(self):

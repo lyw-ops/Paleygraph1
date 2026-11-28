@@ -22,7 +22,7 @@ class RoundReviewTest(unittest.TestCase):
         self.root = Path(self.temp.name).resolve()
         (self.root / 'scripts').mkdir()
         (self.root / 'research').mkdir()
-        for name in ['round_review.py', 'research_index.py', 'shared_obligations.py']:
+        for name in ['round_review.py', 'research_index.py', 'shared_obligations.py', 'source_paths.py']:
             shutil.copy2(SCRIPTS / name, self.root / 'scripts' / name)
         self.note1 = self.root / 'research' / 'note-1.md'
         self.note2 = self.root / 'research' / 'note-2.md'
@@ -98,6 +98,30 @@ class RoundReviewTest(unittest.TestCase):
         self.assertIn('If inconclusive:', result.stdout)
         self.assertIn('research/note-2.md', result.stdout)
         self.assertIn('does not launch an agent', result.stdout)
+
+    def test_archived_shared_source_reference_still_checks_the_bytes(self):
+        data = self.ready()
+        moved = self.root / 'python' / 'theta.py'
+        moved.parent.mkdir()
+        moved.write_text('"""A relocated source."""\n')
+        evidence = {'path': 'theta.py', 'sha256': self.sha(moved)}
+        acceptance = json.loads(self.current.read_text())
+        acceptance['direct_replay_dependency_sha256'] = {'theta.py': evidence['sha256']}
+        self.current.write_text(json.dumps(acceptance))
+        data['sources']['current'] = self.ref(self.current)
+        data['changes'][0]['evidence'].append(evidence)
+        self.write(data)
+
+        verify = [sys.executable, '-B', str(self.root / 'scripts' / 'research_index.py'), '--verify-latest']
+        subprocess.run(verify, capture_output=True, text=True, check=True)
+        self.invoke('check', '--current', check=True)
+        moved.write_text('"""Changed source bytes."""\n')
+        result = subprocess.run(verify, capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('theta.py: SHA-256 mismatch', result.stderr)
+        result = self.invoke('check', '--current')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('source changed: theta.py', result.stderr)
 
     def test_shared_candidate_uses_one_id_from_mission_to_closeout(self):
         data = self.ready()

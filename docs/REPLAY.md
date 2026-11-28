@@ -7,7 +7,7 @@ Run commands from the repository root. The pinned dependencies are in [requireme
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -B theta.py --certify 5 13 41
+.venv/bin/python -B python/theta.py --certify 5 13 41
 ```
 
 This certifies finite theta bounds for the listed primes. The asymptotic conjecture requires a separate proof.
@@ -23,19 +23,19 @@ python3 scripts/paley.py show real-two-marks-91-check
 .venv/bin/python -B scripts/paley.py run research/real-two-marks-91-check.py
 ```
 
-The runner uses the invoking interpreter, runs from the repository root and supplies that root on `PYTHONPATH`. It preserves the selected script's arguments, output and exit status. Listing and inspection do not execute the selected script. Its catalogue comes from a published Git snapshot; new local scripts can still be run directly at their original paths.
+The runner uses the invoking interpreter, runs from the repository root and adds `python/` and the root to `PYTHONPATH`. It preserves the selected script's arguments, output and exit status. Listing and inspection read metadata. The catalogue comes from a published Git snapshot.
 
 ## Replaying an accepted record
 
 1. Run `python3 scripts/research_index.py` to locate the latest acceptance record in this checkout.
 2. Read its scope, replay instructions, input paths and dependency hashes. The detailed commands may live in the linked proof notes or checker headers.
-3. Run the selected checker from the repository root with the recorded precision and saved input. `PYTHONPATH=.` makes root-level modules available to scripts in `research/`.
+3. Run the selected checker from the repository root with the recorded precision and saved input. For direct commands on the current layout, use `python/<filename>.py` for former root-level scripts and `PYTHONPATH=python:.` for scripts in `research/`.
 4. Compare the output with the named JSONL file. Keep new output outside the canonical evidence files while checking it.
 
 For example, the following replays one checker from round 91:
 
 ```sh
-PYTHONPATH=. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+PYTHONPATH=python:. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
   .venv/bin/python -B research/real-two-marks-91-check.py \
   > /tmp/paley-real-two-marks-91-checks.jsonl
 cmp research/real-two-marks-91-checks.jsonl /tmp/paley-real-two-marks-91-checks.jsonl
@@ -49,6 +49,12 @@ python3 scripts/research_index.py --verify-latest
 
 The hash check verifies only those recorded references. It does not replay computations, establish mathematical correctness, or certify a complete dependency closure.
 
+Archived records keep the source paths and hashes used at review time. The verifier resolves former root-level Python paths in `python/` and checks the same SHA-256. To use the original root layout with the archived commands verbatim, open the [pre-move snapshot](https://github.com/lyw-ops/Paleygraph1/tree/e6be93560497527ffcda4a70db3cf9c57d622821) in a separate worktree:
+
+```sh
+git worktree add --detach ../Paley-original-layout e6be93560497527ffcda4a70db3cf9c57d622821
+```
+
 ## Historical command catalogue
 
 The following commands and descriptions were carried over from the original README. They cover different experiments and scales; select the ones relevant to the note being examined. A full run of this catalogue is not a required check.
@@ -56,87 +62,88 @@ The following commands and descriptions were carried over from the original READ
 ```sh
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
-.venv/bin/python theta.py --certify 5 13 41 101 401 809 1997
-.venv/bin/python witnesses.py 1997 10009 50021 200009
-.venv/bin/python feedback.py 10009 200009 1000033
-.venv/bin/python feedback.py 401 10009 50021 200009 1000033 --fourth 0.001 0.05 1 4
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python smoothing.py 1997 10009 50021 200009
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python smoothing.py 10009 50021 200009 1000033 --tau 0.05 0.01 --norms
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python smoothing.py 200009 --tau 0.001 --max-steps 5000 --tolerance 1e-9 --certify
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python square_control.py 11 23 47 97 193 389 --prime-orders 113 521 2213 9413 37253 151337 --max-steps 4000
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python square_control.py 97 193 389 --prime-orders 9413 37253 151337 1000033 --max-steps 4000 --translations
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python sensitivity.py 9413 37253 151337 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python sensitivity.py 151337 --square-characteristics 389 --tau 0.2 0.5 1 2 --widths 0.0025 0.01 0.05
-.venv/bin/python mobius_probe.py 401 10009 37253 50021 100049 1000033 1000000009 --square-characteristics 97 193 389 31627
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python subgroup_modes.py 401 10009 37253 50021 100049 1000033 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python critical_sets.py 401 9413 10009 37253 50021 100049 151337 1000033 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python progression_boxes.py 9413 37253 151337 1000033 --square-characteristics 97 193 389 997
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python response_shift.py 9413 37253 151337 1000033 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python response_shift.py 9601 37633 153649 --square-characteristics 97 193 389 --compare-cosets
-.venv/bin/python coset_defects.py 8000 --max-offset 8
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python coset_bands.py 41 101 401 9601 37633 153649 --square-characteristics 7 11 23 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_modes.py 9413 37253 151337 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python response_windows.py 9413 37253 151337 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python response_windows.py 9413 37253 151337 --square-characteristics 97 193 389 --diagonal-damping
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python bulk_caps.py 9413 37253 151337 500209 1000033 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python log_means.py 9413 37253 151337 --square-characteristics 97 193 389 --count 33
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python signed_drift.py 401 1009 1997 9413 37253 151337 --square-characteristics 23 31 43 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python iterate_majorants.py 9413 37253 151337 500209 1000033 --square-characteristics 97 193 389 --certify-max-order 160000
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python iterate_majorants.py 151337 1000033 --square-characteristics 97 193 389 997 1999 --tau 0.05 --depths 2 4 8 16 32
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python coset_majorants.py 9601:96 37633:192 153649:388 1000033:947 --square-characteristics 97 193 389 --certify-max-order 160000 --quotient-lp-max-order 40000
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python face_ranks.py 5 13 17 29 37 41 --square-characteristics 3 5
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python rank_partitions.py 13 29 41 101 401 --square-characteristics 3 5 11 19 --samples 48
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python poisson_weights.py 9413 37253 --square-characteristics 97 193 --samples 32
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python poisson_weights.py 9413 37253 --square-characteristics 97 193 --samples 32 --counts 1 4 16 64 256 --law size-biased-poisson
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python two_mark_geometry.py 13 41 101 401 1009 1997 --square-characteristics 5 7 11 19 31 43 --shifts 24
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python two_mark_frontier.py 41 101 401 1009 1997 --square-characteristics 5 11 19 31 43 --shifts 12 --divisions 16
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python parallel_sparse_check.py
-.venv/bin/python coset_phase_check.py
-.venv/bin/python coset_phase_check.py --ranks 6 7 8 9 10 11 12 --orders 30 36 60 72 90 120 150 180 210 240 360 --samples 384
-.venv/bin/python coset_phase_certificate.py 6 7 8
-.venv/bin/python coset_phase_certificate.py --symmetric --small-primes-only 8 9 10 11
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python coset_activation_probe.py 9413 37253 153649 --square-characteristics 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_attenuation.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.05 0.01 0.002
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_ordered.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.05 0.005 0.0005
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_secant.py 401 9413 37253 153649 --square-characteristics 19 97 193 389 --tau 0.05 0.01 --depths 16 64 256 1024
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_defect_tail.py 401 9413 37253 --square-characteristics 19 97 193 --eta-scale 0.1 --tau 0.01 0.0005 --times 32 128 512
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_mark_constant.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.01 0.0005 --alpha 0.5 1
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_mark_constant.py 1008001 --tau 0.0005 --alpha 0.5 1
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python stationary_mark_constant.py 1000033 --tau 0.0005 --alpha 1
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python neighbor_compression.py --primes 5 13 401 9413 37253 153649 --square-bases 3 19 97 193 389
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python neighbor_compression.py --primes 1000033 --square-bases 997
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python negative_pairing.py 101 401 1997 9413 37253 153649 --square-characteristics 11 19 43 97 193 389 --tau 0.005 0.0005
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python negative_pairing.py 101 401 1997 9413 37253 153649 --square-characteristics 11 19 43 97 193 389 --tau 0 --certify-max-order 10000
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python negative_pairing.py 1000033 --square-characteristics 997 --tau 0 0.0005
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_theta.py 13 101 401 9413 37253 153649 --square-characteristics 3 11 19 97 193 389 --widths 1 0.25 0.05 0.01 --scaled-widths 2 1 0.25 0.0625
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_theta.py 13 101 401 9413 --square-characteristics 3 11 19 97 --widths 0.25 0.05 --scaled-widths 1 0.25 --rounds 32 --certify-max-order 10000
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python endpoint_norm.py 5 13 17 41 61 97 101 173 401 809 1009 1997 --square-characteristics 3 5 7 11 13 19 23 31 43 --certify-max-order 1009
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python endpoint_norm.py 4001 6257 9413 --square-characteristics 61 79 97
-.venv/bin/python endpoint_extension_certificate.py
-.venv/bin/python square_endpoint_rank.py
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python endpoint_tangent.py 5 13 17 41 61 97 101 173 401 809 1009 1997 4001 6257 9413 --square-characteristics 3 5 7 11 13 19 23 31 43 61 79 97 --check-max-order 401
-.venv/bin/python endpoint_tangent_certificate.py
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python one_sided_penalty.py 401 809 1997 9413 --square-characteristics 19 43 97 --certify-max-order 9413
-.venv/bin/python parallel_kernel_11.py --certify-p97-gap
+export PYTHONPATH="$PWD/python:$PWD${PYTHONPATH:+:$PYTHONPATH}"
+.venv/bin/python python/theta.py --certify 5 13 41 101 401 809 1997
+.venv/bin/python python/witnesses.py 1997 10009 50021 200009
+.venv/bin/python python/feedback.py 10009 200009 1000033
+.venv/bin/python python/feedback.py 401 10009 50021 200009 1000033 --fourth 0.001 0.05 1 4
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/smoothing.py 1997 10009 50021 200009
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/smoothing.py 10009 50021 200009 1000033 --tau 0.05 0.01 --norms
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/smoothing.py 200009 --tau 0.001 --max-steps 5000 --tolerance 1e-9 --certify
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/square_control.py 11 23 47 97 193 389 --prime-orders 113 521 2213 9413 37253 151337 --max-steps 4000
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/square_control.py 97 193 389 --prime-orders 9413 37253 151337 1000033 --max-steps 4000 --translations
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/sensitivity.py 9413 37253 151337 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/sensitivity.py 151337 --square-characteristics 389 --tau 0.2 0.5 1 2 --widths 0.0025 0.01 0.05
+.venv/bin/python python/mobius_probe.py 401 10009 37253 50021 100049 1000033 1000000009 --square-characteristics 97 193 389 31627
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/subgroup_modes.py 401 10009 37253 50021 100049 1000033 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/critical_sets.py 401 9413 10009 37253 50021 100049 151337 1000033 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/progression_boxes.py 9413 37253 151337 1000033 --square-characteristics 97 193 389 997
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/response_shift.py 9413 37253 151337 1000033 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/response_shift.py 9601 37633 153649 --square-characteristics 97 193 389 --compare-cosets
+.venv/bin/python python/coset_defects.py 8000 --max-offset 8
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/coset_bands.py 41 101 401 9601 37633 153649 --square-characteristics 7 11 23 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_modes.py 9413 37253 151337 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/response_windows.py 9413 37253 151337 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/response_windows.py 9413 37253 151337 --square-characteristics 97 193 389 --diagonal-damping
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/bulk_caps.py 9413 37253 151337 500209 1000033 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/log_means.py 9413 37253 151337 --square-characteristics 97 193 389 --count 33
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/signed_drift.py 401 1009 1997 9413 37253 151337 --square-characteristics 23 31 43 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/iterate_majorants.py 9413 37253 151337 500209 1000033 --square-characteristics 97 193 389 --certify-max-order 160000
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/iterate_majorants.py 151337 1000033 --square-characteristics 97 193 389 997 1999 --tau 0.05 --depths 2 4 8 16 32
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/coset_majorants.py 9601:96 37633:192 153649:388 1000033:947 --square-characteristics 97 193 389 --certify-max-order 160000 --quotient-lp-max-order 40000
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/face_ranks.py 5 13 17 29 37 41 --square-characteristics 3 5
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/rank_partitions.py 13 29 41 101 401 --square-characteristics 3 5 11 19 --samples 48
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/poisson_weights.py 9413 37253 --square-characteristics 97 193 --samples 32
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/poisson_weights.py 9413 37253 --square-characteristics 97 193 --samples 32 --counts 1 4 16 64 256 --law size-biased-poisson
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/two_mark_geometry.py 13 41 101 401 1009 1997 --square-characteristics 5 7 11 19 31 43 --shifts 24
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/two_mark_frontier.py 41 101 401 1009 1997 --square-characteristics 5 11 19 31 43 --shifts 12 --divisions 16
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/parallel_sparse_check.py
+.venv/bin/python python/coset_phase_check.py
+.venv/bin/python python/coset_phase_check.py --ranks 6 7 8 9 10 11 12 --orders 30 36 60 72 90 120 150 180 210 240 360 --samples 384
+.venv/bin/python python/coset_phase_certificate.py 6 7 8
+.venv/bin/python python/coset_phase_certificate.py --symmetric --small-primes-only 8 9 10 11
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/coset_activation_probe.py 9413 37253 153649 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_attenuation.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.05 0.01 0.002
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_ordered.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.05 0.005 0.0005
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_secant.py 401 9413 37253 153649 --square-characteristics 19 97 193 389 --tau 0.05 0.01 --depths 16 64 256 1024
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_defect_tail.py 401 9413 37253 --square-characteristics 19 97 193 --eta-scale 0.1 --tau 0.01 0.0005 --times 32 128 512
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_mark_constant.py 9413 37253 153649 --square-characteristics 97 193 389 --tau 0.01 0.0005 --alpha 0.5 1
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_mark_constant.py 1008001 --tau 0.0005 --alpha 0.5 1
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/stationary_mark_constant.py 1000033 --tau 0.0005 --alpha 1
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/neighbor_compression.py --primes 5 13 401 9413 37253 153649 --square-bases 3 19 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/neighbor_compression.py --primes 1000033 --square-bases 997
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/negative_pairing.py 101 401 1997 9413 37253 153649 --square-characteristics 11 19 43 97 193 389 --tau 0.005 0.0005
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/negative_pairing.py 101 401 1997 9413 37253 153649 --square-characteristics 11 19 43 97 193 389 --tau 0 --certify-max-order 10000
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/negative_pairing.py 1000033 --square-characteristics 997 --tau 0 0.0005
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_theta.py 13 101 401 9413 37253 153649 --square-characteristics 3 11 19 97 193 389 --widths 1 0.25 0.05 0.01 --scaled-widths 2 1 0.25 0.0625
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_theta.py 13 101 401 9413 --square-characteristics 3 11 19 97 --widths 0.25 0.05 --scaled-widths 1 0.25 --rounds 32 --certify-max-order 10000
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/endpoint_norm.py 5 13 17 41 61 97 101 173 401 809 1009 1997 --square-characteristics 3 5 7 11 13 19 23 31 43 --certify-max-order 1009
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/endpoint_norm.py 4001 6257 9413 --square-characteristics 61 79 97
+.venv/bin/python python/endpoint_extension_certificate.py
+.venv/bin/python python/square_endpoint_rank.py
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/endpoint_tangent.py 5 13 17 41 61 97 101 173 401 809 1009 1997 4001 6257 9413 --square-characteristics 3 5 7 11 13 19 23 31 43 61 79 97 --check-max-order 401
+.venv/bin/python python/endpoint_tangent_certificate.py
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/one_sided_penalty.py 401 809 1997 9413 --square-characteristics 19 43 97 --certify-max-order 9413
+.venv/bin/python python/parallel_kernel_11.py --certify-p97-gap
 .venv/bin/python -B research/astra-convolution-11.py --certificate
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_fourth.py 61 401 1997 9413 37253 153649 --square-characteristics 7 19 43 97 193 389 --widths .25 .0625 .015625 --scaled-widths .25 1 4 --certify-max-order 153649
-.venv/bin/python parallel_sampling_12.py --certify-p29
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_fourth.py 61 401 1997 9413 37253 153649 --square-characteristics 7 19 43 97 193 389 --widths .25 .0625 .015625 --scaled-widths .25 1 4 --certify-max-order 153649
+.venv/bin/python python/parallel_sampling_12.py --certify-p29
 .venv/bin/python -B research/astra-fourth-12.py --certificate
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_compression.py 13 61 97 401 1997 9413 --square-characteristics 7 11 19 43 97 --certify-max-order 401
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_compression.py 13 61 97 401 1997 9413 --square-characteristics 7 11 19 43 97 --certify-max-order 401
 .venv/bin/python -B research/astra-energy-13.py --certificate
 .venv/bin/python research/parallel-complexity-14.py
 .venv/bin/python -B research/astra-sampling-14.py --certificate
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_gap.py 13 61 97 401 1997 9413 37253 153649 1000033 --square-characteristics 7 11 19 43 97 193 389 997 --certify-max-order 1000033
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python quadratic_angle.py 61 401 1997 9413 37253 153649 --square-characteristics 7 19 43 97 193 389 --width-factors 1.02 1.5 4 --reference-widths .5 --certify-max-order 153649
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_gap.py 13 61 97 401 1997 9413 37253 153649 1000033 --square-characteristics 7 11 19 43 97 193 389 997 --certify-max-order 1000033
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/quadratic_angle.py 61 401 1997 9413 37253 153649 --square-characteristics 7 19 43 97 193 389 --width-factors 1.02 1.5 4 --reference-widths .5 --certify-max-order 153649
 .venv/bin/python -B research/astra-cuts-15.py --certificate
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/parallel-transport-15.py
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/parallel-defect-16.py --certificate
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/astra-source-16.py
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python endpoint_mixture.py 1009 1997 4001 9413 --certify-max-order 9413 --budget 80 --gauge residual
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python rational_endpoint.py 29 173 509 1109 2693 9533 --square-characteristics 11 43 97 --one-fraction
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/endpoint_mixture.py 1009 1997 4001 9413 --certify-max-order 9413 --budget 80 --gauge residual
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/rational_endpoint.py 29 173 509 1109 2693 9533 --square-characteristics 11 43 97 --one-fraction
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/parallel-repair-17.py --certify-max-order 1000033
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/astra-preimage-17.py --certificate
-VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python exterior_focus.py 9413 37253 153649 --square-characteristics 97 193 389
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python python/exterior_focus.py 9413 37253 153649 --square-characteristics 97 193 389
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/one-sided-quadratic-22.py 1000033 --steps 256 --certify-max-order 1000033
 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/square-pinned-22.py
 ```

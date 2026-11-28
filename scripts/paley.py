@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Browse and run published Paley Python tools without moving their source files."""
+"""Browse and run published Paley Python tools."""
 
 from __future__ import annotations
 
@@ -15,6 +15,8 @@ import re
 import subprocess
 import sys
 from urllib.parse import quote
+
+from source_paths import PYTHON_DIRECTORY, resolve_source
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'scripts' / 'python-tools.json'
@@ -33,7 +35,7 @@ GROUPS = {
     'other': ('Other published Python files', 'Published files awaiting a more specific functional classification.'),
 }
 
-ROOT_GROUPS = {
+SHARED_GROUPS = {
     'theta': 'theta witnesses',
     'smoothing': 'smoothing square_control feedback log_means signed_drift',
     'response': 'sensitivity response_shift response_windows stationary_modes stationary_attenuation stationary_ordered stationary_secant stationary_defect_tail stationary_mark_constant subgroup_modes coset_activation_probe exterior_focus',
@@ -42,7 +44,7 @@ ROOT_GROUPS = {
     'endpoints': 'endpoint_norm endpoint_tangent endpoint_tangent_certificate endpoint_extension_certificate square_endpoint_rank parallel_kernel_11 parallel_sampling_12',
     'geometry': 'mobius_probe critical_sets progression_boxes coset_defects coset_bands coset_phase_check coset_phase_certificate face_ranks rank_partitions poisson_weights two_mark_geometry two_mark_frontier parallel_sparse_check neighbor_compression',
 }
-CLASSIFICATION = {name + '.py': group for group, names in ROOT_GROUPS.items() for name in names.split()}
+CLASSIFICATION = {name + '.py': group for group, names in SHARED_GROUPS.items() for name in names.split()}
 
 
 def git(*args: str, input: bytes | None = None) -> bytes:
@@ -80,15 +82,18 @@ def build_catalog(ref: str) -> dict:
     revision, sources = published_sources(ref)
     tools = []
     for name, content in sorted(sources.items()):
+        source = Path(name)
         tree = ast.parse(content, filename=name)
         description = ast.get_docstring(tree) or ''
         if name.startswith('research/'):
             group = 'rounds'
         elif name.startswith(('scripts/', 'tests/')):
             group = 'maintenance'
+        elif source.parent in (Path('.'), Path(PYTHON_DIRECTORY)):
+            group = CLASSIFICATION.get(source.name, 'other')
         else:
-            group = CLASSIFICATION.get(name, 'other')
-        match = re.search(r'[-_](\d+)(?=[-_]|\.py$)', Path(name).name)
+            group = 'other'
+        match = re.search(r'[-_](\d+)(?=[-_]|\.py$)', source.name)
         imports = set()
         for node in ast.walk(tree):
             modules = []
@@ -98,7 +103,8 @@ def build_catalog(ref: str) -> dict:
                 modules = [node.module]
             for module in modules:
                 relative = module.replace('.', '/') + '.py'
-                for candidate in [(Path(name).parent / relative).as_posix(), relative]:
+                for directory in (source.parent, Path(PYTHON_DIRECTORY), Path('.')):
+                    candidate = (directory / relative).as_posix()
                     if candidate in sources:
                         imports.add(candidate)
                         break
@@ -142,11 +148,12 @@ def render_guide(catalog: dict) -> str:
         'archive. Tool selectors accept a catalogue path, or a unique filename or stem. `show` reads '
         'catalogue metadata without importing the selected program.', '',
         '`run` uses the interpreter that invoked this entry point, executes the existing file from the '
-        'repository root and adds that root to `PYTHONPATH`. Arguments, stdout, stderr and exit status '
+        'repository root and adds `python/` and the root to `PYTHONPATH`. Arguments, stdout, stderr and exit status '
         'belong to the selected program. Relative input/output paths are resolved from the repository '
         'root. A run uses this checkout, including any local modifications; the catalogue is not a '
         'frozen execution environment.', '',
-        'Original paths, imports and direct commands remain available. Some round scripts have fixed '
+        'Shared sources live in [`python/`](../python/). See the [replay guide](REPLAY.md) for commands '
+        'from the original root layout. Some round scripts have fixed '
         'parameters and run immediately; use `show` to inspect their description before execution.', '',
         '## Shared tools by function', '',
     ]
@@ -271,12 +278,15 @@ def main() -> int:
             callers = [item['path'] for item in catalog['tools'] if tool['path'] in item['static_imports']]
             print('Statically imported by:', ', '.join(callers) or '(none recorded)')
             return 0
-        path = (ROOT / tool['path']).resolve()
-        if not path.is_relative_to(ROOT) or not path.is_file():
+        path = resolve_source(ROOT, tool['path'])
+        if not path.is_file():
             raise ValueError(f'Tool source is not available inside this checkout: {tool["path"]}')
         forwarded = args.arguments[1:] if args.arguments[:1] == ['--'] else args.arguments
         env = dict(os.environ)
-        env['PYTHONPATH'] = str(ROOT) + (os.pathsep + env['PYTHONPATH'] if env.get('PYTHONPATH') else '')
+        search_path = [str(ROOT / PYTHON_DIRECTORY), str(ROOT)]
+        if env.get('PYTHONPATH'):
+            search_path.append(env['PYTHONPATH'])
+        env['PYTHONPATH'] = os.pathsep.join(search_path)
         os.chdir(ROOT)
         os.execve(sys.executable, [sys.executable, '-B', str(path), *forwarded], env)
     except (OSError, ValueError, SyntaxError, KeyError, TypeError) as error:
