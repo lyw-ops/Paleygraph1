@@ -65,11 +65,11 @@ A handoff should name the exact acceptance record and relevant files, list the r
 
 ## Maintain the published Python catalogue
 
-The [Python catalogue](PYTHON.md) is generated from a chosen published Git revision. It covers both shared tools and round-specific scripts, while retaining their original paths. Local drafts are excluded until they are part of the chosen revision.
+The [Python catalogue](PYTHON.md) is generated from a chosen published Git revision. It covers both shared tools and round-specific scripts, while retaining their original paths. Local drafts are excluded until they are part of the chosen revision. Run these commands on the branch whose published version you want to catalogue.
 
 ```sh
 git fetch origin
-python3 scripts/paley.py index --ref origin/main --write
+python3 scripts/paley.py index --ref '@{upstream}' --write
 python3 scripts/paley.py index --check
 python3 -B -m unittest discover -s tests -p 'test_python_tools.py'
 ```

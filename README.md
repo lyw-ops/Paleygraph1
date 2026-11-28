@@ -10,6 +10,7 @@ This repository records one researcher's AI-assisted search: mathematical argume
 | --- | --- |
 | Find the latest recorded acceptance and its route notes | [Research index](research/README.md) |
 | Compare approaches and locate unresolved estimates | [Research ledger](research/ledger.md) |
+| Find the delayed-window reductions, static defect drafts, and their checks | [Research route map](coordination/roadmaps/README.md) |
 | Understand the early constructions and milestones | [Research background](docs/RESEARCH.md) |
 | Install dependencies and replay computations | [Replay guide](docs/REPLAY.md) |
 | Browse Python tools by function or research round | [Python tool catalogue](docs/PYTHON.md) |
@@ -62,6 +63,7 @@ Existing direct commands and source paths remain available. The catalogue covers
 | [`research/`](research/README.md) | Proof notes, route-specific checkers, acceptance records, saved inputs and JSONL outputs |
 | [data/](data/) | CSV experiment tables; their generating commands are described in the replay guide |
 | [docs/](docs/) | Background, replay instructions and research workflow |
+| [coordination/](coordination/) | Round assessments, checkpoints, mission records and route drafts |
 | [scripts/](scripts/) | Navigation, the Python catalogue and common runner, and maintenance tools |
 | [tests/](tests/) | Checks for catalogue scope and command forwarding |
 | [HANDOFF.md](HANDOFF.md), [BRAIN_PROMPT.md](BRAIN_PROMPT.md) | Historical handoff and coordinator prompt after round 36 |

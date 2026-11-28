@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_revision": "76b8dfcf21e4276cb56320bf8f699215a0566ce3",
+  "source_revision": "5d1e3d02d501052e6c87643de292683946ef55ad",
   "tools": [
     {
       "path": "bulk_caps.py",
@@ -13,6 +13,462 @@
         "theta.py"
       ],
       "sha256": "1977be789d8d515bf4a274cb2a8fb95120ded460e9d8fcc99a0af1fa02814ce0"
+    },
+    {
+      "path": "coordination/launchers/round-135.py",
+      "group": "other",
+      "round": 135,
+      "description": "Launch the three selected round-135 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "03496a4781c7836fa79eebc78ad508302408515c88df7ed0c12e91c465ed6d0c"
+    },
+    {
+      "path": "coordination/launchers/round-136.py",
+      "group": "other",
+      "round": 136,
+      "description": "Launch the three selected round-136 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "6c1ba9dd24e7cfdcc7fe9a646ed86951b036306738472be89081b1b03d5fff29"
+    },
+    {
+      "path": "coordination/launchers/round-137.py",
+      "group": "other",
+      "round": 137,
+      "description": "Launch the three selected round-137 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "61bb7ede3da07e23f28f6b5956085ee31763040e7bfb9df03e7065ec3fee7abb"
+    },
+    {
+      "path": "coordination/launchers/round-138-b2.py",
+      "group": "other",
+      "round": 138,
+      "description": "Retry the ordinary Round 138 research call after the first gateway returned 429.",
+      "static_imports": [],
+      "sha256": "0c3e3408389c5c4aa82880bb0fcc2dbfd0afd9993debfe4e30a10d08eb62b4ba"
+    },
+    {
+      "path": "coordination/launchers/round-138-b3.py",
+      "group": "other",
+      "round": 138,
+      "description": "Retry the ordinary Round 138 research call with Astra after both Fable attempts.",
+      "static_imports": [],
+      "sha256": "c8d86b4bead5481582c00d85eb93f0fb2824e57362af39d7489e39526602d75d"
+    },
+    {
+      "path": "coordination/launchers/round-138.py",
+      "group": "other",
+      "round": 138,
+      "description": "Launch the three selected round-138 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "f6fcdd545b205a8a914e3635e233ca0a83b222de758f94e24eb3e51be5b8f264"
+    },
+    {
+      "path": "coordination/launchers/round-139.py",
+      "group": "other",
+      "round": 139,
+      "description": "Launch the three selected round-139 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "210f7728901c4ed547bb068d3b809beb75331dff3b54731cd440abf65285548c"
+    },
+    {
+      "path": "coordination/launchers/round-140.py",
+      "group": "other",
+      "round": 140,
+      "description": "Launch the three selected round-140 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "0fdfcd2c44fe53a42f02cafdda607fbb2f71944e1aae532115d6620f3ea864bb"
+    },
+    {
+      "path": "coordination/launchers/round-141.py",
+      "group": "other",
+      "round": 141,
+      "description": "Launch the three selected round-141 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "2ad80621d1e4227e74e7259cb91da4ad4dd18067f30169c9533c8b59b45d96a4"
+    },
+    {
+      "path": "coordination/launchers/round-142.py",
+      "group": "other",
+      "round": 142,
+      "description": "Launch the three selected round-142 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "4d51dcbe15d6ac688ee1a07e2bf28f68e57964a16c6485a826436cce658cffbf"
+    },
+    {
+      "path": "coordination/launchers/round-143-translated-retry.py",
+      "group": "other",
+      "round": 143,
+      "description": "Retry the unchanged round-143 translated mission with Astra after a gateway 429.",
+      "static_imports": [],
+      "sha256": "e33f01aba98455d874051f4911a47fa65e281eaafbbed2deb49d92191121a351"
+    },
+    {
+      "path": "coordination/launchers/round-143.py",
+      "group": "other",
+      "round": 143,
+      "description": "Launch the three selected round-143 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "28a500b5a2dc1bfb48bcb75ffb7e86bf45fd735d110d8e524bd55b9301687df5"
+    },
+    {
+      "path": "coordination/launchers/round-144.py",
+      "group": "other",
+      "round": 144,
+      "description": "Launch the three selected round-144 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "6717744627bb0ee5dbac01f17f5e0c7702deaa4c1b316eb70be2bce68100efa0"
+    },
+    {
+      "path": "coordination/launchers/round-145.py",
+      "group": "other",
+      "round": 145,
+      "description": "Launch the three selected round-145 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "62ecbc9c351c032b4d701990619ab2ecbf82e4ad2cc78cb1d3096a2fcd235406"
+    },
+    {
+      "path": "coordination/launchers/round-146.py",
+      "group": "other",
+      "round": 146,
+      "description": "Launch the three selected round-146 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "671140d5259bdccc9a749f2d394e9b0db0dc034f6e80d49bc4b09c41dcc97550"
+    },
+    {
+      "path": "coordination/launchers/round-147.py",
+      "group": "other",
+      "round": 147,
+      "description": "Launch the three selected round-147 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "9f005492a59757598b09d43b80c9054624575a9e70fa172fdd5d094fb9207f23"
+    },
+    {
+      "path": "coordination/launchers/round-148.py",
+      "group": "other",
+      "round": 148,
+      "description": "Launch the three selected round-148 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "8b35bae094fa6a49c7182b77b996d4c5fadaf858c8531a24a4917b6536fcdf0c"
+    },
+    {
+      "path": "coordination/launchers/round-149.py",
+      "group": "other",
+      "round": 149,
+      "description": "Launch the three selected round-149 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "4064205718d4fe8fd121b83d8acce4d6621f1097fb008193f1a0300fb9e7b561"
+    },
+    {
+      "path": "coordination/launchers/round-150.py",
+      "group": "other",
+      "round": 150,
+      "description": "Launch the three selected round-150 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "650c5630874826f703e36c7cd5132d6f7300f5eb3ce596d1796343a0410827bc"
+    },
+    {
+      "path": "coordination/launchers/round-151.py",
+      "group": "other",
+      "round": 151,
+      "description": "Launch the three selected round-151 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "714c7b011cd2fc352033272e86dad031ee8f58240dd71e0eaa03b1001bb307af"
+    },
+    {
+      "path": "coordination/launchers/round-152.py",
+      "group": "other",
+      "round": 152,
+      "description": "Launch the three selected round-152 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "a72b2ca0f86fd892e01863a2a34f283724b7bcd953d7a27042ed87dd219c9bc4"
+    },
+    {
+      "path": "coordination/launchers/round-153.py",
+      "group": "other",
+      "round": 153,
+      "description": "Launch the three selected round-153 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "dae8f392bce4f78e28ccd1691167431111badf63cfcbf0f3fe418c9f525934f1"
+    },
+    {
+      "path": "coordination/launchers/round-154.py",
+      "group": "other",
+      "round": 154,
+      "description": "Launch the three selected round-154 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "8313f2c0b0550afc30020e674c3243bba487cc66ad964d6cd286cc2de34ead52"
+    },
+    {
+      "path": "coordination/launchers/round-155.py",
+      "group": "other",
+      "round": 155,
+      "description": "Launch the three selected round-155 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "aac9c3324f513b7e2993d0d5813c3356eb3acc038b8e6b3d9685616770e8158c"
+    },
+    {
+      "path": "coordination/launchers/round-156.py",
+      "group": "other",
+      "round": 156,
+      "description": "Launch the three selected round-156 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "3b9c9365c506ef68d1cab6ac1cf116dbad0d7682cdc940c62d2d5fb427a4f9f5"
+    },
+    {
+      "path": "coordination/launchers/round-157.py",
+      "group": "other",
+      "round": 157,
+      "description": "Launch the three selected round-157 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "8ac2ff49dcbe1ee889f9885a421a2c98c491ea4cfcd9697ed608b553cecd7738"
+    },
+    {
+      "path": "coordination/launchers/round-158.py",
+      "group": "other",
+      "round": 158,
+      "description": "Launch the three selected round-158 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "6a65d7a4f4a2d70c54843ea813f8cb95a6a9e6059833222f3a5058b478c7f30d"
+    },
+    {
+      "path": "coordination/launchers/round-159.py",
+      "group": "other",
+      "round": 159,
+      "description": "Launch the three selected round-159 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "f73b221035030a5073ff744d05e3ec9de95af7c80d0f7cbf38c967d82849651b"
+    },
+    {
+      "path": "coordination/launchers/round-160.py",
+      "group": "other",
+      "round": 160,
+      "description": "Launch the three selected round-160 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "85a2294eccc9c44c6813d6e1303459696137d59d475f60b69ca085fe151209d1"
+    },
+    {
+      "path": "coordination/launchers/round-161.py",
+      "group": "other",
+      "round": 161,
+      "description": "Launch the three selected round-161 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "0df13a7f70dadcf830d5a868b66df2593410ace99afc1548cfa2d1e17f92657c"
+    },
+    {
+      "path": "coordination/launchers/round-162.py",
+      "group": "other",
+      "round": 162,
+      "description": "Launch the three selected round-162 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "2de9d91be3a2e06da95b6a2a6cb89e93a728a2f92daf62b4fe221794b56510fc"
+    },
+    {
+      "path": "coordination/launchers/round-163.py",
+      "group": "other",
+      "round": 163,
+      "description": "Launch the three selected round-163 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "65bb425f9b58c05334ef8236c7a9f6574bbbae4c691cf11c76f6cdffd91e8673"
+    },
+    {
+      "path": "coordination/launchers/round-164.py",
+      "group": "other",
+      "round": 164,
+      "description": "Launch the three selected round-164 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "9acb310f532aeb7d06191415bab09b8b3d08f936dca5a8bd93887205b56bb92c"
+    },
+    {
+      "path": "coordination/launchers/round-165.py",
+      "group": "other",
+      "round": 165,
+      "description": "Launch the three selected round-165 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "52387c4755b0a28e4ab6630be125155576db6d5508e25f67c579d59d6b15ae9f"
+    },
+    {
+      "path": "coordination/launchers/round-166.py",
+      "group": "other",
+      "round": 166,
+      "description": "Launch the three selected round-166 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "f57ace88b4c2c8c11f376ed5504a5202e17c975cb9e57066b48901869b9fc04e"
+    },
+    {
+      "path": "coordination/launchers/round-167.py",
+      "group": "other",
+      "round": 167,
+      "description": "Launch the three selected round-167 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "6e29003c5a9723df7f0e33a6756458068052de9e241c1bf3f7174a7d3a05c155"
+    },
+    {
+      "path": "coordination/launchers/round-168.py",
+      "group": "other",
+      "round": 168,
+      "description": "Launch the three selected round-168 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "eb638ba5709d159aa14968956a434e3d02c677344d62b7ced095a780b97046fa"
+    },
+    {
+      "path": "coordination/launchers/round-169.py",
+      "group": "other",
+      "round": 169,
+      "description": "Launch the three selected round-169 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "6208086ce4f3aa9243124a101ff1a79022c1498c338509e5824ff2c926e6f422"
+    },
+    {
+      "path": "coordination/launchers/round-170.py",
+      "group": "other",
+      "round": 170,
+      "description": "Launch the three selected round-170 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "00c708bed9e7524a51a7ae10a617e6794358bd8728fc0788159269e5363cbfbd"
+    },
+    {
+      "path": "coordination/launchers/round-171.py",
+      "group": "other",
+      "round": 171,
+      "description": "Launch the three selected round-171 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "7a24ef1a32078eaf36780320a234260b4b50cd1c4a19392704673cc6b2c117df"
+    },
+    {
+      "path": "coordination/launchers/round-172.py",
+      "group": "other",
+      "round": 172,
+      "description": "Launch the three selected round-172 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "c39c153d49d5c739751aa44ca0c99e4df2ef84dfe51fe831ffd0434cc8f9bf75"
+    },
+    {
+      "path": "coordination/launchers/round-173.py",
+      "group": "other",
+      "round": 173,
+      "description": "Launch the three selected round-173 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "5a36218c90221dea622fdb1dbccde7b1db46657b54e4034fa205c1feeaf9308f"
+    },
+    {
+      "path": "coordination/launchers/round-174.py",
+      "group": "other",
+      "round": 174,
+      "description": "Launch the three selected round-174 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "e0c162cbbf85de6e1fb7585180df3cf98d1749eaf479eaf1ef36209a8434f289"
+    },
+    {
+      "path": "coordination/launchers/round-175.py",
+      "group": "other",
+      "round": 175,
+      "description": "Launch the three selected round-175 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "237f9dd8d5f7df1fa123e9a0f7199cfeff3bbd6109db365cdf65c0420cc954ee"
+    },
+    {
+      "path": "coordination/launchers/round-176.py",
+      "group": "other",
+      "round": 176,
+      "description": "Launch the three selected round-176 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "48f4231500b99ce8a8711b60e4a08b3e6c95a8930ae7b01e318070ae4cbc0bf5"
+    },
+    {
+      "path": "coordination/launchers/round-177-b2.py",
+      "group": "other",
+      "round": 177,
+      "description": "Launch the three selected round-177 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "7a7b9f97a41e75b8ed28e9f50a7c8fc3b50e9d4506a2e8e03569137b4d5d3efb"
+    },
+    {
+      "path": "coordination/launchers/round-177.py",
+      "group": "other",
+      "round": 177,
+      "description": "Launch the three selected round-177 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "024bd7861938cc80f4cf75ed6dd0c9b83c58edb77b6167a6c2f979d7edea26c6"
+    },
+    {
+      "path": "coordination/launchers/round-178.py",
+      "group": "other",
+      "round": 178,
+      "description": "Launch the three selected round-178 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "852e50e7024d10b3632b1c2cd4876ecaf6e46d395526bb9b3140ca630f3c7cec"
+    },
+    {
+      "path": "coordination/launchers/round-179.py",
+      "group": "other",
+      "round": 179,
+      "description": "Launch the three selected round-179 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "563daf08b52d15357efaf60267b399ce7c1d0dcc530e75d9d028763eab4d136a"
+    },
+    {
+      "path": "coordination/launchers/round-180.py",
+      "group": "other",
+      "round": 180,
+      "description": "Launch the three selected round-180 research calls with a bound before record.",
+      "static_imports": [],
+      "sha256": "5f1e927f125166ed77ad9c66d746a5d262936b60bfd45a57fb255df50ecb844e"
+    },
+    {
+      "path": "coordination/roadmaps/delayed-pinned-fourier-check.py",
+      "group": "other",
+      "round": null,
+      "description": "Screen a predetermined prime-aspect window without solving an LP.",
+      "static_imports": [
+        "iterate_majorants.py",
+        "smoothing.py",
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "ed27dcdf45af9881411893d16169c45499a28c72bb151a7b144ed3347825497b"
+    },
+    {
+      "path": "coordination/roadmaps/delayed-window-signed-sector-check.py",
+      "group": "other",
+      "round": null,
+      "description": "Finite checks of the signed sector split and the Walsh comparison orbit.",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b"
+    },
+    {
+      "path": "coordination/roadmaps/delayed-window-zero-floor-transport-check.py",
+      "group": "other",
+      "round": null,
+      "description": "Floating checks of the zero-floor transport identities on finite fields.",
+      "static_imports": [
+        "smoothing.py",
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "a36ff09136acc7f3104475c26374456d227d6c5c516c747acce73176184c17e7"
+    },
+    {
+      "path": "coordination/roadmaps/ppower_theta_diagnostic.py",
+      "group": "other",
+      "round": null,
+      "description": "Floating diagnostic (unreviewed): ordinary theta of both Paley localization",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "4010fda6b7843aafc021b5ffe8795767a2823a1d1c83c3874fb2983e380b316f"
+    },
+    {
+      "path": "coordination/roadmaps/triangle-rerooting-fourier-check.py",
+      "group": "other",
+      "round": null,
+      "description": "Finite outward bounds for triangle-re-rooted Paley Fourier certificates.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "adfa6abf4a08979612af106dcb6c4b2f25eb7fa2f7a2c3dc2835a9284eb75216"
     },
     {
       "path": "coset_activation_probe.py",
@@ -551,6 +1007,14 @@
       "sha256": "17fb99060b9e8d6a848ff1ead7a752d581be10395d4de88891962d3b31696e5f"
     },
     {
+      "path": "research/astra-center-94-check.py",
+      "group": "rounds",
+      "round": 94,
+      "description": "Certify a positive balanced tilted cap, then integrate its real signed test.",
+      "static_imports": [],
+      "sha256": "6fed13d71b099684c82784746575ecd297500357dadd4a24f2b75edef594ab11"
+    },
+    {
       "path": "research/astra-charged-61-check.py",
       "group": "rounds",
       "round": 61,
@@ -593,6 +1057,14 @@
       "description": "Exact signed endpoint cubic checked on independent Paley elimination curves.",
       "static_imports": [],
       "sha256": "43ed6903b1f3c426435ef621ca15fbc2b391eb23e6d6723ef025127881b6d1e0"
+    },
+    {
+      "path": "research/astra-cold-99-check.py",
+      "group": "rounds",
+      "round": 99,
+      "description": "Outward replay for shifted rank-four returns and disjoint outer and inner pools.",
+      "static_imports": [],
+      "sha256": "268857d5cda58016e7cf8ee780d737000c92fa44d49cc57adde52c8ad2a24e4e"
     },
     {
       "path": "research/astra-column-90-check.py",
@@ -696,6 +1168,24 @@
       "sha256": "bb9db80c97f9f779a47b8a7120759cb772aca955f7d8b52be210d8816dc3a471"
     },
     {
+      "path": "research/astra-coset-93-check.py",
+      "group": "rounds",
+      "round": 93,
+      "description": "Check restricted-sign critical divisors, the cycle algebra and a physical mask.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "187167313574a8807915852b7e1bf1342e63901165472519b0a49c7cfd4dc063"
+    },
+    {
+      "path": "research/astra-count-96-check.py",
+      "group": "rounds",
+      "round": 96,
+      "description": "Outward arithmetic for the stripped marked-column test at first comparison contact.",
+      "static_imports": [],
+      "sha256": "d6b7fe6b3fa1e2e1b437b2488f7e764ef37219dd199e982fdb919204f657d9e1"
+    },
+    {
       "path": "research/astra-coupling-50-check.py",
       "group": "rounds",
       "round": 50,
@@ -741,6 +1231,14 @@
       "sha256": "4e75e30eb6e8938fa0b9b76cb0a1c811709497428ea51a49512379c98b4eb73a"
     },
     {
+      "path": "research/astra-cubic-102-check.py",
+      "group": "rounds",
+      "round": 102,
+      "description": "Arb192 replay for the shifted arithmetic dual cube and exterior square.",
+      "static_imports": [],
+      "sha256": "f06713229a4fb419273aada508eb7db7db5e91968a79b9ee42dbb9eb6af8a54f"
+    },
+    {
       "path": "research/astra-cubic-85-check.py",
       "group": "rounds",
       "round": 85,
@@ -763,6 +1261,32 @@
       "description": "Signed cut and mass-floor replay for astra-cuts-15.md.",
       "static_imports": [],
       "sha256": "fc349c0a34099617b9ddaa438a11fa47be2fb5dbeacb72bdf5eec9c6e162855d"
+    },
+    {
+      "path": "research/astra-cuts-98-check.py",
+      "group": "rounds",
+      "round": 98,
+      "description": "Certify truncated layer constants and signed Jacobi cuts on actual cold rows.",
+      "static_imports": [],
+      "sha256": "0532b03defa5dfcaa7becddfdd3755c4016581aab3a040067d3a8c7275bad207"
+    },
+    {
+      "path": "research/astra-deleted-93-check.py",
+      "group": "rounds",
+      "round": 93,
+      "description": "Outward checks of true short-probe deletions, complementary prices and tails.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "ee6b33c0409c02e5bdbe23596e7cee197b078848d58d35facd373d5e222fbb14"
+    },
+    {
+      "path": "research/astra-depth-95-check.py",
+      "group": "rounds",
+      "round": 95,
+      "description": "Check an unforced all-height packet invariant with additional signed GL3 returns.",
+      "static_imports": [],
+      "sha256": "22cf35f7349cfbbc716f2c3d93fa772471f9ac21e889e12357374137e47dcc4c"
     },
     {
       "path": "research/astra-diffuse-87-check.py",
@@ -869,6 +1393,14 @@
       "sha256": "eefe6a9dc7a4369741a416f080da8085b9da479947b69c57aea020479b3714ec"
     },
     {
+      "path": "research/astra-exit-98-check.py",
+      "group": "rounds",
+      "round": 98,
+      "description": "Outward certificate for quadratic/quartic GL4 returns and positive real exit cuts.",
+      "static_imports": [],
+      "sha256": "a81b5252a25a9889a2940210f2a61fd570cad2fe0519564977930294a9db3816"
+    },
+    {
       "path": "research/astra-extraction-26-check.py",
       "group": "rounds",
       "round": 26,
@@ -930,6 +1462,14 @@
         "theta.py"
       ],
       "sha256": "2739cf8249b54fa5f8374419285df046dd6629aace32aaa44e4777715de8031a"
+    },
+    {
+      "path": "research/astra-fiber-96-check.py",
+      "group": "rounds",
+      "round": 96,
+      "description": "Verify the signed true-prefix identity at a nonempty prime mask.",
+      "static_imports": [],
+      "sha256": "5adaf582f11a6ab6ae3dd1d6b4ff109e66bcfe184a4be3ea28f23e1993a717cb"
     },
     {
       "path": "research/astra-fibers-86-check.py",
@@ -1099,6 +1639,14 @@
       "sha256": "c89b732a65097673feef817926e9d5913fa914d01188946cdadc7ce462530b7e"
     },
     {
+      "path": "research/astra-incoming-97-check.py",
+      "group": "rounds",
+      "round": 97,
+      "description": "Arb replay for additional rank-four returns and the real incoming secants.",
+      "static_imports": [],
+      "sha256": "7e6060be12b148f6dc81f472542e8ecb05f0fc27af195e4813faea4c7c0481ea"
+    },
+    {
       "path": "research/astra-increments-27-check.py",
       "group": "rounds",
       "round": 27,
@@ -1196,6 +1744,14 @@
       "sha256": "b42e75a9fb900c2a1d9db003b1857c53402d32100dd9f6ce1dfa1db3ea8a5932"
     },
     {
+      "path": "research/astra-marked-101-check.py",
+      "group": "rounds",
+      "round": 101,
+      "description": "Held-initial marked sensitivities and their adjacent defects on the physical square.",
+      "static_imports": [],
+      "sha256": "db7f8d689ef452641084c1ca5c7055cefc0dc5340830ca2bd6dd48a9a8e5fc32"
+    },
+    {
       "path": "research/astra-masked-76-check.py",
       "group": "rounds",
       "round": 76,
@@ -1220,6 +1776,30 @@
       "description": "Replay the finite rank-majorant, stencil, and rational coefficient checks.",
       "static_imports": [],
       "sha256": "2182665db9c95556c1b54c4613ddbc92e3c2ae1261576a004dc4d3a318e07af1"
+    },
+    {
+      "path": "research/astra-minors-93-check.py",
+      "group": "rounds",
+      "round": 93,
+      "description": "Arb replay for the two-site exterior Gram and an actual mark-preserving perturbation.",
+      "static_imports": [],
+      "sha256": "adeac097c0669842c1cc3cca29493dca239f23b0520c321c7c43033892c84df3"
+    },
+    {
+      "path": "research/astra-minors-94-check.py",
+      "group": "rounds",
+      "round": 94,
+      "description": "Arb check of the first-tie deficit quantile and the signed square on a cold ray.",
+      "static_imports": [],
+      "sha256": "039e4b104d9b77adae5691998cc7be23d61f085cacebb3d9c766158b28243d43"
+    },
+    {
+      "path": "research/astra-mixed-100-check.py",
+      "group": "rounds",
+      "round": 100,
+      "description": "Rotated marked source, physical prefix products and first-hit caps on Q.",
+      "static_imports": [],
+      "sha256": "bc9f9ff131409c53a85c9f4728c30b49c8c5322a50b47e344cfcc0ef69d778ce"
     },
     {
       "path": "research/astra-mixed-61-check.py",
@@ -1320,6 +1900,14 @@
       "sha256": "a483b65a271dc2a9be227c490a77d6db1ccd119263514f6702dd0175bb58d514"
     },
     {
+      "path": "research/astra-paired-96-check.py",
+      "group": "rounds",
+      "round": 96,
+      "description": "Certificate for pooled arithmetic unit returns in the nine-center recurrence.",
+      "static_imports": [],
+      "sha256": "1fade1e82039862e8e302bbb71aeb8674bfec97a3d533b61dd73d7a751f5128f"
+    },
+    {
       "path": "research/astra-persistent-88-check.py",
       "group": "rounds",
       "round": 88,
@@ -1360,12 +1948,28 @@
       "sha256": "27a8466fc05d38fbaf21561d3e2134ed06465129db0fb275657b136b2a8e632e"
     },
     {
+      "path": "research/astra-prefix-97-check.py",
+      "group": "rounds",
+      "round": 97,
+      "description": "Replay quotient occupation and the signed translated-block prefix on the real cold path.",
+      "static_imports": [],
+      "sha256": "472e2911f51f207938a2a67b0ee6dd0140cd8346c6f8b05af5b950c2fbe63bf7"
+    },
+    {
       "path": "research/astra-preimage-17.py",
       "group": "rounds",
       "round": 17,
       "description": "Round 17: localized actual duals and signed current across potential levels.",
       "static_imports": [],
       "sha256": "867678c243f4600b4b4f22a639930f5ee0fce8d9916ccb73d8d8ed44cc669597"
+    },
+    {
+      "path": "research/astra-price-101-check.py",
+      "group": "rounds",
+      "round": 101,
+      "description": "Certify the signed price/root frontier at two costs on the erased p=769 path.",
+      "static_imports": [],
+      "sha256": "a9de2ed7e4dd549d94e818b860b98e152d03940b5b783c982ff159fd587c17ee"
     },
     {
       "path": "research/astra-price-92-check.py",
@@ -1410,6 +2014,14 @@
       "sha256": "af994364ddcc73bb0b7af2ae893a1df1e41acb2e7d33e0ae8a5f6eadf4d010f1"
     },
     {
+      "path": "research/astra-prior-102-check.py",
+      "group": "rounds",
+      "round": 102,
+      "description": "Certify the terminal transfer and truncated Abel sum on the actual 769 orbit.",
+      "static_imports": [],
+      "sha256": "1dd278381c11a2470a65fcdb8868ffdc9af5fab134620e6cd18dddcb034bf36d"
+    },
+    {
       "path": "research/astra-quartic-89-check.py",
       "group": "rounds",
       "round": 89,
@@ -1428,6 +2040,38 @@
         "theta.py"
       ],
       "sha256": "22319bdbc991fb07cd75584f2703bb9084783736ce1f22b37795679de5cdaefe"
+    },
+    {
+      "path": "research/astra-quotient-94-check.py",
+      "group": "rounds",
+      "round": 94,
+      "description": "Exact five-fold quotient classification and certified physical-window scores.",
+      "static_imports": [],
+      "sha256": "2bf6024f73872d79d18f19ce794b0e118440a8b8c2d0a52a82d24ab7ec742156"
+    },
+    {
+      "path": "research/astra-quotient-98-check.py",
+      "group": "rounds",
+      "round": 98,
+      "description": "Verify the signed triangular exterior identity on the exact cold prime orbit.",
+      "static_imports": [],
+      "sha256": "29ec6fb7118347c4dbed613f5dc27865826dfffe453be4234f86f897d6b56165"
+    },
+    {
+      "path": "research/astra-quotient-99-check.py",
+      "group": "rounds",
+      "round": 99,
+      "description": "Certify the effect of erasing the true signed quotient-cost heads at p=769.",
+      "static_imports": [],
+      "sha256": "14d2892831c00e458fd6a06781cd6eb39c72ded21ddc19f97684b17d348cbb8e"
+    },
+    {
+      "path": "research/astra-rank-101-check.py",
+      "group": "rounds",
+      "round": 101,
+      "description": "Arb192 arithmetic proof for four linear/cubic later-center returns.",
+      "static_imports": [],
+      "sha256": "7f16ddfdd75cd26da40f12fd130750fe1af76bb2ef41286892ca6663057c597e"
     },
     {
       "path": "research/astra-rank-six-67-check.py",
@@ -1510,6 +2154,16 @@
       "sha256": "b1383fb1fd30e7a31e0e8b829ed3fb240fad0170d75f8076e237809b8fe6dc5a"
     },
     {
+      "path": "research/astra-recur-95-check.py",
+      "group": "rounds",
+      "round": 95,
+      "description": "Check the true prime recurrence and the exterior perturbation on a separate prime.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "e61efbc6a079641348661c051e1e07d4905434bc97cc42f6532b630e04167a55"
+    },
+    {
       "path": "research/astra-ref-50-check.py",
       "group": "rounds",
       "round": 50,
@@ -1528,6 +2182,30 @@
       "sha256": "e2a40c1c2220929d9663c12e712d7b0a1e09aace5d211bf6351d5c8ea135f699"
     },
     {
+      "path": "research/astra-resolvent-102-check.py",
+      "group": "rounds",
+      "round": 102,
+      "description": "Outward frozen marked susceptibility on the nominated physical square.",
+      "static_imports": [],
+      "sha256": "91c6a7b1e9093be3d431b02299d73bd0945d3746c6ebfc00a221c828b8fe0002"
+    },
+    {
+      "path": "research/astra-return-100-check.py",
+      "group": "rounds",
+      "round": 100,
+      "description": "Arb192 replay for rank-three returns and repeated rank-four determinant shifts.",
+      "static_imports": [],
+      "sha256": "db517c9e693e0e6c0bd677e00ddeff9e7174a9d9df17a70d5b45ee01f3296e8b"
+    },
+    {
+      "path": "research/astra-root-100-check.py",
+      "group": "rounds",
+      "round": 100,
+      "description": "Replay the true head and certify a projected law and all clique upper bounds.",
+      "static_imports": [],
+      "sha256": "c6ebd76ac04df7799cf7d9453385ce0b93369abe2412600f8968e22278c7ad14"
+    },
+    {
       "path": "research/astra-rooted-43-check.py",
       "group": "rounds",
       "round": 43,
@@ -1536,6 +2214,14 @@
         "square_control.py"
       ],
       "sha256": "70bd8cea6c7128250fa2348c1db3e4cb2e4b1114f755b497f5967b5eb96e3a56"
+    },
+    {
+      "path": "research/astra-rotate-99-check.py",
+      "group": "rounds",
+      "round": 99,
+      "description": "Outward physical predictor, complex-square and first-contact coefficients.",
+      "static_imports": [],
+      "sha256": "fd45015d1d02032d61e66c96cdc5bb6186286c864df2215894875ddbfd2af67e"
     },
     {
       "path": "research/astra-sampling-14.py",
@@ -1624,6 +2310,14 @@
       "description": "Check the lower escape barrier for a signed Jacobi and Legendre expansion.",
       "static_imports": [],
       "sha256": "4d313e8b2d6591e44e108422c55e38941e857d84b0446fbc9be2bbf0d56af7fa"
+    },
+    {
+      "path": "research/astra-signed-97-check.py",
+      "group": "rounds",
+      "round": 97,
+      "description": "Outward first-floor erasure prices and a full-site physical Schur replay.",
+      "static_imports": [],
+      "sha256": "7cf5bca08c4795bca7f4cae660c0098548ed91eb2a7562fc1b65d7ba05ea3b42"
     },
     {
       "path": "research/astra-signed-repair-35.py",
@@ -1759,6 +2453,14 @@
       "sha256": "57ea85692aa863b20ee5d7f8790fb249c7db3ba29dbb78c4eb1b67b727c3663c"
     },
     {
+      "path": "research/astra-tie-95-check.py",
+      "group": "rounds",
+      "round": 95,
+      "description": "Arb checks for the real fixed profile and its signed cold comparison.",
+      "static_imports": [],
+      "sha256": "6abcb6f86fbd59dc74b8ac71e691ed82b1fec59e1bebe6b1c6842bbd04e01ba0"
+    },
+    {
       "path": "research/astra-translated-55-check.py",
       "group": "rounds",
       "round": 55,
@@ -1863,6 +2565,22 @@
       "sha256": "6ec73e2e36a8192e55ca591e6683b638a3be28822b95bfe8287a7556392fbf7a"
     },
     {
+      "path": "research/cap-blocks-95-check.py",
+      "group": "rounds",
+      "round": 95,
+      "description": "Enclose the actual marked curvature of the positive balanced prime-173 row.",
+      "static_imports": [],
+      "sha256": "0856ad78b5644ae0f711c68d62e8488f2a37e85c2882e8404583659d3e6bfb37"
+    },
+    {
+      "path": "research/cap-curvature-94-check.py",
+      "group": "rounds",
+      "round": 94,
+      "description": "Outward comparison of the genuine clipped and holomorphic product derivatives.",
+      "static_imports": [],
+      "sha256": "32dbc75156deb8d0a2ab8b0c6d0d334c503da96b470b74e801ce7933ed922f57"
+    },
+    {
       "path": "research/cap-sweep-92-check.py",
       "group": "rounds",
       "round": 92,
@@ -1896,6 +2614,214 @@
       "description": "Check the actual unforced angle data in the clipped-defect lower bound.",
       "static_imports": [],
       "sha256": "91f19e6c896acaa6aee437ab79f822a564df70f9fff1b5d95baea7a7437d5f4c"
+    },
+    {
+      "path": "research/cold-W-all-order-return-152-check.py",
+      "group": "rounds",
+      "round": 152,
+      "description": "Outward price of the alpha-free W-linear return on the genuine seed.",
+      "static_imports": [],
+      "sha256": "87d905face366ee1c1260c7ddbcab6911ea8a379979ef6c432c8c25978513227"
+    },
+    {
+      "path": "research/cold-actual-H-scalar-units-159-check.py",
+      "group": "rounds",
+      "round": 159,
+      "description": "Price genuine rank-four and next-center units inside the original H rows.",
+      "static_imports": [],
+      "sha256": "e8f6fb10f600fb3f354e9de9b4e7019fc0a288c76f7baa6c02ac5780f6dfeebe"
+    },
+    {
+      "path": "research/cold-actual-legendre-amplitude-146-check.py",
+      "group": "rounds",
+      "round": 146,
+      "description": "Replay a cold amplitude bound and a positive-comparison obstruction.",
+      "static_imports": [],
+      "sha256": "9f77b113b7f1d30116ef6a313fa4355c38dc2216258fdd54c5229d44680ad2af"
+    },
+    {
+      "path": "research/cold-combined-height-130-check.py",
+      "group": "rounds",
+      "round": 130,
+      "description": "Outward Arb bounds for the genuine height-601 cold predictor on Q.",
+      "static_imports": [],
+      "sha256": "582d1244ac5fe1b354a5119e1ca46873efcca47c49fa995ce54138d2c719474c"
+    },
+    {
+      "path": "research/cold-first-omitted-envelope-147-check.py",
+      "group": "rounds",
+      "round": 147,
+      "description": "Outward checks for the actual first omitted cold derivative's positive envelope.",
+      "static_imports": [],
+      "sha256": "c9ca78de3ce69b95d2ec81db3b482b7beecc614e6c9c2068442218a9334c99fa"
+    },
+    {
+      "path": "research/cold-first-prefix-step-174-check.py",
+      "group": "rounds",
+      "round": 174,
+      "description": "Check the rational inequalities in the first three cold-prefix steps.",
+      "static_imports": [],
+      "sha256": "db0e113cd0b121ff8e94439b5a811f67027ee02f3e4059ef947b6248ae134981"
+    },
+    {
+      "path": "research/cold-higher-legendre-step-148-check.py",
+      "group": "rounds",
+      "round": 148,
+      "description": "Exact column prices for the cold derivative with at least two Legendre factors.",
+      "static_imports": [],
+      "sha256": "f2f82882844bc05e6ea6a26a88f155faf17ebe271c572838d0cc783d1803033a"
+    },
+    {
+      "path": "research/cold-jacobi-linear-legendre-145-check.py",
+      "group": "rounds",
+      "round": 145,
+      "description": "Exact rational column prices for the retained analytic Jacobi/Legendre block.",
+      "static_imports": [],
+      "sha256": "f088e0428236b89b6fc2a2024a4c3c1239df5fc104b5f3d7e01697f07e9ed1d6"
+    },
+    {
+      "path": "research/cold-leading-W-square-151-check.py",
+      "group": "rounds",
+      "round": 151,
+      "description": "Outward price for the leading W-linear square term on the Jacobi column.",
+      "static_imports": [],
+      "sha256": "7db93c307cdc16cb7fdf6f55902245e0e27a809a2950ae5367857cf2f2bf56c3"
+    },
+    {
+      "path": "research/cold-legendre-unit-return-155-check.py",
+      "group": "rounds",
+      "round": 155,
+      "description": "Outward signed comparison for two actual higher-center Legendre unit returns.",
+      "static_imports": [],
+      "sha256": "6a8eb053fec906c5866a208046c5098ac37ae556336d5ff49fe4210fe9cafb2d"
+    },
+    {
+      "path": "research/cold-linear-remainder-seed-harmonic-170-check.py",
+      "group": "rounds",
+      "round": 170,
+      "description": "",
+      "static_imports": [],
+      "sha256": "f867922af05f108e8ae2de3afde10ded90ba8381602bdf9b8c18d3e8adad227c"
+    },
+    {
+      "path": "research/cold-linear-split-137-check.py",
+      "group": "rounds",
+      "round": 137,
+      "description": "Price the center and Picard parts of the actual linear cold remainder.",
+      "static_imports": [],
+      "sha256": "f9a3bc452358e65e3d779260cb715f6baba27da8f04303c191db635a6c19f42f"
+    },
+    {
+      "path": "research/cold-other-center-matched-154-check.py",
+      "group": "rounds",
+      "round": 154,
+      "description": "Check two genuine selected omitted-center pairs on the cold square.",
+      "static_imports": [],
+      "sha256": "fa3eeceeee189afa933a73c09aa950b74016949b4b68cee0e0764b530bcbd694"
+    },
+    {
+      "path": "research/cold-positive-block-131-check.py",
+      "group": "rounds",
+      "round": 131,
+      "description": "Outward lower witness for two retained positive Schur comparison matrices.",
+      "static_imports": [],
+      "sha256": "4f550d016008324cb258aab4b3df91b01b27df684d7d19bb9e7ea06831d8da56"
+    },
+    {
+      "path": "research/cold-pure-seed-134-check.py",
+      "group": "rounds",
+      "round": 134,
+      "description": "Outward packet bounds for the full analytic pure Jacobi seed multiplier.",
+      "static_imports": [],
+      "sha256": "240c4b46be170bfad3bae8991c9606d0659b5b93111e707133e9dfd343695bb7"
+    },
+    {
+      "path": "research/cold-rank-three-common-labels-157-check.py",
+      "group": "rounds",
+      "round": 157,
+      "description": "Recompose the cold two-height comparison after disjoint rank-three label merges.",
+      "static_imports": [],
+      "sha256": "5c6e072f1af5fb06f246ee253e9dfe2175522486572f7e37a2b8031255e65735"
+    },
+    {
+      "path": "research/cold-rank-three-quartic-ledger-158-check.py",
+      "group": "rounds",
+      "round": 158,
+      "description": "Pool every rank-three label through W degree four and bound later regroupings.",
+      "static_imports": [],
+      "sha256": "e8c4b80b5d81d4c3316fcf4be95cad21e8e9c0ad20f7d1bc74c34f84e5218c72"
+    },
+    {
+      "path": "research/cold-rank-three-unit-composition-156-check.py",
+      "group": "rounds",
+      "round": 156,
+      "description": "Price an exact rank-three unit merge on both omitted derivative comparisons.",
+      "static_imports": [],
+      "sha256": "0832872f9e466496672fe43fad1f5c3595de2ccaad93ec1a37bf1b5003923c51"
+    },
+    {
+      "path": "research/cold-remainder-135-check.py",
+      "group": "rounds",
+      "round": 135,
+      "description": "Check a positive comparison obstruction and quantitative remainder bounds.",
+      "static_imports": [],
+      "sha256": "de488e248112d6283dc8da5bc7bd5aeb6dded15ff75b6151b074f17192e73eab"
+    },
+    {
+      "path": "research/cold-resummed-136-check.py",
+      "group": "rounds",
+      "round": 136,
+      "description": "Price the seed-Laurent resummation on the genuine two-height envelope.",
+      "static_imports": [],
+      "sha256": "81dbc6e21637e04a5bf39bf503a6172fee8ba4dffe308d0dce7fb6fe068a3784"
+    },
+    {
+      "path": "research/cold-seed-packet-133-check.py",
+      "group": "rounds",
+      "round": 133,
+      "description": "Exact rational comparisons for the cold seed packet and counting rates.",
+      "static_imports": [],
+      "sha256": "d81695136c1926b513fea29ef52e4b98a4f245634a9ec212ab53601eafa0cd95"
+    },
+    {
+      "path": "research/cold-signed-legendre-omission-150-check.py",
+      "group": "rounds",
+      "round": 150,
+      "description": "Price the actual omission after signed Jacobi and Legendre label collection.",
+      "static_imports": [],
+      "sha256": "495d0b8ba3d447a9bce54ee4ca76f9e1dbbe94f49f261177354a94c25a30206d"
+    },
+    {
+      "path": "research/cold-three-center-152-check.py",
+      "group": "rounds",
+      "round": 152,
+      "description": "Price the full three-center step and its exact marked omission.",
+      "static_imports": [],
+      "sha256": "a090c043829f437dba55129f2cd1aa64a04936ff80bfe6d150b31c715aa86998"
+    },
+    {
+      "path": "research/cold-three-center-composition-153-check.py",
+      "group": "rounds",
+      "round": 153,
+      "description": "Price the two-height positive comparison outside the three-center square.",
+      "static_imports": [],
+      "sha256": "4f0038a3bb36a25d3bbfda26d16ebc6460be49417b2415f50c55c596885d4dd1"
+    },
+    {
+      "path": "research/cold-two-center-omitted-envelope-149-check.py",
+      "group": "rounds",
+      "round": 149,
+      "description": "Outward positive comparison after deleting the entire two-center subrow.",
+      "static_imports": [],
+      "sha256": "07b1d9b1e0b1a8d97f642c36270d4078dba6e4fb09646286e6ea4e4fe020330e"
+    },
+    {
+      "path": "research/cold-two-remainder-seed-unit-171-check.py",
+      "group": "rounds",
+      "round": 171,
+      "description": "",
+      "static_imports": [],
+      "sha256": "30fda83a7af75dc81131de7718871ebc35c232b4234fcd790fd814ba932a9b64"
     },
     {
       "path": "research/compact-variance-59-check.py",
@@ -2073,12 +2999,68 @@
       "sha256": "94f35664f99e0d6bc0b2967426a1aa85832e07b6fec13eddfda9331ff5f6694b"
     },
     {
+      "path": "research/newton-boundary-98-check.py",
+      "group": "rounds",
+      "round": 98,
+      "description": "Outward arithmetic for the first-activation Newton comparison.",
+      "static_imports": [],
+      "sha256": "a74d800b9cd8c322c3c356b2d8f9c37f087c1b376f65b1a255c35eac3cf5d391"
+    },
+    {
+      "path": "research/newton-contour-98-check.py",
+      "group": "rounds",
+      "round": 98,
+      "description": "Outward packet and Cauchy bounds on a contour around the cold square.",
+      "static_imports": [],
+      "sha256": "526d47ce6df3535b1a73f5a6d7f6c881c1fde99763c8785e4fa0807c66306e6f"
+    },
+    {
       "path": "research/one-sided-quadratic-22.py",
       "group": "rounds",
       "round": 22,
       "description": "Compute interval bounds for the reciprocal one-sided Fourier quadratic.",
       "static_imports": [],
       "sha256": "3b11fc4db8f681035e5ea754095b4d1a529652dd866de4ed58f713462bfa6c10"
+    },
+    {
+      "path": "research/ordinary-affine-line-energy-171-check.py",
+      "group": "rounds",
+      "round": 171,
+      "description": "",
+      "static_imports": [],
+      "sha256": "b7b366639c7abe78c1ec060e0dc26fefd052c2955c005a0b5ae92004bb5f88b1"
+    },
+    {
+      "path": "research/ordinary-full-diagonal-affine-172-check.py",
+      "group": "rounds",
+      "round": 172,
+      "description": "Exact modular replay of the full diagonal before its asymptotic estimates.",
+      "static_imports": [],
+      "sha256": "e47e4785fff468b9d06c883c17a6cd4cd0688025838e53d3dd2711ffe1a0efd1"
+    },
+    {
+      "path": "research/ordinary-full-diagonal-two-pin-173-check.py",
+      "group": "rounds",
+      "round": 173,
+      "description": "Finite modular replay of the argument pins, plus the exact exponent margin.",
+      "static_imports": [],
+      "sha256": "7f598164fd95e656587f88e9d3627501e3db2806cf3c0bfee7d0f94a2c3a0e70"
+    },
+    {
+      "path": "research/ordinary-one-match-twisted-physical-169-check.py",
+      "group": "rounds",
+      "round": 169,
+      "description": "Exact modular check of the twisted physical slope coordinates on small primes.",
+      "static_imports": [],
+      "sha256": "ad391002adac78a69083ce71a5095702abeeb0626515057cd4a3abdf4650d099"
+    },
+    {
+      "path": "research/ordinary-rational-fiber-176-check.py",
+      "group": "rounds",
+      "round": 176,
+      "description": "Exact finite diagnostics and exponent checks for the Round 176 fibers.",
+      "static_imports": [],
+      "sha256": "fef8d2670323d86bda4ffd59d75a3222b5aec3e136f3cf129468a93d5ad5fe40"
     },
     {
       "path": "research/paired-trial-49-check.py",
@@ -2095,6 +3077,3063 @@
       "description": "Outward check of two actual delayed cold-orbit profiles and their common mix.",
       "static_imports": [],
       "sha256": "a7f9f95e330719b64807536a491ac3a54172053f46ed34572cd06b0382f77125"
+    },
+    {
+      "path": "research/paley-177-exact-check.py",
+      "group": "rounds",
+      "round": 177,
+      "description": "Exact comparisons in the ordinary and cold Round 177 notes.",
+      "static_imports": [],
+      "sha256": "89c879687c709d52874abee444edb06f36b7f8992aada6403e6adf047d3c4877"
+    },
+    {
+      "path": "research/paley-178-exact-check.py",
+      "group": "rounds",
+      "round": 178,
+      "description": "Replay exact identities and exponent comparisons in the Round 178 notes.",
+      "static_imports": [],
+      "sha256": "6c0e34dd653ecec63bf61df7e5544af6a51a12ca8c447e7d82a1439fc61ba04b"
+    },
+    {
+      "path": "research/paley-179-exact-check.py",
+      "group": "rounds",
+      "round": 179,
+      "description": "Check finite two-copy charts and rational margins used in Round 179.",
+      "static_imports": [],
+      "sha256": "3edd84b64c7e359f3bf4966ac6c71437f93334e2a9635eab5959ff86db88d9ce"
+    },
+    {
+      "path": "research/paley-180-J-exact-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "Exact modular checks of the projective normal form (Round 180 candidate).",
+      "static_imports": [],
+      "sha256": "a8959b74c917b94171766a9cc0aef608c4c1301a471946b70bb07f383fa3165d"
+    },
+    {
+      "path": "research/paley-180-J-normal-form-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "Exact check of the normalized four-point form of a generic J class.",
+      "static_imports": [],
+      "sha256": "48d0a25443ed61437a50c853b5daaee70da02285dd209139c180d3919660a112"
+    },
+    {
+      "path": "research/paley-180-J-row-fibre-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "Exact checks for the J-pricing lemmas (Round 180 candidate), pure Python.",
+      "static_imports": [],
+      "sha256": "99a74422ba71491f204e9ce978df5d3c402d5956758491f47dce9d208d5eb419"
+    },
+    {
+      "path": "research/paley-180-audit-J-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "",
+      "static_imports": [],
+      "sha256": "154859798bccc687820e6bd9e4252840ca4e38e7a7b9a6f2b294c5c89873d2af"
+    },
+    {
+      "path": "research/paley-180-audit-constants-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "",
+      "static_imports": [],
+      "sha256": "f0399c5fa6f03fa9a88df6b52ab2fccb65fabfff8969f72c06645ac644902cd2"
+    },
+    {
+      "path": "research/paley-180-audit-incidence-check.py",
+      "group": "rounds",
+      "round": 180,
+      "description": "",
+      "static_imports": [],
+      "sha256": "654d649a00064ac2bbcd82d2807193a8cea74fce2841823feae7b30a9d9dc403"
+    },
+    {
+      "path": "research/paley-181-audit-cold-constants-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "",
+      "static_imports": [],
+      "sha256": "72c9b02e6105910a3760121fe237814ee5710ea61153123f2b1cbdfb1a2de1c7"
+    },
+    {
+      "path": "research/paley-181-audit-first-mass-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "",
+      "static_imports": [],
+      "sha256": "10af03ba1231a25f0ddfad6a14492bba3525ad2b1a7d2223cfd0f3e8a4a9896a"
+    },
+    {
+      "path": "research/paley-181-audit-one-match-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "",
+      "static_imports": [],
+      "sha256": "eea362b8f0a83a3a531ea7e48479d1949cd52b5b735865405c9c8f1db179df33"
+    },
+    {
+      "path": "research/paley-181-cold-kantorovich-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Exact/outward constants for the Kantorovich (small price-ball) form of the",
+      "static_imports": [],
+      "sha256": "b0b6842fcdd3eb7563191e92b73a2bbc4e4f356ca1f148a39f62344054491bb4"
+    },
+    {
+      "path": "research/paley-181-cold-leading-ranks-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Exact integer replay of the Round 80 line-shift/transport weight rule on the",
+      "static_imports": [],
+      "sha256": "d7b4c170276226d749c04ca941b1ef3fb479da25b10b12309297a27b91031730"
+    },
+    {
+      "path": "research/paley-181-cold-seed-price-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Single-step operator rate of the seed-linear map x -> K(S x)/(2 sqrt t) in the",
+      "static_imports": [],
+      "sha256": "755ce6317928b73eb6fb069291c7b90f006108bee8542ca51d4f1f033bd9b1c7"
+    },
+    {
+      "path": "research/paley-181-first-mass-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Round 181 candidate checks for the weighted first mass M_w = sum_s w(s) P_s.",
+      "static_imports": [],
+      "sha256": "28b380ffe337a1da1f851e9b52e4fc1381001abfb6d3ce1a3371d9db1ad25941"
+    },
+    {
+      "path": "research/paley-181-one-match-identity-check.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Round 181 exact identity checks (integer arithmetic, random integer weights).",
+      "static_imports": [],
+      "sha256": "25771ca9c8bfabe077668f8897f76fbe61a3b880dc219516084e5c97fabd9344"
+    },
+    {
+      "path": "research/paley-181-one-match-saturation-exponents.py",
+      "group": "rounds",
+      "round": 181,
+      "description": "Round 181: exact exponent bookkeeping (Fractions) for the abstract",
+      "static_imports": [],
+      "sha256": "3adf67321f2cf484b96dd9915a355b4646ff6ffc24cb89c79678cdfb5bd12557"
+    },
+    {
+      "path": "research/paley-182-audit-cold-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 independent audit (session/r182-audit): cold-prime signed non-seed price report.",
+      "static_imports": [],
+      "sha256": "830147c16b5872ad0126107ec8c302a3bcbea0bfef68b68632d3b3a15c96370d"
+    },
+    {
+      "path": "research/paley-182-audit-opnorm-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 independent audit (session/r182-audit): one-match operator-norm report.",
+      "static_imports": [],
+      "sha256": "77e3cb6207d23664107c4a54730bdefe8dcf47d268860ffb403a0530ab94fcda"
+    },
+    {
+      "path": "research/paley-182-audit-shifted-energy-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 independent audit (session/r182-audit): shifted-level-energy report.",
+      "static_imports": [],
+      "sha256": "c2dbe98686bae3a2ba9b54360e7da480960d9667a3e68ac802cbe7acaf1370ca"
+    },
+    {
+      "path": "research/paley-182-cold-criterion-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 cold price: exact constants for the small-ball criterion (Prop. 1)",
+      "static_imports": [],
+      "sha256": "1c0b3781a34879b46bf77e7064966b6d181eebec7a09aa434e64fcf99d4d2d14"
+    },
+    {
+      "path": "research/paley-182-cold-fixedpoint-diagnostic.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 cold price: FLOATING diagnostic (evidence only, label (c)).",
+      "static_imports": [],
+      "sha256": "81213546995eac622b934f44f3f8b3846473c95ba1a96bd2b60c2d2af0aae7e0"
+    },
+    {
+      "path": "research/paley-182-cold-seed-power-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 cold price: exact one-step and m-step growth of the seed-linear",
+      "static_imports": [],
+      "sha256": "868e9cb8c4de6c48e68365334070935e22e8b57bb2849ec05b4949cf33a71fed"
+    },
+    {
+      "path": "research/paley-182-opnorm-identities.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 (call ordinary-prime-one-match-operator-norm): exact identity checks.",
+      "static_imports": [],
+      "sha256": "0de89988d380d4912f43b91c09e856611cb3cf7523dbc10acb4e1bae8b0a93d7"
+    },
+    {
+      "path": "research/paley-182-opnorm-models.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 (call ordinary-prime-one-match-operator-norm): model diagnostics.",
+      "static_imports": [],
+      "sha256": "e5967697da9c799ced2a16dddf78661c5515ba54ec6d180e62b2369aab797cfb"
+    },
+    {
+      "path": "research/paley-182-shifted-energy-exponents.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 (call ordinary-prime-shifted-level-energy): exact exponent ledger.",
+      "static_imports": [],
+      "sha256": "7e6ffa20ab04ee0dce46a6e4cfd5bcc7c3e7977a7f9588b1ebc49ba42ae2c758"
+    },
+    {
+      "path": "research/paley-182-shifted-energy-logint.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 (call ordinary-prime-shifted-level-energy): log-interval evidence.",
+      "static_imports": [],
+      "sha256": "cebf54f8886bbd88db77fdd3b6b2cc4bc76551beac55f1f6b89aa5e6368ca132"
+    },
+    {
+      "path": "research/paley-182-shifted-energy-rowpair-check.py",
+      "group": "rounds",
+      "round": 182,
+      "description": "Round 182 (call ordinary-prime-shifted-level-energy): exact finite checks.",
+      "static_imports": [],
+      "sha256": "710433c049f17bcc9c1afd3a87e8e03ccab72a7a3360c0144278485256214b47"
+    },
+    {
+      "path": "research/paley-183-audit-cold-check.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 audit: independent checks for the cold seed-multiplier report",
+      "static_imports": [],
+      "sha256": "11681026e435e53276e5f0b936def02de896e66f34bb541b9a5b0ddc8718e3ff"
+    },
+    {
+      "path": "research/paley-183-audit-fibre-check.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 audit: independent exact checks for the fibre-dilation report",
+      "static_imports": [],
+      "sha256": "e15c303dc130715839fae9bae3fe45d7b99da3007ce66efdaff21551632b7c5d"
+    },
+    {
+      "path": "research/paley-183-audit-rowdel-check.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 audit: independent checks for the row-deleted report",
+      "static_imports": [],
+      "sha256": "481cebbc3bcb4219b5ecced1be6eb935b7d429f94cf756c0dee6796c33515b10"
+    },
+    {
+      "path": "research/paley-183-cold-h-picard-diagnostic.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 cold price: FLOATING diagnostic (evidence only, label (c)).",
+      "static_imports": [],
+      "sha256": "609fb8c80a239d15368dffb1b96e38e81fab43f17dc1abaef91364ca8a6e74b5"
+    },
+    {
+      "path": "research/paley-183-cold-seed-taylor-bruteforce.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 cold price: independent brute force of the Round 80 per-simple rule for the",
+      "static_imports": [],
+      "sha256": "70b99edcad77f26af872f292efe3c6d7ff2ee98e4baa24db7cf62fdc452597b1"
+    },
+    {
+      "path": "research/paley-183-cold-seed-taylor-power.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 cold price (call cold-prime-seed-multiplier-power-rate): exact m-step",
+      "static_imports": [],
+      "sha256": "803ac0dd2b9a41e803942212d03c396222de3b3086ae6a39c1cfe5e0d3426715"
+    },
+    {
+      "path": "research/paley-183-fibre-identity-check.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 (call ordinary-prime-first-mass-fibre-dilation): exact checks.",
+      "static_imports": [],
+      "sha256": "92383d3bc1dcb6ba7bef04e37743ef069f0f5c6d555e2a53d68d45fdb9e42a08"
+    },
+    {
+      "path": "research/paley-183-fibre-models.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 (call ordinary-prime-first-mass-fibre-dilation): model computations.",
+      "static_imports": [],
+      "sha256": "757cb127ef780b3e0d9dcb8825b7daf8c0e55af26a421c3400e11790e08bb097"
+    },
+    {
+      "path": "research/paley-183-fibre-subgroup-energy.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 (call ordinary-prime-first-mass-fibre-dilation): exact subgroup class.",
+      "static_imports": [],
+      "sha256": "ec84c176348842958fa5c81aa49ea777965dfdead7f377a0dd5fc9a0ee6a2152"
+    },
+    {
+      "path": "research/paley-183-rowdel-trace.py",
+      "group": "rounds",
+      "round": 183,
+      "description": "Round 183 (call ordinary-prime-row-deleted-one-match): exact row-deleted cubic trace by word type.",
+      "static_imports": [],
+      "sha256": "cfccf71b7629ab7f05a52f54c3256646ec5407e0a532fe1fa1dfba050561e6ee"
+    },
+    {
+      "path": "research/paley-184-audit-cold-check.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 audit: independent float replay of the cold h_1 report's main numbers.",
+      "static_imports": [],
+      "sha256": "ad19165d93c679cab11802cf5aa08ca46d42b6b23a9f78f0aba1be5550186995"
+    },
+    {
+      "path": "research/paley-184-audit-ordinary-check.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 audit: independent finite checks of the two ordinary reports.",
+      "static_imports": [],
+      "sha256": "074b8bf1ec481b0bdcfec139017fcf7d159696aaccf69587aff0d32358249faf"
+    },
+    {
+      "path": "research/paley-184-cold-h-rest-diagnostic.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 cold call: FLOATING diagnostic (evidence only, label (c)); own implementation.",
+      "static_imports": [],
+      "sha256": "53dbaec5f52a2ce4e2147fd7543f2dba9a0c34dbdb8dbb946d4410ff6e10a0ed"
+    },
+    {
+      "path": "research/paley-184-cold-h1-bruteforce.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 cold call: independent FORWARD brute force for paley-184-cold-h1-product-ratio.py.",
+      "static_imports": [],
+      "sha256": "f77657888b18d6c5132c80e249e464f34309aa74fa8b566dd1ad856b92687810"
+    },
+    {
+      "path": "research/paley-184-cold-h1-product-ratio.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 cold call `cold-prime-h1-product-rule`: exact per-simple dimension-price ratios.",
+      "static_imports": [],
+      "sha256": "fa25f9bf78a61dc0278887548ca2dda9bcbc3fd3774964557f3ead4a4cafdcd7"
+    },
+    {
+      "path": "research/paley-184-energy-search.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 (near-critical support energy): floating evidence only.",
+      "static_imports": [],
+      "sha256": "4cc396eabbbb49875036cea13e48ac6140224d6b07a1ecfc3622549475c7df35"
+    },
+    {
+      "path": "research/paley-184-energy-subgroup.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184 (near-critical support energy): exact integer evidence for (Sub).",
+      "static_imports": [],
+      "sha256": "ef44672e328c014b1204189de64f90c7827c9e9e52f4b2ebb75df3e2613b92e2"
+    },
+    {
+      "path": "research/paley-184-rowmass-exponents.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184, call ordinary-prime-near-critical-slope-row-mass: exponent bookkeeping.",
+      "static_imports": [],
+      "sha256": "253d9e6f952a6dbcf92114e46f992b28a812df2baf8225d7b1bb56a0f35b5327"
+    },
+    {
+      "path": "research/paley-184-rowmass-models.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184, call ordinary-prime-near-critical-slope-row-mass: prime models.",
+      "static_imports": [],
+      "sha256": "3ce9208c77e3fd125ca9ec45b997926c030984fe49bb6e62999f79b42e3743ba"
+    },
+    {
+      "path": "research/paley-184-rowmass-sector-trend.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184, call ordinary-prime-near-critical-slope-row-mass: sector trend.",
+      "static_imports": [],
+      "sha256": "f228dd36aa0be9f98cae0c8c5b76ed2ea679f7f326fb0c4433bf8b7881327c4b"
+    },
+    {
+      "path": "research/paley-184-rowmass-square-control.py",
+      "group": "rounds",
+      "round": 184,
+      "description": "Round 184, call ordinary-prime-near-critical-slope-row-mass: square-field control.",
+      "static_imports": [],
+      "sha256": "108136f213b164400978513e77fc9edbfb01fb787e339088f4fb4bc0b1c3fe0c"
+    },
+    {
+      "path": "research/paley-185-audit-band-check.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 audit: independent checks of the band-autocorrelation report.",
+      "static_imports": [],
+      "sha256": "f1c95aa42a90638e99cb0faccd9c17ebca63dbf3b4c5874a81eede899a29d557"
+    },
+    {
+      "path": "research/paley-185-audit-cold-check.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 audit: independent float replay of the cold Picard-leaf report.",
+      "static_imports": [],
+      "sha256": "1f5c68d3256cd42002b7606c4ad1a7fca7c6c2b3e5b68cc49c2a615fd642039d"
+    },
+    {
+      "path": "research/paley-185-band-exponents.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185, call ordinary-prime-near-critical-band-autocorrelation: exponent ledger.",
+      "static_imports": [],
+      "sha256": "27472f8dba15fe323a7818b99e4386fd51887742073cb01d6f7840901e4ceeb3"
+    },
+    {
+      "path": "research/paley-185-band-models.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185, call ordinary-prime-near-critical-band-autocorrelation: checks and models.",
+      "static_imports": [],
+      "sha256": "efbd54959e3329b27edfb4e13d25bedc5a47daf6bda8dc3619a7ce85951fdabc"
+    },
+    {
+      "path": "research/paley-185-cold-bruteforce.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call: independent brute-force cross-check (does NOT import the other 185 scripts'",
+      "static_imports": [],
+      "sha256": "2f05c65b56ede5f8105797d9a307d77868a1fe63501c83fcd0bf752fd169a8d6"
+    },
+    {
+      "path": "research/paley-185-cold-depth5-evidence.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call: FLOATING evidence for the nonlinear tail at depth 5 (label (c)).",
+      "static_imports": [],
+      "sha256": "2159ae873095924c92d77bfeb9c2bc98317eebdf0bf77c0e4347fe22a29b6f8e"
+    },
+    {
+      "path": "research/paley-185-cold-model.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call `cold-prime-picard-leaf-inequivalence`: shared model layer (own implementation).",
+      "static_imports": [],
+      "sha256": "22d76c6b738703be849c607f094995909f16b31457347660ac7c9cdab77aa5bf"
+    },
+    {
+      "path": "research/paley-185-cold-physical-gram.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call: FLOATING physical diagnostic (evidence only, label (c)); own implementation.",
+      "static_imports": [],
+      "sha256": "358d4fbe1ff0e0a3f99c5b56113db9e63e993d13d6f8369da26fae53fca90566"
+    },
+    {
+      "path": "research/paley-185-cold-picard-leaves.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call `cold-prime-picard-leaf-inequivalence`: identification of the transported",
+      "static_imports": [],
+      "sha256": "a0959ebd7f5fbeca79532cbec2612aae020fc7873a48aec25212a54350bcf6fd"
+    },
+    {
+      "path": "research/paley-185-cold-tails.py",
+      "group": "rounds",
+      "round": 185,
+      "description": "Round 185 cold call `cold-prime-picard-leaf-inequivalence`: tails of the depth expansion",
+      "static_imports": [],
+      "sha256": "cdd5675c4542be0b78df41c39d811f13f516945a47218253b1a6f689aea9b195"
+    },
+    {
+      "path": "research/paley-186-audit-cold-check.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186 audit (session/r186-audit): independent checks of the cold report",
+      "static_imports": [],
+      "sha256": "a23d78b2b66a95497170f5f4e7b2f33ce03595299cb93aaf6210b1974bd385c6"
+    },
+    {
+      "path": "research/paley-186-audit-supc-check.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186 audit (session/r186-audit): independent checks of the sup C report",
+      "static_imports": [],
+      "sha256": "3380c48f1954d2ca7bcbab5447f1df30e80c3923841c3bcaa4f3becb8e0b6521"
+    },
+    {
+      "path": "research/paley-186-cold-hybrid-constants.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186 cold call `cold-prime-hybrid-price`: certified constants (exact rationals and outward arb balls).",
+      "static_imports": [],
+      "sha256": "c46cf29a6676c85dbba8b1ef64dc0919e9500dc34c6210f25457df54f5c4ea4d"
+    },
+    {
+      "path": "research/paley-186-cold-hybrid-witness.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186 cold call `cold-prime-hybrid-price`: FLOATING witness (evidence only, label (c)); own implementation.",
+      "static_imports": [],
+      "sha256": "b810fa5115e98ce921b8e5bec9cae51d8641752f65aa6a26afcaefbd20f6aa6e"
+    },
+    {
+      "path": "research/paley-186-supc-exponents.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186, call ordinary-prime-sup-c-heavy-price: exact exponent ledger.",
+      "static_imports": [],
+      "sha256": "93debdd567a6b99fb5c77dc382f72dc2e895b478bd9e9dfd2acb2b67f7a67b8f"
+    },
+    {
+      "path": "research/paley-186-supc-mixed-check.py",
+      "group": "rounds",
+      "round": 186,
+      "description": "Round 186, call ordinary-prime-sup-c-heavy-price: exact identity checks and floating models.",
+      "static_imports": [],
+      "sha256": "068621075f749cbbd36edcf1c463ec60feef8e49a5b2ff838f53942717f79cae"
+    },
+    {
+      "path": "research/paley-187-audit-cold-check.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187 audit (session/r187-audit): independent checks of the cold report",
+      "static_imports": [],
+      "sha256": "e94c729cb86b0b148cb2d5a107a40641bb7d3970cd35b21b6a896c2b2148a154"
+    },
+    {
+      "path": "research/paley-187-audit-pair-check.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187 audit (session/r187-audit): independent checks of the pair-energy report",
+      "static_imports": [],
+      "sha256": "2c5ae92869ada2d5ceececa7dff3fcf3ca4f5893795545e31991eb184da290bb"
+    },
+    {
+      "path": "research/paley-187-cold-bword-fit.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187 cold call `cold-prime-b-word-delocalization`: analysis of the FLOATING rows (evidence only, label (c)).",
+      "static_imports": [],
+      "sha256": "df1a0c0ca6c00905cc16a539ae18bc41e36f25927096db6367656d2a6ecdb1e2"
+    },
+    {
+      "path": "research/paley-187-cold-bword-rows.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187 cold call `cold-prime-b-word-delocalization`: FLOATING physical rows (evidence only, label (c)).",
+      "static_imports": [],
+      "sha256": "5bf1c66d8ab894146e10b507e20ed52ae887bccedb7b22354230911b94eef41a"
+    },
+    {
+      "path": "research/paley-187-cold-constants.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187 cold call `cold-prime-b-word-delocalization`: exact / outward-rounded constants (label (a)).",
+      "static_imports": [],
+      "sha256": "429b028d63443f63abdea019a533fa617395650859d574858b206f5d262a7895"
+    },
+    {
+      "path": "research/paley-187-pair-exponents.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187, call ordinary-prime-level-pair-energy: exact exponent ledger.",
+      "static_imports": [],
+      "sha256": "4e217ec60a63afaeb2e94af3af3f4cc8c05e81203c83141631796d10b6a4780e"
+    },
+    {
+      "path": "research/paley-187-pair-lemma-check.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187, call ordinary-prime-level-pair-energy: exact checks of Lemma M' (popular-quotient form).",
+      "static_imports": [],
+      "sha256": "6a911ded24545ae6f677a0bd87cb02a1bb72f212dc28011e38b050bbc709fa36"
+    },
+    {
+      "path": "research/paley-187-pair-models.py",
+      "group": "rounds",
+      "round": 187,
+      "description": "Round 187, call ordinary-prime-level-pair-energy: floating-point models (EVIDENCE ONLY).",
+      "static_imports": [],
+      "sha256": "01a8baca6f0c3d0ee401afb3cf05f2b3b2238c3c1ae0462a674341d96739321c"
+    },
+    {
+      "path": "research/paley-188-audit-bpp-check.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 audit (session/r188-audit): independent replay of the ordinary report",
+      "static_imports": [],
+      "sha256": "d2ee413c6668d101c5cb1cd13e46422fb1938ca1e8809d0bdb98a457fd7e403b"
+    },
+    {
+      "path": "research/paley-188-audit-cold-check.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 audit (session/r188-audit): independent replay of the cold report",
+      "static_imports": [],
+      "sha256": "891d36d4e14a0600459858ce60f1c8d9476db4c2a3ee8592b1512a9f86a5ceb7"
+    },
+    {
+      "path": "research/paley-188-bpp-exponents.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 (ordinary-prime-beyond-point-plane): exact exponent bookkeeping.",
+      "static_imports": [],
+      "sha256": "1651c7fc38a76627b493d21271f001958a7f7299ccf03f75095c304b83645740"
+    },
+    {
+      "path": "research/paley-188-bpp-models.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 (ordinary-prime-beyond-point-plane): identity checks and models.",
+      "static_imports": [],
+      "sha256": "9a1fa54e122ed865e01849f7012f60e4f1614e211f47fffa1ebb88423240aa42"
+    },
+    {
+      "path": "research/paley-188-cold-sup-growth-certify.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 cold call `cold-prime-compact-sup-growth`: certified (label (a)) dimension-price growth rate of the",
+      "static_imports": [],
+      "sha256": "6ddad2ca33c7b3033976a511fb9a5301257e80943f95440388856bc14e8f59bb"
+    },
+    {
+      "path": "research/paley-188-cold-sup-growth-explore.py",
+      "group": "rounds",
+      "round": 188,
+      "description": "Round 188 cold call `cold-prime-compact-sup-growth`: exact consistency checks and FLOATING orientation.",
+      "static_imports": [],
+      "sha256": "bb87e016855b3dc45643d8356d4f605ffa29cd0b7de573844f614f070c9f8d82"
+    },
+    {
+      "path": "research/paley-189-audit-cold-check.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 audit (session/r189-audit): independent checks of the cold report",
+      "static_imports": [],
+      "sha256": "4d4cc58893f096c870226ea858535cb37559ed691e6a4319a93b99539d282bb5"
+    },
+    {
+      "path": "research/paley-189-audit-t0-check.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 audit (session/r189-audit): independent checks of the T0 report",
+      "static_imports": [],
+      "sha256": "dac9a1af65a005edff4cf7e7227867a2f8bf1120bd3577159ec4626ae128f848"
+    },
+    {
+      "path": "research/paley-189-cold-aggregate-explore.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 cold call `cold-prime-perron-nonseed-price`: FLOATING orientation (label (c)) for the",
+      "static_imports": [],
+      "sha256": "f93aff04e899e03cb677d267752e9db8b447fee052805bd1d7850ad56471da7f"
+    },
+    {
+      "path": "research/paley-189-cold-common.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 cold call `cold-prime-perron-nonseed-price`: shared layer (own implementation; imported by",
+      "static_imports": [],
+      "sha256": "0be0f1ad2b7cda2d9ca6b0342577b2f1143f0aa6b5336944d180c46e1bd39532"
+    },
+    {
+      "path": "research/paley-189-cold-explore.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 cold call `cold-prime-perron-nonseed-price`: FLOATING orientation only (label (c)).",
+      "static_imports": [],
+      "sha256": "7890033b50ff4a64dfdf124ffccd52eb49fd00e0ead617b76ebd1e4f7cfff571"
+    },
+    {
+      "path": "research/paley-189-cold-nonseed-certify.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 cold call `cold-prime-perron-nonseed-price`, part 2 (label (a): outward arb/acb balls and exact",
+      "static_imports": [],
+      "sha256": "7c03de3957f96d46ebc24f3591ea35341feaef8c08f4d690d082af2f1b01952e"
+    },
+    {
+      "path": "research/paley-189-cold-seed-certify.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 cold call `cold-prime-perron-nonseed-price`, part 1 (label (a): exact rationals and outward",
+      "static_imports": [],
+      "sha256": "2ea94905aaaad6dada45ad00af0770417a954b5ceaff1c3f08c3254c07ce0e31"
+    },
+    {
+      "path": "research/paley-189-t0-exact.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 (ordinary-prime-intercept-fibre-t0): exact checks of the",
+      "static_imports": [],
+      "sha256": "37a85726dfc633319cd3ffac6cf3d57c63a586b3b03fc1a39f86c8848a415c5e"
+    },
+    {
+      "path": "research/paley-189-t0-exponents.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 (ordinary-prime-intercept-fibre-t0): exact exponent arithmetic",
+      "static_imports": [],
+      "sha256": "dbdcac3e92c76ba3855dfdcd4ba784ff791698c1550890a4d29f26acdebe9fe9"
+    },
+    {
+      "path": "research/paley-189-t0-models.py",
+      "group": "rounds",
+      "round": 189,
+      "description": "Round 189 (ordinary-prime-intercept-fibre-t0): floating-point models.",
+      "static_imports": [],
+      "sha256": "bb42cf8876f529fae4b422769046d8841aa34a71a62806c1ead12e3238b43c53"
+    },
+    {
+      "path": "research/paley-190-audit-check.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190 audit (session/r190-audit): independent checks for the three Round 190 reports.",
+      "static_imports": [],
+      "sha256": "8d536f09afb0529ce61149c0310866c94e55963c248df57bdcefbb1220d52988"
+    },
+    {
+      "path": "research/paley-190-gplit-exponents.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190 literature call (cand:gp-shifted-energy): exponent bookkeeping in exact Fractions.",
+      "static_imports": [],
+      "sha256": "3462d89e4df6aeb41dff912da42c6622d2278e56e61d2c8e47bb0347326616b7"
+    },
+    {
+      "path": "research/paley-190-nc-exponents.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190, call ordinary-nc-excludes-sector-laws: exact exponent arithmetic (Fractions).",
+      "static_imports": [],
+      "sha256": "4ff8df2626518148bb4049b1db06a27b39ebac7b782ff5c53d06ed6a6c88f2b6"
+    },
+    {
+      "path": "research/paley-190-nc-gpclique.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190, call ordinary-nc-excludes-sector-laws: geometric-progression Paley cliques.",
+      "static_imports": [],
+      "sha256": "05c798f60e9462d962561f35cb9be88395d8646a4e78781da27a4b2008f61121"
+    },
+    {
+      "path": "research/paley-190-nc-identity.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190, call ordinary-nc-excludes-sector-laws: checks of Lemma 1 and models.",
+      "static_imports": [],
+      "sha256": "d2371d6a62e0faca988cabb57019c6ba80a4da03700d59377de36d261b2b651e"
+    },
+    {
+      "path": "research/paley-190-stock-exponents.py",
+      "group": "rounds",
+      "round": 190,
+      "description": "Round 190 stocktake: exact exponent bookkeeping for the ordinary obligation map.",
+      "static_imports": [],
+      "sha256": "0072e0c5317626dba518e817fcef45445fe82c34bb4cc07ce2b4c8b3066007e5"
+    },
+    {
+      "path": "research/paley-191-assembly-exponents.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191, call ordinary-fixed-block-assembly: exact bookkeeping checks.",
+      "static_imports": [],
+      "sha256": "2df3ce44250517d649fafe6bf6b53a664e3af81a079b9341486a1e24fd70b32f"
+    },
+    {
+      "path": "research/paley-191-assembly-models.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191, call ordinary-fixed-block-assembly: floating model evidence.",
+      "static_imports": [],
+      "sha256": "b79357628d79eca96c6385f10ca2752f79d635ccc956b875f4633259c72d615d"
+    },
+    {
+      "path": "research/paley-191-audit-check.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191 audit checks (session/r191-audit). Independent code; written by the auditor.",
+      "static_imports": [],
+      "sha256": "74cbe398b37cf67597971a268c75e2ec1a16dc3bb8a4cf12dc2d81c8761749f3"
+    },
+    {
+      "path": "research/paley-191-gpsub-checks.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191 (literature call ordinary-gp-sector-constancy-literature): finite sanity checks.",
+      "static_imports": [],
+      "sha256": "91a88be66d03f7d3e231a47b666ecfa02fba2449acceb0a954a52f8b51291a58"
+    },
+    {
+      "path": "research/paley-191-mwsector-exact.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191, call ordinary-first-mass-sector-obstruction: exact checks.",
+      "static_imports": [],
+      "sha256": "1cd6ffde2bb38a8b7bf3cf324a1a77856c584485036cb8e691ee32dd82ed8a2a"
+    },
+    {
+      "path": "research/paley-191-mwsector-exponents.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191, call ordinary-first-mass-sector-obstruction: exact exponent arithmetic.",
+      "static_imports": [],
+      "sha256": "f9df0841491f7c29d6660ee791a17f6fb2049e436ed4141399e92594a1bab7f9"
+    },
+    {
+      "path": "research/paley-191-mwsector-models.py",
+      "group": "rounds",
+      "round": 191,
+      "description": "Round 191, call ordinary-first-mass-sector-obstruction: floating models (evidence only).",
+      "static_imports": [],
+      "sha256": "4b3582ea9a5a54e54e486eb05d2662637d38333a4af66c464add0f4dd8261912"
+    },
+    {
+      "path": "research/paley-192-audit-check.py",
+      "group": "rounds",
+      "round": 192,
+      "description": "Round 192 audit (session/r192-audit): independent checks of",
+      "static_imports": [],
+      "sha256": "7f5b5a935e549e513f89a2ad5e600ff5b324365416228de422dead0ccffa193d"
+    },
+    {
+      "path": "research/paley-192-vertex-exponents.py",
+      "group": "rounds",
+      "round": 192,
+      "description": "Round 192, call ordinary-nc-vertex-tightness: exact Fraction arithmetic.",
+      "static_imports": [],
+      "sha256": "ce62262687c1c0dd52d6e1e0a393660dc5c05a61304ae9e4281a899088932c0a"
+    },
+    {
+      "path": "research/paley-192-vertex-models.py",
+      "group": "rounds",
+      "round": 192,
+      "description": "Round 192, call ordinary-nc-vertex-tightness: model evidence (floating point).",
+      "static_imports": [],
+      "sha256": "69560155b8f84eb4b245e35c26d467b1ffe43bf3ddecc9854f486787506584ef"
+    },
+    {
+      "path": "research/paley-192-vertex-sharp-search.py",
+      "group": "rounds",
+      "round": 192,
+      "description": "Round 192, call ordinary-nc-vertex-tightness: search for sharp-spectrum sets.",
+      "static_imports": [],
+      "sha256": "72389a98547ebbd79bd831ae5032f9afae4ddefd230fb1578a4bd943205c01c6"
+    },
+    {
+      "path": "research/paley-193-audit-ssstar.py",
+      "group": "rounds",
+      "round": 193,
+      "description": "Round 193 audit: floating-point diagnostics for call ordinary-ss-star-literature.",
+      "static_imports": [],
+      "sha256": "17d26a9977ce98732de6c700c32394de7361167fb3f511ba4910bdec4906a86f"
+    },
+    {
+      "path": "research/paley-193-review-checks.py",
+      "group": "rounds",
+      "round": 193,
+      "description": "Round 193 review: independent exact checks (integers / Fractions only).",
+      "static_imports": [],
+      "sha256": "ef902621a215cdc25e5dedbcf924491ecdbb321a9335e4210efeb419de3ad5d1"
+    },
+    {
+      "path": "research/paley-193-ssstar-checks.py",
+      "group": "rounds",
+      "round": 193,
+      "description": "Round 193, call ordinary-ss-star-literature: finite checks (evidence only).",
+      "static_imports": [],
+      "sha256": "ac4d042abed532f530aa30fb94e2c07c50d4c8fe244c8ab9060a1882314facc3"
+    },
+    {
+      "path": "research/paley-194-audit-arith.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: arithmetic cross-checks (floating character sums on an exact field).",
+      "static_imports": [],
+      "sha256": "b58dae7be9df7e0a3a48a24a5ac7d866b0ef6d61417cf88a1f07e214d2e9c12c"
+    },
+    {
+      "path": "research/paley-194-audit-bracket.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: independent check of the smoothing brackets and of the 29^3 value.",
+      "static_imports": [
+        "smoothing.py"
+      ],
+      "sha256": "a06b8881c3ba3b136c8a1fc75df0b44541a39b65228dea01d092c0b28bb83702"
+    },
+    {
+      "path": "research/paley-194-audit-cross.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: cross-checks between the audit's recomputations and the saved files of",
+      "static_imports": [],
+      "sha256": "371fbf7836de4ba9250168ba9fa242bd521161d8dc95b425d6f3b85475040a2b"
+    },
+    {
+      "path": "research/paley-194-audit-pscan.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: independent recomputation of the statistics that carry the verdict of",
+      "static_imports": [],
+      "sha256": "020a8c0f2238b22c4319519b02f5ea20c6f4bc3cc0ac1b30970017a5f1d3af1b"
+    },
+    {
+      "path": "research/paley-194-audit-runs.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: longest constant runs chi(1 - z^k), k = 1, 2, ..., over all z in Q,",
+      "static_imports": [],
+      "sha256": "2376aba6d59ebade05d516e99d765b1973de014e1c1336a07f8a8f0f9a150b83"
+    },
+    {
+      "path": "research/paley-194-audit-theta.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 audit: independent recomputation of theta_+ / theta_- for Paley local graphs.",
+      "static_imports": [],
+      "sha256": "59d5a14bcd4a43fe11c3ad1d3325ced27b6f87d5b4a00f190f37925069fbfee6"
+    },
+    {
+      "path": "research/paley-194-inventory-extract.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 obstruction inventory helper (read-only on the archive).",
+      "static_imports": [],
+      "sha256": "fb605fa4fd217ad1bfa4253383e2432411b76c386095f484c7d7ada9bdcf1e67"
+    },
+    {
+      "path": "research/paley-194-inventory-normone-check.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "",
+      "static_imports": [],
+      "sha256": "d66e7c54147edc05bc5e7b06fc1b361bdc7681acc1217c05857d14231644738b"
+    },
+    {
+      "path": "research/paley-194-nsuniv-field.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 (ns-universality-certified): Paley sign sequences over F_{p^k}.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "8575b103fb9908d2fb77a179b55b884b3325acc5e52f331400ac6ce185ac82c7"
+    },
+    {
+      "path": "research/paley-194-nsuniv-table.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 (ns-universality-certified): summary table from the saved certificate CSVs.",
+      "static_imports": [],
+      "sha256": "c1ef4ae30b470b9c41d2a811170f8c249332b8b851259adea2d0de033be09aec"
+    },
+    {
+      "path": "research/paley-194-nsuniv-theta.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 (ns-universality-certified): certified theta_+/theta_- over F_{p^k}.",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "430cefe2593f1bde5c28041c375bcdcbc8b55e8f2bd7a6880ae3662c77c157f3"
+    },
+    {
+      "path": "research/paley-194-pscan-analyze.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194: pre-registered statistics for the prime-fluctuation scan (floating evidence only).",
+      "static_imports": [],
+      "sha256": "a43d213693c18da46b3b96b8de9f5d1932a47e7670eb84f4b950304d41a18d59"
+    },
+    {
+      "path": "research/paley-194-pscan-certify.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194: rational enclosures for a pre-registered subsample (theta.certify, scale 1e10).",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "ef6a31d89166597d5b458e54cd38bae991c1894229e7f19abe711e84a2f406fb"
+    },
+    {
+      "path": "research/paley-194-pscan-scan.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194 prime-fluctuation scan: floating theta_+ for Paley and random circulant signs.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "36b6e0c05c7b13c11ec17f5f414df79bbb4a0e82d5912013aa059bdd643a014a"
+    },
+    {
+      "path": "research/paley-194-purity-checks.py",
+      "group": "rounds",
+      "round": 194,
+      "description": "Round 194, call purity-and-prime-power-literature: finite sanity checks.",
+      "static_imports": [],
+      "sha256": "d9752d73484196c35062be43a75b1ab560fb34946c2267bdd01ac7c555c5066c"
+    },
+    {
+      "path": "research/paley-195-audit-clique.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit: spot check of omega(H), alpha(H) and of the LP columns in the table of",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "6493082e07437dcd272ccdfaad7a7eed33b55ca929d10f7c35694d03681150f2"
+    },
+    {
+      "path": "research/paley-195-audit-lcrit.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit of the call l-criteria-field-test: independent recomputation of a sample.",
+      "static_imports": [],
+      "sha256": "c4195235e7d5735c524f6179c22532ac283f40a1059568a3f5afe7c8b6efb7b0"
+    },
+    {
+      "path": "research/paley-195-audit-model.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit, MODEL check of a post hoc hypothesis (not Paley data, not evidence",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "742c593ba4b29773fc7af39c8ba9c0bc575e13a028ed1e31744cbaa0cc745a61"
+    },
+    {
+      "path": "research/paley-195-audit-nsscan.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit of the call ns-regime-scan: independent field rebuild and witness re-check.",
+      "static_imports": [],
+      "sha256": "424de315eac5650eb8b265334d9d8949eff99c81cb5ae80ca6260b8038c4ae3b"
+    },
+    {
+      "path": "research/paley-195-audit-oldns.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit: independent re-computation of theta_+ at the eight Round 194 non-square",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "42ac176a872275487a83f75154aea99a1cbb73c827e8d23ab91667c6fc80b1ca"
+    },
+    {
+      "path": "research/paley-195-audit-primes.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit: smoothing brackets of theta_+ / theta_- at primes matched in n to the",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "87d999b3044897cf39d86300810a82ebb0e2aeb9444dafb876b403458cd35e9f"
+    },
+    {
+      "path": "research/paley-195-audit-stats.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit of the call ns-regime-scan: recomputation of the statistics, and the",
+      "static_imports": [],
+      "sha256": "5299d1d1c2aab58c72677a103251fbe15b154bf65b0ecd83486f47403dc21a03"
+    },
+    {
+      "path": "research/paley-195-audit-whp.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 audit of the call weighted-hp-feasibility: independent recomputation.",
+      "static_imports": [],
+      "sha256": "5e4de8991b763700637f7182c88cb5701a450ccf2e3a0ffc745f37c5acbbda4a"
+    },
+    {
+      "path": "research/paley-195-lcrit-analyze.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (l-criteria-field-test): tables from research/paley-195-lcrit-raw-*.jsonl.",
+      "static_imports": [],
+      "sha256": "fd0478358b3291c7a68df6b8aed0d72a9af77ee17ef04cc3a9e8fc4d895de579"
+    },
+    {
+      "path": "research/paley-195-lcrit-compute.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (l-criteria-field-test): evaluate archived (L)-side criteria over F_q.",
+      "static_imports": [
+        "signed_drift.py",
+        "smoothing.py",
+        "square_control.py"
+      ],
+      "sha256": "21ef548c5a645d47153d45470f58983d19dde33adc76f50ca4f4344e78504abb"
+    },
+    {
+      "path": "research/paley-195-lcrit-squares-minus-set.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 l-criteria-field-test: where the minus side of the capped / stationary row",
+      "static_imports": [
+        "smoothing.py",
+        "square_control.py"
+      ],
+      "sha256": "d2df09c952f5d31ef7c45441909de2fd30711f3a891712cbaeabfd1366e3daf6"
+    },
+    {
+      "path": "research/paley-195-nsscan-analysis.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (ns-regime-scan): the pre-registered tests of research/paley-195-nsscan-prereg.md.",
+      "static_imports": [],
+      "sha256": "dbe344d3afa361be27a573c6f6a2f43504a424b9c8e16e29cb11c383cb5a911a"
+    },
+    {
+      "path": "research/paley-195-nsscan-field.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (ns-regime-scan): Paley sign arrays over F_{p^k}, fast exact construction.",
+      "static_imports": [],
+      "sha256": "32c89bda0c6fd7f36a8a3b7990d4cc142611871ca1834027a83613d1de65769e"
+    },
+    {
+      "path": "research/paley-195-nsscan-theta.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (ns-regime-scan): certified smoothing brackets of theta_+ and theta_- with saved witnesses.",
+      "static_imports": [
+        "smoothing.py"
+      ],
+      "sha256": "bc99ad23307de8e07c96717ae460de928cd1fdd2ad8ea963723f653d582a5eef"
+    },
+    {
+      "path": "research/paley-195-nsscan-verify.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195 (ns-regime-scan): re-verify saved smoothing-bracket witnesses without re-solving.",
+      "static_imports": [],
+      "sha256": "b95f8b9b6521026d613426bf9b789573542f199a6792d434eea7a8c2c18012e0"
+    },
+    {
+      "path": "research/paley-195-whp-candidates.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195, call weighted-hp-feasibility: exact-shape candidates against saved values.",
+      "static_imports": [],
+      "sha256": "732f4c08885d5675a3bd8870f8b4a3467a6cc6471b78337611d838bb06a24e68"
+    },
+    {
+      "path": "research/paley-195-whp-cliquecheck.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195, call weighted-hp-feasibility: cross-check of the clique search in paley-195-whp-lp.py.",
+      "static_imports": [],
+      "sha256": "85ffb914a6a7c335b7c5eb598f07763d3113a003a7ac564297cda8b8c1fe1a44"
+    },
+    {
+      "path": "research/paley-195-whp-lp.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195, call weighted-hp-feasibility: small LP controls (floating diagnostics).",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "cc2cff16250800389997be2df50e1974ed37cd75815d4947bfaf6e43ae96a91e"
+    },
+    {
+      "path": "research/paley-195-whp-stepanov.py",
+      "group": "rounds",
+      "round": 195,
+      "description": "Round 195, call weighted-hp-feasibility: exact finite-field checks of the Stepanov polynomial.",
+      "static_imports": [],
+      "sha256": "8e3b85d8cf8771f2c4a5214e9cdefd767532e9dd62b5e97689b41375cb37fc97"
+    },
+    {
+      "path": "research/paley-196-audit-core.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 audit: independent numerical core (auditor's own code).",
+      "static_imports": [
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "a9ac5ebfde1c7fa330eac421fb7a066f3e77541fb9e14d2a8d9cc4a0169cccdc"
+    },
+    {
+      "path": "research/paley-196-audit-e9e13.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 audit: recomputation of samples of report B (rows E9 and E13).",
+      "static_imports": [],
+      "sha256": "6f6df5bc9923913904cac1a6a2b5a6950a25d13d03eac4933a4196b41ca84542"
+    },
+    {
+      "path": "research/paley-196-audit-models.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 audit: checks of report A (l2-criterion-necessity), Propositions 1-3, Lemmas B-D,",
+      "static_imports": [],
+      "sha256": "b7619a4cd5de395b64a74b77d2fc016bbaa01746de6f9b6855ff363a6c837dde"
+    },
+    {
+      "path": "research/paley-196-audit-paley.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 audit: recomputation of samples of report A's Paley-array numerics",
+      "static_imports": [],
+      "sha256": "2609be76c051b6d97c49cd0bc2814302bedb8239eb8288dee933b6da0a2d7a31"
+    },
+    {
+      "path": "research/paley-196-e9e13-analyze.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Tables for research/native-claude-l-criteria-e9-e13-196.md from the raw rows.",
+      "static_imports": [],
+      "sha256": "0bfb075a1c281f7feaef33171c9483ea6f09840da59ac804e3a32e30cb6f2f34"
+    },
+    {
+      "path": "research/paley-196-e9e13-compute.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196, call l-criteria-e9-e13: floating diagnostics for inventory rows E9 and E13.",
+      "static_imports": [
+        "smoothing.py",
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "a745849f6c8d362df16d96948187bcba6ef000a01e78e36cf5159c2db6a2b06c"
+    },
+    {
+      "path": "research/paley-196-l2nec-core.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): shared numerical core.",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "11ffba9ae8b7ac6ce7bc6ca69c6ae384111d0c3e31803f1151e0f0a2476e8a4a"
+    },
+    {
+      "path": "research/paley-196-l2nec-models.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): counter-models and comparison models for part (i).",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "bd1cfe18a156ec83beedfff8709318bfcc78391abc8550478941b5cbfcbecb11"
+    },
+    {
+      "path": "research/paley-196-l2nec-norms.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): ||A_+(tau)||_2 and ||A_-(tau)||_2 at the stationary point.",
+      "static_imports": [],
+      "sha256": "aeba1c4f4a4a459b8d65bd84820394b9b8d052b4f35039c36be7ce413c7883e2"
+    },
+    {
+      "path": "research/paley-196-l2nec-parity.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): the fixed-depth parity quantity and the marked coordinate.",
+      "static_imports": [],
+      "sha256": "fabee966bb00a39f8aa409c0a8ecf766c284940680c64232f8eb16ecb27d814e"
+    },
+    {
+      "path": "research/paley-196-l2nec-reduction-check.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): numerical checks of the exact statements of the report.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "3d3699b931ad44787f5a711fc046e23538ed526294b32a1055b5deb1f6ba7629"
+    },
+    {
+      "path": "research/paley-196-l2nec-seesaw-check.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): floating check of Lemma D of the report at square orders.",
+      "static_imports": [],
+      "sha256": "3fbb1b503bac9d4676a408d3d738e2f935718b69f90a4215fd7a6428c01cc313"
+    },
+    {
+      "path": "research/paley-196-l2nec-tables.py",
+      "group": "rounds",
+      "round": 196,
+      "description": "Round 196 (call l2-criterion-necessity): markdown tables of the report from the saved JSONL rows.",
+      "static_imports": [],
+      "sha256": "4f49a95117fd4349e6161b7ab478c61d7fc9862c8d1bb6f763a5ad5d324fa413"
+    },
+    {
+      "path": "research/paley-197-audit-controls.py",
+      "group": "rounds",
+      "round": 197,
+      "description": "Round 197 audit: independent numerical controls for the fixed-depth statement.",
+      "static_imports": [],
+      "sha256": "ec3019ab09267608f466bc51004eda99e8444700294c71d362b8b48bdd9ff58c"
+    },
+    {
+      "path": "research/paley-197-audit-records.py",
+      "group": "rounds",
+      "round": 197,
+      "description": "Round 197 audit: acceptance records that carry research/iteration-parity.md.",
+      "static_imports": [],
+      "sha256": "c6e168acb550335a17312477d395e9d8f3a9773c50701e8e51d801643c7b424e"
+    },
+    {
+      "path": "research/paley-197-audit-summary.py",
+      "group": "rounds",
+      "round": 197,
+      "description": "Round 197 audit: tables for research/native-claude-audit-197.md.",
+      "static_imports": [],
+      "sha256": "615c546766b0b099bccda848dab94ccd5a3b06883bd159a1a3537e06175a792d"
+    },
+    {
+      "path": "research/paley-197-parity-check.py",
+      "group": "rounds",
+      "round": 197,
+      "description": "Round 197 review of research/iteration-parity.md: control computations.",
+      "static_imports": [
+        "smoothing.py"
+      ],
+      "sha256": "8b31a9a987f55eb6d576bc31f4bb88d18c6235915801340829ffaa13f35a10f9"
+    },
+    {
+      "path": "research/paley-197-parity-records.py",
+      "group": "rounds",
+      "round": 197,
+      "description": "List the acceptance records that name research/iteration-parity.md.",
+      "static_imports": [],
+      "sha256": "13995ad04626554e57b9ddf9226e85d61044e0b90a866d90d5a8702f19ffec5a"
+    },
+    {
+      "path": "research/paley-198-audit-check.py",
+      "group": "rounds",
+      "round": 198,
+      "description": "Round 198 audit: independent checks of research/gpt-neighbourhood-projectors-198.md.",
+      "static_imports": [],
+      "sha256": "5b0193090794b66850715fcec5bc8a4de39ac736fa92ae1cb9fd149f3df23bc4"
+    },
+    {
+      "path": "research/paley-198-projectors-check.py",
+      "group": "rounds",
+      "round": 198,
+      "description": "Fixed controls for the two compressed trace tests and the common-link count.",
+      "static_imports": [],
+      "sha256": "51fc1a686d3c959c5e28c7a5719df00250549435fc2cea4852643011f60d5f45"
+    },
+    {
+      "path": "research/paley-199-audit-check.py",
+      "group": "rounds",
+      "round": 199,
+      "description": "Round 199 audit: independent recomputation of the masked sparse-character LP.",
+      "static_imports": [],
+      "sha256": "8cbb60fb40fafaf8280ca877f7b0f954c393a4c4e69d635a58183f529e5164f4"
+    },
+    {
+      "path": "research/paley-199-audit-corners.py",
+      "group": "rounds",
+      "round": 199,
+      "description": "Round 199 audit: joint corners of shifted Jacobi spectra with moving shifts.",
+      "static_imports": [],
+      "sha256": "4f71ea6269a477516a81d3e7f5b6bc64f028c40c832f8497800cd62d182fb6ab"
+    },
+    {
+      "path": "research/paley-199-sparse-check.py",
+      "group": "rounds",
+      "round": 199,
+      "description": "Bounded floating checks of the R199 masked sparse-character LP. Run with .venv/bin/python -B.",
+      "static_imports": [],
+      "sha256": "a68c5225d9c7610a89817a0e349517e55b1c31f82f34054a5e1c54d141e63920"
+    },
+    {
+      "path": "research/paley-200-audit-check.py",
+      "group": "rounds",
+      "round": 200,
+      "description": "Round 200 audit: independent exact checks for research/gpt-hoffman-strictness-200.md.",
+      "static_imports": [],
+      "sha256": "e07537389be216bb0b32a0a275e34dd5c55c890d452de2324d83a73e19aa83a2"
+    },
+    {
+      "path": "research/paley-200-audit-lp.py",
+      "group": "rounds",
+      "round": 200,
+      "description": "Round 200 audit, second path: theta_+ < H_p certified without any multiplicity argument.",
+      "static_imports": [],
+      "sha256": "95c14ef122c8b58cb448df19ab5f988c6732050cc4732be349691b6c169134be"
+    },
+    {
+      "path": "research/paley-200-hoffman-check.py",
+      "group": "rounds",
+      "round": 200,
+      "description": "Exact finite complement of the analytic R200 cutoff and prime-power controls.",
+      "static_imports": [],
+      "sha256": "fec9dd9c16dc479c96a1c69a820c3f2e5e15b53e2fd9c392bc50c07bbbdcf45b"
+    },
+    {
+      "path": "research/paley-201-audit-check.py",
+      "group": "rounds",
+      "round": 201,
+      "description": "Independent R201 certificates from dense finite-field differences and a cosine matrix.",
+      "static_imports": [],
+      "sha256": "bf67b3fa245ca4d6fb7d06e3ed162c90ec47280b92705c37fd22b9370a4fe2d7"
+    },
+    {
+      "path": "research/paley-201-codegree-check.py",
+      "group": "rounds",
+      "round": 201,
+      "description": "Certify the fixed-t, two-parameter and free codegree completion LPs.",
+      "static_imports": [],
+      "sha256": "09fce71a254ba79e36dc42a46504003713ba2114c1e4a38fae89f0f687fc1531"
+    },
+    {
+      "path": "research/paley-202-audit-support.py",
+      "group": "rounds",
+      "round": 202,
+      "description": "R202 independent enumeration by pivot entries, interval cosine sums and minor bounds.",
+      "static_imports": [],
+      "sha256": "3739abff013c47f4180099c0bf534d4410dd7b535a61dc3a03a70ca4fe166c42"
+    },
+    {
+      "path": "research/paley-202-support-check.py",
+      "group": "rounds",
+      "round": 202,
+      "description": "Certified support optimization for the R202 codegree-completion family.",
+      "static_imports": [],
+      "sha256": "5e5a71d664514a2fd2ebc63656035c10557eb00637a159e35c42bc1d85a62f13"
+    },
+    {
+      "path": "research/paley-203-audit-fibres.py",
+      "group": "rounds",
+      "round": 203,
+      "description": "R203 independent finite audit. Uses field norms, row search, and clique intersections.",
+      "static_imports": [],
+      "sha256": "c1e4ff8f055f92522bf1aae7cad71e1d1081e397ad3104f742441075ab7f008a"
+    },
+    {
+      "path": "research/paley-203-fibres-check.py",
+      "group": "rounds",
+      "round": 203,
+      "description": "Exact finite strong-square witnesses and small exhaustive searches for R203.",
+      "static_imports": [],
+      "sha256": "252d868dba7ad724a105004650534aca4569195ee703046a81dabe3a531c3040"
+    },
+    {
+      "path": "research/paley-204-audit-matching.py",
+      "group": "rounds",
+      "round": 204,
+      "description": "Independent R204 checks. Ordinary Python, no imports of research programs.",
+      "static_imports": [],
+      "sha256": "187dbc6fec41536a5bfc6b8b22e60b8aa42224973276bdffe940d1169524ce65"
+    },
+    {
+      "path": "research/paley-204-matching-check.py",
+      "group": "rounds",
+      "round": 204,
+      "description": "Exact R204 matching checks. Run with ordinary Python from the checkout root.",
+      "static_imports": [],
+      "sha256": "7323c66be0a30cdcb59ceeb39b774c74d01ab546bb2037c2dc7ca417759bd06e"
+    },
+    {
+      "path": "research/paley-205-audit-spectral.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "Independent spectral-coordinate exclusion of 53 words at q=125.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "0c9a7e703e3c408c888b25c8a6aebde7d8c24d0178279a3285a4cb3c6e29ac7b"
+    },
+    {
+      "path": "research/paley-205-conflict-check.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "R205 conflict graph LP candidates and exact rational certificates.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "2c0ee529a77dc822421cd620dbebbd19d51ba3415314f17f5a1869a1859aba44"
+    },
+    {
+      "path": "research/paley-205-isolated-corners.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "",
+      "static_imports": [],
+      "sha256": "c74dddaddb06642bdd38aac2edab86c5b73fccd64893d87f6e52704e3571ccf7"
+    },
+    {
+      "path": "research/paley-205-isolated-modes.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "",
+      "static_imports": [],
+      "sha256": "44a1ca47d5ee7fe753bba624e1bdb42e64d407527e3c6f4ce991dd4238631916"
+    },
+    {
+      "path": "research/paley-205-isolated-overlap.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "",
+      "static_imports": [],
+      "sha256": "fca63288cac5009393a4e676bc30844cbbe3326a37571f19ffeb952948b12633"
+    },
+    {
+      "path": "research/paley-205-isolated-saturation.py",
+      "group": "rounds",
+      "round": 205,
+      "description": "",
+      "static_imports": [],
+      "sha256": "a3b9d322c32cf286177776fc2726816fd3be8d6049c4675c6135e4b6bf852218"
+    },
+    {
+      "path": "research/paley-206-audit-check.py",
+      "group": "rounds",
+      "round": 206,
+      "description": "Independent R206 audit. Run with the packet venv, Python -B, without -O.",
+      "static_imports": [],
+      "sha256": "770d3a33f2454c89b6f48227b96c419bcbb7930f2cd59336459627fe53ad4349"
+    },
+    {
+      "path": "research/paley-206-clique-check.py",
+      "group": "rounds",
+      "round": 206,
+      "description": "Exact matching-autocorrelation, stable-profile and weighted-clique checks.",
+      "static_imports": [],
+      "sha256": "94c211cbb2d972738e4fa84c8be038bc0ffdec6a3879affd8dc4f9a8d2ddbaa9"
+    },
+    {
+      "path": "research/paley-207-audit-check.py",
+      "group": "rounds",
+      "round": 207,
+      "description": "Independent R207 audit. Run with the Paley venv's python -B.",
+      "static_imports": [],
+      "sha256": "8e313e73cf49d231521e14a9f9bce7ea11fb3a796809cb872f5d3e4bb143e3e2"
+    },
+    {
+      "path": "research/paley-207-codegree-check.py",
+      "group": "rounds",
+      "round": 207,
+      "description": "R207: certify three-column costs and finite trace identities from exact rows.",
+      "static_imports": [],
+      "sha256": "0af0b01b84c682fa8e148749a914994d69f35ca4086a39529e001ae9317bd1da"
+    },
+    {
+      "path": "research/paley-208-audit-check.py",
+      "group": "rounds",
+      "round": 208,
+      "description": "Independent R208 finite audit. Run with python -B research/paley-208-audit-check.py.",
+      "static_imports": [],
+      "sha256": "1e8b0449a376411b61e3f6791761d74c0dd84da71c4fd8f2437f105b4a8bc7dd"
+    },
+    {
+      "path": "research/paley-208-clique-check.py",
+      "group": "rounds",
+      "round": 208,
+      "description": "Enumerate maximal clique translation orbits; certify every top eigenvalue.",
+      "static_imports": [],
+      "sha256": "34d5cf0052dd77e595083b99bd07162ec600246d3f1e33fb8b78016189527a0a"
+    },
+    {
+      "path": "research/paley-209-audit-algebra.py",
+      "group": "rounds",
+      "round": 209,
+      "description": "Audit quotient multiplicities and Hankel polynomials by resultants and interpolation.",
+      "static_imports": [],
+      "sha256": "8d09ff8812d791128b0fbda7f9006dd43d838eba4abebd6f2a38067948b632e6"
+    },
+    {
+      "path": "research/paley-209-audit-fields.py",
+      "group": "rounds",
+      "round": 209,
+      "description": "Exact Paley R209 field controls and an unpruned scan of odd subgroup orders.",
+      "static_imports": [],
+      "sha256": "4a24f3ca127f0aa59ba4121a9d3e805495849f904fe11cfba6bea9a88181a92c"
+    },
+    {
+      "path": "research/paley-209-subgroup-check.py",
+      "group": "rounds",
+      "round": 209,
+      "description": "Exact finite controls and prime subgroup enumeration for Paley R209.",
+      "static_imports": [],
+      "sha256": "bd932ac67cf174575931841c55afc737a70244f9e94e9d03cca874c49cd63211"
+    },
+    {
+      "path": "research/paley-209-subgroup-hankel.py",
+      "group": "rounds",
+      "round": 209,
+      "description": "Exact algebra replay for the R209 quotient-polynomial determinant.",
+      "static_imports": [],
+      "sha256": "68bb7d227db0bf8b15604346ec58421b151e8167cdac1261060091cfbaf92214"
+    },
+    {
+      "path": "research/paley-210-audit-replay.py",
+      "group": "rounds",
+      "round": 210,
+      "description": "Independent R210 finite-field referee replay. Run with assertions enabled.",
+      "static_imports": [],
+      "sha256": "4055e01ec5804a9f8ea51db053bc6c4569b79465f97f06ec8c96bee640b9b067"
+    },
+    {
+      "path": "research/paley-210-coset-controls.py",
+      "group": "rounds",
+      "round": 210,
+      "description": "Exact independent controls for the bounded-coset rectangular argument.",
+      "static_imports": [],
+      "sha256": "e7ecbe3063278e2f9f2f088a16b483e33762314a65d3fb92c83068d4631f446b"
+    },
+    {
+      "path": "research/paley-211-audit-exact.py",
+      "group": "rounds",
+      "round": 211,
+      "description": "R211 referee replay. Run with python3 -B research/paley-211-audit-exact.py.",
+      "static_imports": [],
+      "sha256": "26eaca8077685dafcaa1f604c7e852ac06b795634a0daa47962a00b1ab9da600"
+    },
+    {
+      "path": "research/paley-211-weighted-check.py",
+      "group": "rounds",
+      "round": 211,
+      "description": "Exact weighted/centered checks for R211, using independently built fields.",
+      "static_imports": [],
+      "sha256": "aa043ce17f8353bb7c5f9a581a41e27df281db496b636a0e11deb346590e0d82"
+    },
+    {
+      "path": "research/paley-212-audit-independent.py",
+      "group": "rounds",
+      "round": 212,
+      "description": "Independent R212 replay. Requires python-flint. No project imports or float inputs.",
+      "static_imports": [],
+      "sha256": "5748dcc1baced5b2c558e52103ddd393f18875a765c3697c3684e517050cf12f"
+    },
+    {
+      "path": "research/paley-212-tail-counts.py",
+      "group": "rounds",
+      "round": 212,
+      "description": "Reproduce the R212 ordered-pair tables; run with .venv/bin/python -B.",
+      "static_imports": [],
+      "sha256": "17323ef9aa11c014383e5603e7daee79a737c7fe9ec74f7594f738d058faa145"
+    },
+    {
+      "path": "research/paley-213-audit-independent.py",
+      "group": "rounds",
+      "round": 213,
+      "description": "Independent R213 arithmetic replay. Run with Python 3 and python-flint.",
+      "static_imports": [],
+      "sha256": "2a0c668adc16ca8364ec4ec327097c0799d822d483509529ecfbaceb07cfb7f1"
+    },
+    {
+      "path": "research/paley-213-translated-check.py",
+      "group": "rounds",
+      "round": 213,
+      "description": "Exact finite checks for R213. Run with python3 -B; standard library only.",
+      "static_imports": [],
+      "sha256": "cd3400e2a62bf63a0bb77a3ecab5fd3b741f79027cfa2a50823091e685e11b42"
+    },
+    {
+      "path": "research/paley-214-audit-independent.py",
+      "group": "rounds",
+      "round": 214,
+      "description": "Exact independent R214 controls. Run with python-flint and assertions enabled.",
+      "static_imports": [],
+      "sha256": "3a81381883fec4304390a05ced35230f57377571ad4ad17060a005687f37bc4f"
+    },
+    {
+      "path": "research/paley-214-quadratic-occupancy.py",
+      "group": "rounds",
+      "round": 214,
+      "description": "Exact R214 finite controls. Run with Python 3.8+ and assertions enabled.",
+      "static_imports": [],
+      "sha256": "058c51cf253461789fe551e4a1d69e516e041955a9eadd1e1814d8fa06ff5f3e"
+    },
+    {
+      "path": "research/paley-215-audit-inertia.py",
+      "group": "rounds",
+      "round": 215,
+      "description": "Independent R215 controls. Run with Python 3.12, using only the standard library.",
+      "static_imports": [],
+      "sha256": "09139e72986992a067e988b6d825d5fa9cb72fd28658451ce46f7a0782dcaeeb"
+    },
+    {
+      "path": "research/paley-215-quotient-controls.py",
+      "group": "rounds",
+      "round": 215,
+      "description": "Exact R215 controls. Run .venv/bin/python -B research/paley-215-quotient-controls.py.",
+      "static_imports": [],
+      "sha256": "2e33665de0c99a05c5b562dbeacd939bd1eaf52827a9203a2cb4ae08e22eeab8"
+    },
+    {
+      "path": "research/paley-216-antipodal-controls.py",
+      "group": "rounds",
+      "round": 216,
+      "description": "R216 exact controls. Run with the checkout's .venv/bin/python -B.",
+      "static_imports": [],
+      "sha256": "5db3b0f95a26e0a587a2c2e8d46075219f9065584df395df130db51aa534b856"
+    },
+    {
+      "path": "research/paley-216-audit-independent.py",
+      "group": "rounds",
+      "round": 216,
+      "description": "Independent exact R216 replay. Run with python -B; no project imports or file I/O.",
+      "static_imports": [],
+      "sha256": "13df4fee73e0f4467a9820aba864fd8a7a3a9aa6e7d4d1938f486c0a0dea7a5b"
+    },
+    {
+      "path": "research/paley-217-audit-independent.py",
+      "group": "rounds",
+      "round": 217,
+      "description": "Exact, standalone checks for the R217 audit. Run with python3 -B.",
+      "static_imports": [],
+      "sha256": "686e047d8e78ed9c17c2c882de93a40e4e844f908a7b5839dabc54a5bb24a882"
+    },
+    {
+      "path": "research/paley-217-paired-tail-check.py",
+      "group": "rounds",
+      "round": 217,
+      "description": "Exact finite controls and lower Riemann sums for the R217 paired hinge.",
+      "static_imports": [],
+      "sha256": "bda68a9d388e7b89dd5abedc5400fb6c8a7de29bbc0cd26ec76782da94c25a33"
+    },
+    {
+      "path": "research/paley-218-audit-compare.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218 audit: compare the audit recomputation with the saved scaling rows,",
+      "static_imports": [],
+      "sha256": "b5bffcd39cb9312d1a4f9a75b969aba3831659d01824045989e46e7cfae65aad"
+    },
+    {
+      "path": "research/paley-218-audit-recompute.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218 audit: independent recomputation of the delayed-window diagnostics.",
+      "static_imports": [],
+      "sha256": "1b00759dbddca46bfd5573b2d4180d8406c1db9a4d3cc3b7f288becd188c0980"
+    },
+    {
+      "path": "research/paley-218-audit-unpinned.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218 audit: the two unprinted columns of the negative-spectrum draft's table.",
+      "static_imports": [],
+      "sha256": "ce479a4673b19fe3d14ba9dc17ddb2c7c6d1f9b4e1aca633298bd086adb79aa5"
+    },
+    {
+      "path": "research/paley-218-tail-prime-adjoint.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218. Exact additive-mask identities and floating adjoint/occupation checks.",
+      "static_imports": [
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "096e7a85acb684893ac170d575f98d65f603761e62ff6a3136929943f80d18e7"
+    },
+    {
+      "path": "research/paley-218-tail-scaling-run.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218: scaling of the delayed-window fixed-threshold negative tail.",
+      "static_imports": [],
+      "sha256": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c"
+    },
+    {
+      "path": "research/paley-218-tail-scaling-summary.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218: tables and descriptive log-log fits from the tail-scaling CSVs.",
+      "static_imports": [],
+      "sha256": "1ab3d29e0f7302943356ca8d21871795f5bfc772eaf5768a5579ede2cc838192"
+    },
+    {
+      "path": "research/paley-218-tail-scaling-verify.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218: small-order verification of what the tail-scaling runs rely on.",
+      "static_imports": [
+        "iterate_majorants.py",
+        "smoothing.py",
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "a841351fc0427aee8eb7db737c9aa796b6c84a5438f3f2669d7207b1bcb36491"
+    },
+    {
+      "path": "research/paley-218-tail-scaling-walsh.py",
+      "group": "rounds",
+      "round": 218,
+      "description": "Round 218: the Walsh five-cell comparison as a control for the tail scaling.",
+      "static_imports": [],
+      "sha256": "6f855bda97232b6bdaec1d9cc0afeaf67e188a97f5322f369334f7f63a42723f"
+    },
+    {
+      "path": "research/paley-219-audit-compare.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Compare frozen records, R219 outputs and non-identical experiments.",
+      "static_imports": [],
+      "sha256": "50146a3fd61ce595333a741468bdf7137764f048b3ac34ce5fff7eb25f7a6c82"
+    },
+    {
+      "path": "research/paley-219-audit-orbit.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Independent physical-coordinate comparison. Run from the frozen root.",
+      "static_imports": [
+        "square_control.py",
+        "theta.py"
+      ],
+      "sha256": "968b64fb2cbdfcb4cd05b89ca64cac493068c07942ee39c99f75c7b7557590b6"
+    },
+    {
+      "path": "research/paley-219-audit-root.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Finite checks of the credited-tail inequality and its change of root average.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "cef39c1bc7b59ab175014c2a8af95406fdf143ace9a8d94326af0be79723a355"
+    },
+    {
+      "path": "research/paley-219-audit-tables.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Reconstruct the trajectory report tables from the frozen CSV rows.",
+      "static_imports": [],
+      "sha256": "b837263bb4bc234a1ff11e2921e9259c182d23e97e0296684b75b51c391484d2"
+    },
+    {
+      "path": "research/paley-219-mass-trajectory-analyse.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Validate the three main CSVs and emit the report's summary statistics.",
+      "static_imports": [],
+      "sha256": "ed160274958989d417e53aa397d2a02be2da573e38d7feaa70e3f89fc30e5d28"
+    },
+    {
+      "path": "research/paley-219-mass-trajectory-long.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Independent fixed-size, long-time check on the smallest four primes.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "6bf8726ddddb94169936384a199b671569fab1d98857f56d5a2f8ff46aeb0649"
+    },
+    {
+      "path": "research/paley-219-mass-trajectory-run.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Round 219 zero-floor dynamics. Run from the repository root.",
+      "static_imports": [],
+      "sha256": "b0fef42e07ad4cd4044af5752bc3dc04ba0df05315fa1d56140835133e8d908c"
+    },
+    {
+      "path": "research/paley-219-zero-floor-proof-checks.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Round 219 proof lane: floating-point checks for the zero-floor negative part.",
+      "static_imports": [],
+      "sha256": "9cf35c693bbaab60237309ca01052d4bce26c29c28c7d4171d221d53cb7ad9b6"
+    },
+    {
+      "path": "research/paley-219-zero-floor-proof-schur.py",
+      "group": "rounds",
+      "round": 219,
+      "description": "Round 219 proof lane: floating-point check of the Schur-square identity.",
+      "static_imports": [],
+      "sha256": "a34cc7c330ac02953db5a0861d7888212ef34eb8342301c4f13276cdc48a9486"
+    },
+    {
+      "path": "research/paley-220-audit-cap.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Cap 8 by column generation in spectral slack coordinates, with explicit reduced-cost checks.",
+      "static_imports": [],
+      "sha256": "4b63af34776aeef7fc507aa08a19eb20901989730780a8b2ca3b85bde153545e"
+    },
+    {
+      "path": "research/paley-220-audit-dual.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Capped opposite-subspace dual and independent cone repair on four finite orbits.",
+      "static_imports": [],
+      "sha256": "e3654066047e9773b284575d3ffbbca7035815749c753a96379b0ea006529336"
+    },
+    {
+      "path": "research/paley-220-audit-final-checks.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Reconcile additional replay data, bound rounding errors, and compare earlier program text.",
+      "static_imports": [],
+      "sha256": "a783a4025ed02142226151bec3bf2689298be77f4b4c887907bff8d11fc10ae2"
+    },
+    {
+      "path": "research/paley-220-audit-independent.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Independent Fourier LP witnesses, minimum-norm faces, endpoint and proximal-program checks.",
+      "static_imports": [],
+      "sha256": "8611157eec61c34ae2b7ae4fed2d8998d96dba5944c09bec9194f99be5b9de88"
+    },
+    {
+      "path": "research/paley-220-audit-subgroups.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Recover subgroup flags independently, using Euler's criterion rather than a full Fourier symbol.",
+      "static_imports": [],
+      "sha256": "0e814a2a97aa40ae0b68f504b5aa5da8b1ca22ba261afd497499072f85f6e736"
+    },
+    {
+      "path": "research/paley-220-audit-tables.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "File provenance, census reductions, all prefix rate tests, matched proof diagnostics.",
+      "static_imports": [],
+      "sha256": "d84dd8c7851d8295ea2afcff73a9a3ab2887951b0a6b8682f784d5ace096315a"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-audit.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "HiGHS vertex comparison, optimal-face optimality and independent full-orbit checks.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "b6a73ef6e2ba258a63b6479bb35e91063a88e5d7a4871567c4061cdc54f4c309"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-extended.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Memory-bounded LP crossover on the low-|z| coordinates of the larger selected rows.",
+      "static_imports": [],
+      "sha256": "41ebe49c234b56309ee488dd9c51d1b28185c00ce5ed57a5a987e0fd4e41954d"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-lp.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Two even Fourier LPs via a warm complementary basis and parametric simplex.",
+      "static_imports": [],
+      "sha256": "d55b916dd6f4c0e756284ae5c21312630439b9afcb9bba625ab3eda8fa0d724c"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-orbit.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Even zero-floor orbit, root series, subgroup tests and high-order proxies.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "eb5664024b069c258c9fd10b2587e5eb6415b0ac57b9e66ff1f2aad660204747"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-structure.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Search explicitly for monochromatic cyclic subgroups, then run the selected orbits.",
+      "static_imports": [],
+      "sha256": "48cc8d2b50611f21325e00eb799f744d992c48dd33964a3e1277600916e83411"
+    },
+    {
+      "path": "research/paley-220-pair-spread-census-summary.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Collect sorted census tables, compare both R219 archives and print descriptive statistics.",
+      "static_imports": [],
+      "sha256": "edcfb7c6d3c482441117ab782b0c0c8ba57eed12c37ef7c094aba36a2c49e5e6"
+    },
+    {
+      "path": "research/paley-220-pair-spread-proof-capped.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Round 220 proof lane: the theta linear programmes with a capped spectrum.",
+      "static_imports": [],
+      "sha256": "65203bad6356c5639c24ab8aa4107998479ae8aa196b9a13b94bb487ed663f48"
+    },
+    {
+      "path": "research/paley-220-pair-spread-proof-checks.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Round 220 proof lane: floating-point checks for the optimal-pair spread report.",
+      "static_imports": [],
+      "sha256": "75d19283942b16855c71a00add37451abc9ed7b9d977f0e26598d644fedccc7f"
+    },
+    {
+      "path": "research/paley-220-pair-spread-proof-cocliques.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Round 220 proof lane: maximum cocliques of the clique-side graph at q = r^2.",
+      "static_imports": [],
+      "sha256": "0b40653ae1f9c3eaaf7922b30cb5f5fb1ff26ffa6daa61c94388667471079760"
+    },
+    {
+      "path": "research/paley-220-pair-spread-proof-profile.py",
+      "group": "rounds",
+      "round": 220,
+      "description": "Round 220 proof lane: positive-floor fixed points along the floor.",
+      "static_imports": [],
+      "sha256": "106555bcbd81b7155d0e5646c6a489c3e5cac32132d4d8d4ddf86100d05a8094"
+    },
+    {
+      "path": "research/paley-damped-coset-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay subgroup sign exclusions and the fractional-linear clique map.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "2849aa4c0053915c84b10fb53846d39d5e7f3c41550c82f26e2de1708b16a5ed"
+    },
+    {
+      "path": "research/paley-damped-majorant-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify delayed-window energy from a finite Abel activation average.",
+      "static_imports": [],
+      "sha256": "99a24a7c80952a286c2a21f9af89b9cf3e49fa26aeb492411af79c1a9391fe8e"
+    },
+    {
+      "path": "research/paley-damped-window-certificate.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Enclose the damped zero-floor energy at the prescribed window scale.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "3bc953c036100d7c7bc072f8de7107ac7414d3bffdb83c905f4f6583fe7c61ab"
+    },
+    {
+      "path": "research/paley-delayed-absolute-height-observation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify delayed height supports and replay their actual complement coefficients.",
+      "static_imports": [],
+      "sha256": "f2f3ef175564fe43d5b5a7b064ebbc80700063e118a89574b17e8d6ba4961ae3"
+    },
+    {
+      "path": "research/paley-delayed-affine-fiber-energy-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Compute the affine ratio profile of the actual clipped receiver form.",
+      "static_imports": [],
+      "sha256": "54147d9d977558485505686e2db757dc01e0fd5f12ab00a7e64dbedc45b5cb8c"
+    },
+    {
+      "path": "research/paley-delayed-block-contact-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the cross-block contact identities on the original credited orbit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "21f5173dc4212ada0db1a27ddff89be79a7a2f561c19151b1f8e0e08b9a9f42d"
+    },
+    {
+      "path": "research/paley-delayed-capped-credit-projection-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the exact removal of high-credit source coordinates on the delayed orbit.",
+      "static_imports": [],
+      "sha256": "ab98c37b817fc87c9b6373e349fbbc823ebf3c7bfebfa1ac2adc78e1c2a92427"
+    },
+    {
+      "path": "research/paley-delayed-centered-compression-filter-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the centered Jacobi cubic and the compensated energy certificate.",
+      "static_imports": [],
+      "sha256": "93bc377072d922e12f9f0de46d17a14658430804b7ba638a9221f3902460c52d"
+    },
+    {
+      "path": "research/paley-delayed-clipped-affine-groups-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay joint difference and affine-parameter bounds on credit tails.",
+      "static_imports": [],
+      "sha256": "35b056f356a1ff4c6786ff2be62a3ae4bb70e5971f0488b79ab35cf69941cb6f"
+    },
+    {
+      "path": "research/paley-delayed-common-sign-supports-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the common sign partition for the actual activation factors.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "bf690a26b8a39c09ec61dfb32332a0a90604215fd593809cfd4d4624e897f97c"
+    },
+    {
+      "path": "research/paley-delayed-common-support-gap-certificate.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify finite even, nonnegative Paley gaps on the actual window supports.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "cfce4999f13529b9711b821a9088e19bf2ec57cd062dae6276fb16904d5a7552"
+    },
+    {
+      "path": "research/paley-delayed-complement-observation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check complement formulas and compatible-band observation on real trajectories.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "511befd9ba9c421f8d6aade9c069da728e103ded453e13b9e49e82e89c49e284"
+    },
+    {
+      "path": "research/paley-delayed-covariance-products-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the prime-field product identities on the positive-floor orbit.",
+      "static_imports": [],
+      "sha256": "0d79ca3c90922d7bc634ff8709e3832933b0314102175bee5890b01a4c37697d"
+    },
+    {
+      "path": "research/paley-delayed-credited-velocity-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the activation acceleration budget and the exterior velocity comparison.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "936ab2159c889d2623ac82660a53ff266d69ad348150c5adea2343073913a9c1"
+    },
+    {
+      "path": "research/paley-delayed-cross-scale-activation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the cross-scale activation identities on positive-floor Paley orbits.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "79ecad4d8185524e7f8ad42a6a0bd79eee2294ac347ded833ae3d75b8bfa484d"
+    },
+    {
+      "path": "research/paley-delayed-curvature-credit-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the curvature formula using a balanced sum of the actual credit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "7f5f8f462806206219a7ff185ca04cf0406bfd57d231c6391d03c0bef68a29de"
+    },
+    {
+      "path": "research/paley-delayed-directional-lag-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check directional negative lags against the actual exterior credit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "98b5a3d7ebf30959c98e9f05b671e29476127a717d2151cc0a1ec3d3b9182dfd"
+    },
+    {
+      "path": "research/paley-delayed-endpoint-change-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the negative endpoint energy and the signed gain-loss splitting.",
+      "static_imports": [],
+      "sha256": "437ca0759fa333df642f9b5872d2973a28d81e558bc3d7a02d72d1199adc9501"
+    },
+    {
+      "path": "research/paley-delayed-filtered-prefix-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the filtered-prefix contact identity inside the original horizon.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "d2ec4cae53afe2f5a1838e1063889ccfb84de34547d664e280b9165ccd6f3221"
+    },
+    {
+      "path": "research/paley-delayed-four-shift-dilation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay a Fejér band chosen from the original credited receiver.",
+      "static_imports": [],
+      "sha256": "cf6076789acdae502b912dd77e85878ffa4fb39416c4fbf2303365128466708e"
+    },
+    {
+      "path": "research/paley-delayed-frozen-root-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Compare full root response with the response of a frozen tangent.",
+      "static_imports": [],
+      "sha256": "68e967262afb3bf2f5971d56d9baa87e10b1257efe9d2fd17a5c5b8fffc5b8ef"
+    },
+    {
+      "path": "research/paley-delayed-full-credit-sign-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the full-credit margin, cyclic sources, and exterior threshold sign.",
+      "static_imports": [],
+      "sha256": "54ddd2ee5a0f6f20bbeacc8be1eef84a05eb062cc2770156bf5c0feb46f15198"
+    },
+    {
+      "path": "research/paley-delayed-instantaneous-gap-certificate.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify a gap threshold on instantaneous supports at the two horizons.",
+      "static_imports": [],
+      "sha256": "4a3dffaabaa07b508f262f1a46c35355b7334728e472d8b134e1a40210d52ced"
+    },
+    {
+      "path": "research/paley-delayed-intermediate-root-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify the rooted ridge column and its negative part on high opposite sites.",
+      "static_imports": [],
+      "sha256": "80fba939d55ff3c8c22decaec2b2427bf718f8b014a74f35f6b808aca4d0735b"
+    },
+    {
+      "path": "research/paley-delayed-low-height-transfer-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the early mass cap and the two height cuts on the credited orbit.",
+      "static_imports": [],
+      "sha256": "42662862bedebd8eb202d2bccd12df3b838d10dd359dda0c7f215690cf3a20cf"
+    },
+    {
+      "path": "research/paley-delayed-masked-budget-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the finite-prefix dual and masked budget on the actual delayed orbit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "63cf3186535e473a383c4708f4dee6d9fcae7cbf2cd7e0193565f790d99e4262"
+    },
+    {
+      "path": "research/paley-delayed-mixed-difference-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the centered mixed difference law on the original credited orbit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "dda76ded0259949ca3668a83a9454219d87b84eb3112fb9cda36163bb3a3a0f4"
+    },
+    {
+      "path": "research/paley-delayed-mixed-spikes-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the mixed difference identity after deleting exceptional shifts.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "b408906a901bc6a6143839a63de5490b310b84b3465ec6453878795fcd8485e4"
+    },
+    {
+      "path": "research/paley-delayed-negative-parity-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the negative activation parity convolution and its credited hinge.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "2d5801b3bbd283c91fe1c4c1550144d65e0b5a3b8d5dab2bb92591bf54786357"
+    },
+    {
+      "path": "research/paley-delayed-negative-square-pairing-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the negative-sector clipped-square pairing on actual credit tails.",
+      "static_imports": [],
+      "sha256": "2356a11705df1ccdcee9e7480974a9440f045c1b4d9bc33d57cb2341dd1b05e8"
+    },
+    {
+      "path": "research/paley-delayed-output-interior-occupation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay interior occupation and the projected endpoint flux on fixed outputs.",
+      "static_imports": [],
+      "sha256": "fd5550b14094eaff52b3b6615422f7a4529511b59357ca03b3a8e74f2143754d"
+    },
+    {
+      "path": "research/paley-delayed-paired-root-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the paired constant response and certify the rooted observation.",
+      "static_imports": [],
+      "sha256": "22815cb47aa62b9d263ad25bcef0b6b60cfcb71c7ddb76fdc4c2038da89c8076"
+    },
+    {
+      "path": "research/paley-delayed-passage-blocks-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay signed exterior block flux using first and last near-zero visits.",
+      "static_imports": [],
+      "sha256": "079b67f6d4c0421d8d72f0c997879f7278febc1838aa43710db11f4648fa3e96"
+    },
+    {
+      "path": "research/paley-delayed-passage-current-negative-probe-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the current negative probe and its exact exterior flux.",
+      "static_imports": [],
+      "sha256": "3a8c7122b98cfeb940e92fc572607252d76f9b0f9a034c6b012abd12a1737226"
+    },
+    {
+      "path": "research/paley-delayed-passage-displacement-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the exterior flux using only bulk negative-activation displacements.",
+      "static_imports": [],
+      "sha256": "10fbd652c1c0bb2426005910b634ea71738f784c20a4e65499e4b6efe44cf1cf"
+    },
+    {
+      "path": "research/paley-delayed-passage-exterior-balance-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the positive-sector balance and the exterior height and credit cuts.",
+      "static_imports": [],
+      "sha256": "799b1284fc6da8437a4ba0132b1a2e27bf04570bac62205631584101c92b3800"
+    },
+    {
+      "path": "research/paley-delayed-passage-fixed-exterior-split-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay both sides of one spatial cut at every charged time.",
+      "static_imports": [],
+      "sha256": "0519a662043907852f36d994f2b86089293dce6e3ccad83b840be35dcac6d688"
+    },
+    {
+      "path": "research/paley-delayed-passage-gram-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the double Jacobi transport and its common translations.",
+      "static_imports": [],
+      "sha256": "6699952043159fd9090113eccf2071fde445f4032e1de92f2b4cdfdf178bf766"
+    },
+    {
+      "path": "research/paley-delayed-passage-large-coefficients-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the joint witness sum for large entries of nested Jacobi Gram matrices.",
+      "static_imports": [],
+      "sha256": "4363b3c9fdfdb4a4a4ec98eba7054a10a1256d8c398b234b81e4b9dbff54dac7"
+    },
+    {
+      "path": "research/paley-delayed-passage-localized-debit-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the localized endpoint source and its centered spatial split.",
+      "static_imports": [],
+      "sha256": "2363707c504a9ed013b2be5a4d60ccc589c469ab5665ecf6d9c8f62d0139195b"
+    },
+    {
+      "path": "research/paley-delayed-passage-nearby-negative-cut-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay lag-loss source cuts in the centered exterior comparison.",
+      "static_imports": [],
+      "sha256": "247c3d8815bf008d3c7cf7a7dc0f68ae469211a086c7a14825f7bce2767b10a8"
+    },
+    {
+      "path": "research/paley-delayed-passage-positive-sector-height-cap-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the positive-sector interpolation of high input sites.",
+      "static_imports": [],
+      "sha256": "00bbf0ff5987fdc14cdfeee628a5068ed7bfaeac10c27eda7e8fa42be89dc93b"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-averages-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay same-window averages, convex growth, and their switching debit.",
+      "static_imports": [],
+      "sha256": "07e42326637cceebf82bdc6e420b370a23282c3de9df16da98209ebf5bef756e"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-common-sector-mask-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the common two-block mask and its compressed-sector identities.",
+      "static_imports": [],
+      "sha256": "c31553bbc08b132f11a8eaed674ce4d7f15d72fff682e67eb575208152858ca8"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-cubic-twists-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the twisted cubic identity and its actual short-block comparisons.",
+      "static_imports": [],
+      "sha256": "4823588a6029c7fc90b36afe2a4c5ad3300164934aba55146879cb11e2425386"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-double-distinct-sixth-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Compare the physical and positional collision deletions on small prime kernels.",
+      "static_imports": [],
+      "sha256": "5ca2fd584bab7e0bc5b429a5198e82ff58b70d242a67b9c116b70b09f9e3f55a"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-dyadic-endpoints-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the dyadic receiver endpoint identities on actual negative states.",
+      "static_imports": [],
+      "sha256": "5d79ed69717ed6ef8ed6d21b3b12458fbe31f498c607547fc8bdc2bf1cbdf86b"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-flat-fourth-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the flat receiver and source level sets on two actual short blocks.",
+      "static_imports": [],
+      "sha256": "1a5c9c3206c5c6fb764c12163ef56f08e523076c17b16628594f63fe620083cb"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-growth-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay receiver growth, fixed-support exterior separation, and lag cuts.",
+      "static_imports": [],
+      "sha256": "ff9c59895a2afeda0fd70606e517a9e10b9396aa4f7ab26de05e206e4fe6d117"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-lag-covariance-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the aligned lag sector and signed time-covariance identities.",
+      "static_imports": [],
+      "sha256": "79f5c18fe2443962606fb026acfdfac14dd77549df247299f45b8fe782ad1fd7"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-mask-translations-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the translated common receiver mask on the positive-floor orbit.",
+      "static_imports": [],
+      "sha256": "ed6d46ac816f06b187135c7a37772589169a131ce8544923b1f2d9ddd2d40f93"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-nearby-time-modes-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay near-diagonal temporal localization and spatial deletions by time mode.",
+      "static_imports": [],
+      "sha256": "db3dca8cf24c80516a4b1dd2a6d2474e56ad0fcffe339579b7075d26fdc4e3d8"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-negative-resolvent-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the exterior negative-source identity on the actual paired probes.",
+      "static_imports": [],
+      "sha256": "5b6fba21689e73e7353030803f21746dbf2e918858443e31e69bc9798224157e"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-packet-gram-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the Gram and dilation identities on packets from the Paley orbit.",
+      "static_imports": [],
+      "sha256": "75ae3a8ae1e9ab6efafa93c2ad42eba47b50be08de056a248b140d2ccc2f037a"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-paired-persistence-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the shifted loss, joint mask, and persistent receiver recurrence.",
+      "static_imports": [],
+      "sha256": "08b3648a53efc1a78491a3576b4dbd71cc1be37841476fd40fc5c81c596bfba6"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-paired-probes-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the common and matched probes on the original positive-floor orbit.",
+      "static_imports": [],
+      "sha256": "66e345a06aa94c461fc3b75d51986a74ce1269e02d747429d76610482b13cee2"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-resonance-relations-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Enumerate common-product frequency slices on small prime Paley kernels.",
+      "static_imports": [],
+      "sha256": "b4a342b96013a600c9789e3b758b8930818da8b6032203db7e59ebc25b4adaca"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-short-block-resolvent-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the short-block overlap, joint height cuts, and fixed receiver inverse.",
+      "static_imports": [],
+      "sha256": "ae085f657f4eccbf8e3faf64228a0a5dcba5d744b642476bd2720dd305586f7a"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-six-shift-cubic-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the complete sixth-moment decomposition for actual receiver pieces.",
+      "static_imports": [],
+      "sha256": "2c3103839fab1c4b17a6aa17e2c79704059f9b6ec2f9ff4cd0568fc8477c6772"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-source-correlations-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay paired spatial correlations of the signed short-block sources.",
+      "static_imports": [],
+      "sha256": "8b56063dcea94f1194a42f32404cab326793c50f4a7b50b93a00c39d2a2e4d5f"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-spatial-band-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay endpoint subtraction, blockwise spatial cuts, and localized Fourier power.",
+      "static_imports": [],
+      "sha256": "9154421aabf79645706798933fe90bbf3ed4968b8a06d111be4ba968c3446d4a"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-static-diagonals-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the capped representative and complete physical-diagonal multipliers.",
+      "static_imports": [],
+      "sha256": "3d4500dcd9392a1e14b364b14781b16104b07c11bb5edf5f13cc9a4fb7ef95c3"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-synchronized-loss-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the dyadic comparison, the lag loss, and the synchronized source cut.",
+      "static_imports": [],
+      "sha256": "6d3c03ab675c66dc55474d734a854ceb59784b21fd553acec597a2d09131411e"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-time-band-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay positive smoothing and the signed temporal band on the credited receiver.",
+      "static_imports": [],
+      "sha256": "cf355d5f08e20cd966564473942714e0b300e718d6d6da64c395b9fda02c76b2"
+    },
+    {
+      "path": "research/paley-delayed-passage-receiver-unaveraged-cubic-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the unaveraged signed cubic on the actual two block means.",
+      "static_imports": [],
+      "sha256": "9b7e57e039b7e302dca94f063b09f607ac71e43abe4e98f52d1c166d70ac9c31"
+    },
+    {
+      "path": "research/paley-delayed-passage-static-cross-sector-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay disjoint outputs and opposite Paley sectors on the endpoint orbit.",
+      "static_imports": [],
+      "sha256": "db4a91c4300011fed520be51ed3875d8fc5828ad8df6c16b6b02dec0fafa985e"
+    },
+    {
+      "path": "research/paley-delayed-passage-static-endpoints-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the static endpoint reduction on the delayed positive-floor orbit.",
+      "static_imports": [],
+      "sha256": "8eec67edbada0e8babf4c020a736bddede637ad49b159950a65ef43cfd3ec8c7"
+    },
+    {
+      "path": "research/paley-delayed-passage-static-relations-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the signed endpoint displacement and relations on a static mask.",
+      "static_imports": [],
+      "sha256": "aef3469ca12bfa3fca6fb91fc522ccaa9bd20a470c8478882330f44e685a9a0e"
+    },
+    {
+      "path": "research/paley-delayed-passage-static-velocity-obstruction-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check synthetic spatial witnesses and their two one-step Paley speeds.",
+      "static_imports": [],
+      "sha256": "3e707e66b2f0b6c356e0406f39b4edecc6845748f01bce7ea931e36984aee85b"
+    },
+    {
+      "path": "research/paley-delayed-passage-temporal-band-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the endpoint band of the actual high relative-credit activation.",
+      "static_imports": [],
+      "sha256": "f3cda9ca7154a7601e388ac05e42fbd9688590012efac44cfee289ad5569ac6b"
+    },
+    {
+      "path": "research/paley-delayed-passage-two-row-contrast-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the two-row selection with the nearby-negative transport penalty.",
+      "static_imports": [],
+      "sha256": "f323e3acfba2a5fe1103282dfe116e5a0956bf07a113f367cfea8fc575a3e4f6"
+    },
+    {
+      "path": "research/paley-delayed-passage-velocity-gram-cutoff-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the velocity interpolation and the weighted Gram cutoff.",
+      "static_imports": [],
+      "sha256": "997a47dbaed94cf19076666e65f972b25daa488b209bd638025cf4ed88cbcc15"
+    },
+    {
+      "path": "research/paley-delayed-passage-zero-floor-sampling-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the joint zero-floor and time-sampling reductions.",
+      "static_imports": [],
+      "sha256": "bae57e3c50712a33b77b203367259133824610b074bfb5cdd9f61517e9a943fb"
+    },
+    {
+      "path": "research/paley-delayed-persistent-affine-output-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the persistent output mask and its exterior time evolution.",
+      "static_imports": [],
+      "sha256": "4f757f75d40f769b028ddd409515be071e832d191f7b2b59fe85fc21b27939d1"
+    },
+    {
+      "path": "research/paley-delayed-persistent-endpoint-split-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the persistent gain, decline and common rows of the delayed orbit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "cd958d1e532f05cdc3f7660e9e43ac97b45ca0e80f0e32b5a622510334287781"
+    },
+    {
+      "path": "research/paley-delayed-pooled-complement-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Enclose overlapping-window masks, pooled gaps, and excess on added sites.",
+      "static_imports": [],
+      "sha256": "cb53cbdc47f1accafb0478195af8732dc95f9bed1db3e9bb950fd81603de4a1d"
+    },
+    {
+      "path": "research/paley-delayed-prefix-record-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the cumulative activation, prefix record and actual credited hinge.",
+      "static_imports": [],
+      "sha256": "2dd8365a09eb7a79d6bd9adb4604000767a633f5f8f1c8b9c409211835fa68ba"
+    },
+    {
+      "path": "research/paley-delayed-receiver-fourth-moment-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Measure distinct-shift fourth moments on the actual credited receivers.",
+      "static_imports": [],
+      "sha256": "f2ac7e94e19df97bc1062c51bcb677014137db705de06d31e3e4b969fbe7cdbf"
+    },
+    {
+      "path": "research/paley-delayed-root-band-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify the contribution near the damping width in the rooted observation.",
+      "static_imports": [],
+      "sha256": "8bbd3d682b33850f9eec0536ec691199a4f17e22b0594d8250f7de123a99b9e6"
+    },
+    {
+      "path": "research/paley-delayed-root-response-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the root response on the near-zero space left by pooled observation.",
+      "static_imports": [],
+      "sha256": "49be0e0411df3214f1e65ff29671a422bad89b12df216acc4010fb403a343bc3"
+    },
+    {
+      "path": "research/paley-delayed-schur-credit-tail-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the Schur projection and the same-threshold capped tail.",
+      "static_imports": [],
+      "sha256": "8b4fd3d819b50c4b0a6d84b9297cacb5a6b2564487bfa0f29bab2c5d53790beb"
+    },
+    {
+      "path": "research/paley-delayed-schur-moments-and-source-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay Schur kernel moments and the opposite-occupation source deletion.",
+      "static_imports": [],
+      "sha256": "afefbf5beb91293c5d18f4b0d59117779794c4ca6e9e42a0009c44858a60e1ae"
+    },
+    {
+      "path": "research/paley-delayed-schur-simple-paths-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the finite Jacobi path expansion on the actual charged window.",
+      "static_imports": [],
+      "sha256": "baa0a406ace610a261c9180473d3a48780c57311c189d98b9889fa7bc3b35292"
+    },
+    {
+      "path": "research/paley-delayed-sector-saturation-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the common sector coefficients of the two actual activation windows.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "c0d1efb932e93c4c9c04e162f5c45745d19d5fd6ced8d4e8dfa8b57b04774589"
+    },
+    {
+      "path": "research/paley-delayed-shifted-covariance-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check shifted covariance identities on the orbit and a prescribed Paley mode.",
+      "static_imports": [],
+      "sha256": "e7f4fa78fda715719fe96e946052d1f3f7c07ba511ae49ce733227ac94c31fde"
+    },
+    {
+      "path": "research/paley-delayed-signed-window-differences-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the signed difference test and its diffuse Paley model.",
+      "static_imports": [],
+      "sha256": "e28c9695df8319343e0b14aa60b208adbe8753c107dd02107c9bebd6f9415a52"
+    },
+    {
+      "path": "research/paley-delayed-stationary-credit-difference-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the stationary subtraction in the original delayed credit.",
+      "static_imports": [],
+      "sha256": "6eac345b4107e1d8c2e13fd2fa8f8343f27d7015fca2162b0a083686916e2a1f"
+    },
+    {
+      "path": "research/paley-delayed-stationary-phase-credit-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the mixed-floor stationary loss on the original credited window.",
+      "static_imports": [],
+      "sha256": "9661ff65e235ab13d91df3de18ef87dee02f1e425771c0df8737fbac06595f5e"
+    },
+    {
+      "path": "research/paley-delayed-stationary-root-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the centered root resolvent on the damped zero-floor sign partition.",
+      "static_imports": [],
+      "sha256": "464eed65b3ac5aed4c2752305f93a783a46eda7affffe2e85964c4062c6d353f"
+    },
+    {
+      "path": "research/paley-delayed-temporal-modes-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the lag bound and finite cosine covariance on the actual orbit.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "e5c61cfd78b3be7efa9eb7ef8014a6e06bc7dcef2ae555a1841e5c55510bfb3c"
+    },
+    {
+      "path": "research/paley-delayed-terminal-flat-fourth-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the terminal pairing and the four-slot frequency collision completion.",
+      "static_imports": [],
+      "sha256": "7b37e0e8d9cd46775b6b89423c0c40cca4c742a61a49dad9653efaf1c6830077"
+    },
+    {
+      "path": "research/paley-delayed-terminal-fourth-ratios-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the relative-frequency factors and cross-pair completion on prime kernels.",
+      "static_imports": [],
+      "sha256": "f15234f55ded817577d46df95a123268bd0d68011421d158dbbf1d51dd308a5b"
+    },
+    {
+      "path": "research/paley-delayed-terminal-ratio-credit-pairing-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the full-credit pairing against an actual early or late mean.",
+      "static_imports": [],
+      "sha256": "192f6614115431771e8e13f9e43c9099eb564474a327455e076c125e3bc456a7"
+    },
+    {
+      "path": "research/paley-delayed-terminal-ratio-mark-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the marked and bulk contributions to the opposite-sector pairing.",
+      "static_imports": [],
+      "sha256": "5726d538250a80e33602b492fd83c766277b4f9c76536a018228feed471ff172"
+    },
+    {
+      "path": "research/paley-delayed-threshold-covariance-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Evaluate the genuine shifted covariance at all receiver breakpoints.",
+      "static_imports": [],
+      "sha256": "7cf708dbea2822963cb0aeb6f1b57f5fa8d52056965cf3baca1451f21f22912e"
+    },
+    {
+      "path": "research/paley-delayed-velocity-frequency-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the time-mode bounds on the original credited receiver.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "ad3d427d3988c1feebc696bef45008bb682b135a4ddc92197494f10443609200"
+    },
+    {
+      "path": "research/paley-delayed-zero-floor-curvature-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the velocity budget and zero-floor comparison on the actual receiver.",
+      "static_imports": [
+        "square_control.py"
+      ],
+      "sha256": "38479dc04cbd7cde6351b82b0ec8a58567584495ed48e29347ef08be89f858cb"
+    },
+    {
+      "path": "research/paley-signed-defect-bad-square-growth-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check finite phase growth and enumerate the refined split moments.",
+      "static_imports": [],
+      "sha256": "638a7f1fb41c1cfe29a78443e3746710c103369dd013ede3fd8a03e73a7210b4"
+    },
+    {
+      "path": "research/paley-signed-defect-complement-shifts-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward checks of the translated positive-complement escape.",
+      "static_imports": [],
+      "sha256": "d93e728654b029e9ad15d81f41c9ce4ff7e2f4164677452d56f5935d8817f86c"
+    },
+    {
+      "path": "research/paley-signed-defect-contact-resolvent-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the complementary support inverse on the pinned numerical contacts.",
+      "static_imports": [],
+      "sha256": "f1257cadd2fe5ed46cfb2696520ac9a83ba7da4576bedbbe5fc4b18b6a187dcb"
+    },
+    {
+      "path": "research/paley-signed-defect-contact-transport-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the cross-offset and disjoint-transport identities on numerical contacts.",
+      "static_imports": [],
+      "sha256": "2cdc28386114d90713e04f3926de45c4107204257827c60469d568c3dfc0d889"
+    },
+    {
+      "path": "research/paley-signed-defect-coset-mark-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the coset projection and the wrong-sign test on R221 contacts.",
+      "static_imports": [],
+      "sha256": "b1d198efb05dc82c5a1e3470987407fc0e8531b21721ed00d4a25d90db844c85"
+    },
+    {
+      "path": "research/paley-signed-defect-coset-offset-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the linear coset repair and the finite order-three obstruction.",
+      "static_imports": [],
+      "sha256": "2103c01e42f925f217f4bf661b2b566b0d2f0df6039845a9e071c0bce2f8e9cc"
+    },
+    {
+      "path": "research/paley-signed-defect-critical-coset-rounding-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the exact-sector rounding of a concentrated frequency coset.",
+      "static_imports": [],
+      "sha256": "fffbee99c3c6114bb2a8d023c003b93f7b6b46a8ac93fd6f10c693ebf4853d33"
+    },
+    {
+      "path": "research/paley-signed-defect-endpoint-gram-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify both endpoint rows and replay their weighted Gram bounds.",
+      "static_imports": [],
+      "sha256": "7d3a40bd145e6e5c08edaebabf59b03d734b2458cfbc70a1d4d06a2f64fc7a1f"
+    },
+    {
+      "path": "research/paley-signed-defect-endpoint-prefix-certificate.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify the first fixed-support interval of the actual contact at p=997.",
+      "static_imports": [],
+      "sha256": "5c778bb0b406fc5b467c6d9993dac60c877f377352ea09a99aed77f49263724b"
+    },
+    {
+      "path": "research/paley-signed-defect-exterior-negative-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward replay of the negative exterior sample and the repair bound.",
+      "static_imports": [],
+      "sha256": "ff9d3dc4c5d4689d374098d1f9d66bd62beaf6aa65738e38cb2cf1647e7c685a"
+    },
+    {
+      "path": "research/paley-signed-defect-exterior-spread-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify the weighted negative level set for a finite orbit split.",
+      "static_imports": [],
+      "sha256": "c56ff557a08ba040980669971a96264e8683167f28701c9bacccf515edc205a4"
+    },
+    {
+      "path": "research/paley-signed-defect-fejer-returns-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the finite inverse-energy formula and marked renewal at p=997.",
+      "static_imports": [],
+      "sha256": "a638b412a1696bda2213334aac1c8ed9d186d80766e32c31582eaa12ebdf0f1e"
+    },
+    {
+      "path": "research/paley-signed-defect-frequency-references-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay weighted frequency reference bounds with two exact endpoint rows.",
+      "static_imports": [],
+      "sha256": "bf4216e880dba2d07ab6fab1d0312bc6e01517b3a668cb296c9ca0012c5640f8"
+    },
+    {
+      "path": "research/paley-signed-defect-high-mode-ratios-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the pointwise opposite-ratio formula and its root-free comparison.",
+      "static_imports": [],
+      "sha256": "71f7a9f86aa6563a8c5e92f2605af67d5213fb1b690f48a1d50fd1d0d79639fc"
+    },
+    {
+      "path": "research/paley-signed-defect-internal-external-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward replay of the internal and external opposite-ratio formulas.",
+      "static_imports": [],
+      "sha256": "2d3a71c53ec935dd150ba25c7fd3f65b39c7dcf7de19b240d14c2fa8fae53999"
+    },
+    {
+      "path": "research/paley-signed-defect-joint-mask-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward replay of the two-cutoff overlap and complementary samples.",
+      "static_imports": [],
+      "sha256": "00cd4afd2c08973821b4a1b8d2f639a6af223dc42e8cd1e86d0948bb97f5363e"
+    },
+    {
+      "path": "research/paley-signed-defect-mixed-convolution-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward checks of the mixed convolution on actual R221 contacts.",
+      "static_imports": [],
+      "sha256": "fb9c41330b78e83a537dafd6758577a3abd161a9907ab97ba615f5f1de6a5fb9"
+    },
+    {
+      "path": "research/paley-signed-defect-orbit-thinning-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify one inversion-orbit split at each exact endpoint at p=997.",
+      "static_imports": [],
+      "sha256": "1aa2450d24b2ca5a88aaec4dfbc870aec20afd770ca197d5248c099b56c3e4f3"
+    },
+    {
+      "path": "research/paley-signed-defect-overlap-height-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the pointwise dip allowance and the signed early Fourier mask.",
+      "static_imports": [],
+      "sha256": "635ad1bb9b3d9fdb3f64343295fc5496aae69aa7e269df22884878c7e7e2dcf0"
+    },
+    {
+      "path": "research/paley-signed-defect-physical-overlap-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the pointwise forward overlap identity on certified R221 rows.",
+      "static_imports": [],
+      "sha256": "8ff06303e4b973658000b8656beeb9c266a509031cddc11dcbf01586f598b484"
+    },
+    {
+      "path": "research/paley-signed-defect-product-relations-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the weighted product and ratio tests on outward contact intervals.",
+      "static_imports": [],
+      "sha256": "3e518d3e6ebf6688db03581fd53223a5f010da850f7f3b07cfaad0d1ab1df4ac"
+    },
+    {
+      "path": "research/paley-signed-defect-profile.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Enclose the fixed-mean Euclidean defect below actual theta endpoints.",
+      "static_imports": [],
+      "sha256": "f24e17197e35b6ceee847b9016bc86dbe9c73f11cc0b20857dd80b39d49a3d9d"
+    },
+    {
+      "path": "research/paley-signed-defect-support-exit-certificate.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify nonnested optimal defect supports for both signs at p=997.",
+      "static_imports": [],
+      "sha256": "1c38a52714c61b1cb209e9354f9f72d49d1bc7f341fb12d9aa1bccd83dae6435"
+    },
+    {
+      "path": "research/paley-signed-defect-switch-law-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Certify that the actual rooted inverse can increase with offset at p=997.",
+      "static_imports": [],
+      "sha256": "b6d4bcc0a2f0aa55a307d677536068dc480b703f2134949bf9400373a394406c"
+    },
+    {
+      "path": "research/paley-signed-defect-two-offset-mixed-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Outward checks of the fixed-receiver test and corrected convolution powers.",
+      "static_imports": [],
+      "sha256": "52a7df22f45cefcae0ed75ab602ff9c803e4da7c501bb2ce7d77b9d089c673b2"
+    },
+    {
+      "path": "research/paley-signed-defect-unmarked-returns-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Check the unmarked constant sampling on two certified support intervals.",
+      "static_imports": [],
+      "sha256": "2502a858b6614e855e0e45d13489b91552ed34ce423eec19e3bd61293704c144"
+    },
+    {
+      "path": "research/paley-signed-defect-weighted-sampling-check.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay the weighted complementary sampling identities at p=997.",
+      "static_imports": [],
+      "sha256": "9a5d26292cea818e673ceed2e2d733d1d2aa6643f588ff52f2a7f9855482cc48"
+    },
+    {
+      "path": "research/paley-uncapping-cap-loss.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Propose or verify rounded finite witnesses for an off-root Fourier cap.",
+      "static_imports": [
+        "theta.py"
+      ],
+      "sha256": "ed6dce823ebf32239b2b264ffe09c92e414d89cc5561be8f2f895eeda61a31e8"
     },
     {
       "path": "research/parallel-activation-26.py",
@@ -2519,12 +6558,28 @@
       "sha256": "35e9eb661b45b161503416a7f8c3581db869b12a701556ed393243a0ed5322fa"
     },
     {
+      "path": "research/prior-minority-101-check.py",
+      "group": "rounds",
+      "round": 101,
+      "description": "Replay the projected prior and minority identities on the actual cold path.",
+      "static_imports": [],
+      "sha256": "814c3a15f55e971041eef7af50dfe13e5c23341e39342436f80388277006ff65"
+    },
+    {
       "path": "research/quadratic-mark-42-check.py",
       "group": "rounds",
       "round": 42,
       "description": "Exact compact-probability checks for the quadratic marked bound.",
       "static_imports": [],
       "sha256": "a2a7b69eeb3233c51f7d4fdc21c90a7a0af210412286afe08f6c21818349d552"
+    },
+    {
+      "path": "research/quotient-soft-100-check.py",
+      "group": "rounds",
+      "round": 100,
+      "description": "Outward trial comparison after an exact signed autocorrelation repair.",
+      "static_imports": [],
+      "sha256": "0b7469b2b6e0af419bb33006ef022b79e5a007c949542d8105b1d99a5260d49c"
     },
     {
       "path": "research/rank-four-arithmetic-56-check.py",
@@ -2603,6 +6658,22 @@
       "sha256": "f2f18d62378aaa42e7ef307f7d0ebb99dcac9adc26f97846c478f5cb8d09ced4"
     },
     {
+      "path": "research/rotated-cap-93-check.py",
+      "group": "rounds",
+      "round": 93,
+      "description": "Outward validation of the genuine rotated cap at one small complex floor.",
+      "static_imports": [],
+      "sha256": "bca6ca4e93db31c4b2f6410bd2446fc6af61f3603d471deb10a0a6cfcda3288a"
+    },
+    {
+      "path": "research/same-floor-97-check.py",
+      "group": "rounds",
+      "round": 97,
+      "description": "Outward arithmetic for the height-100 nominal same-floor reflection.",
+      "static_imports": [],
+      "sha256": "b8e4e97965fbeb4195ec7861a54cb9d47b1cb68d1a5d6295fc6edddd80dec684"
+    },
+    {
       "path": "research/scalar-seed-25.py",
       "group": "rounds",
       "round": 25,
@@ -2624,6 +6695,14 @@
       "sha256": "645b582b150b0e576cbcb65cbfb5bc3e137bc5bd8947ca580f1c601017d4ab3f"
     },
     {
+      "path": "research/schur-newton-99-check.py",
+      "group": "rounds",
+      "round": 99,
+      "description": "Outward scalar margins for the rotated, erased Newton first hit.",
+      "static_imports": [],
+      "sha256": "170c771bbee628eab0408b6c2c57228df784dc369c5cc5594410123e3736ee15"
+    },
+    {
       "path": "research/seed-majorant-47-check.py",
       "group": "rounds",
       "round": 47,
@@ -2638,6 +6717,14 @@
       "description": "Exact determinant-weight moment tables for the shifted rank-seven and eight factors.",
       "static_imports": [],
       "sha256": "03504955e5b94d94c1f4957a77c3a9c97bf43d3f43d6daa8c7130ce24cdc4081"
+    },
+    {
+      "path": "research/shifted-resolvent-96-check.py",
+      "group": "rounds",
+      "round": 96,
+      "description": "Check the translated-column rate and interpolation arithmetic against R82.",
+      "static_imports": [],
+      "sha256": "ee8bf4098208b88b9f4c86cd2c07738d71032a0a5d462de583e365d4c79ef84f"
     },
     {
       "path": "research/signed-compact-60-check.py",
@@ -2784,6 +6871,18 @@
       "sha256": "f13955a15a9bf20704fd4db980ec98b9a6ee9ec8593bc82b2d993227acee0d2c"
     },
     {
+      "path": "research/weighted-adjusted-cap-sweep.py",
+      "group": "rounds",
+      "round": null,
+      "description": "Replay a floating-point sweep of the round-117 stationary-weighted excess.",
+      "static_imports": [
+        "poisson_weights.py",
+        "smoothing.py",
+        "theta.py"
+      ],
+      "sha256": "f656ec57891600963da717a718e522b95c48669c0287dc8ec3e2394197da1707"
+    },
+    {
       "path": "research/weighted-arithmetic-57-check.py",
       "group": "rounds",
       "round": 57,
@@ -2824,12 +6923,58 @@
       "sha256": "6193640c0ba798673b41a2ebf9025023eed00d888b576fa53727915ad69404e3"
     },
     {
+      "path": "scripts/brain_rotation.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Reserve one desktop-chat handoff per Paley coordinator, then register its successor.",
+      "static_imports": [
+        "scripts/brain_watchdog.py"
+      ],
+      "sha256": "1659ec240c5c7b74b4dd8ed8e6d61aa8336603067f60c61f276b7a31190ee84e"
+    },
+    {
+      "path": "scripts/brain_watchdog.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Gate new Paley assignments against the registered coordinator and MacOps samples.",
+      "static_imports": [],
+      "sha256": "415a237bb509445f12aee622ae2b322329c5cb9568ca1e4842b1174a408973bf"
+    },
+    {
+      "path": "scripts/paley.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Browse and run published Paley Python tools without moving their source files.",
+      "static_imports": [],
+      "sha256": "e2d64bc6f30fa790b02b50a46e775338fc008c664d87262769750f9454cf61e7"
+    },
+    {
       "path": "scripts/research_index.py",
       "group": "maintenance",
       "round": null,
       "description": "Summarize acceptance records and maintain the research navigation page.",
       "static_imports": [],
-      "sha256": "096af16e7a73b2db6a3cb88594e83dd92faa2f1a4db5775dfa81430b84e083e9"
+      "sha256": "bfb0e3a20ffb840eee341e3acb07e00b9cd68d7be39079817e47f6e032e46d20"
+    },
+    {
+      "path": "scripts/round_review.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Record proof-plan changes and export justified research missions.",
+      "static_imports": [
+        "scripts/research_index.py"
+      ],
+      "sha256": "878cf697fba155cb272f8327bc7cc7c855d8083b1addbf277a6180bd12ce81e0"
+    },
+    {
+      "path": "scripts/shared_obligations.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Capture launch evidence and summarize prospective shared-obligation reviews.",
+      "static_imports": [
+        "scripts/round_review.py"
+      ],
+      "sha256": "d88dbd715cb06cbe747fa788aeca66d138de6ba18ec6c2d7abd59115917669f2"
     },
     {
       "path": "sensitivity.py",
@@ -2979,6 +7124,40 @@
         "theta.py"
       ],
       "sha256": "e1624e2b09183fad7d3d1c7c32d2f75b05d689382f90ecfb4ae63dc46b1acf4a"
+    },
+    {
+      "path": "tests/test_brain_rotation.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "",
+      "static_imports": [],
+      "sha256": "b34fef304ef3375d29d7c85e655dddbd8235758d0b752941ab7da91a43b000e8"
+    },
+    {
+      "path": "tests/test_brain_watchdog.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "",
+      "static_imports": [
+        "scripts/brain_watchdog.py"
+      ],
+      "sha256": "9dbe26d901071b4abce2b1f6b2715c00c7faf40dbd58daad197993289030e4de"
+    },
+    {
+      "path": "tests/test_python_tools.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Exercise the published-code boundary and transparent program launcher.",
+      "static_imports": [],
+      "sha256": "1de5a2e6d134edaade40f6ff5a5d0c53b055acac54948435e78b06019c3d0d9e"
+    },
+    {
+      "path": "tests/test_round_review.py",
+      "group": "maintenance",
+      "round": null,
+      "description": "Test coordinator assessments without changing any real research files.",
+      "static_imports": [],
+      "sha256": "4b703e1d51d7520df1d0882e3c1ceac340beaa45003a8ebfc489a205779b2139"
     },
     {
       "path": "theta.py",
