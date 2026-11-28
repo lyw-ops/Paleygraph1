@@ -1,0 +1,69 @@
+{
+  "round": 221,
+  "dispatch_status": "Independent review passed for the original R221 derivation. The continuation remains inconclusive on S⁻ and identifies the conditional matched-contact interaction and residual at the zeros of the complementary row.",
+  "coordinator_chat": "01a221b6-d4b2-75b0-9ebe-efcd1d92486e",
+  "coordinator": {
+    "path": "coordination/round-220.json",
+    "sha256": "03cf32309a422466980c937f4973d49ba4635d3330ee7974563ced095b2540c8"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-220-acceptance.json",
+    "sha256": "fe48291c8c7115817be1f903f7f93de5cab78e48eedf477a721970c38f58de9a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-221-before.json",
+    "sha256": "ef77a250b1cdb661dba9e69d4319f3c660b53cefa2d6cce986de87b5902039e0"
+  },
+  "lanes": [
+    {
+      "call_id": "static-signed-defect",
+      "candidate_id": "cand:static-signed-defect",
+      "started_utc_epoch": 1795862486.297646,
+      "execution": "Direct work by the coordinator in chat 01a221b6-d4b2-75b0-9ebe-efcd1d92486e.",
+      "mission": {
+        "path": "coordination/missions/round-221/static-signed-defect.md",
+        "sha256": "977d202c41d37f29cbcaf23780be4c88c7ab1bf211bb6b8834eee09c013c60c8"
+      },
+      "brief": {
+        "path": "coordination/missions/round-221/static-signed-defect.brief.md",
+        "sha256": "6104ccbad45409b48c1863a0116f81eecef371709d9d569fe695a6e0ec08a3df"
+      },
+      "output": "research/codex-static-signed-defect-221.md",
+      "status": "Research pass complete, inconclusive on the target estimate",
+      "research_note": {
+        "path": "research/codex-static-signed-defect-221.md",
+        "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+      }
+    }
+  ],
+  "synthesis_checkpoint": {
+    "path": "coordination/checkpoints/round-221.md",
+    "sha256": "ccfbc7df5904a4cdbd9727a189f12f5a257803603329acb4fe2ebf3623617527"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-221-after.json",
+    "sha256": "88e85960023d36b6ce212159915921978c3ef830670a7db35ad4d984ca6a8e6d"
+  },
+  "independent_review": {
+    "reviewer_task": "/root/r221_independent_audit",
+    "reviewer_context": "Fresh agent given the frozen source packet without author context.",
+    "scope": "Original R221 mathematical derivations, and a subsequent check of the envelope, offset, matched cut, deletion and probability arguments in the continuation.",
+    "source": {
+      "path": "research/codex-static-signed-defect-221.md",
+      "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+    },
+    "source_packet_sha256": "4a1e90dcac633146114c1e105ac6e9465e441fc9d7833eee281c86933aa4aabb",
+    "report": {
+      "path": "research/gpt-independent-audit-221.md",
+      "sha256": "27893119979778aa9ba8189ae6ec208f74a6d632354fb21d75609b4db6c81b95"
+    }
+  },
+  "static_contact_continuation": {
+    "candidate_id": "cand:static-signed-defect",
+    "report": {
+      "path": "research/codex-static-contact-interaction-221.md",
+      "sha256": "91deb2f5198c25f73f2ac5283d909f76af822f5f4f5aa1626366b8c5a0394c9d"
+    },
+    "status": "Still open on the eligible primes. No new research route."
+  }
+}

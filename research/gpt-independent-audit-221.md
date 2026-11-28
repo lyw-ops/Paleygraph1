@@ -1,0 +1,20 @@
+# Independent mathematical review of R221
+
+The independent Codex reviewer was started in a fresh context with a frozen six-file packet. The reviewer verified all six SHA-256 digests. The audited note has SHA-256 7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31. This records the reviewer's findings as summarized by the coordinator. The review covers the mathematical derivations, with the finite numerical residuals outside its scope. [Audited research note](codex-static-signed-defect-221.md)
+
+## Verdict
+
+The quadratic dual and its equivalence with \(S^-\), the minimizing contact and translated pairing, the cut interaction and its disjoint-support extraction, and the artificial prime-kernel example all pass.
+
+1. **Dual and equivalence.** The uniform row is strictly feasible in the even primal affine slice. Each bulk entry contributes \(t(v_i)_-^2/4\) to the dual. If \(v_0=s>1\), scaling the linear and quadratic terms \(A+B\) gives \(A/s+B/s^2\le(A+B)/s\). Weak duality against the positive regularized primal value gives \(A+B>0\). This verifies the root-one constraint. Interpolation with the nonnegative row at zero offset gives \(F(d)\le(d/D)^2F(D)\) for \(0<d<D\). This supplies the reverse direction of the fixed-offset divergence test. For the static objective the cross-cone pairing is one, and the two root shortfalls are comparable to the product gap by \(r_+r_-=1\) and the endpoint bounds.
+2. **Contact.** The projected polyhedron of majorants has a unique closest nonnegative point \(b\). Stationarity gives \(P_{-\sigma}b=-\gamma P_{-\sigma}e_0\). Pairing with \(v\) gives \(\gamma(1-a/\sqrt n)=\|b\|^2+(a/\sqrt n)\|b\|_1\). At positive \(a<r_\sigma\) the defect is positive, so \(\gamma>0\) and the normalized contact \(u\) satisfies \(b=m u_{\rm bulk}\), \(mE=x-a\). The full real sector is translation invariant. Expanding \(v=(1+mx)e_0+q-mu\) and \(\langle u,u^{(h)}\rangle=\|u\|^2-\|u-u^{(h)}\|^2/2\) gives (1), including its sign and factor \(1/2\). The near-tie inequality holds uniformly over shifts for a given contact, with a coefficient depending on \(m\).
+3. **Cut transfer.** The first clip costs at most \(M\sqrt\lambda\,n^{-1/6}\) in the pairing, and the second at most \(\beta n^{-1/6}\). The sector identity costs another \(2M\sqrt\lambda\,n^{-1/6}+o(n^{-1/6})\). This verifies the coefficient of (2). The masked matrix has norm at most \(D\sqrt p/n\) for row and column degree \(D\). With \(\|w\|\,\|c\|=O(1)\) this gives the claimed deletion scale. Inversion-orbit coloring retains each surviving ordered pair with probability \(1/4\).
+4. **Artificial obstruction.** The Rademacher variance outside the removed sites is of order \(k\), with each variance \(O(k/n)\). Fourth moments and summation give exterior first mass \(\gg\sqrt{kn}\asymp n^{3/4}\). One of the two indicator inputs has exterior first mass of this order. Mean zero and coherence then give both exterior sign masses of this order. The largest \(O(n^{5/6})\) output sites retain \(\gg n^{7/12}\) first mass and give the stated \(n^{-1/12}\) lower bound. This verifies the example under the cut constraints alone. It violates the pre-split forbidden-sector bound: outside the input support \(2P_{-\sigma}w'=-Jw'-\sigma Kw'\), so its exterior first mass implies \(\|P_{-\sigma}w'\|_2\gg n^{1/4}\). The original upper bound for genuine clipped \(w\) is \(O(n^{1/12})\). A split has its own sector projection.
+
+## Clarifications for reuse
+
+The affine definition of \(F(d)\) extends to all real offsets in the exact dual. The positive-mean restriction applies to the local fixed-offset contact calculation. The affine slices are nonempty for sufficiently large primes since the mean-zero direction \(P_{-\sigma}e_0\) has nonzero root.
+
+The artificial example meets any fixed versions of the amplitude and mass caps in the cut test after a fixed rescaling of its input and, as needed, a fixed reduction of the number of output orbits. Its exponent is unchanged. It supplies no admissible affine row for the original defect problem.
+
+The review leaves both divergence on the eligible primes and a bounded-defect prime subsequence open.
