@@ -1,0 +1,380 @@
+{
+  "round": 267,
+  "coordinator_chat": "01a22733-2191-7132-865b-3db344d6f283",
+  "dispatch_status": "Research and independent two-stage audit terminal; coordinator replays and shared closeout verified",
+  "coordinator": {
+    "path": "coordination/round-266.json",
+    "sha256": "1438315ffff78c7e5a1201d498b033c518c54196fd418e5d8c1767fcaf4ed767"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-266-acceptance.json",
+    "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-267-before.json",
+    "sha256": "bcf9d53733c912303dc125f7265f24c245a8cda590964807fcc184c85abc7823"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-267-dependency-assessment.json",
+    "sha256": "48c66e93a0a317df21d5ccd8d2b6ab192f36a01c2c35b1515e2ce60d8ebb3b9c"
+  },
+  "unreviewed_coordinator_calculation": {
+    "path": "coordination/drafts/round-266-marked-resolvent-pivot.md",
+    "sha256": "9aebd4a9ca3397760e41b81c60bb416f97f785416ace3b119cebabb528425a3d"
+  },
+  "preserved_hold": {
+    "path": "coordination/drafts/round-266-hold-before-signed-schur-annulus.json",
+    "sha256": "5f9f91827f764d40eea223f3b81a4c5dd8ab861965f4a1f14a625893429db73f"
+  },
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq",
+  "lanes": [
+    {
+      "call_id": "signed-schur-annulus",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-267/signed-schur-annulus.md",
+        "sha256": "47bd01251ed9930ff3b6c5adfd504f8808f3e6c4d56e3a8b08f2e485494b689b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-267/signed-schur-annulus.brief.md",
+        "sha256": "ceaa4b012e49a4e132b41882e2ccf254dcae68b6e6d4efb289c18d0268636868"
+      },
+      "unreviewed_calculation": {
+        "path": "coordination/drafts/round-266-marked-resolvent-pivot.md",
+        "sha256": "9aebd4a9ca3397760e41b81c60bb416f97f785416ace3b119cebabb528425a3d"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/study.prompt.md",
+        "sha256": "2ae91f20bc77c44dadcf509de177c672d32973b016dcb3a61f4c4dc867c0ec14"
+      },
+      "output": "research/gpt-signed-schur-annulus-267.md",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/study.events.jsonl",
+      "stderr_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/study.stderr",
+      "status": "frozen",
+      "requested_utc_epoch": 1795955979.905239,
+      "pid": 42579,
+      "codex_thread_id": "01a22751-771e-7a73-ac42-56469e5ccc4d",
+      "execution": "01a22751-771e-7a73-ac42-56469e5ccc4d",
+      "thread_started_observed_utc_epoch": 1795955980.217432,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T20-39-40-01a22751-771e-7a73-ac42-56469e5ccc4d.jsonl",
+      "actual_started_utc": "2026-11-29T12:39:41.626Z",
+      "started_utc_epoch": 1795955981.626,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T12:49:15.825Z",
+      "report": {
+        "path": "research/gpt-signed-schur-annulus-267.md",
+        "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-267-signed-schur-annulus-check.py",
+          "sha256": "a2c44681f094f96d3cebbeab1763efac196765a867f5e526fbdea2c9fefaf2b3"
+        },
+        {
+          "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+          "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/study.events.jsonl",
+        "sha256": "1298b7c22de5964a711de7ef073acf8cbdf0095bd266adc49b038be2ddc58981"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795956569.822869,
+      "pid": 43513,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/blind.prompt.md",
+        "sha256": "23e65709a33b1a8a3bfecbc13d2c33004a947f022dd6d0c2f63bb61bba2a1fb2"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795956569.927192,
+      "started_utc": "2026-11-29T12:49:31.796Z",
+      "completed_utc": "2026-11-29T12:50:32.949Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T20-49-29-01a2275a-7718-78a2-b4cf-b08c17f764d2.jsonl",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/blind.events.jsonl",
+        "sha256": "9c24569336fa4bc40c5b89936cb568aeb3cb882c15d05957b8276169cd38da95"
+      },
+      "frozen_prefix": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/isolate/blind-assessment.md",
+        "sha256": "9d6782c45a56ae7bc74222be228284f1e082dcd40b2c4f24428acb694acab0d9"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-267-blind-assessment.md",
+        "sha256": "9d6782c45a56ae7bc74222be228284f1e082dcd40b2c4f24428acb694acab0d9"
+      }
+    },
+    "codex_thread_id": "01a2275a-7718-78a2-b4cf-b08c17f764d2",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/checkpoints/round-266.md",
+        "sha256": "adb99e6cf32a181845d0e47762d255831ab53d96fa3af44e4670ea91cb8aae3c"
+      },
+      {
+        "path": "coordination/drafts/round-266-hold-before-signed-schur-annulus.json",
+        "sha256": "5f9f91827f764d40eea223f3b81a4c5dd8ab861965f4a1f14a625893429db73f"
+      },
+      {
+        "path": "coordination/drafts/round-266-marked-resolvent-pivot.md",
+        "sha256": "9aebd4a9ca3397760e41b81c60bb416f97f785416ace3b119cebabb528425a3d"
+      },
+      {
+        "path": "coordination/drafts/round-266-smoothed-constant-mass.md",
+        "sha256": "f3679c866e4485d5549847d863ccf57659201f78a1a32d139401276645c33c86"
+      },
+      {
+        "path": "coordination/drafts/round-267-dependency-assessment.json",
+        "sha256": "48c66e93a0a317df21d5ccd8d2b6ab192f36a01c2c35b1515e2ce60d8ebb3b9c"
+      },
+      {
+        "path": "coordination/missions/round-267/signed-schur-annulus.brief.md",
+        "sha256": "ceaa4b012e49a4e132b41882e2ccf254dcae68b6e6d4efb289c18d0268636868"
+      },
+      {
+        "path": "coordination/missions/round-267/signed-schur-annulus.md",
+        "sha256": "47bd01251ed9930ff3b6c5adfd504f8808f3e6c4d56e3a8b08f2e485494b689b"
+      },
+      {
+        "path": "coordination/round-266.json",
+        "sha256": "1438315ffff78c7e5a1201d498b033c518c54196fd418e5d8c1767fcaf4ed767"
+      },
+      {
+        "path": "coordination/round-267-inflight.json",
+        "sha256": "05ef1a76e3562556d0c8273ec6ccef4f3604f11f0df2e59a5dc760652479bd72"
+      },
+      {
+        "path": "coordination/shared-obligations/round-267-before.json",
+        "sha256": "bcf9d53733c912303dc125f7265f24c245a8cda590964807fcc184c85abc7823"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/smoothing.py",
+        "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/gpt-gram-resonant-weights-266.md",
+        "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+      },
+      {
+        "path": "research/gpt-independent-audit-265.md",
+        "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+      },
+      {
+        "path": "research/gpt-independent-audit-266.md",
+        "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+      },
+      {
+        "path": "research/gpt-signed-schur-annulus-267.md",
+        "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-check.py",
+        "sha256": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      {
+        "path": "research/paley-266-gram-resonant-weights-check.py",
+        "sha256": "6df38456b0c9bb84ab8115e626124662c12c8263ea3fcc4ec326bdf9007da343"
+      },
+      {
+        "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      },
+      {
+        "path": "research/paley-267-signed-schur-annulus-check.py",
+        "sha256": "a2c44681f094f96d3cebbeab1763efac196765a867f5e526fbdea2c9fefaf2b3"
+      },
+      {
+        "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      },
+      {
+        "path": "research/round-265-acceptance.json",
+        "sha256": "6eb884948187fa97dc77e4ba252e5cb4aa4f6468b035168aea6fe40e133cd774"
+      },
+      {
+        "path": "research/round-266-acceptance.json",
+        "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795956643.710901,
+      "pid": 43667,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/math.prompt.md",
+        "sha256": "16400f2e11da1965b3bee9d111b9c0e73b90e6dcb06e34444d6f5150f8338b8c"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795956643.9328158,
+      "started_utc": "2026-11-29T12:50:45.577Z",
+      "completed_utc": "2026-11-29T12:58:41.808Z",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/math.events.jsonl",
+        "sha256": "eda8de249bd3ebc0df17740a4eb0ac46814e57cfff9a741fbe22ca59928c2db7"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-267.md",
+        "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+      },
+      "worker_report": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/isolate/audit-267.md",
+        "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 0 Markdown link targets adjusted for the repository archive. Isolate-sibling receipt links, when present, resolve through the inflight manifest. The worker report is stored byte-for-byte in the isolate."
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-267-after.json",
+    "sha256": "4c3fb2a27c03260fc7a9e479d45f206e3a050e301370863115f58785d14e9a82"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-267-closeout-assessment.json",
+    "sha256": "7c9cc16e23bbda9e039a8ea709b9b662c8ef7d6bcb29ed31caffed2f19a98ebb"
+  },
+  "coordinator_replays": [
+    {
+      "name": "exact-input prime enclosures",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-267-signed-schur-annulus-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-study-prime.json",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      },
+      "frozen_reference": {
+        "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      }
+    },
+    {
+      "name": "inherited R266 prime enclosures",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-266-gram-resonant-weights-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-study-prior266.json",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      },
+      "frozen_reference": {
+        "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      }
+    },
+    {
+      "name": "inherited R265 prime enclosures",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-265-smooth-mean-rank-correction-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-study-prior265.json",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      "frozen_reference": {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      }
+    },
+    {
+      "name": "final Markdown and TeX parse",
+      "commands": [
+        [
+          "pandoc",
+          "-f",
+          "markdown+tex_math_dollars+tex_math_single_backslash",
+          "-t",
+          "json",
+          "research/gpt-signed-schur-annulus-267.md"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-study-pandoc.json",
+        "sha256": "60c89d650341b342eb4fd9e0757b89ed7018b64db477a7970965db06e1fedf1b"
+      }
+    }
+  ],
+  "coordinator_audit_replays": [
+    {
+      "code": "independent-1",
+      "report": {
+        "path": "research/gpt-independent-audit-267.md",
+        "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/isolate",
+      "python_sha256": "b9af8e197b8ff9546679eb9109ea0572e2c98e84251c5ade0b556c6e82da6625",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-audit-package-independent-1.txt",
+        "sha256": "9fcbf74981d1d3def0d68850b65778d7fb14d23561d623958e1a43476bceebad"
+      }
+    },
+    {
+      "code": "independent-2",
+      "report": {
+        "path": "research/gpt-independent-audit-267.md",
+        "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/isolate",
+      "python_sha256": "9dc97550e39d0c926ba2eeb43b3a284a4a97cf697e8ce97e444e8db73cc6daec",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r267.UYzvvzLWuq/replay-audit-package-independent-2.txt",
+        "sha256": "e6d3f9c056daee6fddcdb366d6ec4954d45cc16edef751948ef437e6cf4a29e8"
+      }
+    }
+  ]
+}

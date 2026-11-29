@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-28T19:54:08.319241Z",
+  "prepared_by": "Automatic dispatch capture",
+  "coordinator": "coordination/round-231.json#next_calls",
+  "coordinator_sha256": "dbe0853bab20e14ecd6693fdd6fe1e86b7640d672c9cd6502c577eb0ae1511a2",
+  "call_ids": [
+    "moving-width-mass-growth"
+  ],
+  "routes": {
+    "r232/moving-width-mass-growth": {
+      "question": "At two widths in the actual damped fixed point family, prove the comparative signed bulk and root identities. Use them to test a concrete lower bound on the growth of β(t) over a controlled interval leading to t_* or identify the exact obstruction. Address whether β′ has a fixed sign on a genuine interval, or prove an integrated bound on the relevant energy-direction rotation.",
+      "scope": "Eligible primes, actual zero-floor damped activation, t_*=atanh(4T/(4T+2)), counting norms. Vary the damping with the sign mask allowed to change. The earlier fixed-mask two-width inverse is a separate comparison. Finite diagnostics may distinguish derivative possibilities but are not a prime-uniform estimate. Only the first credited tail is in scope.",
+      "remaining": "At the prescribed damping, prove E=o(√T), equivalently β(t_*)−t_*/2→+∞ for β=atanh(g(t)), t=atanh(δ), t_*=(log(4T+1))/2. Verify the moving-width cross-pair identities and determine whether a signed derivative or rotation estimate restricts the slow-growth branch."
+    }
+  },
+  "candidate_ids_by_call": {
+    "moving-width-mass-growth": []
+  },
+  "known_shared": [],
+  "comparison_status": "unassessed",
+  "comparison": "Route questions and scope captured automatically. The dependency comparison is unassessed."
+}

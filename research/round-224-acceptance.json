@@ -1,0 +1,32 @@
+{
+  "round": 224,
+  "accepted_at_utc": "2026-11-28T18:50:12.194168+00:00",
+  "previous": "research/round-223-acceptance.json",
+  "previous_sha256": "d0c2e4e246ad44140ec08a0b02c8acfb4c3e3c35468e8e13caacd80e2a31eec3",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-223.json",
+    "sha256": "b2cd75101d829206d4daa7a1c646b1f02d0daa1bf4afff13e7c5b5dce25d3bcb"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after isolated mathematical review. This is not human acceptance or formal certification.",
+  "proof_and_code_sha256": {
+    "research/gpt-masked-two-step-224.md": "09153050d9e5f21374a43dc4b557fdc592075177adbb71403fb5d3cb8a29abdb",
+    "research/gpt-independent-audit-224.md": "17fdf2e9fe417bf4f5c29967b4154782a18f75741600f601793915ea228e919e",
+    "coordination/round-224-inflight.json": "d56662c4f238b98e051a589da202d18cb3a0dc4c373a09736381ad8906c30446",
+    "coordination/shared-obligations/round-224-after.json": "d3a9fb0ba99b3fb9bbefbd33dd3f83763cd3eb7eacadfbb8bf8e4f1d09a08e41"
+  },
+  "proof_scope": [
+    "For every deterministic mask A of size m on the genuine eligible prime Paley multiplier, the normalized two-step large-transfer range |(K_A²)_{ij}|≥b_m with b_m of order m^(3/4)n^(-7/8) for i≠j has a vertex cover O(n^(1/4)) and counting squared mass O(m/n^(3/4)). The arithmetic proof uses the fixed-degree shifted Gauss moment estimate. Sparse symmetric deletions preserve this at the stated shifted threshold.",
+    "For the actual even R223 band under E_d/T→∞, the diagonal and small/large transfer ranges cost o(E_d). Its contact weights leave a positive intermediate pairing ≥(1−o(1))E_d, with lower cutoff q^(1/4)√m/n, q=E_d/T, and upper cutoff b_m. The arbitrary planted single-pair example is not a genuine contact counterexample. Exact arguments only, no numerical replay."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The required fixed-proportion saving on the intermediate positive weighted pairing remains open. A proposed Frobenius substitute must give a fixed gap below 1.",
+    "The weaker energy cap E_d=O_d(T) and the stronger S⁻ remain open, as does the actual credited delayed tail. The accepted donor restriction from R223 remains separate. Jacobi pairing not started."
+  ],
+  "main_ranked_closeout": [
+    "Test the actual-band intermediate weighted pairing against its cone constraints using a cutoff organized by the true contact weights. Separate the sample-set indicator from the mass-one nonnegative sector row, retain the intermediate sign gate, and get either a genuine saving or a scoped obstruction.",
+    "If this gives only a necessary rearrangement with no new prime input, reassess the static route before a repeated call. Retain the first/second estimate order."
+  ]
+}

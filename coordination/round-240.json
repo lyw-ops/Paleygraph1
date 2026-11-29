@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "round": 240,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-239-acceptance.json",
+      "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+    },
+    "current": {
+      "path": "research/round-240-acceptance.json",
+      "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "True mixed cubic below the energetic top",
+      "effect": "reformulated",
+      "before": "R239 forced an opposite transformed response but left its compensating stationary input unlocalized.",
+      "after": "R240 gets the same-sign bottom input, the positive donor witness, and the exact compensating factor response on disjoint output masks.",
+      "remaining": "Test the signed mixed cubic with the actual top twice and the same-factor complement once, then isolate the genuine complementary amplitude and short-relation range where arithmetic cancellation is still needed.",
+      "evidence": [
+        {
+          "path": "research/gpt-bottom-scale-top-compensation-240.md",
+          "sha256": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e"
+        },
+        {
+          "path": "research/gpt-independent-audit-240.md",
+          "sha256": "817522c3821defff117efb4fd768838cb7dff556346cf47de3931f8d84eb9fd5"
+        },
+        {
+          "path": "research/round-240-acceptance.json",
+          "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, for every fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-240-acceptance.json",
+          "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The genuine donor transfer gives a signed cubic lower bound once weighted by the nonnegative sign factor. The pure top cubic is arithmetically small. The mixed cubic can potentially be kept on a narrower true complementary amplitude range instead of a full-mask bound.",
+  "next_calls": [
+    {
+      "id": "true-top-mixed-cubic",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Does the genuine energetic top require a positive mixed cubic of order E²/√n with two top slots and one lower same-sign source? Quantify the complementary amplitude cuts and deletion of repeated centers or short balanced relations.",
+      "why_now": "The R240 bottom donor transfers fixed energy and the complementary factor restores positivity. The R239 top-only odd cubic is little-oh at the relevant scale. Fixed third-moment errors can price whole source levels without taking absolute values of the surviving signed sum.",
+      "scope": "Actual R240 smoothed stationary widths through eligible primes with critical-or-larger E=O(T), genuine transferable floors, and fixed top energy and height fractions. Counting and normalized moment units must be stated. First credited tail only.",
+      "if_yes": "Record the proved necessary signed aggregate with its true clipped weights and exact cutoff range.",
+      "if_no": "Identify the precise term or clipping bound that invalidates the proposed cubic test.",
+      "if_inconclusive": "Keep any exact cubic identity or quantitative clipping that holds and state what remains.",
+      "inputs": [
+        {
+          "path": "research/gpt-bottom-scale-top-compensation-240.md",
+          "sha256": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e"
+        },
+        {
+          "path": "research/gpt-signed-odd-donor-surplus-239.md",
+          "sha256": "d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        },
+        {
+          "path": "research/round-240-acceptance.json",
+          "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# R254 supplement on removing soft weights away from the small-activation band
+
+Coordinator-side calculation supplied by Codex chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e after the sole research dispatch. This is a claim for independent review. It supplements the original calculation without changing the research task, snapshot or dispatch time.
+
+In the actual positive-floor adjoint use the same loss \(\epsilon_t Ku_{t+1}\) and the root-column entry bound as in the pre-dispatch calculation. For each nonmarked position with \(|z_t(i)|\ge L/\sqrt{nT}\), try replacing \(A_{+,t}(i)/\phi_t(i)\) by the indicator of the positive sign there, or \(A_{-,t}(i)/\phi_t(i)\) by the negative sign indicator. The proposed estimate uses \(A_{+,t}(i)A_{-,t}(i)=1/(nT)\) and \(\phi_t(i)\ge |z_t(i)|\). The opposite activation is at most \(1/(L\sqrt{nT})\). Applying the same Cauchy–Schwarz estimate for the soft loss is claimed to give total absolute cost \(O(\sqrt T\log(2+T)/L)\) over the original time and frequency range of the test. Choosing \(L=T^{1/4+\varepsilon}\) would make the cost \(o(T^{1/4})\) and leave the genuine soft weight on \(|\sqrt n z_t(i)|<T^{-1/4+\varepsilon}\).
+
+Check the exact coefficients, scales, and loss budget. A valid deletion would only remove the soft interpolation outside the band. The signed exterior estimate and the original credited tail would still require a separate bound.

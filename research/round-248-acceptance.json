@@ -1,0 +1,46 @@
+{
+  "round": 248,
+  "accepted_at_utc": "2026-11-28T22:32:24.338198+00:00",
+  "previous": "research/round-247-acceptance.json",
+  "previous_sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-247.json",
+    "sha256": "d24ed36e8c3467ea475b8621e7b56b1e51edb5c885359c2902c8afb9454b6764"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after separate independent read-only reviews. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-hard-root-schur-reduction-248.md": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf",
+    "research/gpt-prime-hard-root-gap-248.md": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048",
+    "research/gpt-independent-audit-248.md": "ce1081a3e0ee2ab9a72ffa9c8e616a2497ef9cdd2b7fde839e058403c4803832",
+    "coordination/round-248-inflight.json": "3f86c2ce1eb3292887e7f61d74753926ba37ecc4a779fb22d8664fce07889e71",
+    "coordination/shared-obligations/round-248-after.json": "9e332bc4c0e71650ef6d4618c8e2fd2228c05c4d3a8efaa260fb5f0c8aec129a",
+    "research/gpt-finite-secant-root-reduction-247.md": "9fee9888551fb1fc5871c098c4872be357b3dceabcf0684ac4cb214f4a5c487d",
+    "research/gpt-secant-root-prime-estimate-247.md": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973",
+    "research/gpt-adaptive-paired-damping-234.md": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/rank-partitions.md": "b52c21c02ce1649ab05d95b06825ea9a044ac876e0072b34fdfda2030fcf9b42",
+    "research/coset-progression-gap.md": "3fe9ac4506097217d86b8070bbe9c10caecbc5bd52f676a522cff272b0151bb1"
+  },
+  "proof_scope": [
+    "On the actual hard endpoint t_*, the defect I−(PDP)^2 has exactly the two recorded terms εqqᵀ+vvᵀ on the centered space, of rank at most two. The positive sector base and Schur inverse identities hold with the true mask under a consistent choice at zero bulk coordinates.",
+    "The marked regularized scalar σ_z has σ_0^(−1)=1+E/4 and 1+E/8≤σ_z^(−1)≤1+E/4 for 0≤z≤(1−δ)^2. Its proposed prime lower bound √T σ_z→∞ is equivalent to small endpoint energy, sufficient for the original credited tail. The positive variational characterization and actual mean identity control the full matrix and the mean denominator.",
+    "At the natural regularization, σ_z/(S_z)_11≍(1+min_s x_s)/(1+E) for the genuine R234 scalar sector energies. The full mean correction is needed in the imbalanced branch even when the first diagonal is larger.",
+    "The positive anticommutator gives O(u) small spectral mass for both defect columns. Frequencies of the signed pencil above a=r^(1/2−θ) contribute O(a^(−1)) and are negligible after critical normalization. The retained band gives an equivalent signed root-column pairing on the genuine low input, with the stated logarithmic and mean-column errors.",
+    "The actual-prime row relaxation works with the real root-column Jacobi bands and actual stationary mask. Centering, support and the leading marked scalar identity alone allow critical-size pairing. At the natural lower scale the explicit constructed row has pencil norm bounded below, so it lacks the essential spectral selection. No prime counterexample to the target follows.",
+    "The results are analytical without numerical evidence. The original R220 window has a=floor(√T), b=4T, floor 1/T and each fixed threshold η. No endpoint-energy converse is asserted for the original credited tail."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The prime-uniform actual marked Schur gap and its equivalent signed low-root pairing remain open. A one-column distribution estimate without the real small spectral constraint is insufficient.",
+    "The original unscaled o(n^(7/6)) credited tail, ordered nonzero-frequency Jacobi pairing and ordinary theta limit remain open. The ordered pairing has not begun."
+  ],
+  "main_ranked_closeout": [
+    "Test a frozen undamped pencil with a positive rank-two update at the true hard mask, then derive an exact boundary formula by extending the root and mean to two auxiliary involution directions.",
+    "Using that same frozen mask and regularization, seek the prime-uniform bound for the two-column response or an actual signed saving on its low spectral input. Keep exact-rank and structured-support comparisons in their stated scope."
+  ]
+}

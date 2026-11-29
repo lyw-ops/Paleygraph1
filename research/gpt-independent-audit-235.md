@@ -1,0 +1,7 @@
+# Independent review of moving-mask damping
+
+The read-only reviewer `/root/r227_damped_audit` checked the frozen proof at SHA-256 `43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f`. The interval cap follows from the uniform sector speed, the pointwise paired observation bound, and the positive-floor drift transfer. The ordered double-limit version follows by dividing that cap by \(\sqrt T\). [R235 proof](gpt-moving-mask-damping-budget-235.md)
+
+The algebraic sum of the rooted height and weighted ridge cost follows from the actual stationary equation and the two pairings. The root constant terms cancel using \(\rho/\kappa=1/\alpha\). At a zero coordinate the true sector response has the value required for the two rank-one updates to cancel. Several zeros can be toggled in succession in the full space. The final assignments can preserve evenness. The finite sign partition follows from the rational response on each fixed mask, and the explicit combined quantity is absolutely continuous.
+
+The stable-mask derivative formulas and the integrated signed correction check. The upper bound \(\mathcal D_s\lesssim E'\) holds almost everywhere. The lower bound on the available energy increment explains why its integrated upper bound cannot give the required damping scale on a critical branch. This lower bound concerns the energy increment. The uniform damping integral and root drift remain open.

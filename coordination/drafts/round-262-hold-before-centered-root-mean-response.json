@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "round": 262,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a226d6-99c8-7113-827c-4ee3f0706bbc after independent R262 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-261-acceptance.json",
+      "sha256": "9d69b73c9265df5928a5beef0ce882eb2a4ce40af89c71f200606d147732aff5"
+    },
+    "current": {
+      "path": "research/round-262-acceptance.json",
+      "sha256": "4b6cd116185198a7d8ecd1b79d97a831c042a6af80e3f9a829ed00c1a91bc61c"
+    }
+  },
+  "changes": [
+    {
+      "id": "cold-terminal-outgoing-freeze",
+      "route": "delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "The actual outgoing velocity and signed window replacement error were retained at the original debit without a spectral decomposition.",
+      "after": "Exact on every visit history, H=V−Z−E_v with V=−m⟨δ_b,v⟩, δ_b=x_(b+1)−x_b, and E_v=Σ_I⟨δ_t−δ_b,v⟩. If (E_v)_−=o(T^(1/4)), the outgoing inequality V≤Z+o(T^(1/4)) suffices. An outgoing excess alone implies a first-tail obstruction under the two-sided premise |E_v|=o(T^(1/4)), while a decision-scale positive E_v can absorb the excess. For an even terminal binary completion D_b, minus at exact bulk ties for strict visits, Q=K+J and B=(I+QD_b)/2 are the reflection completion and its normal midpoint. The genuine velocity delta recurrence has two signed rank-one corrections, K(M_b−D_b)δ_t/2 and −JD_bδ_t/2, and K(r_(t+1)−r_t) with r_t the convex terminal tangent defect and r_b=0. The Abel formula preserves −B^(L−1)Kr_s and the entire (B−I) interior defect. If s=b−L and s,L≍T, the inherited speed bound discards only the homogeneous component above ω=sqrt(8 log(T)/L) at multiplied cost O(T^(−1/4)). With the positive binary completion at the mark, the symmetric angular projector commutes with D_b. The exact fixed-space pairing of the genuine δ_b with P_0v vanishes. More generally its multiplied inner-arc size is at most m sqrt(E_b+4) sin(ν/2) ||P_νv||. This pays ν=o(T^(−1)) on E_b≍√T and ν=o(T^(−5/4)) uniformly through E_b≤8T. The estimate concerns the combined velocity on the inner arc and gives no payment at the wider propagation cut. The independent audit derives the exact compression of (U+U*)/2 to −E_-QE_- on the entire assigned-negative terminal set E_-=(I−D_b)/2. For the positive marked binary completion this gives the tested projector on the genuine receiver and preserves the tested support identity. A signed prime decay estimate for that projection remains open.",
+      "remaining": "Control the wider prime slow angular response with the signed root, mean and activity corrections, keeping E_v and Z.",
+      "evidence": [
+        {
+          "path": "research/gpt-outgoing-velocity-freeze-262.md",
+          "sha256": "eff04f2cb3d5af5645222da6341ec850696614c58935be922da518ccbc28046e"
+        },
+        {
+          "path": "research/gpt-independent-audit-262.md",
+          "sha256": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c"
+        }
+      ]
+    },
+    {
+      "id": "cold-terminal-homogeneous-obstruction",
+      "route": "delayed-window-negative-tail",
+      "effect": "new_obstruction",
+      "before": "The earlier Walsh model obstructed buying the whole charged residual from empty visits and bounded lag drops.",
+      "after": "At p=97 and 149, η=1/200 and L=2T, outward enclosures of the genuine two trajectories and sharp spectral pairing exhibit opposite signed changes relative to Z on honest empty visits. At 149 the false nonpositive result persists after restoring the exact E_v, whereas the actual excess exceeds 0.54201. These finite sign obstructions provide no growing prime subsequence or asymptotic drift premise. In the audited centered flat Walsh reflection family with critical energy, the true slow plane rotates for the fixed L=T while its damping tends to one. A dyadic subsequence makes the homogeneous slow excess negative at decision scale, although the actual charged hinge has positive normalized limit, with empty visits and E_v=o(T^(1/4)). The complete activity difference stream is subcritical there. The joint root and mean contribution is at least a positive decision-scale amount along that subsequence. This obstruction applies to the centered Walsh comparison. It leaves both the genuine prime and square-Paley questions outside its scope. The independent audit corrects the inherited printed A' row identity by adding 2ρ(mean_(A_0) φ_t−mean φ_t) to 2y_(t+1), with ρ=q/n. The term is O(T/q²)=o(1/q) by the inherited bounds. The independent model replay checks the corrected identity, and the cold and warm asymptotics used in the obstruction survive.",
+      "remaining": "Use genuine prime arithmetic for the joint signed response. The model does not settle that bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-outgoing-velocity-freeze-262.md",
+          "sha256": "eff04f2cb3d5af5645222da6341ec850696614c58935be922da518ccbc28046e"
+        },
+        {
+          "path": "research/gpt-independent-audit-262.md",
+          "sha256": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c"
+        },
+        {
+          "path": "research/paley-262-outgoing-velocity-freeze-prime.jsonl",
+          "sha256": "219785d79796ffc27859acd42b12f56e5667e469132740f6f8a197bb9843b8d1"
+        },
+        {
+          "path": "research/paley-262-outgoing-velocity-freeze-walsh.jsonl",
+          "sha256": "c69fc9321a558c61b60b092b42d164ecc0df83228d819af840c1769d69459528"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "delayed-window-negative-tail",
+      "effect": "unchanged",
+      "before": "cand:delayed-window-negative-tail requires the first charged prime tail with every original debit and the two unresolved energy branches.",
+      "after": "With the homogeneous high angles paid, the exact remaining all-visit estimate is [V_slow+V_F−Z−E_v]_+=o(T^(1/4)), where V_F includes both rank-one streams and the complete activity correction. H≤sqrt(E_b) settles E_b=o(√T). Both E_b≍√T and growing E_b/√T through E_b≤8T remain open, as does the ordinary prime theta limit.",
+      "remaining": "Retain the exact hypotheses and original debit. Rank the two signed scalar-driven root and mean responses together on genuine primes with L=T, positive binary marked slope, honest empty visits and Σ_[s,b−1]||r_(t+1)−r_t||=o(T^(−3/4)). This last condition pays all activity after multiplication by m. Compare their joint multiplied pairing against Z+E_v−V_slow+o(T^(1/4)). A bound handles this phase-controlled subcase. An infinite positive decision-scale violation under the same premises violates the first charged tail there. Under the further one-sided condition (E_v)_−=o(T^(1/4)), Z−V_slow is a sufficient target. Without the phase condition keep the entire signed activity. No call is proposed for dispatch.",
+      "evidence": [
+        {
+          "path": "research/gpt-outgoing-velocity-freeze-262.md",
+          "sha256": "eff04f2cb3d5af5645222da6341ec850696614c58935be922da518ccbc28046e"
+        },
+        {
+          "path": "research/gpt-independent-audit-262.md",
+          "sha256": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after the frozen-velocity analysis and independent scoped review. cand:delayed-window-negative-tail stays open for the original prime orbits and both unresolved energy branches. The ranked root-plus-mean test is conditional and recorded without a dispatch.",
+  "next_calls": []
+}

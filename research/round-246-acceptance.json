@@ -1,0 +1,47 @@
+{
+  "round": 246,
+  "accepted_at_utc": "2026-11-28T22:14:09.293232+00:00",
+  "previous": "research/round-245-acceptance.json",
+  "previous_sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-245.json",
+    "sha256": "cd63a67decdbffbe9db13ac2a7d1760c9d7a948e5f23328cbf9d143386e81184"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following separate independent read-only reviews of both lanes. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-balanced-scalar-residual-246.md": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06",
+    "research/gpt-two-width-scalar-prime-bound-246.md": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5",
+    "research/gpt-independent-audit-246.md": "65698b888330d12cfa155141ed7291f8d2f584f86d12f0b574ed91bfe8bca1e3",
+    "coordination/round-246-inflight.json": "f58bb62f3f647b40e977487e8d70c0e68075e0991a272e100cd8f08a08244180",
+    "coordination/shared-obligations/round-246-after.json": "2530f55b4ad7ebadeaed0941ec723e8ec70f532a7a067ae7d9a025dda951c66c",
+    "research/gpt-moving-width-mass-growth-232.md": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf",
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39",
+    "research/gpt-adaptive-paired-damping-234.md": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67",
+    "research/gpt-moving-mask-damping-budget-235.md": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f",
+    "research/gpt-paired-ridge-signed-term-236.md": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-soft-ridge-coercivity-244.md": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011",
+    "research/gpt-energy-scaled-soft-test-245.md": "0c4056e720b91153b6604108b50ad8931db8ccc7ef4aa5bb0cb8608271e94e54",
+    "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+  },
+  "proof_scope": [
+    "At the actual zero-floor widths r=e^(−2t) on I=[t_*−1/16,t_*], for eligible primes and full E=O(T), the exact branch identity 16H^0=B'−g²(S−S_bal)' and uniform pointwise comparison H^0≍B' hold almost everywhere. The true scalar B=(α/ρ)E/(1−rE/(2ρ)) is absolutely continuous and nondecreasing. Its increment is comparable to the R236 hard residual, with no uniform switch count or boundary terms in B.",
+    "The normalized scalar B^τ uses E^τ/(1+γτ) and has the same nonnegative derivative structure from the R233 speed bound. At any fixed-in-width floor τ=o(T^(−1/2)) its own o(T^(−1/2)) increment suffices for the original first tail. The endpoint transport to the hard scalar has error O(√(τ T E_*)+τT), hence critical-scale transport at τ=o(T^(−3)) over full E=O(T) and at τ=o(T^(−5/2)) when the hard endpoint is O(√T). No polynomial-floor transport of the soft proxy is established.",
+    "The hard endpoint increment is comparable to the sum of four nonnegative actual terms: E_* times the squared angular change, r_*^(−1) times crossed occupation plus squared marked-log change, E_* times the negative part of signed mass-rapidity change, and r_*² E_*(1+E_*)².",
+    "The prime Jacobi moment trim localizes angular change to common actual middle bands with norm error O(√ε+(1+E_*)^(−1/4)). At critical energy this upper-end error is above the needed angular rate. The trimmed signed estimate remains open.",
+    "For the coherent abstract Walsh control on n=2m², the exact genuine hard stationary row gives E(t)∼(2−√2)²/[m(1−δ_t)²], no bulk switches, [B]_I≍√T and negative mass-rapidity change tending to −1/16. This analytically excludes an argument using only the stated general centered-reflection and coherence properties. The example is outside prime Paley.",
+    "Both lanes use no numerical evidence. The original R220 orbit keeps floor 1/T, window a=floor(√T), b=4T, and every fixed threshold. Width β is the canonical mass rapidity in R232."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The prime-uniform actual hard or normalized soft scalar upper bound remains open. The hard scalar reformulation removes the cost of repeated hard mask estimates from this route.",
+    "The exact overlap condition and separate soft proxy upper bound of R245 remain open as an independent route. Neither is required for a proof of the new normalized soft scalar bound.",
+    "The actual o(n^(7/6)) first credited tail and ordinary theta limit remain open. The subsequent ordered nonzero-frequency Jacobi pairing has not begun."
+  ],
+  "main_ranked_closeout": [
+    "Derive the two-state positive weighted finite-difference criterion and test a reduction of the genuine mixed-width response to two resolvents applied only to the marked column, with the actual change of activation retained.",
+    "Seek the corresponding weighted rooted two-resolvent estimate at an explicit polynomial stationary floor through eligible primes. Test genuine spectral information in the true secant matrix and use the R246 Walsh control only as a comparison."
+  ]
+}

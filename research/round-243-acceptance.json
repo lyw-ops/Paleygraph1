@@ -1,0 +1,38 @@
+{
+  "round": 243,
+  "accepted_at_utc": "2026-11-28T21:45:42.826199+00:00",
+  "previous": "research/round-242-acceptance.json",
+  "previous_sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-242.json",
+    "sha256": "14dd2155a581f298c2c3b24eb44a4980d18b5c67f7dfc191150dcbb29d470f41"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-thin-floor-hard-transport-243.md": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d",
+    "research/gpt-independent-audit-243.md": "58e51b8d701dd85d1eda406bf25f61cd156cf59cba71d59abbd74699e8d39643",
+    "coordination/round-243-inflight.json": "5fc817e9e5e2616277c36df7648b20ecd25eb4a84b9a386bc56643492ec5db49",
+    "coordination/shared-obligations/round-243-after.json": "0c116c95f200d4303e48edaf74cc7359445d4e91a16dc2ddb3d6e4df5ecac13c",
+    "research/gpt-soft-damping-all-amplitudes-242.md": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813",
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39",
+    "research/gpt-moving-mask-damping-budget-235.md": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f",
+    "research/gpt-paired-ridge-signed-term-236.md": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+  },
+  "proof_scope": [
+    "For the actual prime Paley kernel at p≡1 mod 4, every root-column entry is nonzero and has modulus at least n^(−n). The hard bulk coordinate numerators, after extracting δu(0), have those constant coefficients on each fixed sign branch. In particular each prime has only finitely many zero widths on the stated interval.",
+    "For n=(p−1)/2, T=ceil(n^(1/3)) and t_*=(log(4T+1))/2, the bad widths in I_1=[t_*-1/8,t_*] where a true hard bulk coordinate has magnitude at most exp(−4n²) have measure O(exp(−3n)). The proof uses a uniform polynomial sublevel estimate and a union over hard masks.",
+    "For 0<τ≤exp(−16n²), the true soft and hard root heights, damping and scaled constant fit quantities have integrated difference O(exp(−2n)) as stated in equation (9). The L1 difference for the genuine soft R236 proxy H^τ and the hard H^0 also obeys this bound. On I=[t_*-1/16,t_*], the hard integral is exactly the R236 residual and the two critical-scale estimates are equivalent.",
+    "The analytic comparison uses actual stationary states and the full E=O(T) range, with neither numerical evidence nor an energetic-top premise. The floor τ belongs only to the stationary comparison. The original R220 orbit keeps its prescribed floor 1/T."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The explicit schedule is superpolynomial. Polynomial-floor transport and a native positive-floor coercive or integrated identity are not established by R243.",
+    "The prime-uniform o(T^(−1/2)) bound for the hard residual or its soft proxy, the signed translated cubic correction, the original credited o(n^(7/6)) first tail, and the ordinary theta asymptotic remain open. Ordered nonzero-frequency Jacobi pairing has not started."
+  ],
+  "main_ranked_closeout": [
+    "Derive a native soft boundary-minus-ridge identity by compensating the actual harmonic boundary defect and comparing integrated signed mask motion to R243; isolate the arithmetic remainder.",
+    "In parallel, test whether the pointwise coercivity can be proved directly at a polynomial stationary floor via an approximate soft scalar fit parametrization. Identify any necessary defect and the scale at which it is controllable."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "round": 228,
+  "accepted_at_utc": "2026-11-28T19:26:55.015924+00:00",
+  "previous": "research/round-227-acceptance.json",
+  "previous_sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-227.json",
+    "sha256": "e2ed7eb404f14653a21226e487db970baf549697cca65df9c42cce6978fa5fc3"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent mathematical review. This does not record human acceptance or formal certification.",
+  "proof_and_code_sha256": {
+    "research/gpt-actual-dual-translation-228.md": "acf9ad337cad2571b79b7aeba05986443aa9cc4768dcde142c0c7d6fc576b46a",
+    "research/gpt-independent-audit-228.md": "c6764e16faeb9d62306f30279cc32da9dc0d2d16c0cdd0131a9331020e2ad568",
+    "research/codex-actual-dual-diagnostics-228.md": "8812f0751efad541e3da9dfbcd42de345122313dd1acb3f96ab51eae8f9b9045",
+    "research/paley-228-actual-dual-diagnostics.py": "e309c37b471a88ddf6c2feba971b63807d07b7640a7a99ce1df3d7097ff1433c",
+    "research/paley-228-actual-dual-diagnostics.jsonl": "8d13d091889905ba84dc621be5374bbfeea1656944b97f8181b056e7d50ed36e",
+    "coordination/round-228-inflight.json": "b1deb12bccf4369bd41e5283f3f52dcb100a7d7b171768284a3b872025985053",
+    "coordination/shared-obligations/round-228-after.json": "ea8cb1e5591aff97b9792a525c627cc6a5edb3eff4e3da1b87cab84d71538d65"
+  },
+  "proof_scope": [
+    "At the attained R227 mass-one optimum with prescribed damping, the two individual mass deficits are positive and the absolute imbalance is at most twice their average deficit. Independently shifted and rescaled competitors obey weak duality, including in the full real space. The even projection and the individual pointwise cap are recorded.",
+    "The unilateral paid-overlap inequality couples a shift height and the squared motion of its damped sector row to the change in overlap outside the newly marked term. On an attained failing family with Delta=O(T^(-1/2)), a shift at relative height at least 1-o(Delta) which moves a fixed fraction of the squared residual requires additional unmarked overlap of order Delta.",
+    "The eight diagnostic rows are a floating numerical check of selected SLSQP primal and multiplier outputs at five primes and three squares. The five prime samples have isolated roots at the illustrative threshold 1−Delta. These are selected finite dual rows and do not certify a mathematical optimum or any uniform behavior."
+  ],
+  "replays": [
+    {
+      "command": "PYTHONPATH=\"$PWD/python\" OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-228-actual-dual-diagnostics.py --primes 13 101 197 401 997 --square-roots 7 11 19",
+      "output": "research/paley-228-actual-dual-diagnostics.jsonl",
+      "scope": "Floating diagnostic with explicit primal–dual residuals."
+    }
+  ],
+  "failed_paths_and_open_bounds": [
+    "The new exclusion needs a nonroot near-root shift and insufficient background overlap. Root-isolated, nearly invariant, sufficiently overlapping, and larger-deficit cases remain open.",
+    "The R227 uniform bound C=o(T^(1/4)), the actual first credited tail, and the ordinary theta target remain open. The ordered nonzero-frequency Jacobi estimate was not part of the round."
+  ],
+  "main_ranked_closeout": [
+    "Use the actual damped zero-floor factors rather than a generic mass-one maximizing pair. At their own normalized mass g*, the swapped factors attain the sharp dual value. Their translated cross overlap is g*²+((1−δ²)/4) times the centered autocorrelation of the activation. Audit this identity and seek a quantitative restriction on genuine canonical factors, including the isolated-root and larger mass-one deficit cases.",
+    "Retain the actual first credited tail and the original threshold and floor. A canonical identity without a prime-uniform estimate gives a reduction only."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "round": 269,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2277f-d8e4-7d63-9f60-80af7155b583 after independent R269 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-268-acceptance.json",
+      "sha256": "741c3d865cd0e0050a3279978a7c78eb59057ffae21fc145b0dd1246df13d396"
+    },
+    "current": {
+      "path": "research/round-269-acceptance.json",
+      "sha256": "b1a453d36c7fadcf2f505420102a237c9e825287abbbcd92962b87ca99900109"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-real-schur-left-source",
+      "route": "Critical signed Schur and genuine central annulus",
+      "effect": "weakened",
+      "before": "R268 paid the deep sites and the low uncentered negative-compression spectrum at O_η(T^(1/4)/G). It retained the full complex binary resolvent in the shortened real left input and the original normalized solve.",
+      "after": "On critical genuine primes fix ρ=T⁻²G⁻², ε=T⁻³ᐟ²G⁻², Q₊=(I+K+jjᵀ)/2 and C_N=P_NQ₊P_N. Use the R268 shortened real left source z=−2𝟙_(ε,1](C_N)P_(N∖S)j, with S={i∈N:−x_b(i)≥Gηd/√n}. Its inherited deletion costs O_η(T^(1/4)/G). Put k=(4C_N)⁻¹_(ε,1]z, with the inverse zero off that band, and x₀=√ρ ℋ⁻¹ᐟ² Vᵀk on the original Gram support. Before either exterior projection Uᵀz−x₀=iρUᵀk. Singular-value transfer for P_Nj and the deep-site norm bound give ||k||=O_η(T^(3/4)G). The new multiplied error for the retained real sector is O_η(T^(−1/4)/G). The five entries of Vᵀk are (a′,−(1+c)a′,−a′/√n,2(1−c)a′−c′,2b′), for c=jᵀDj, a′=⟨j_N,k⟩, b′=⟨P_NΠe,k⟩, c′=⟨j_N,z⟩ and Π=(P+K)/2. Keep the original active and Gram projections and the true full normalized inverse, both linear marked couplings, real spectral weights, phase, compressed diagonal, binary baseline and explicit recentering constant at their original cuts. Compare the resulting sum jointly with the genuine central annulus and all signed activity and debit under the stated hypotheses.",
+      "remaining": "The joint upper bound on the genuine annulus and normalized Schur response at the complete signed ledger and original cuts remains o(T^(1/4)).",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-two-velocity-tests-269.md",
+          "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+        },
+        {
+          "path": "research/gpt-independent-audit-269.md",
+          "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+        },
+        {
+          "path": "research/gpt-schur-positive-marked-band-268.md",
+          "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+        }
+      ]
+    },
+    {
+      "id": "critical-centered-negative-velocity",
+      "route": "Constant and negative-coordinate velocity",
+      "effect": "reformulated",
+      "before": "R268 used a sufficient lower mass premise s≥cT⁻¹ᐟ² for the full centered solve. The later bound drafts proposed separate centered constant and outgoing velocity tests.",
+      "after": "On critical primes put C_n=P_NΠP_N, δ_n=P_Nδ_b, j_N=P_Nj, t=ρ/4 and B_T=√T G². The exact outgoing orbit gives δ_n−μj_N=P_NΠf, f=φ⁰(x_b), μ=jᵀf/2. Its (C_n+tI)⁻¹ᐟ² norm is O(T^(1/4)). The exact centered rank-one pivot gives s⁻¹≍1+⟨j_N,(C_n+tI)⁻¹j_N⟩ for the actual full complex s=|α|. Accordingly ||(C_n+tI)⁻¹ᐟ²δ_n||²=o(B_T) is equivalent to a_T=μ²/(s B_T)→0. The high part λ≥1/(TG) costs O(√T G) in the square. The zero atom is exactly μ times the projected j_N and requires squared mass o(T⁻³ᐟ²). The other prime spectral mass in this test remains open. The reviewed centered-plus draft further prices ||(C_n+tI)⁻¹ᐟ²P_Sj||²=O_η(√T) with C_n fixed. Replacing j_N by P_(N∖S)j preserves its weighted little-o test and its O(√T) variant by the triangle inequality. The λ≥T⁻¹ᐟ²/G constant contribution costs O(√T G) in the logarithmic test. The shallow low-spectrum constant part remains open.",
+      "remaining": "Prove the weighted negative-coordinate outgoing energy criterion on the actual critical prime subclass, including lambda zero, or resolve the joint comparison with the zero-shift real source.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-two-velocity-tests-269.md",
+          "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+        },
+        {
+          "path": "research/gpt-independent-audit-269.md",
+          "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+        },
+        {
+          "path": "coordination/drafts/round-269-two-velocity-spectral-tests.md",
+          "sha256": "03da17fc74bddb48d2319db5ce4ece214e2c25d90b6be5d9755844a585c00e1c"
+        },
+        {
+          "path": "coordination/drafts/round-268-centered-plus-marked-band.md",
+          "sha256": "e07cd194447c3e7a79a0fe0847a525a2be8ce75a04488e189cdca5a4136c4911"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-hinge-velocity",
+      "route": "Signed marked mean and actual hinge pairing",
+      "effect": "weakened",
+      "before": "R268 conditionally paid the whole mean with a mass premise and a weighted positive moment on the projected outgoing velocity. The two-velocity draft further proposed restricting the positive moment to strictly positive terminal bulk.",
+      "after": "Conditional on the negative-velocity criterion, the genuine marked mean has a signed hinge representation. With A_n=P_N|ran Π, R_n=(C_n−itI)⁻¹, ξ=ΠP_(B°)δ_b/c₋ on the strictly positive terminal bulk B°, c₋=(φ⁰(x_b)(0)−x_b(0))/2, put b(J)=vᵀ𝟙_J(C_n)R_nA_nξ and J_m=(T⁻⁵ᐟ²G⁻²,(TG)⁻¹). Use b_cut=Re b(J_m∩(tT⁻¹ᐟ⁶,∞))+i Im b(J_m∩(−∞,(t²/(TG))^(1/3))). Use the actual coefficient K_* = mμρ ℓ²D_u r/(2Δ) of the full marked pivot with its phase. The genuine row a_mᵀR_cw=u_eᵀR_nv/2+(ω/α−conj(ω))β/(2D_*) leads to M=Im(K_*b_cut)+O(T^(1/4)[√a_T(1+a_T^(1/4))+G⁻¹ᐟ²]) when μ≥T⁻¹ᐟ⁴√G a_T^(1/4). On the complementary small-μ branch the whole mean costs O(T^(1/4)a_T^(1/4)) and the retained signed value is set to zero. The cuts include endpoint equality in the paid portions. The shifted pivots retain their full values including the contribution of exact zero modes. The signed contribution accounts for the whole mean together with its recentering constant internally. Under the same negative-velocity condition a sufficient positive condition is μ²χ(X̂)²||𝟙_(J_m)(C_n)R_nA_nξ||²=o(B_T), where W=|ω|/s, χ(x)=Wx/((1+W²)²+x²), and X̂=√ρ|w_cᵀ(F_c−itI)⁻¹w_c|/4 for w_c=Πe and F_c=A_nᵀA_n. It implies |M|=o(T^(1/4)). The signed alternative combines Im(K_*b_cut) with A_c+Y_s−Z−E_v when the negative test alone holds. Any activity paid in norm or by scalar comparison uses the scope of the inherited price. The scalar comparison uses the original matching smooth receiver. A norm activity payment permits the inherited homogeneous velocity substitution at the tested norm scale because t⁻¹ᐟ²||Y||=o(T^(1/4)G).",
+      "remaining": "Under the negative criterion, bound the signed combined Im(K_*b_cut)+A_c+Y_s−Z−E_v expression, or prove the sufficient positive condition and then the unchanged signed annular comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-two-velocity-tests-269.md",
+          "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+        },
+        {
+          "path": "research/gpt-independent-audit-269.md",
+          "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+        },
+        {
+          "path": "coordination/drafts/round-269-two-velocity-spectral-tests.md",
+          "sha256": "03da17fc74bddb48d2319db5ce4ece214e2c25d90b6be5d9755844a585c00e1c"
+        },
+        {
+          "path": "coordination/drafts/round-268-centered-plus-marked-band.md",
+          "sha256": "e07cd194447c3e7a79a0fe0847a525a2be8ce75a04488e189cdca5a4136c4911"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-replay",
+      "route": "Finite genuine prime comparisons and model control",
+      "effect": "evidence_only",
+      "before": "R268 tested the real depth and low-spectrum deletion on p=53,181, and reviewed the distinct five-cell Walsh mass obstruction.",
+      "after": "Finite scope. Exact-input Arb/Acb enclosures at p=53,181 and η=119/1000 find the real score increases by about 0.00007278421 and 0.00015790998 with zero shift. With the signed inner and outer remainders included, the associated exterior-restricted totals after the replacement are about −0.04043990 and −0.11247416. This expression retains the actual finite annulus, debit, original phase and activity at their cuts. The retained centered hinge pairing is positive in both rows and the physical mean is negative in both rows, which verifies the need for the quantitative prices in finite comparisons. The finite velocity norm comparisons are exact-input tests. The previously audited Walsh five-cell scope is model-only: its borderline constant scale s≍T⁻¹ᐟ²G⁻² and gapped centered complement diagnose why a positive band may be empty when the constant condition still needs work.",
+      "remaining": "The finite examples supply no qualifying prime sequence for either sign of the full normalized excess. The model mass result has its own hypotheses.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-two-velocity-tests-269.md",
+          "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+        },
+        {
+          "path": "research/gpt-independent-audit-269.md",
+          "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+        },
+        {
+          "path": "research/paley-269-schur-two-velocity-tests-check.py",
+          "sha256": "e29b6e5dce00b7c149278ca96b57847b769fa921a4f0630e927c6a1a782c0171"
+        },
+        {
+          "path": "research/paley-269-schur-two-velocity-tests-prime.jsonl",
+          "sha256": "e723eb8a6164f8e6ad9f3ba429c65933bb04d280914c636302451329c2364a53"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "Growing-energy branch and ordinary theta target",
+      "effect": "unchanged",
+      "before": "The growing-energy branch √T≪E_b≤8T has its own shifted comparison and the prime theta target remains open.",
+      "after": "The growing-energy branch √T≪E_b≤8T has its own shifted comparison and the prime theta target remains open.",
+      "remaining": "For fixed η>0 on the genuine critical honest-empty-visit subclass with matching smooth activity payment, the new real input leaves the original joint upper bound at o(T^(1/4)) open. Under the negative-velocity criterion just the corresponding signed hinge-pairing, annulus and complete debit comparison remains. Under both conditions the open bound is [A_c+Y_s−Z−E_v]_+=o(T^(1/4)). At E_b=o(√T) use H≤√E_b. The growing-energy branch √T≪E_b≤8T retains ρ=T⁻⁵ᐟ²G⁻², ρ₀=T⁻⁷ᐟ²G⁻⁴, γ=T³ᐟ²G⁴ and b_*=T^(7/8)G. Critical separately priced smaller-radius outgoing score retains ρ₀=T⁻³G⁻⁴. Both active energy branches and the ordinary prime Lovász theta limit remain open.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-two-velocity-tests-269.md",
+          "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+        },
+        {
+          "path": "research/gpt-independent-audit-269.md",
+          "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+        },
+        {
+          "path": "research/round-268-acceptance.json",
+          "sha256": "741c3d865cd0e0050a3279978a7c78eb59057ffae21fc145b0dd1246df13d396"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold. Test the signed excess of the genuine central binomial annulus and retained Schur response at the original fixed-η, critical, honest-empty-visit and matching smooth activity hypotheses. The real left source uses the three scalars (a′,b′,c′) with the full inverse, original phase, compressed diagonal, explicit constant, binary baseline, complete Z, signed E_v and every matching unpaid activity. A uniform upper bound o(T^(1/4)) on the corresponding excess settles this subclass. A positive normalized limsup of the full excess on a qualifying sequence violates that bound. On a subsequence satisfying the negative velocity condition, the same test may use the signed Im(K_*b_cut) contribution for the whole mean. An inconclusive outcome leaves both branches open.",
+  "next_calls": []
+}

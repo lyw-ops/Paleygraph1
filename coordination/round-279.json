@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "round": 279,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228b5-e1ea-7d21-8955-4438f1ff9af9 after R279 audit, preparing the authorized R280 mission",
+  "sources": {
+    "baseline": {
+      "path": "research/round-278-acceptance.json",
+      "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+    },
+    "current": {
+      "path": "research/round-279-acceptance.json",
+      "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R278 (9) retains the normalized signed residual.",
+      "after": "R279 (11) gives a two-sided localization at normalized prime-limsup error O_η(M^(−1/2)).",
+      "remaining": "Prove the zero iterated normalized positive-part limsup for R279 (11) on the original genuine critical class, first along qualifying primes at each fixed M. Jointly bound the signed common-mask flux and the original matched subtraction on 𝒫={W≤M³|A_b−A_a|}, with the actual time correction d_i*, remaining debit ρ_i, original shallow return and exact denominator (1−c_M)T^(1/4).",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "The signed effects of the selectors were open.",
+      "after": "The height gate is priced and the retained time correction is localized with its exact threshold-surplus price.",
+      "remaining": "Bound the remaining signed common-mask flux on the physical sending set.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "The gate signs were diagnostic.",
+      "after": "Genuine finite controls show opposite centered time signs and an active final gate.",
+      "remaining": "The finite controls leave the asymptotic sign open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        },
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+          "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-278-acceptance.json",
+          "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+        },
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Run the single signed common-mask comparison for cand:delayed-window-negative-tail. Both the audited one-sided payment and the optional fixed-height inputs belong to this same comparison.",
+  "next_calls": [
+    {
+      "id": "signed-common-mask-payment",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "For cand:delayed-window-negative-tail, can the actual time restriction and genuine Paley arithmetic bound the signed common-mask flux against the original matching and debits in R279 (11)?",
+      "why_now": "R279 pays the last height gate and localizes the actual time correction with a rowwise threshold bound. Its two-sided fixed-M error leaves the signed flux on the retained time set as the open comparison. The audited one-sided payment in (12) gives a precise sufficient route to test within this same call.",
+      "scope": "On the original genuine critical class fix η>0 and both constants in ||x_b||²≍√T for p≡1 mod 4, with original cold and warm zero starts, unit mark, original bulk weights and honest empty cold positive visits on the hinge. At each fixed M≥1 take the limsup along qualifying primes first, then M→∞. Prove or refute limsup_{M→∞} limsup_{p→∞ qualifying} [ℛ̂_M]₊/((1−c_M)T^(1/4))=0 for R279 (11), where ℛ̂_M=Σ_i v_i[Σ_{j∈𝒫}f_ij(m₀(j)−t_i)+d_i*−ρ_i]+⟨u₀,y⟩, 𝒫={W≤M³|A_b−A_a|}, and f_ij uses the original signed field and product of actual heights. Retain the frozen actual t_i,c_M,ρ_i, the signed time correction d_i* and its original rectangle and threshold payment, full V, exact B_th, actual ⟨u₀,y⟩ and finite compensation +c_M(H−𝒥_M). Keep the inherited actual R273 real-shift and R272 whole-score transfer with original activity and signed first-rectangle adjoint premises. The audited (12) can be tested as a sufficient joint payment on the same class. Any optional fixed-height reduction must preserve the original exact allocation, scales, quantifiers and signed correction.",
+      "if_yes": "A signed uniform upper estimate at the exact decision scale, or a bound that proves the audited (12) upper score is subcritical, settles this critical first-tail comparison on the assigned class. A partial estimate must specify the remaining signed term and original debit.",
+      "if_no": "A positive normalized excess on a qualifying prime family in the stated iterated limit refutes (11) as a zero-limsup target. A rigorous obstruction to a proposed sufficient payment rules out that payment at its stated scope. Positivity of the (12) upper side leaves (11) open.",
+      "if_inconclusive": "Report the strongest signed inequality or rigorous obstruction to a named sufficient route. Give exact hypotheses, the remaining comparison and one ranked next test. Label all finite interval or model evidence at its proved scope.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        },
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-check.py",
+          "sha256": "569e2997abc8a74f76818596956e99b320e801d3404cbfa04b00652031bd43ed"
+        },
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+          "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+        },
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        },
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        },
+        {
+          "path": "research/gpt-signed-depth-band-comparison-276.md",
+          "sha256": "db6e827342f38198c941b4aa00f9ea07743a48c91cc4e249b57804eedc507581"
+        },
+        {
+          "path": "research/gpt-signed-middle-height-pairing-275.md",
+          "sha256": "9744cb777a349238bf027660d89dc7ce3a5cd3aaf5433c5a9d0c559e725ebdab"
+        },
+        {
+          "path": "research/gpt-augmented-negative-receiver-273.md",
+          "sha256": "04359036595505bb5bcf729090f88ea7ef5d7b81723d00b970ca955e5261c8df"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "coordination/round-279-inflight.json",
+          "sha256": "635c7de460f0dcff1351860329ddca3235d9c837fcec76307fc040734ea864e6"
+        }
+      ]
+    }
+  ]
+}

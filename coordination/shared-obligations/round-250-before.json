@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T22:43:54.314159Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-249.json#next_calls",
+  "coordinator_sha256": "ff914168fa617e3fa84b5ef8d5dfb3f4826c4cd1a57d3b1c9a52b027f0eb6280",
+  "call_ids": [
+    "mixed-boundary-deficit",
+    "prime-mixed-boundary-saturation"
+  ],
+  "routes": {
+    "r250/mixed-boundary-deficit": {
+      "question": "Does the actual mixed effective entry satisfy 1−(C_eta0)_12≍r² E(1+E), giving equivalent signed and positive-root scalar tests for the endpoint energy?",
+      "scope": "Genuine hard t_*, actual normalized factors, real counting units, prescribed zero convention and η0²=γ²/δ. Prove the quantitative threshold, and distinguish equivalence to endpoint energy from its sufficient transfer to the credited tail.",
+      "remaining": "Test whether the single actual mixed entry C_12 at the special scale isolates the full critical deficit, and prove the resulting prime-uniform bound or retain its exact obstacle."
+    },
+    "r250/prime-mixed-boundary-saturation": {
+      "question": "Can the genuine signed marked and mean response at η0 attain 1−o(r) through eligible primes, or can a sharper prime estimate bound its exact positive-root remainder?",
+      "scope": "Actual frozen hard t_* mask, all eligible primes, η0²=γ²/δ, prescribed normalization and original first-tail scope. Test a new arithmetic mechanism beyond unweighted column moments, or give a rigorous quantitative localization of the signed remainder and identify the surviving true weight.",
+      "remaining": "Test whether the single actual mixed entry C_12 at the special scale isolates the full critical deficit, and prove the resulting prime-uniform bound or retain its exact obstacle."
+    }
+  },
+  "candidate_ids_by_call": {
+    "mixed-boundary-deficit": [
+      "cand:signed-mixed-boundary-saturation"
+    ],
+    "prime-mixed-boundary-saturation": [
+      "cand:signed-mixed-boundary-saturation"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:signed-mixed-boundary-saturation",
+      "statement": "For actual eligible-prime hard t_* write P=I−jjᵀ, q=P e0, v=P D j, F=PDP, L=K−F on the centered space, ε=1−D_0², γ=1−δ and η0²=γ²/δ. Prove 1−[sqrt(ε)/sqrt(n)+sqrt(ε)⟨q,L(L²+η0²)^−1 v⟩]=o(r). One call verifies the quantitative transfer, the other seeks the arithmetic estimate.",
+      "routes": [
+        "r250/mixed-boundary-deficit",
+        "r250/prime-mixed-boundary-saturation"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both calls share cand:signed-mixed-boundary-saturation at the genuine hard endpoint and half regularization. The first tests exact equivalence to endpoint energy. The second attempts the actual prime-uniform signed estimate or a substantive localization of its arithmetic remainder."
+}

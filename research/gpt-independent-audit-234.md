@@ -1,0 +1,7 @@
+# Independent review of the paired damping bounds
+
+The read-only reviewer `/root/r227_damped_audit` checked the frozen proof at SHA-256 `5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67`. The two observations keep the prescribed actual stationary masks, with the same assignment of bulk zeros and the root omitted from both complementary masks. The rank-one identity follows from Woodbury with \(P_s Q_sj=-t_s\). In the true-fit bound, the denominator \(1-hx_s/(2\rho)\ge g^2\) cancels the mass square. This step works over the full \(E=O(T)\) range. [R234 proof](gpt-adaptive-paired-damping-234.md)
+
+The original-width off-root orthogonality and the exact two observation norms give the displayed inequality in the two ratios \(\mathcal D_s/\mathcal Z_s\). Together with Cauchy–Schwarz at each sign, it yields the height-weighted maximum and product estimates with constant \(\kappa\). The adaptive-width proof yields the product estimate with constant \(\kappa/16\). The cubic maximum and fifth-power product bounds for the smaller sector follow, and zero rooted heights are covered by the complementary branch.
+
+The physical and Fourier sign energies differ by \(O(1)\). The cap \(E\lesssim B+T|L_\tau|+T\tau\) follows for either R233 drift observable, with no preliminary \(O(\sqrt T)\) cap. Both the small-floor and ordered double-limit implications check. The required prime-uniform damping and drift estimates remain open.

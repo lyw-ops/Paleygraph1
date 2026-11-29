@@ -1,0 +1,45 @@
+{
+  "round": 227,
+  "accepted_at_utc": "2026-11-28T19:14:29.985439+00:00",
+  "previous": "research/round-226-acceptance.json",
+  "previous_sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-226.json",
+    "sha256": "07e45efa1ad15ebb466d98d2363f2727c27e2b2ea7463d4f879adceb7773b295"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after independent rederivation of the archived drafts and coordinator finite replay. Not human acceptance or formal certification.",
+  "proof_and_code_sha256": {
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/paley-227-coordinator-damped-replay.jsonl": "494890a33cd8d4e716f413eca4616ef04effed17cd131b89b3e6ab0c50554fea",
+    "research/paley-damped-window-certificate.py": "3bc953c036100d7c7bc072f8de7107ac7414d3bffdb83c905f4f6583fe7c61ab",
+    "coordination/roadmaps/delayed-window-damped-energy.md": "7f37a9a83f7da3d3f4df381eebb39ccad18ab9904a12063b08149f0013fe0fcc",
+    "coordination/roadmaps/delayed-window-activation-majorant.md": "726d855a70b5cb1f9a7eb8577894a15cf9fac61f1cd24851637ba61ce4e25782",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "coordination/round-227-inflight.json": "283535a274b4524424c14bed9f79a7929e63db4853af090f08173c8276ec3761",
+    "coordination/shared-obligations/round-227-after.json": "8205d2bb4d164ccb9bce1abb9a667e627882cc293aa625b6653c8addb2df00ad"
+  },
+  "proof_scope": [
+    "At n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T and width r=1/(4T+1), the damped zero-floor energy, zero-floor prefix energy and centered activation squared norm in the original positive-floor window satisfy the reviewed o(√T) equivalence. By the accepted R220 D2 scope this suffices for the actual credited first tail, with the same fixed η and floor 1/T. Necessity for the credited tail is not established.",
+    "The mass-one positive trial and its paired exact optimal dual C=sup 4(1−g_f)_+/||W_f|| were independently rederived. The reviewed residual square in the genuine opposite pairing has positive cross term for g_f<1, so the individual forbidden sectors have joint norm at most ||W_f||/(1+δ), not twice that scale. The uniform needed C=o(T^(1/4)) remains open.",
+    "The proposed large peak-to-shift-RMS exclusion is a sufficient arithmetic test restricted to the necessary candidate range, not a proved estimate. A counterexample to it alone would not refute the trial or the original tail.",
+    "A fresh Arb finite replay of the damped fixed point, p=997 and square 31², matched the archived displayed rows byte-for-byte; it proves no uniform prime estimate."
+  ],
+  "replays": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B scripts/paley.py run paley-damped-window-certificate --primes 997 --square-roots 31",
+      "output": "research/paley-227-coordinator-damped-replay.jsonl",
+      "scope": "Finite fixed-point residual energy enclosure; undamped output columns are floating point."
+    }
+  ],
+  "failed_paths_and_open_bounds": [
+    "No uniform paired-residual or translated-overlap estimate was obtained. The latter overlaps the archived Parseval translated-overlap bounds and, as presently formulated, has no new arithmetic input capable of giving the scale.",
+    "The original credited fixed-threshold tail remains open. The static R226 low-leakage competitor and weaker energy cap have not been solved by the alternative criterion. Do not assign the ordered nonzero-frequency Jacobi pairing."
+  ],
+  "main_ranked_closeout": [
+    "Keep the reviewed endpoint-free trial and the true static contact route as separate sufficient options. The next arithmetic call should offer a new prime-uniform mechanism for the paired residue or a named genuine positive static competitor; reissuing a translation statistic alone would repeat the same gap.",
+    "The direct first credited estimate is still the priority. No next research launch from a bare reformulation or finite check, and do not advance to nonzero-frequency Jacobi."
+  ]
+}

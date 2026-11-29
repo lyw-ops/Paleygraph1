@@ -1,0 +1,61 @@
+{
+  "round": 247,
+  "dispatch_status": "R247 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-246.json",
+    "sha256": "5ded88d3998a63341b7dd50123d34bfff418f4bc97704084f2427aaca16fd1d3"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-246-acceptance.json",
+    "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-247-before.json",
+    "sha256": "95bc792394056404cda4d230c8b263b9d2eda59540e53a7190fcbdaad0a20bbf"
+  },
+  "lanes": [
+    {
+      "call_id": "finite-secant-root-reduction",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-247/finite-secant-root-reduction.md",
+        "sha256": "79911a8b6d9aa468aac8691804ba76769cb4262a8988d5e825bf32afe8345e11"
+      },
+      "brief": {
+        "path": "coordination/missions/round-247/finite-secant-root-reduction.brief.md",
+        "sha256": "0fd3d61ae1f50923ef15efc36e2deeeec45d9636bf6daeaa18aec9ea92e6ace7"
+      },
+      "output": "research/gpt-finite-secant-root-reduction-247.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r247_finite_secant",
+      "started_utc_epoch": 1795904142.706057,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "9fee9888551fb1fc5871c098c4872be357b3dceabcf0684ac4cb214f4a5c487d"
+    },
+    {
+      "call_id": "secant-root-prime-estimate",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-247/secant-root-prime-estimate.md",
+        "sha256": "9683e189c3d625b78cd2c079b46bbf429c0bb8d67bcd22495756276fa67662ae"
+      },
+      "brief": {
+        "path": "coordination/missions/round-247/secant-root-prime-estimate.brief.md",
+        "sha256": "075ea1fe110de288f28bc17562024634c9e6449942c6ad97ed45b3d2cc1b7270"
+      },
+      "output": "research/gpt-secant-root-prime-estimate-247.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r247_secant_prime",
+      "started_utc_epoch": 1795904142.706057,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-247.md",
+    "sha256": "41b6d388376232e5a48547537f7401500f14b70ef2cd1c4b0eb58e5d985a07b1",
+    "recorded_utc_epoch": 1795904580.458812
+  }
+}

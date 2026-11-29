@@ -1,0 +1,61 @@
+{
+  "round": 249,
+  "dispatch_status": "R249 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-248.json",
+    "sha256": "47e80179e9b454c07432b3ee8b8519d019d60e945d2f94d44af4e1f4c3612907"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-248-acceptance.json",
+    "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-249-before.json",
+    "sha256": "df2c19a885b02aa92b54719d57d42c4fb89c7f92deaf557b21277d32f9188c4a"
+  },
+  "lanes": [
+    {
+      "call_id": "frozen-pair-boundary-identity",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-249/frozen-pair-boundary-identity.md",
+        "sha256": "a3c45367913e42f35bc9743d6766b4340c31971b87ff22b57885fc3065da68a7"
+      },
+      "brief": {
+        "path": "coordination/missions/round-249/frozen-pair-boundary-identity.brief.md",
+        "sha256": "7535a92884ed3dd90ae6de478eed9b94411140e3aaeab9423fca3863e83ccad1"
+      },
+      "output": "research/gpt-frozen-pair-boundary-identity-249.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r249_frozen_boundary",
+      "started_utc_epoch": 1795905267.920304,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956"
+    },
+    {
+      "call_id": "prime-frozen-boundary-bound",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-249/prime-frozen-boundary-bound.md",
+        "sha256": "7c0afaa316e5d3239a691f2895586433e35b33aa835954b90ecba0637d1ebd49"
+      },
+      "brief": {
+        "path": "coordination/missions/round-249/prime-frozen-boundary-bound.brief.md",
+        "sha256": "db7a38adf9ed87fbd53e77d5a715315f253d5c38af2b024e42e1fe9e27a983de"
+      },
+      "output": "research/gpt-prime-frozen-boundary-bound-249.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r249_prime_boundary",
+      "started_utc_epoch": 1795905267.920304,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-249.md",
+    "sha256": "b966c8ec1d0ebae2b10479c0c7759a2578ac717b3899ead0303bb64ecf383505",
+    "recorded_utc_epoch": 1795905724.36892
+  }
+}

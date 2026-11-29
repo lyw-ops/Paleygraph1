@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-29T06:46:40.301527Z",
+  "prepared_by": "Codex coordinator 01a225d7-d8a5-7f21-9d1d-12a05a30acd4",
+  "coordinator": "coordination/round-255.json#next_calls",
+  "coordinator_sha256": "5c0960ebb0b44551633d574f7813860edca8c4edd15a49c2409f1f3c591aa0a6",
+  "call_ids": [
+    "receiver-activation-band"
+  ],
+  "routes": {
+    "r256/receiver-activation-band": {
+      "question": "For cand:delayed-window-negative-tail independently check the R256 coordinator calculation on actual receiver activation bands. On the E_b≤C₀√T branch, can prime structure or the actual trajectory prove K_{u,U,Q}=o(T^(−1/2)) for every fixed bounded band and root cutoff, or F_S=o(T)? Alternatively find a strict obstruction on a genuine forward trajectory with its defining receiver and state which prime assumptions it retains.",
+      "scope": "Use all primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a, I={a+1,…,b−1}, zero starts, the true D2 receiver for every fixed η>0, cold endpoints and warm mark 1 with bulk weight 1/(nT). Recheck E_b=‖z_b^0‖² and high-plus payment for unrestricted energy. In the fixed-band step explicitly assume E_b≤C₀√T for fixed C₀, 0<u<U and Q≥1 fixed. The receiver occupation F_S uses the actual plus activations. The o(n/√T) unweighted cell count is a stronger sufficient bound. Keep the complete D2 credit, threshold, prefix, genuine signed exterior and high-energy branch in view. Treat the split-adjoint scan as scoped diagnostics. Do not pursue affine sampling or ordered Jacobi. The unreviewed calculation and its SHA-256 will be bound in dispatch.",
+      "remaining": "cand:delayed-window-negative-tail remains open for every fixed η>0 as p≡1 (mod 4) runs over primes. With n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and positive floor 1/T, R220 D2 requires Σ_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), where x_i=(-y_b^0(i))_+, y_t^0=√n z_t^0 is the true zero-floor trajectory, and C_i=|y_a^0(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i) is the original credit. This is equivalent to the o(√n) tail in the original scaled spectrum."
+    }
+  },
+  "candidate_ids_by_call": {
+    "receiver-activation-band": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "R255 research and audit are terminal, and no other research call is active. The sole receiver-activation-band call continues cand:delayed-window-negative-tail, but tests a new fully credited large-plus cut and a forward fixed-band occupation mechanism on the critical cold energy range. R254 weak activation and R255 half-charge absorption are finished baselines. The unlaunched affine proposal, the stationary backup, split-adjoint scouting and the later Jacobi phase are outside the selected call or part of its input comparison."
+}

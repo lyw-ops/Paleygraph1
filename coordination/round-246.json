@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "round": 246,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-245-acceptance.json",
+      "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+    },
+    "current": {
+      "path": "research/round-246-acceptance.json",
+      "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+    }
+  },
+  "changes": [
+    {
+      "id": "hard-scalar-residual",
+      "route": "Two-width energy and rooted response",
+      "effect": "reformulated",
+      "before": "The hard R236 residual was an actual ridge boundary calculation.",
+      "after": "R246 gives full-range pointwise comparison with a monotone scalar derivative and an independent normalized soft scalar criterion; the finite-width orientation split has four positive pieces.",
+      "remaining": "Bound the scalar through eligible primes. Test an exact weighted two-state norm and its reduction to a marked-column response on an explicit positive floor.",
+      "evidence": [
+        {
+          "path": "research/gpt-balanced-scalar-residual-246.md",
+          "sha256": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06"
+        },
+        {
+          "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+          "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-246-acceptance.json",
+          "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+        }
+      ]
+    },
+    {
+      "id": "scalar-general-control",
+      "route": "Coherent reflection and signed mass orientation",
+      "effect": "new_obstruction",
+      "before": "The unsigned two-width geometry alone was a possible source of an upper bound.",
+      "after": "A coherent abstract Walsh stationary family has B-increment of order √T and negative limiting signed mass velocity on the fixed interval, with zero crossed bulk occupation.",
+      "remaining": "Use a prime-specific estimate of the actual sign or derivative response. The abstract control alone neither supplies nor refutes a prime estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+          "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        },
+        {
+          "path": "research/round-246-acceptance.json",
+          "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T and original floor 1/T prove the actual fixed-threshold credited unscaled squared tail o(n^(7/6)) along eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-246-acceptance.json",
+          "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The genuine two-state activation secant is a diagonal contraction and gives a common linear forcing at both widths. Its harmonic bulk part is bounded by a weighted crossed loss; a short fixed width partition may absorb this part and leave a marked-column response.",
+  "next_calls": [
+    {
+      "id": "finite-secant-root-reduction",
+      "priority": 1,
+      "change_id": "hard-scalar-residual",
+      "question": "Can the normalized scalar increment be compared to a positive finite-difference norm, and its actual secant response reduced to two resolvents applied only to the marked column on a short fixed partition?",
+      "why_now": "R246 isolates the finite-width orientation and energy. The ordinary state difference captures the negative orientation, and the norm lost by the activation secant captures the crossed product.",
+      "scope": "Real counting norms, genuine τ=T^−2 fixed positive stationary floor, eligible primes, I=[t_*−1/16,t_*] split into finitely many equal intervals of small fixed width. State and prove the harmonic loss and any absorption constants. The analytic floor is distinct from the original orbit.",
+      "if_yes": "Prove the explicit rooted condition needed for the original first tail, including needed floor errors, necessity for the normalized scalar estimate if valid, and exact width choices.",
+      "if_no": "Identify the mismatch in the positive weighted metric, common forcing or bulk absorption.",
+      "if_inconclusive": "Retain the strongest exact two-state identity and valid error estimate.",
+      "inputs": [
+        {
+          "path": "research/round-246-acceptance.json",
+          "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+        },
+        {
+          "path": "research/gpt-balanced-scalar-residual-246.md",
+          "sha256": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06"
+        },
+        {
+          "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+          "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        }
+      ]
+    },
+    {
+      "id": "secant-root-prime-estimate",
+      "priority": 2,
+      "change_id": "hard-scalar-residual",
+      "question": "Can the actual secant rooted two-resolvent response be bounded below the critical scale through eligible primes by exploiting its real diagonal, the true forcing, and Paley structure?",
+      "why_now": "The candidate avoids estimating a uniform Jacobian gap, which is ruled out by the almost-retained actual state. It places the root source in the defect of a genuine secant contraction; bounding its two-resolvent response may need new signed spectral information.",
+      "scope": "Genuine fixed τ=T^−2 at actual adjacent endpoints of a sufficiently fine fixed partition of I. Target the candidate directly. Distinguish the root forcing bound, real symmetric pencil reformulations, prime estimates and abstract obstructions. No artificial change of masks or ordered pairing.",
+      "if_yes": "Prove the required uniform rooted estimate with exact rates, or a sufficient explicit spectral assertion and any new arithmetic input supporting it.",
+      "if_no": "State the obstruction to a precise candidate shortcut, preserving the prime target.",
+      "if_inconclusive": "Give a quantitative localization into smaller actual spectral or amplitude contributions without replacing the genuine response.",
+      "inputs": [
+        {
+          "path": "research/round-246-acceptance.json",
+          "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+        },
+        {
+          "path": "research/gpt-balanced-scalar-residual-246.md",
+          "sha256": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06"
+        },
+        {
+          "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+          "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:stationary-secant-rooted-response",
+      "statement": "For τ=T^(−2) on the actual stationary family, split I into a fixed sufficiently fine equal partition. On each edge s<t define D=diag((w_t+w_s)/(u_t+u_s)), R_v=(I−δ_v K D)^(−1) for v=s,t and W=I+r_*^(−1)(I−D²). Test sum_edges ||R_t R_s K e_0||_W²=o(T^(3/2)) through eligible primes. One call tests the transfer and the other the arithmetic estimate.",
+      "calls": [
+        "finite-secant-root-reduction",
+        "secant-root-prime-estimate"
+      ]
+    }
+  ]
+}

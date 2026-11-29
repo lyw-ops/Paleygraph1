@@ -1,0 +1,43 @@
+{
+  "round": 235,
+  "dispatch_status": "R235 moving-mask damping research completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-234.json",
+    "sha256": "abfe683b614b775ab88d0197f7598feee68c191973f2eafffe9dc6e1a65e88b0"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-234-acceptance.json",
+    "sha256": "7744acef2b387b715c5f0246c89bd881c7f81fb7e5650ebda83c6408d3e1a4bd"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-235-before.json",
+    "sha256": "f12cfb2f1982cc842ca6c60c10166a638581af20394441519aee7bc355f2db1a"
+  },
+  "lanes": [
+    {
+      "call_id": "moving-mask-damping-budget",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-235/moving-mask-damping-budget.md",
+        "sha256": "6c686a9216b4edd4575402e15328603ed247d75c90ebe082e92a573b0798f8ec"
+      },
+      "brief": {
+        "path": "coordination/missions/round-235/moving-mask-damping-budget.brief.md",
+        "sha256": "13416c3ee64bf08879d9784daedeb3eae354be9444aceabc8a1e9f18c7551c8d"
+      },
+      "output": "research/gpt-moving-mask-damping-budget-235.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r235_moving_mask",
+      "started_utc_epoch": 1795897485.731034,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-235.md",
+    "sha256": "93a80e2a6f4606fc6aa60b2fa985feaebb34e67c1fa0dfd0680ef588f305942b",
+    "recorded_utc_epoch": 1795897836.447262
+  }
+}

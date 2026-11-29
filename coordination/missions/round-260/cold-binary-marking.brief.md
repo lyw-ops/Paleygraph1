@@ -1,0 +1,14 @@
+# R260 sole investigator role and frozen supplemental inputs
+
+- coordination/drafts/round-260-cold-binary-marking.md (SHA-256 4d3c7730b2e354d9eaa39b9fbfa9de56b3b8b951fa39a2fa10f601bf4f9e2cbb)
+- research/gpt-credited-terminal-adjoint-253.md (SHA-256 4556f43397ef0fac4a03132d5eb9123d17935264b826316798fdb10838a8cc5e)
+- research/gpt-independent-audit-253.md (SHA-256 1fdd84147ed823bfa3a7db5f01c86c0738973dc3b64475575391c2cd5b8b89f7)
+- coordination/roadmaps/delayed-window-terminal-occupation.md (SHA-256 d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7)
+
+The first item is an unaudited candidate. Independently derive the exact affine, marked and Abel identities, including the signs of the mean, root, prefix and deformation terms, the old-weight/current-row ordering, parity and arbitrary exact-zero ties. Compare the cold adjoint to R253 and the restored warm and cold expressions through the same hinge. Test the support-amplitude and block/hysteresis prices and each terminal-slice hypothesis, with every debit retained. Distinguish absolute error payments, signed payments and conditional tests.
+
+Make a substantive attempt using arithmetic or structural properties of the true prime Legendre operator and actual cold switch/positive-phase history, to control the joint opposite-phase exterior, temporal terms and debit. Test whether complementary sign projection orthogonality produces any real signed saving beyond fixed-terminal loss, and seek a precisely scoped obstruction if a tempting simplification fails. A bounded-switch diagnostic, short cutoff, abstract reflection, or small matching proxy alone does not change the original target. Keep the full critical and higher cold-energy branches. Respect the candidate's caveat about intact versus restricted terminals.
+
+Incoming independent exploratory FFT results are leads to check, not established facts. Complete identities were reportedly checked through p=2273. Among 707 primes p≤12000 in the class, at η=.005 there were reportedly 704 nonempty receivers and 13 with positive phase or sign switches, with at most one switch per receiver coordinate, and at η=.0001 there were reportedly 23 in the positive phase or switch category. Use p=5077, 6257, 6673, 10069 as candidate actual examples and distinguish ever-positive counts, switch counts, and exact zeros. Reproduce any counts relied on and report precision. Capture at least one genuine nontrivial switch with a defensible sign check if feasible, with support as needed. Keep finite and asymptotic conclusions separate.
+
+You own only research/gpt-cold-binary-marking-260.md and research/paley-260-cold-binary-marking-* for code and narrowly scoped replay data. Write the report as you work, finish computations, add a Verdict and exact replay commands, and include final SHA-256 values in the final response. Keep the frozen inputs intact. No additional research dispatch, Jacobi, commit, push or external contact.

@@ -1,0 +1,61 @@
+{
+  "round": 244,
+  "dispatch_status": "R244 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-243.json",
+    "sha256": "9bddfe8e0001bec9db106d88a2e8dc14a5b7e4dc0b63e123bc86a90278f5260c"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-243-acceptance.json",
+    "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-244-before.json",
+    "sha256": "658659d1500ae7efde9e2939530bd2ad6e87edeccdf6824a33a26f9f9e71a321"
+  },
+  "lanes": [
+    {
+      "call_id": "native-soft-residual",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-244/native-soft-residual.md",
+        "sha256": "3839bdba8f9be52742f6c1828f2018b7e13959d43d759ed3f62b0057f93be0ce"
+      },
+      "brief": {
+        "path": "coordination/missions/round-244/native-soft-residual.brief.md",
+        "sha256": "13ba3e0169a31477d8df75eb52e20dfce542792dc289bda5f2a1c246606ae861"
+      },
+      "output": "research/gpt-native-soft-residual-244.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r244_native_soft_residual",
+      "started_utc_epoch": 1795902414.015224,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "8b8d4c39794df8660648669a5262434b81326422bde5e5e0d7386188df1df497"
+    },
+    {
+      "call_id": "soft-ridge-coercivity",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-244/soft-ridge-coercivity.md",
+        "sha256": "ed1860f9d63f8c4ef31dd58f866d951ba8e53397fd0a56ad10f5df2fd5cf7514"
+      },
+      "brief": {
+        "path": "coordination/missions/round-244/soft-ridge-coercivity.brief.md",
+        "sha256": "4e98fb9efe76530b064e9e9b21185bcefd428080d4587d49c0926f87faaee667"
+      },
+      "output": "research/gpt-soft-ridge-coercivity-244.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r244_soft_ridge_coercivity",
+      "started_utc_epoch": 1795902414.015224,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-244.md",
+    "sha256": "b17e952336fdf1d88fa25f09519cd551d17fc03bdb03c87c42ec6c6788168773",
+    "recorded_utc_epoch": 1795902899.26036
+  }
+}

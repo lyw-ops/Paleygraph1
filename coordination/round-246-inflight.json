@@ -1,0 +1,61 @@
+{
+  "round": 246,
+  "dispatch_status": "R246 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-245.json",
+    "sha256": "cd63a67decdbffbe9db13ac2a7d1760c9d7a948e5f23328cbf9d143386e81184"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-245-acceptance.json",
+    "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-246-before.json",
+    "sha256": "a8f592798ed67659e424dc8d5f3c0f4c9a69fda62a1078ad58864ff3b305bb6c"
+  },
+  "lanes": [
+    {
+      "call_id": "balanced-scalar-residual",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-246/balanced-scalar-residual.md",
+        "sha256": "d2827bb1c75107ebc8a1c2967d78407d1c050bbc31c82b5f14e884968a3e22b2"
+      },
+      "brief": {
+        "path": "coordination/missions/round-246/balanced-scalar-residual.brief.md",
+        "sha256": "231c4a84bb944f55bc9229648e45119b15b8c58010c743953bd0da6ed52e3d94"
+      },
+      "output": "research/gpt-balanced-scalar-residual-246.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r246_balanced_scalar",
+      "started_utc_epoch": 1795903537.606142,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06"
+    },
+    {
+      "call_id": "two-width-scalar-prime-bound",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-246/two-width-scalar-prime-bound.md",
+        "sha256": "bd435c693f5b63cb892ec4467282e7ce2ec95008447c990fa00cec86eec7369f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-246/two-width-scalar-prime-bound.brief.md",
+        "sha256": "19076246df898ec26815bd15c87b6048c14b35727d0a71445b77705212eae47e"
+      },
+      "output": "research/gpt-two-width-scalar-prime-bound-246.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r246_scalar_prime_bound",
+      "started_utc_epoch": 1795903537.606142,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-246.md",
+    "sha256": "65698b888330d12cfa155141ed7291f8d2f584f86d12f0b574ed91bfe8bca1e3",
+    "recorded_utc_epoch": 1795904013.15342
+  }
+}

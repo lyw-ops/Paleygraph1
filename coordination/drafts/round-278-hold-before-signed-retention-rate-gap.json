@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "round": 278,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22867-b312-7a40-96fa-6a3b8ec352f3 after independent R278 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-277-acceptance.json",
+      "sha256": "55b52907ef5aa2dc7338fe019961056bb0a0a958f2b098d5cd7f13fa197d19af"
+    },
+    "current": {
+      "path": "research/round-278-acceptance.json",
+      "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R277 (8) compared the signed exterior and shallow hinge against the exact ledger.",
+      "after": "R278 (7) and (8) pay a common same-row fraction against the true debit and hinge, yielding (9) with the normalized residual.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p→∞} [ℛ_M]₊/((1−c_M)T^(1/4))=0 in R278 (9), with qualifying primes first at fixed M. Compare the actual unmatched adverse and favorable Paley-row fluxes and the remaining local debit, including the original shallow return. The denominator is part of the equivalent test.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        }
+      ]
+    },
+    {
+      "id": "critical-joint-edge-cut",
+      "route": "signed endpoint and hinge field",
+      "effect": "weakened",
+      "before": "R277 tested the joint endpoint and shallow hinge with the actual signed k.",
+      "after": "R278 (2)–(4) transfer the physical joint field to the genuine signed rows and pay the edge region r_i s_j>ℓ/T.",
+      "remaining": "Bound the residual signed retention imbalance on the complementary edge region.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        }
+      ]
+    },
+    {
+      "id": "critical-single-mask-counting-norm",
+      "route": "actual depth masks",
+      "effect": "weakened",
+      "before": "R277 had the nested-mask O_η(log(2+G)) norm.",
+      "after": "R278 (10) compares the actual masked sum with one LKv in counting norm at O_η(M^(3/2)T^(−1/8)+M⁻¹).",
+      "remaining": "The signed comparison with the full original debit remains open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        }
+      ]
+    },
+    {
+      "id": "critical-shifted-exterior-localization",
+      "route": "auxiliary positive shift",
+      "effect": "weakened",
+      "before": "The low-change correction required a new large-change estimate for its shifted row.",
+      "after": "R278 (11)–(12) price the low-change whole-score correction and large-change and deep-hinge leakage using the stated new shift and cut.",
+      "remaining": "The signed middle field and original hinge comparison remain open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-joint-row-controls",
+      "route": "genuine finite controls",
+      "effect": "evidence_only",
+      "before": "R277 had finite signed endpoint and exterior tests.",
+      "after": "R278 replays finite same-row matching, weighted error and hinge compensation, common-mask comparison and selected real-shift identities.",
+      "remaining": "Finite signs leave (9) open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-independent-audit-278.md",
+          "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+        },
+        {
+          "path": "research/paley-278-signed-endpoint-shallow-hinge-interval.jsonl",
+          "sha256": "00e028ebf35474e24a56fc050f540fb475389eb491ec96386498aab2748e262d"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Prove the growing-energy comparison with its original shifts, signed solver and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-277-acceptance.json",
+          "sha256": "55b52907ef5aa2dc7338fe019961056bb0a0a958f2b098d5cd7f13fa197d19af"
+        },
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R278. The ranked discriminator is the signed normalized residual (9) on the genuine critical class, including the complete local debit and exact hinge coefficient. cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

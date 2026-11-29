@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "round": 247,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-246-acceptance.json",
+      "sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2"
+    },
+    "current": {
+      "path": "research/round-247-acceptance.json",
+      "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+    }
+  },
+  "changes": [
+    {
+      "id": "secant-rooted-response",
+      "route": "True rooted response at the first-tail width",
+      "effect": "reformulated",
+      "before": "R246 exposed a two-endpoint scalar upper bound after algebraic absorption.",
+      "after": "R247 verifies the weighted double-resolvent equivalence and the separate direct one-inverse energy route. It confines the required root spectral input to the stated low bands.",
+      "remaining": "Seek a prime-uniform bound on the actual low rooted spectral mass or an equivalent estimate on the single inverse. Test an explicit signed-pencil correction using the true hard endpoint.",
+      "evidence": [
+        {
+          "path": "research/gpt-finite-secant-root-reduction-247.md",
+          "sha256": "9fee9888551fb1fc5871c098c4872be357b3dceabcf0684ac4cb214f4a5c487d"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-balanced-scalar-residual-246.md",
+          "sha256": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06"
+        },
+        {
+          "path": "research/round-247-acceptance.json",
+          "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T and original floor 1/T prove the actual fixed-threshold credited unscaled squared tail o(n^(7/6)) along eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-247-acceptance.json",
+          "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "R247 shows that the direct single-root energy estimate needs a weaker spectral response. At the true hard endpoint the squared symmetric pencil has exactly two defect directions, so a positive Schur calculation may expose the needed prime lower bound without a full spectral exponent.",
+  "next_calls": [
+    {
+      "id": "hard-root-schur-reduction",
+      "priority": 1,
+      "change_id": "secant-rooted-response",
+      "question": "Can the actual single-width rooted response at the hard endpoint be expressed exactly by a regularized two-by-two Schur scalar with a direct critical-scale first-tail implication?",
+      "why_now": "At the hard width the bulk diagonal squares to one, so the centered involution defect consists only of the marked coordinate and centered mean. This is stronger information than the operator-norm deficit in the actual soft secant.",
+      "scope": "Actual zero-floor t_*, eligible primes, full E=O(T), actual bulk signs with a consistent convention at zeros. Use real counting norms, z=(1−δ)^2, and the hard endpoint only. Verify constants, exact rank correction, stability at small inner entry, and equivalence to endpoint energy rather than to the credited tail in reverse.",
+      "if_yes": "Give the positive sector compressions, positive marked Schur scalar, and exact quantitative threshold. Track mark, constant, and cross terms so no needed cancellation is hidden.",
+      "if_no": "State precisely which projection, root, or Schur comparison fails and retain any valid formula.",
+      "if_inconclusive": "Give the strongest exact slice and delimit its relation to the original goal.",
+      "inputs": [
+        {
+          "path": "research/round-247-acceptance.json",
+          "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+        },
+        {
+          "path": "research/gpt-finite-secant-root-reduction-247.md",
+          "sha256": "9fee9888551fb1fc5871c098c4872be357b3dceabcf0684ac4cb214f4a5c487d"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        }
+      ]
+    },
+    {
+      "id": "prime-hard-root-gap",
+      "priority": 2,
+      "change_id": "secant-rooted-response",
+      "question": "Can eligible-prime arithmetic bound the actual regularized marked Schur gap below by a quantity asymptotically larger than T^(−1/2), or control the corresponding signed root-column pairing?",
+      "why_now": "The R247 single-root route only needs low mass corresponding to counting squared energy. In the hard setting the two defect directions and the same exact marked signed pairing are accessible together. A spectral exponent across all scales is sufficient but may be stronger than necessary.",
+      "scope": "Use the actual hard t_* root and true sign mask. Test the common Schur candidate directly, with R247's signed low-band pairing and genuine Jacobi column moments as tools. Distinguish noncommuting operators, post-selection of actual weights, and any weaker hypotheses or nonprime controls. Do not begin ordered pairing.",
+      "if_yes": "Prove the uniform bound, or give a sharper prime arithmetic estimate and how it controls the marked Schur scalar.",
+      "if_no": "Identify a precise obstruction to a proposed estimate and which actual term remains.",
+      "if_inconclusive": "Give a quantitative cutoff or sufficient signed comparison that narrows the actual prime task without asserting it is proved.",
+      "inputs": [
+        {
+          "path": "research/round-247-acceptance.json",
+          "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:hard-root-schur-gap",
+      "statement": "At the true hard t_* set q=P e0, D_0=w_0/u_0 and D_i=sgn w_i off root with D_i=±1 at zeros, F=PDP, A=K−δF, v=P D j, V=[sqrt(1−D_0²)q,v], z=(1−δ)^2, and M_z=(A²+zI)+δ²V Vᵀ on the centered space. With S_z=I_2−δ² Vᵀ M_z^−1 V, prove that the actual marked Schur scalar S_11−S_12²/S_22 divided by T^(−1/2) tends to infinity through eligible primes. One call checks transfer and one tests the bound.",
+      "calls": [
+        "hard-root-schur-reduction",
+        "prime-hard-root-gap"
+      ]
+    }
+  ]
+}

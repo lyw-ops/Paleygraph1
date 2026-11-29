@@ -1,0 +1,41 @@
+{
+  "round": 244,
+  "accepted_at_utc": "2026-11-28T21:55:22.482264+00:00",
+  "previous": "research/round-243-acceptance.json",
+  "previous_sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-243.json",
+    "sha256": "9bddfe8e0001bec9db106d88a2e8dc14a5b7e4dc0b63e123bc86a90278f5260c"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after separate independent read-only reviews of both lanes. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-native-soft-residual-244.md": "8b8d4c39794df8660648669a5262434b81326422bde5e5e0d7386188df1df497",
+    "research/gpt-soft-ridge-coercivity-244.md": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011",
+    "research/gpt-independent-audit-244.md": "b17e952336fdf1d88fa25f09519cd551d17fc03bdb03c87c42ec6c6788168773",
+    "coordination/round-244-inflight.json": "e007ea2a5c616e20ebea858444f91b116ef6928d13d7972dbeaf6ec99087a14f",
+    "coordination/shared-obligations/round-244-after.json": "73792ec991d98416d3a14b908cabef1a0f03637274ceaa1546766104613ee1ee",
+    "research/gpt-thin-floor-hard-transport-243.md": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d",
+    "research/gpt-soft-damping-all-amplitudes-242.md": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813",
+    "research/gpt-paired-ridge-signed-term-236.md": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4",
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+  },
+  "proof_scope": [
+    "On I=[t_*−1/16,t_*], the genuine positive-floor R243 proxy has the exact paired native boundary-minus-three-nonnegative-cost identity (3), plus harmonic and signed weighted motion terms. The formula uses ỹ=1+γτ−g²=rE/ρ² and includes the derivatives of both marked weights.",
+    "The harmonic endpoint and derivative terms are O(τ+√τ T√(1+sup_I E)+τT²); thus they are o(T^(−1/2)) at τ=o(T^(−4)) for all E=O(T), and at τ=o(T^(−7/2)) if sup_I E=O(√T). At 0<τ≤exp(−16n²), the paired signed motion primitive is uniformly O(exp(−2n)) on all subintervals, with the stated bounded-variation pairing. The smooth boundary-minus-cost residual then differs from R236 by O(exp(−2n)).",
+    "For the actual soft ridge minima at 0<τ≤T^(−8), the transformed nonnegative fit quantities have exact linearization (1). Their summed energy differs from E by a positive order-r^(−1) coefficient times Θ=⟨C_+ C_- f_+, f_-⟩ and O(√τ r^(−5/2)+τr^(−3)). The exact scalar expression (6) retains the signed overlap.",
+    "The genuine R243 proxy has the R236 strict damping and imbalance coefficients with the additional error O(r^(−1)|Θ|+√τ r^(−5/2)+τr^(−3)) in (5). The remaining harmonic terms are O(T^(−3/2)) on the stated polynomial schedule. The argument needs neither direct hard sign stability nor an energetic-top assumption.",
+    "Both results are analytic, in counting norms on eligible primes and at the same actual stationary widths. The auxiliary stationary floor is distinct from the original R220 orbit's 1/T floor."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The width motion comparison at a polynomial floor and the prime-uniform o(T^(−1/2)) residual upper bound remain open.",
+    "No critical-scale mixed-root estimate or signed substitute is proved. The conditional soft coercivity bound does not by itself bound the first credited squared tail.",
+    "The original o(n^(7/6)) fixed-threshold credited tail and the ordinary theta target remain open. Ordered nonzero-frequency Jacobi pairing has not begun."
+  ],
+  "main_ranked_closeout": [
+    "Refine the error in the conditional absorption using the energy-sensitive change of the square-root fit and show exactly what would imply the first tail via the genuine soft heights.",
+    "In parallel, seek a uniform weighted mixed-root overlap estimate on the actual polynomial-floor stationary trajectory, or identify the precise width sublevel or root-correlation obstruction to it."
+  ]
+}

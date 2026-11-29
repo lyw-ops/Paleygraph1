@@ -1,0 +1,37 @@
+{
+  "round": 239,
+  "accepted_at_utc": "2026-11-28T21:09:09.547196+00:00",
+  "previous": "research/round-238-acceptance.json",
+  "previous_sha256": "476b886f82bf424dfff3dbe3f1c017f4e819af2790664014b5286574692f0f87",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-238.json",
+    "sha256": "6f1fb0294c8198a6d446bb6f62a24a91499886f8d51d52c1b75f8a8e7afd4d09"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-signed-odd-donor-surplus-239.md": "d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d",
+    "research/gpt-independent-audit-239.md": "4dcd0dc83ea3dc93271454ff1fa8bd290188f943ed5a338f65803349a6810f08",
+    "coordination/round-239-inflight.json": "83b5cec39f3a598bbb4eb53af322ac3ca1f4b15e08bb16e087702790632542f8",
+    "coordination/shared-obligations/round-239-after.json": "37fcd1c8eccec007fcfc6799166689fc26e25ce74c4d9bfcc90990054299478d",
+    "research/gpt-same-sign-amplitude-transfer-238.md": "0793337a18273dee3b7b9f8b219644bcb02439327988920b7195839a8a3506c7",
+    "research/gpt-middle-band-bilinear-237.md": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+  },
+  "proof_scope": [
+    "For a genuine positive-floor R238 upper sign subpiece f at a critical-or-larger width, the matching nonnegative donor and R226 moments give a parameterized lower bound on the opposite-sign energy of sKf. If the energy share is fixed, R_f=o(√p) and R_f²R_d=O(p^(3/2)), that opposite energy is a positive proportion of ||f||² after a sufficiently small fixed ε cutoff.",
+    "Under the bounded support product, the opposite energy contains a shell of order R_d coordinates at heights of order √(||f||²/R_d), robust to deletion of o(R_d) coordinates. At a fixed fraction of the R236 upper trim and fixed energy share, the genuine donor has R_d comparable to n/E and mass comparable to √n. The corresponding output shell has amplitude comparable to E/√n. The response sign is the sign of sKf; the stationary physical sign on that shell is unspecified.",
+    "An energetic whole upper row under bounded support product has fixed donor surplus. For a proper energetic top subpiece, the sum of upper-complement energy and positive donor surplus has a positive lower bound at relative scale in the ordered cutoff limit. A near-saturated whole row must escape the bounded-product condition."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The large-product and lower-only signed drift cases remain open, as do the full ridge residual and original first credited tail. The ordered nonzero-frequency Jacobi pairing has not started.",
+    "No finite numerical evidence is used in R239."
+  ],
+  "main_ranked_closeout": [
+    "Choose the actual top subpiece at a fixed fraction of the fourth-moment trim and adapt the central cutoff to L E/√n. Check whether the same-sign donor can then be restricted to a finite factor interval near E/√n.",
+    "Combine the R239 opposite-response shell with exact stationary factor compatibility to locate the needed positive compensation of the complementary input row. Retain the open lower signed balance."
+  ]
+}

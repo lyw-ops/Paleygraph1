@@ -1,0 +1,45 @@
+{
+  "round": 227,
+  "dispatch_status": "one independent proof audit completed; no uniform first-tail bound",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-226.json",
+    "sha256": "07e45efa1ad15ebb466d98d2363f2727c27e2b2ea7463d4f879adceb7773b295"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-226-acceptance.json",
+    "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-227-before.json",
+    "sha256": "79cffa75367732ba0fb349c8d4a754208718472cd9177d4db635e262c721f7fb"
+  },
+  "lanes": [
+    {
+      "call_id": "damped-trial-audit",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-227/damped-trial-audit.md",
+        "sha256": "e02626d34ebd6dd13640d690f1c21f0931913891de8920ad356beaf768e7b93f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-227/damped-trial-audit.brief.md",
+        "sha256": "50050144e94000575024e333c799c436c5f1beaa27674ead66fe379a131a4731"
+      },
+      "output": "research/gpt-damped-trial-audit-227.md",
+      "status": "bounded independent route audit complete; sufficient comparison verified",
+      "execution": "/root/r227_damped_audit",
+      "started_utc_epoch": 1795892916.445059,
+      "timestamp_scope": "first coordinator record after returned launch; exact service timestamp not exposed",
+      "research_note": {
+        "path": "research/gpt-damped-trial-audit-227.md",
+        "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+      }
+    }
+  ],
+  "review_scope": "Research pass by fresh Codex /root/r227_damped_audit independently rederived the archived drafts. Coordinator checked the new residual identity and replayed an archived finite prime/square pair.",
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-227-after.json",
+    "sha256": "8205d2bb4d164ccb9bce1abb9a667e627882cc293aa625b6653c8addb2df00ad"
+  }
+}

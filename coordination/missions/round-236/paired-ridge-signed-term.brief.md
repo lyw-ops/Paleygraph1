@@ -1,0 +1,5 @@
+# R236 paired ridge correction
+
+Read docs/WORKFLOW.md plus the checked call and its bound inputs. Use the R235 true stationary masks and width interval. With a0_s=A_−s(0), x_s the paired scalar energies of R234 and m_s the ridge minima of R235, the proposed identity is a0_s² λ_s m_s=(g²/(4κ)) x_s/(1−r x_s/ρ). Check it. Since a0_s'/a0_s=−s ξ', the root-rate component of the pair is (g²/8) ξ' (x_+−x_−)/[(1−r x_+/ρ)(1−r x_−/ρ)]. R232 gives ξ'=(r/ρ²)(E_+−E_−). From the R234 fit and x_++x_−=E_++E_−, try deriving |x_s−E_s|≲√(E D_max)+D_max. Then test whether the root-rate pair is bounded below by c r(E_+−E_−)²−C r E D_max, absorbable in the D weights on E=o(T) families. Work out the derivative of the a0_s² weights carefully if integrating; the derivative of those weights introduces another root-rate term. Isolate any leading ridge residual and precise remaining scale. Do not claim a uniform prime damping bound unless proved.
+
+Write only research/gpt-paired-ridge-signed-term-236.md and optional matching evidence. No edits to earlier artifacts or coordination, delegation, commits, pushes or ordered Jacobi pairing.

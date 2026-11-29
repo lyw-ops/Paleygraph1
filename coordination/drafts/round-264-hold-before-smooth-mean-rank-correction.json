@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "round": 264,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a226d6-99c8-7113-827c-4ee3f0706bbc after independent R264 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-263-acceptance.json",
+      "sha256": "85f2ae9f23ea9ff849fc376bc4ed1d36d5501e97c4dc3afc41b467efe3a2da83"
+    },
+    "current": {
+      "path": "research/round-264-acceptance.json",
+      "sha256": "7abce0448d464d596934f859917d6d43c0c44234ad863adaf66dadc759b8466f"
+    }
+  },
+  "changes": [
+    {
+      "id": "cold-real-pencil-cut",
+      "route": "delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "R263 leaves the genuine signed binomial midpoint response from the actual velocity and hinge.",
+      "after": "Let N=I−C and Λ=KN²=(K−S)K(K−S), real self-adjoint. With E_τ=1_[−τ,τ](Λ) and F_τ=KE_τK, the binomial first-difference bound for NA^r and two comparable powers give ||N²A^T||=O(T^−1). Factor the high input through N² and the high output through (N*)² using the high inverse of Λ, then keep the actual A^T between F_τ and E_τ. The resulting pairing error is O(||u||||w||/(Tτ)). At τ=log(2+T)/√T the multiplied error is O(T^(1/4)/log(2+T)). The extended centered and binary pencils differ by rank at most 11. Half-line count differences are at most 11 and bounded-interval count differences at most 22, including the added constant zero on the extended centered side. These counts give no weighted pairing comparison.",
+      "remaining": "Control the weighted retained prime response.",
+      "evidence": [
+        {
+          "path": "research/gpt-real-pencil-binomial-cut-264.md",
+          "sha256": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616"
+        },
+        {
+          "path": "research/gpt-independent-audit-264.md",
+          "sha256": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c"
+        }
+      ]
+    },
+    {
+      "id": "cold-real-pencil-inner-mean",
+      "route": "delayed-window-negative-tail",
+      "effect": "weakened",
+      "before": "The true paired outgoing velocity was retained across the whole outer cut.",
+      "after": "For f=φ^0(x_b), unit constant j=𝟙/√n, q_b=PM_bj and g_b^mean=⟨j,f⟩/2, the true terminal identity M_b f=x_b gives δ_b=N* Kf/2−g_b^mean q_b. The energy identity gives (g_b^mean)²=1−⟨x_b,δ_b⟩−||δ_b||². Contraction implies ||Nz||≤3√ρ||z|| for z in ran E_ρ, 0<ρ≤1, via the discrete first and second differences, and the forward defect gives ||E_ρ q_b||≤√6 ρ^(1/4). The tested actual inner outgoing score is m g_b^mean⟨q_b,E_ρw⟩ with error O(m√(E_b+4)√ρ||E_ρw||). The exact nullspace cancels. Write G=log(2+T). At E_b≍√T, ρ=T^−2 G^−2 leaves the single signed mean at error O(T^(1/4)/G), and ρ₀=T^−3 G^−4 pays the complete smaller interval at that rate. More generally any ρ₀=o(T^−3) pays the entire actual outgoing score there. In the growing-energy branch through E_b≤8T the choices ρ=T^(−5/2)G^−2 and ρ₀=T^(−7/2)G^−4 give the corresponding two prices because g_b^mean=O(T^(1/8)). These are inner estimates. Both wider signed prime comparisons remain open. The remaining ledger consists of −m⟨A^T F_τu,(E_τ−E_ρ)w⟩, the signed inner mean, −m⟨Y,(I−E_ρ)w⟩, and −Z−E_v, up to the subcritical outer and inner errors. These identities hold on all visit histories. A norm price for the complete endpoint activity passes to the complement. A subcritical signed complementary price alone suffices for the annular reformulation and allows arbitrary inner activity, which is already accounted for in the actual terminal identity. A scalar price on the whole receiver can be used with the original outer cut and does not imply a complementary scalar or norm price. Keep any unpaid activity signed. For the homogeneous transfer add the actual paired inner activity error of size at most m||Y|| for a norm price, and the input projection error if cutting the input. A norm price o(T^(1/4)) yields decision-scale equivalence. The explicit O(T^(1/4)/G) homogeneous precision requires a corresponding quantitative price for the tested inner activity.",
+      "remaining": "Keep the annulus, its coupled mean and any unpaid complementary activity.",
+      "evidence": [
+        {
+          "path": "research/gpt-real-pencil-binomial-cut-264.md",
+          "sha256": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616"
+        },
+        {
+          "path": "research/gpt-independent-audit-264.md",
+          "sha256": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c"
+        }
+      ]
+    },
+    {
+      "id": "cold-real-pencil-binary-obstruction",
+      "route": "delayed-window-negative-tail",
+      "effect": "new_obstruction",
+      "before": "Earlier Walsh comparisons obstruct binary homogeneous replacement without locating the true smooth inner response.",
+      "after": "In the corrected inherited flat Walsh orbit at fixed L=T and critical energy, the genuine smooth pencil has a one-dimensional small eigenline on the invariant centered cells at |λ_*|≍T^−3. The outgoing, mean and norm-paid homogeneous inner scores divided by T^(1/4) tend to c_γ for γ=√2−1 and c_y=4·2^(−1/4)y. The binary inner projector annihilates the same test receiver at ρ=T^−2G^−2. Substituting only that output projection, with the genuine middle power and genuine outer input, loses a positive decision-scale term and flips the model excess against the original debit for 0<η<γ. The proof concerns the binary inner projection and the Walsh class. The outward exact-input prime checks at p=97 and 389 with common η=1/200, honest empty visits and genuine signed drift retain inner mean scores near +0.074302 and −0.025086 respectively. These exclude a universal finite sign on that class. The separate binary64 replay covers four primes and three finite five-cell instances. Finite enclosures and model limits do not show a qualifying prime-uniform saving.",
+      "remaining": "Genuine weighted arithmetic is required.",
+      "evidence": [
+        {
+          "path": "research/gpt-real-pencil-binomial-cut-264.md",
+          "sha256": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616"
+        },
+        {
+          "path": "research/gpt-independent-audit-264.md",
+          "sha256": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c"
+        },
+        {
+          "path": "research/paley-264-real-pencil-binomial-cut-prime.jsonl",
+          "sha256": "86c416a7750a6e7747cbfbf610f6258b052a580a76d8840ae660cb30239cff6a"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "delayed-window-negative-tail",
+      "effect": "unchanged",
+      "before": "The first charged tail remains open at both unresolved energy scales.",
+      "after": "Small E_b=o(√T) follows from H≤√E_b. The genuine prime annular signed response coupled to the priced mean and any unpriced complementary activity remains open at E_b≍√T and √T≪E_b≤8T. The ordinary prime Lovász theta limit remains open.",
+      "remaining": "For honest empty visits, E_b≍√T, s=3T, L=T and a subcritical norm activity price or subcritical complementary scalar price, set τ=G/√T, ρ=T^−2G^−2 and ρ₀=T^−3G^−4. Compare the true signed annular binomial average −m Σ_{|i−T/2|≤√(T log T)}2^(−T)binom(T,i)⟨C^iF_τu,(E_τ−E_ρ)w⟩ to Z+E_v−m g_b^mean⟨q_b,(E_ρ−E_ρ₀)w⟩+o(T^(1/4)). A bound settles this subclass. A positive normalized limsup at fixed η violates the first charged tail there. Keep −m⟨Y,(I−E_ρ)w⟩ in the comparison without the complementary payment. The discriminator is recorded without a new call.",
+      "evidence": [
+        {
+          "path": "research/gpt-real-pencil-binomial-cut-264.md",
+          "sha256": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616"
+        },
+        {
+          "path": "research/gpt-independent-audit-264.md",
+          "sha256": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold with cand:delayed-window-negative-tail open. The true annular comparison with its signed mean and original debit is ranked without another dispatch.",
+  "next_calls": []
+}

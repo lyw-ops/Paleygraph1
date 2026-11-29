@@ -1,0 +1,48 @@
+{
+  "round": 249,
+  "accepted_at_utc": "2026-11-28T22:42:45.851507+00:00",
+  "previous": "research/round-248-acceptance.json",
+  "previous_sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-248.json",
+    "sha256": "47e80179e9b454c07432b3ee8b8519d019d60e945d2f94d44af4e1f4c3612907"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following separate independent read-only reviews. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-frozen-pair-boundary-identity-249.md": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956",
+    "research/gpt-prime-frozen-boundary-bound-249.md": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef",
+    "research/gpt-independent-audit-249.md": "b966c8ec1d0ebae2b10479c0c7759a2578ac717b3899ead0303bb64ecf383505",
+    "coordination/round-249-inflight.json": "459da126de91b0923eef89ee0ee0c5ae34589499d33a5e27712b02eebd1ce942",
+    "coordination/shared-obligations/round-249-after.json": "2c598a8260ae8e39ef6dc39441465397806877e104910d489303f07a58c2f7d3",
+    "research/gpt-hard-root-schur-reduction-248.md": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf",
+    "research/gpt-prime-hard-root-gap-248.md": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048",
+    "research/gpt-secant-root-prime-estimate-247.md": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973",
+    "research/gpt-adaptive-paired-damping-234.md": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/rank-partitions.md": "b52c21c02ce1649ab05d95b06825ea9a044ac876e0072b34fdfda2030fcf9b42",
+    "research/coset-progression-gap.md": "3fe9ac4506097217d86b8070bbe9c10caecbc5bd52f676a522cff272b0151bb1"
+  },
+  "proof_scope": [
+    "At the genuine hard t_* mask, the signed undamped centered pencil L has an exact positive rank-two update to the actual regularized Aδ². The genuine two-column Gram is comparable across full E=O(T) at the natural regularization, with an exact zero-space orthogonality and generic O(η^(−1)) bound.",
+    "Restoring the true mean and one marked auxiliary coordinate gives two symmetric involutions. The sign boundary inverses satisfy U_+U_-=[η²(4+η²)]^(−1)I₂. The signed effective matrix C_η and defect Gram commute and satisfy I₂−C_η²=η²(I₂+𝒥_η)𝒥_η.",
+    "The actual projected canonical factors show that the joint reciprocal criterion is equivalent to both largest positive sector inverse eigenvalues growing faster than T^(3/2), or each sign space having a unit boundary trial at cost o(T^(−3/2)). These are equivalent to the endpoint energy criterion at the stated regularization, sufficient for the original first credited tail.",
+    "At half the squared regularization η₀²=γ²/δ=4r²/κ, U_s d_s=(κ/(4r))c_s for the stated exact canonical directions. The shifted canonical trace minimum is 4r²(E+4)/κ, and the projected trace and its optimum differ by only O(r²). On a critical-energy subsequence, changing only the bulk at this trace cannot give the needed leading saving. The stated o(rE) shifts of the shifted trace likewise do not improve the leading cost.",
+    "The exact fixed-prime kernel boundary matrices sum to (I₂+Vᵀ(L²)^+ V)^−1. A sufficiently large uniform smallest eigenvalue would supply a sufficient estimate, while fixed-prime positivity does not give its required scale.",
+    "No numerical evidence enters the two accepted reports. The actual hard masks and the original credited window a=floor(√T), b=4T, floor 1/T, and each fixed threshold are retained."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The real prime-uniform frozen Gram, positive sector trial and signed effective-boundary estimates are unproved. Optimizing the bulk of a canonical trace cannot overcome its exact critical cost.",
+    "Exact ranks and fixed-prime boundary positivity do not bound actual near-zero directions uniformly.",
+    "The original o(n^(7/6)) unscaled first credited tail, ordered nonzero-frequency Jacobi pairing and ordinary theta limit remain open. The ordered pairing has not begun."
+  ],
+  "main_ranked_closeout": [
+    "Use the exact half-regularization map and canonical centered equations to test whether a single real mixed boundary entry controls the full critical endpoint deficit. Derive the exact positive root comparison and all-range estimates.",
+    "Seek a prime-specific bound for that signed marked and mean response, keeping actual frozen mask and near-zero spectral input. Separate denominator cancellation from the actual end-state proof."
+  ]
+}

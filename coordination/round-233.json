@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "round": 233,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-232-acceptance.json",
+      "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+    },
+    "current": {
+      "path": "research/round-233-acceptance.json",
+      "sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Energy-adaptive paired damping budget",
+      "effect": "reformulated",
+      "before": "R232 detects a one-sector critical branch by a true root-width drift and imports two stationary D_σ=O(T^−1) hypotheses.",
+      "after": "R233 transfers that root drift to a genuine positive floor with exact error control. The two stationary hypotheses can now be examined separately from the drift.",
+      "remaining": "Prove an energy-adaptive paired damping obstruction from the actual rooted observations. Test whether max D_σ=o(√T) and D_+D_-=o(T^−3/2) suffice to force asymptotic imbalance on every critical-or-larger branch, and keep the independent drift estimate open.",
+      "evidence": [
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-independent-audit-233.md",
+          "sha256": "8d62500faa9e1a5115badbfea9c991acd534262084bf509eb3691113978d85cd"
+        },
+        {
+          "path": "research/round-233-acceptance.json",
+          "sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, every fixed η>0, prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-233-acceptance.json",
+          "sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The two stationary root observations have an exact product upper bound at every inverse width. At a width chosen by the smaller true Fourier-sector energy, the product can be combined with the exact constant fit and both damping residuals. This may weaken the prior two equal damping estimates.",
+  "next_calls": [
+    {
+      "id": "adaptive-paired-damping",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Can the product of the two stationary D_σ bounds rule out balanced critical energy at the true Paley masks? Verify or correct the candidate min_σ ||P_σw||² ≲ 1+max_σ D_σ+(h^(−4)D_+D_−)^(1/5) with h=2/(b+1), and state the resulting sufficient prime-uniform test together with R233 drift.",
+      "why_now": "The actual rooted comparison works at every r≥h², including r reciprocal to a lower bound on both Fourier-sector energies. The paired root and constant fit formulas give the two large Z_σ from true sector balance, up to the D_σ errors. The exact product bound at common r may replace the earlier symmetric O(T^−1) assumptions.",
+      "scope": "Actual zero-floor stationary masks at the prescribed t_*, eligible primes and counting norms with the same archived constants, and E_stat=||w||². Do not change the stationary mask while varying the observation width. Permit critical-or-larger E_stat. R233 drift uses genuinely moving widths; the ordered Jacobi pairing remains outside scope.",
+      "if_yes": "State the weaker product/maximum assumptions and exact route back through the root drift. Try a concrete prime estimate for one newly isolated quantity if feasible.",
+      "if_no": "Locate the exact comparison or worst-case branch preventing the proposed symmetric bound and give the best verified weaker scale.",
+      "if_inconclusive": "Prove the adaptive-width estimate for one stated branch with exact constants and identify what remains on actual primes.",
+      "inputs": [
+        {
+          "path": "coordination/roadmaps/delayed-window-intermediate-root.md",
+          "sha256": "ef6fe4c992178c711098fe230b3f8ec62288b50620f4f739155ea09e298cb33a"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-paired-root-observation.md",
+          "sha256": "befc5ea6af6b89414c701613f59694f9b51194749fa72d884d6385e86dc4423b"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-root-band.md",
+          "sha256": "dfbe553d18b713bc43781d7dd3a0a4064f3f01c57549060f031116d885f44d30"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-stationary-root.md",
+          "sha256": "144140bcb4e7f4926558c37b16369332e022d9fe6e586504e7556e04726a33b6"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/round-233-acceptance.json",
+          "sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5"
+        }
+      ]
+    }
+  ]
+}

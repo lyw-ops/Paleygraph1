@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T21:56:33.636100Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-244.json#next_calls",
+  "coordinator_sha256": "9050027235b94d09fd57202525ad8e8227ffc14ec733ffb5327a028f6f801571",
+  "call_ids": [
+    "energy-scaled-soft-test",
+    "weighted-root-overlap"
+  ],
+  "routes": {
+    "r245/energy-scaled-soft-test": {
+      "question": "Can R244 soft absorption lose only O(rE|Σ−E|+(Σ−E)^2/E), plus harmonic errors, and thereby reduce the first-tail sufficient test to its energy-scaled overlap?",
+      "scope": "Genuine soft masks at τ=T^−8 or another explicit polynomial floor bounded by T^−8, t in I, eligible primes, all E on a failing subsequence with endpoint E_*≳√T. Keep H^τ upper bound as a separate unproved input. Reconstruct soft rooted height lower bounds and transfer E to the zero-floor endpoint without estimating individual sign stability.",
+      "remaining": "Sharpen the overlap error at critical energies and bound the actual weighted product on the chosen positive-floor schedule, while retaining the separate proxy upper bound."
+    },
+    "r245/weighted-root-overlap": {
+      "question": "Can the actual mixed-root overlap at a polynomial stationary floor be bounded at the relative failure scale by signed Fourier structure, width averaging or a quantitative sublevel argument?",
+      "scope": "Use actual Paley states and probes on I along eligible primes. Seek an explicit polynomial schedule τ=T^−B with fixed B≥8, and do not use the superthin floor alone as a polynomial result. Examine the mixed-root bound independently of the consequence and residual upper bound. Distinguish proved uniform estimates, controlled countermodels and finite diagnostics.",
+      "remaining": "Sharpen the overlap error at critical energies and bound the actual weighted product on the chosen positive-floor schedule, while retaining the separate proxy upper bound."
+    }
+  },
+  "candidate_ids_by_call": {
+    "energy-scaled-soft-test": [
+      "cand:stationary-mixed-root-relative-overlap"
+    ],
+    "weighted-root-overlap": [
+      "cand:stationary-mixed-root-relative-overlap"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:stationary-mixed-root-relative-overlap",
+      "statement": "On an eligible-prime subsequence with E_*=E(t_*,τ)≳√T at one explicit polynomial stationary floor τ=T^(−B), B≥8, test whether the actual Θ(t)=⟨C_+(t)C_-(t)f_+(t), f_-(t)⟩ satisfies ||Θ||_L²(I)=o(r_*² E_*²). One call tests sufficiency at this scale, and the other tests the estimate.",
+      "routes": [
+        "r245/energy-scaled-soft-test",
+        "r245/weighted-root-overlap"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both calls use cand:stationary-mixed-root-relative-overlap. The first tests whether the recorded rate suffices for absorption and true tail transfer with a separate proxy upper bound. The second investigates the estimate itself. Distinct assignments avoid duplicating the proof of the same bound."
+}

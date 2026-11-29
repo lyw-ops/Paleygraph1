@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "round": 286,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2294c-d1bd-7cf1-b3fa-4912dec48af3, R287 dispatch amendment to the scoped R286 assessment",
+  "sources": {
+    "baseline": {
+      "path": "research/round-285-acceptance.json",
+      "sha256": "f39fdf482dcfabfd4dc5a8ddb62f3605a0fd39f80992c4a9874b70e0e7363ac4"
+    },
+    "current": {
+      "path": "research/round-286-acceptance.json",
+      "sha256": "3d0f063c7dd6fa2f135bd9857d145aa634a70def51e1ac92e15d37e17673cad4"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R285 (10) compares the signed relative-depth-gated occupation against all P_M*.",
+      "after": "R286 (13)–(17) express the same test on the genuine critical decision class as the remaining signed crossing in the adaptive prime order, with a vanishing normalized error.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p qualifying} [U_𝒴−V_𝒴−P_M*]_+/N_T=0 in R286 (17), or equivalently replace U_𝒴−V_𝒴 by ∫_𝒴 Σ_{i:F_i>y}w′_i dy. Keep both crossing signs, the full original price and original activity and first-rectangle premises. At each sufficiently large fixed M take the qualifying-prime limsup first.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    },
+    {
+      "id": "critical-prime-adjoint-pairing",
+      "route": "prime Legendre order",
+      "effect": "weakened",
+      "before": "The R285 signed test leaves opposite-adjoint partner availability and occupied-height balance coupled.",
+      "after": "For every ζ>0, on the qualifying genuine decision class at sufficiently large fixed M, R286 (9)–(13) selects an adjoint-dependent unit k with a Legendre-positive run through s=floor(√log₂p). The two signed adjoint mass lists have equal degree-s moments. Averaged Fourier prefix discrepancies and exact Fejér-weighted equal-mass bins give a pairing at cyclic distance O_{η,ε,ζ}(nT^(−1/2+ζ)) in r=ki mod n, without a score error. Sorting by actual retained height inside each bin cancels the common levels. This is a statement about available opposite adjoint mass, and the associated visit height can be zero.",
+      "remaining": "Control the integrated occupation imbalance for the actual cold trajectory on the paired high-component levels, with the same receiver debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    },
+    {
+      "id": "critical-cyclic-component-crossings",
+      "route": "level-set boundary price",
+      "effect": "weakened",
+      "before": "The R285 two-time discard leaves the signed level contribution from all heights of the surviving cold occupation.",
+      "after": "For E_y={i:F_i>y} in the selected order, let r(y) count its cyclic components and let A=||w′||₁/2 and D_bd=T^{o(1)} as in (15). The gross paired crossings are at most min(A,D_bd r(y)). For h₀=1/n and 𝒴={0≤y<F_max:(y+h₀)min(A,D_bd r(y))>N_T/G²}, (16) removes both signs outside 𝒴 at total cost O(N_T/G). Retain E_few with its signed value, multiplying by two in the slack-corrected donor transfer.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p qualifying} [U_𝒴−V_𝒴−P_M*]_+/N_T=0 in R286 (17), or equivalently replace U_𝒴−V_𝒴 by ∫_𝒴 Σ_{i:F_i>y}w′_i dy. Keep both crossing signs, the full original price and original activity and first-rectangle premises. At each sufficiently large fixed M take the qualifying-prime limsup first.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    },
+    {
+      "id": "critical-reflection-depth-control",
+      "route": "planted reflection model",
+      "effect": "new_obstruction",
+      "before": "The R285 depth test gives zero depth cost to a positive visit throughout the checked interval.",
+      "after": "R286 audits the bound coherent reflection with both zero starts, its model-calibrated coefficient cutoff and empty displacement deletion. The depth gate and compensated model score allow positive excess on persistent visits. The control addresses those model hypotheses.",
+      "remaining": "Use and quantify the genuine prime orbit structure in an estimate for signed retained heights. Retain the original first-rectangle hypotheses.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-forcing-controls",
+      "route": "finite archive and reconstruction",
+      "effect": "evidence_only",
+      "before": "R285 checks the two-sign depth and nested compensation bookkeeping in finite layouts.",
+      "after": "R286 reproduces 24 archived prime rows and reconstructs their price, signed matching and crossed levels separately. Three independent floating-point reflection controls reproduce the published diagnostic values.",
+      "remaining": "The normalized prime-limit bound in (17) requires a uniform analytic estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy estimate and ordered Jacobi remain open.",
+      "after": "The growing-energy estimate and ordered Jacobi remain open.",
+      "remaining": "Complete both at their original stages.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The sole authorized R287 call continues cand:delayed-window-negative-tail with the ranked signed height crossing on the retained high-component levels in R286 (17).",
+  "next_calls": [
+    {
+      "id": "signed-high-component-crossings",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "For cand:delayed-window-negative-tail, can the actual qualifying prime Paley orbit jointly constrain the two unmatched visit-height integrals on the high-component levels 𝒴 of R286 (17) so that U_𝒴−V_𝒴 is paid by all P_M*? Seek a signed constraint on the actual locally matched two-height profiles, or a strictly smaller sufficient estimate with a proved quantitative transfer to (17).",
+      "why_now": "R286 supplies genuine Legendre-positive adaptive units, exact Fejér-weighted equal-mass short bins and cancellation of shared occupied levels. Its O(N_T/G) gross price removes both crossings on the low-component levels. Nearby opposite adjoint mass still permits a partner of zero height. A new condition must constrain the retained positive cold heights of the same trajectory and price the net at the decision scale.",
+      "scope": "Fix η,ε>0 and the two positive terminal-energy constants; p≡1 mod 4 is genuine prime, n=(p−1)/2, T=ceil(n^(1/3)), G=log(2+T), N_T=T^(1/4), c_*√T≤||x_b||²≤C_*√T and H≥εN_T. Use the original cold and warm zero starts, floors, hinge, masks and original two time blocks; keep γ_h(t) with t<b−k, frozen ν, original a and original w′=R_{J′}aK(νKf) compensated against the whole Q_-O_h. F_i is the actual low-W tapered cold height outside J′∪S with the original relative two-directional depth gate K_t, exact ties and zero extension. Use both signs of this same w′, the adaptive positive-run unit, the full weighted windows and equal-mass bins of R286 (9)–(14), sorted by F_i, with zero-height partners. Compare U_𝒴 and V_𝒴 on the strict retained set 𝒴 of (15)–(17), including the signed E_few and its factor two in the donor-slack transfer. Keep all receiver rows in P_M*, the original slack and inherited activity and first-rectangle hypotheses. A fixed-order comparison carries its own subscale far-pair error. Any auxiliary gate, order or adjoint requires a signed quantitative transfer with the original charge. Take the qualifying-prime limsup at each sufficiently large fixed M before M→∞. The original theta target retains all its premises.",
+      "if_yes": "A new joint estimate or a proved strictly smaller sufficient test with all transfer errors paid advances the ranked first-tail obligation at its stated scope. Identify precisely the remaining terms and branch hypotheses for independent audit.",
+      "if_no": "Identify the obstruction at the hypotheses of the proposed mechanism. A qualifying prime family with positive iterated excess would refute (17); a model or a lack of an estimate for weighted pairs diagnoses only the scope of its assumptions.",
+      "if_inconclusive": "Record what was established at the given quantifiers, the actual signed residual on 𝒴 and one ranked next test. Mark any finite or auxiliary result at its precise scope.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-persistent-positive-visits-286.md",
+          "sha256": "35309ce9ca7867b713a1f643e2272680244cb0708011a8e7b8a9be798e8ce6af"
+        },
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        },
+        {
+          "path": "research/gpt-signed-cold-bulk-occupation-285.md",
+          "sha256": "e55df8aa6f306f4b3e416d1b047c4245968b1ff39ba9d6d1c5bdfda2edf2f571"
+        },
+        {
+          "path": "research/gpt-independent-audit-285.md",
+          "sha256": "7ed96114a1eea1b3b2b09781e5226eb75d56c5e3aa7768eb5ec9b8fb5db5e7de"
+        },
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        },
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/opposite-autocorrelation-73.md",
+          "sha256": "0e9dea1c29103b22ee5b345845fc5233abfa137e16634c92a07d9473dc43f92a"
+        },
+        {
+          "path": "research/gpt-signed-real-mark-warm-ledger-274.md",
+          "sha256": "bc0e813be1467cd26accc7668c4cfd437202643b8326c7864cc02cc8a41ea432"
+        },
+        {
+          "path": "research/gpt-signed-depth-band-comparison-276.md",
+          "sha256": "db6e827342f38198c941b4aa00f9ea07743a48c91cc4e249b57804eedc507581"
+        }
+      ]
+    }
+  ]
+}

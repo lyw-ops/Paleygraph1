@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "comparison": "The two actual lanes concern the same half-regularized mixed signed estimate. One proves exact full-range transfer, the second derives a flat mean equivalent and a genuinely smaller retained spectral interval.",
+  "groups": [
+    {
+      "id": "cand:signed-mixed-boundary-saturation",
+      "routes": [
+        "r250/mixed-boundary-deficit",
+        "r250/prime-mixed-boundary-saturation"
+      ],
+      "classification": "recognized",
+      "math_evidence": "The mixed-entry transfer and the retained signed mean estimate concern the same C_12 at the actual hard endpoint and provably have the same small-energy criterion. Both retain the correct floor and threshold. No uniform estimate is supplied.",
+      "prior_evidence": "The pre-dispatch snapshot binds both call IDs, the proposed estimate and the division of work ahead of launch.",
+      "dispatch_effect": "same",
+      "effect_reason": "The analytic transfer and the arithmetic localization serve different parts of the same estimate and should stay distinct."
+    }
+  ],
+  "dispatch": "coordination/round-250-inflight.json",
+  "launched_at_utc": "2026-11-28T22:44:20.013142Z",
+  "launched_calls": [
+    "mixed-boundary-deficit",
+    "prime-mixed-boundary-saturation"
+  ],
+  "before_sha256": "7bd19f2f1c8b06219116c6dd02b0a8e0fb0a09305c69dd5b4398d292e865794b"
+}

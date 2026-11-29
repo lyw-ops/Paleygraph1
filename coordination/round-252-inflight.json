@@ -1,0 +1,219 @@
+{
+  "round": 252,
+  "coordinator_chat": "01a2259b-bcdd-7ae1-8a51-6bce5a640b4e",
+  "dispatch_status": "One research lane frozen and independently audited; scoped exact coordinator replay completed",
+  "coordinator": {
+    "path": "coordination/round-251.json",
+    "sha256": "b19095263c73c3c075981bea9f3ff21ab95f531c1b4696e88566b88228b90638"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-251-acceptance.json",
+    "sha256": "6ed77b87cfcb1e8654f8b88041592768f32d4c4b89a9c439d1cd2ff4cf02351e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-252-before.json",
+    "sha256": "eff5bb20d1632a1974bd6d644748c1a5e33f0f0c89a072c0aac16ba349cb75d5"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-252-dependency-assessment.json",
+    "sha256": "43f72815ba67abd4427b1e6bd795aaa0e63a9daf5d56849f49b5f7af0faf0f7b"
+  },
+  "lanes": [
+    {
+      "call_id": "uniform-mean-forcing-transfer",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-252/uniform-mean-forcing-transfer.md",
+        "sha256": "e930bd18fa0af0e2a4c5d435b71b7a7e222980b08cfd50807ee0ffb8e19fd532"
+      },
+      "brief": {
+        "path": "coordination/missions/round-252/uniform-mean-forcing-transfer.brief.md",
+        "sha256": "5b7389393a99c6c1cc0d09c2a3ddc10cfaec5c7138e2fdf9f365357f2cb80bea"
+      },
+      "output": "research/gpt-uniform-mean-forcing-transfer-252.md",
+      "prompt": {
+        "path": "/tmp/paley-r252-m13nqr9y/study.prompt.md",
+        "sha256": "9b02588c9b816f7ba186507869ed3553dec5ab8c82db40afa89033ba2f1943a4"
+      },
+      "events_local": "/tmp/paley-r252-m13nqr9y/study.events.jsonl",
+      "stderr_local": "/tmp/paley-r252-m13nqr9y/study.stderr",
+      "status": "completed; report audited and exact check replayed",
+      "requested_utc_epoch": 1795927367.711705,
+      "pid": 86479,
+      "codex_thread_id": "01a2259c-e08e-7711-80fb-76e42ff58bab",
+      "execution": "01a2259c-e08e-7711-80fb-76e42ff58bab",
+      "thread_started_observed_utc_epoch": 1795927367.924118,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T12-42-47-01a2259c-e08e-7711-80fb-76e42ff58bab.jsonl",
+      "actual_started_utc": "2026-11-29T04:42:49.852Z",
+      "started_utc_epoch": 1795927369.852,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T04:50:24.453Z",
+      "report": {
+        "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+        "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+      },
+      "output_artifacts": [],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/tmp/paley-r252-m13nqr9y/study.events.jsonl",
+        "sha256": "189934acc711177124221c47f07e3eb3b9e99590074f841f8bb79cdb506d76a8"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795927836.3124712,
+      "pid": 87909,
+      "prompt": {
+        "path": "/tmp/paley-r252-m13nqr9y/blind.prompt.md",
+        "sha256": "69f949ce7d86bf54f0a3652de3435750de528b5a076f249ce1b9abfd6a4ccfb4"
+      },
+      "events_local": "/tmp/paley-r252-m13nqr9y/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795927836.531265,
+      "started_utc": "2026-11-29T04:50:38.047Z",
+      "completed_utc": "2026-11-29T04:51:05.480Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T12-50-36-01a225a4-0720-77b0-9921-516dd235e7d7.jsonl",
+      "events": {
+        "path": "/tmp/paley-r252-m13nqr9y/blind.events.jsonl",
+        "sha256": "63f60e33d4e0e82b28f6e33081bd8232cd95d8f841f4c1084631b95a626ea0d4"
+      },
+      "frozen_prefix": {
+        "path": "/tmp/paley-r252-m13nqr9y/isolate/blind-assessment.md",
+        "sha256": "ad0e1c5283cf397287fa697622574a6233062cb07d5a148f5cf1922455c6c701"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-252-blind-assessment.md",
+        "sha256": "ad0e1c5283cf397287fa697622574a6233062cb07d5a148f5cf1922455c6c701"
+      }
+    },
+    "codex_thread_id": "01a225a4-0720-77b0-9921-516dd235e7d7",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/drafts/round-252-dependency-assessment.json",
+        "sha256": "43f72815ba67abd4427b1e6bd795aaa0e63a9daf5d56849f49b5f7af0faf0f7b"
+      },
+      {
+        "path": "coordination/missions/round-252/uniform-mean-forcing-transfer.brief.md",
+        "sha256": "5b7389393a99c6c1cc0d09c2a3ddc10cfaec5c7138e2fdf9f365357f2cb80bea"
+      },
+      {
+        "path": "coordination/missions/round-252/uniform-mean-forcing-transfer.md",
+        "sha256": "e930bd18fa0af0e2a4c5d435b71b7a7e222980b08cfd50807ee0ffb8e19fd532"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+        "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+      },
+      {
+        "path": "coordination/round-251.json",
+        "sha256": "b19095263c73c3c075981bea9f3ff21ab95f531c1b4696e88566b88228b90638"
+      },
+      {
+        "path": "coordination/round-252-inflight.json",
+        "sha256": "6f51e8c0715c5287675687f902402b496c5541c3e5f86545582b6a556a1b5b79"
+      },
+      {
+        "path": "coordination/shared-obligations/round-252-before.json",
+        "sha256": "eff5bb20d1632a1974bd6d644748c1a5e33f0f0c89a072c0aac16ba349cb75d5"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "research/gpt-damped-trial-audit-227.md",
+        "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+      },
+      {
+        "path": "research/gpt-fixed-bias-root-identity-251.md",
+        "sha256": "f942aaaf6fda08596b350e5a9988b75f78b0cd01c349661bef2cba2e6ca332cc"
+      },
+      {
+        "path": "research/gpt-hard-root-schur-reduction-248.md",
+        "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+      },
+      {
+        "path": "research/gpt-independent-audit-251.md",
+        "sha256": "b6421777eace9aa872d04fcf764c4c9e6110561b50fb0c15893dd6a7ba7c1d02"
+      },
+      {
+        "path": "research/gpt-isolated-audit-220.md",
+        "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+      },
+      {
+        "path": "research/gpt-prime-biased-root-column-251.md",
+        "sha256": "9372a3bcce049e6d96c1248d62d314dc98b03f3150c786c54ee3b4c2ebec1036"
+      },
+      {
+        "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+        "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+      },
+      {
+        "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+        "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+      },
+      {
+        "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+        "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+      },
+      {
+        "path": "research/round-250-acceptance.json",
+        "sha256": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d"
+      },
+      {
+        "path": "research/round-251-acceptance.json",
+        "sha256": "6ed77b87cfcb1e8654f8b88041592768f32d4c4b89a9c439d1cd2ff4cf02351e"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795927884.791424,
+      "pid": 88138,
+      "prompt": {
+        "path": "/tmp/paley-r252-m13nqr9y/math.prompt.md",
+        "sha256": "a1402e5389404c6c263b7004c12e3a1d5b5d832599d6b2a2580c66d5dd226f3c"
+      },
+      "events_local": "/tmp/paley-r252-m13nqr9y/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795927885.112065,
+      "started_utc": "2026-11-29T04:51:26.672Z",
+      "completed_utc": "2026-11-29T04:58:56.196Z",
+      "events": {
+        "path": "/tmp/paley-r252-m13nqr9y/math.events.jsonl",
+        "sha256": "1431b9998c696fd49d6c27ad18dafc35daa036cffba847f42db8d75aff492eff"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-252.md",
+        "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+      },
+      "worker_report": {
+        "path": "/tmp/paley-r252-m13nqr9y/isolate/audit-252.md",
+        "sha256": "fc07f5ee81a6730589d04345c66fa5f09ebf51515ae4e9d2f1e8ea9a28f6d009"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 21 relative Markdown link targets rebased from the isolated package root to research/."
+    }
+  },
+  "replays": [
+    {
+      "command": "Extract the unique fenced Python block from research/gpt-uniform-mean-forcing-transfer-252.md and run with python3 -B -",
+      "exit_code": 0,
+      "output": "p=5 exact crossed endpoint check passed\n",
+      "local_output": {
+        "path": "/tmp/paley-r252-m13nqr9y/p5.replay.txt",
+        "sha256": "dbb3ee6a7aa756049bb60b3a80b622203b56a02567ba0b486d6a3d9f788fd0f8"
+      },
+      "scope": "exact rational arithmetic at p=5 for the two stationary rows and one directed bulk switch"
+    }
+  ]
+}

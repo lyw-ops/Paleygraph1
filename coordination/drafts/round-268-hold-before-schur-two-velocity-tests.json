@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "round": 268,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22733-2191-7132-865b-3db344d6f283 after independent R268 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-267-acceptance.json",
+      "sha256": "08185db41fbf475f91a6fe3964279e8c71c36984d09982e688488ed7922cd729"
+    },
+    "current": {
+      "path": "research/round-268-acceptance.json",
+      "sha256": "741c3d865cd0e0050a3279978a7c78eb59057ffae21fc145b0dd1246df13d396"
+    }
+  },
+  "changes": [
+    {
+      "id": "cold-real-schur-left-price",
+      "route": "delayed-window-negative-tail",
+      "effect": "weakened",
+      "before": "R267 leaves the retained real numerator with the original left exterior input.",
+      "after": "At critical energy set θ=ηd/√n, S={i in the binary negative bulk N: −x_b(i)≥Gθ}, C_N=P_N Q_+ P_N on N, ε=T^(−3/2)G^−2, and P_ε=1_[0,ε](C_N). Replace the left input h′ in the retained real Schur numerator only by −2(I_N−P_ε)P_(N\\S)j. The deep terminal norm bound ||P_Sj||≤√E_b/(ηdG), the singular-value transfer ||P_εP_Nj||≤√ε including its kernel, and the ordered mask/spectral split yield total multiplied cost O_η(T^(1/4)/G). The marked exterior term costs O(mμ/√n). Keep the original h′ in the phase and compressed diagonal, the full inverse and both internal linear marked couplings, actual hinge and original projections. The left deletion is a price, including any noncommutation of the two projections.",
+      "remaining": "Control the shortened actual left response jointly with the genuine annulus.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-positive-marked-band-268.md",
+          "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+        },
+        {
+          "path": "research/gpt-independent-audit-268.md",
+          "sha256": "7bd6660826b7ddc95bae677c10a7fe348b87e5ccf892d9ba6a4067997d46c572"
+        }
+      ]
+    },
+    {
+      "id": "cold-positive-marked-band",
+      "route": "delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "R267 gives a conditional signed centered-binary moment at s_c≥cT^−1/6.",
+      "after": "At the R267 critical premise s_c≥cT^−1/6, the signed middle-moment condition has an equivalent positive-band squared-norm test of the genuine negative-mask compression between l_−=s_c T^(−5/2)G^−2 and l_+=T^(−1/2)/(s_c²G), with error O_c(s_c√T G) after ψ² weighting. Use the actual normalized marked boundary vector and the correct positive band, including any clipping by spectral support [0,1]. Exact centered pivot equivalence and the root-observability real dual and regularized approximation include zero modes. Equality of the full quadratic resolvent forms leaves the spectral projectors of the original and centered operators distinct. On the critical branch the genuine terminal activation A_-=(φ^0(x_b)−x_b)/2 and c_-=A_-(0) give the centered plus source u=C_c b_N+ζ with b_N=−P_N A_-/c_-, ζ=Πδ_b/c_- and Π=Q_+−jjᵀ. The orbit bound |ω/α_ρ−μ/c_-|≪T^−1/4/√s_c gives |ω|≪_c s_c for s_c≥cT^−1/2. Re-estimating both unknowns in the exact marked pivot gives |M|≪_c G^−1(s_c^−1/2+ψ(X)√([−Re r]_+)) for X=√ρ|r|, ψ(X)=X/(1+X²). The terminal-activation source costs O(T^(1/4)/G) in the mean bound. For J_m=(T^−5/2 G^−2,T^−1 G^−1), C_hat=P_NΠP_N on N and t=ρ/4, the remaining sufficient prime criterion is s_c≥cT^−1/2 and ψ(X)²||1_(J_m)(C_hat)(C_hat−itI)^−1 P_NΠδ_b/c_-||²=o(√T G²). Both boundary intervals cost O(T^(1/4)/√G) in the bound. Keep the full centered and true resolvents, including their imaginary mass. A norm activity price allows the homogeneous A^Tδ_(3T) substitution at the tested velocity scale, while a scalar price uses its matching original receiver. The centered estimate bounds the entire physical mean including the recentering constant internally.",
+      "remaining": "Prove the weaker mass and actual velocity-band premises or bound the joint response directly.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-positive-marked-band-268.md",
+          "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+        },
+        {
+          "path": "research/gpt-independent-audit-268.md",
+          "sha256": "7bd6660826b7ddc95bae677c10a7fe348b87e5ccf892d9ba6a4067997d46c572"
+        }
+      ]
+    },
+    {
+      "id": "cold-finite-mask-scope",
+      "route": "delayed-window-negative-tail",
+      "effect": "evidence_only",
+      "before": "R267 identifies a finite positive near-zero Schur component.",
+      "after": "The exact-input finite rows at p=53,181 and η=119/1000 retain true trajectories, activity and finite remainders. Removing the depth component from the retained real numerator changes the exterior-restricted retained excess from about +0.51844 to −0.12929 and +0.09388 to −0.14701, respectively, with the receiver, inverse and all other signed terms fixed; the paid left deletion requires its quantitative error. In both rows the two tested velocity moments are strictly positive. The inherited five-cell Walsh comparison has s_c≍T^−1/2 G^−2 at the critical radius from a binary small line of size ≍q^−1 carrying mass tending to 1/3. This diagnoses the weaker mass premise in that model without deciding the genuine-prime mass bound or any prime-uniform sign.",
+      "remaining": "The retained signs and moments need growing-prime control.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-positive-marked-band-268.md",
+          "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+        },
+        {
+          "path": "research/gpt-independent-audit-268.md",
+          "sha256": "7bd6660826b7ddc95bae677c10a7fe348b87e5ccf892d9ba6a4067997d46c572"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "delayed-window-negative-tail",
+      "effect": "unchanged",
+      "before": "Both genuine energy branches remain open.",
+      "after": "For fixed η>0 on primes with critical energy, honest empty visits and matching activity payment, jointly bound the shortened retained real Schur numerator and true central binomial annulus at the original signed slack. Keep the surviving phase, compressed diagonal, explicit constant, baseline, full Z+E_v and any unpaid matching activity. The mass and positive velocity moment premises remain open on primes. If the entire mean is paid, the remaining test is [A_c+Y_s−Z−E_v]_+=o(T^(1/4)). Both E_b≍√T and √T≪E_b≤8T remain open with their original radii, and the ordinary prime Lovász theta limit remains open.",
+      "remaining": "Hold. Test the retained real numerator with left input −2(I_N−P_ε)P_(N\\S)j jointly with the genuine annulus on the fixed-η, critical, honest-empty-visit subclass with matching smooth activity payment. Keep the original phase, diagonal, constant, baseline and signed debit. A uniform upper bound for the resulting excess at o(T^(1/4)) settles this subcase. A positive normalized limsup of the full excess violates it there. The centered velocity criterion is a sufficient alternative for the same whole mean.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-positive-marked-band-268.md",
+          "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+        },
+        {
+          "path": "research/gpt-independent-audit-268.md",
+          "sha256": "7bd6660826b7ddc95bae677c10a7fe348b87e5ccf892d9ba6a4067997d46c572"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The genuine retained joint Schur and annular comparison remains open for cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

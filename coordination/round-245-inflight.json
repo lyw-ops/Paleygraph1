@@ -1,0 +1,61 @@
+{
+  "round": 245,
+  "dispatch_status": "R245 two lanes completed and separately reviewed; finite enclosures replayed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-244.json",
+    "sha256": "9050027235b94d09fd57202525ad8e8227ffc14ec733ffb5327a028f6f801571"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-244-acceptance.json",
+    "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-245-before.json",
+    "sha256": "b5ab1e1f617806ada1e845d774c6fb58c31104703e9b2e8e3215f9687e60831f"
+  },
+  "lanes": [
+    {
+      "call_id": "energy-scaled-soft-test",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-245/energy-scaled-soft-test.md",
+        "sha256": "a6b307427bd10a36128f793dcb9e6f530893fd5f250b2f7f9003d676f24fc8e9"
+      },
+      "brief": {
+        "path": "coordination/missions/round-245/energy-scaled-soft-test.brief.md",
+        "sha256": "4736f0ac734158a37bd7171ca85add21cba43c6a8f82f72b58e9a4b1a4d6c346"
+      },
+      "output": "research/gpt-energy-scaled-soft-test-245.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r245_energy_scaled_test",
+      "started_utc_epoch": 1795903020.90138,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "0c4056e720b91153b6604108b50ad8931db8ccc7ef4aa5bb0cb8608271e94e54"
+    },
+    {
+      "call_id": "weighted-root-overlap",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-245/weighted-root-overlap.md",
+        "sha256": "bc59b2f4d2cce785389bc3ae719df6fb443c835b5c8d9c1ebe7900fdb08633be"
+      },
+      "brief": {
+        "path": "coordination/missions/round-245/weighted-root-overlap.brief.md",
+        "sha256": "9a98bffdc0b83cc7f580f96613cc2007ddff95af5657178ae35d05e5620b397e"
+      },
+      "output": "research/gpt-weighted-root-overlap-245.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r245_weighted_root_overlap",
+      "started_utc_epoch": 1795903020.90138,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "3ff3b6d19737bb3e01085af24f47696d30a9416572688b58c433a05e6c1a93dd"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-245.md",
+    "sha256": "0ce134385dd7284360d9c8e66c3295912f6ace69883b5b4a4fc3f71f927c7744",
+    "recorded_utc_epoch": 1795903420.721427
+  }
+}

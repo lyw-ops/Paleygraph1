@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "round": 245,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-244-acceptance.json",
+      "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+    },
+    "current": {
+      "path": "research/round-245-acceptance.json",
+      "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+    }
+  },
+  "changes": [
+    {
+      "id": "soft-overlap",
+      "route": "Relative actual overlap at a polynomial floor",
+      "effect": "weakened",
+      "before": "R244 loses O(r^(−1)|Θ|) pointwise and records the actual signed root overlap.",
+      "after": "R245 derives the energy-sensitive condition, near-zero cutoff, hard width-sublevel implication and fixed-prime contact-order rate; it also excludes two universal finite shortcuts.",
+      "remaining": "The exact R245 shared relative overlap estimate, cand:stationary-mixed-root-relative-overlap, or an admissible substitute, and the actual soft proxy upper bound remain open.",
+      "evidence": [
+        {
+          "path": "research/gpt-energy-scaled-soft-test-245.md",
+          "sha256": "0c4056e720b91153b6604108b50ad8931db8ccc7ef4aa5bb0cb8608271e94e54"
+        },
+        {
+          "path": "research/gpt-weighted-root-overlap-245.md",
+          "sha256": "3ff3b6d19737bb3e01085af24f47696d30a9416572688b58c433a05e6c1a93dd"
+        },
+        {
+          "path": "research/round-245-acceptance.json",
+          "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+        }
+      ]
+    },
+    {
+      "id": "hard-scalar-residual",
+      "route": "Two-width actual energy statistic for the R236 residual",
+      "effect": "unchanged",
+      "before": "The hard residual is a boundary value minus actual ridge and balanced costs.",
+      "after": "R245 secures an alternative conditional soft test; the hard residual and its prime-uniform bound remain open.",
+      "remaining": "Test whether the hard residual is comparable to the increase of a scalar energy statistic, uniform through every hard width and the full energy range, and whether prime arithmetic bounds that increase.",
+      "evidence": [
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-245-acceptance.json",
+          "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T and original floor 1/T prove the actual fixed-threshold credited unscaled squared tail o(n^(7/6)) along eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-245-acceptance.json",
+          "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "A pending exact balanced-width identity appears to turn the hard residual into an explicit two-endpoint scalar increment up to a differentiable sector correction. One lane tests the comparison; the other attempts the arithmetic bound on the actual scalar.",
+  "next_calls": [
+    {
+      "id": "balanced-scalar-residual",
+      "priority": 1,
+      "change_id": "hard-scalar-residual",
+      "question": "Is the true R236 hard residual pointwise comparable to U′(t) for U=(α/ρ)E/(1−rE/(2ρ)), and does the two-endpoint criterion transport to an explicit polynomial stationary floor?",
+      "why_now": "On every true hard sign branch, the R235 least-squares derivative gives Q+rU_R236=g² S′/16. Using the balanced coefficient may isolate the exact scalar derivative and a sign-controlled imbalance correction.",
+      "scope": "Use the actual hard Paley families on I and R236 constants, finite width partition per prime, full E=O(T). Derive the exact formula, control the low rE and high rE ranges, and state necessary hypotheses for any normalized smooth endpoint statistic. Do not equate the result to the credited tail in the converse direction.",
+      "if_yes": "Give the exact identity, comparability, transported endpoint tolerance and implication to the original tail.",
+      "if_no": "Locate the failed sign, comparison or late-width branch and preserve any valid exact identity.",
+      "if_inconclusive": "State the uniform range of the proved comparison and the first remaining estimate.",
+      "inputs": [
+        {
+          "path": "research/round-245-acceptance.json",
+          "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        }
+      ]
+    },
+    {
+      "id": "two-width-scalar-prime-bound",
+      "priority": 2,
+      "change_id": "hard-scalar-residual",
+      "question": "Can the actual two-width increase of the proposed balanced scalar be bounded by o(T^(−1/2)) through eligible primes via the R232–R233 exact cross-width structure or other prime-specific cancellation?",
+      "why_now": "The candidate depends only on two genuine stationary energies. This removes individual mask changes from the arithmetic target and allows the common mass, actual centered directions and crossed factors to be tested directly.",
+      "scope": "Use true hard or explicitly transported polynomial-floor families on I, all eligible primes and exact endpoint widths. Attempt the uniform estimate, or a new quantitative arithmetic reduction. Distinguish any finite replay or general-kernel obstruction. Keep ordered nonzero-frequency Jacobi pairing out.",
+      "if_yes": "Prove the full-prime bound or give the exact quantitative hypothesis that yields it.",
+      "if_no": "Identify the actual term or scoped construction that prevents the simpler argument.",
+      "if_inconclusive": "Give a sharper relevant reduction, with the large and critical energy regimes stated and the original tail still open.",
+      "inputs": [
+        {
+          "path": "research/round-245-acceptance.json",
+          "sha256": "769eabe8e0cf4e7aa3e047c35db499e59c672497fb058bba83f47f1f276a7f42"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:balanced-two-width-scalar-increment",
+      "statement": "For the genuine hard Paley row along p≡1 mod 4, let E=||w(t,0)||², r=e^(−2t), ρ=1−r and α=1+r. Prove that the increase of U(t)=(α/ρ)E/(1−rE/(2ρ)) from t_*−1/16 to t_* is o(T^(−1/2)). The first call tests sufficiency and comparison with R236, and the second tests this bound.",
+      "calls": [
+        "balanced-scalar-residual",
+        "two-width-scalar-prime-bound"
+      ]
+    }
+  ]
+}

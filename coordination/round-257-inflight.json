@@ -1,0 +1,498 @@
+{
+  "round": 257,
+  "coordinator_chat": "01a22626-c6d8-78d1-bf7b-77dede4fbf2d",
+  "dispatch_status": "Research and independent two-stage audit terminal; coordinator replays and shared closeout verified",
+  "coordinator": {
+    "path": "coordination/round-256.json",
+    "sha256": "8c9ee2fc62d5ddf24743f2250e41a6b2a9b34a25f370c56c076f7a8ec8eaf339"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-256-acceptance.json",
+    "sha256": "9f16137a4c11a9639c5e88199f4dfd3eff6b642345dc9aadcd4c250828a28cc6"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-257-before.json",
+    "sha256": "bb71a90c756283862dde82fcf1cfefd739645352d8a66c6747c8561db41d9b9e"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-257-dependency-assessment.json",
+    "sha256": "aaca90ba42fbf5a7c84ab8a8a46c72fd008f7deeaf3fd41382e70e2975f2f4e7"
+  },
+  "unreviewed_coordinator_calculation": {
+    "path": "coordination/drafts/round-257-signed-local-resolvent.md",
+    "sha256": "7e4491471b815a3cc70e561cd30f51932d2464b9d6c342a932190d3c0e7585c0"
+  },
+  "unreviewed_opposite_column_control": {
+    "path": "coordination/drafts/round-257-opposite-column-completion-control.md",
+    "sha256": "8c51b81ef62f5ca31da7487e715fca5b91dd1417fc400a2767a4ea1184b9092f"
+  },
+  "unreviewed_completion_baseline": {
+    "path": "coordination/drafts/round-257-activation-projection-completion.md",
+    "sha256": "2fcdc3c77805fcf764337e854a0f369fbb9c34fd6de0e107bfee093c8d1c6621"
+  },
+  "preserved_hold": {
+    "path": "coordination/drafts/round-256-hold-before-signed-local-resolvent.json",
+    "sha256": "e24dfa45a39cf9ec601d81b082f334a5b965131aed7c72e81913e2b7ae1f95f1"
+  },
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino",
+  "lanes": [
+    {
+      "call_id": "signed-local-resolvent",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-257/signed-local-resolvent.md",
+        "sha256": "b0097c0b444c3465cae8fec0da385ccc524e014a73cf0e70a965c76786b991c6"
+      },
+      "brief": {
+        "path": "coordination/missions/round-257/signed-local-resolvent.brief.md",
+        "sha256": "f8b0249f0ae15a45ce7e86e9c36038dc6fc55f3ea227d3717cbf09830042fe6a"
+      },
+      "unreviewed_calculation": {
+        "path": "coordination/drafts/round-257-signed-local-resolvent.md",
+        "sha256": "7e4491471b815a3cc70e561cd30f51932d2464b9d6c342a932190d3c0e7585c0"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/study.prompt.md",
+        "sha256": "7bf5370573f7871eb040f1f0742ffe4509c6cd41e5b600191a6777db52c26f1e"
+      },
+      "output": "research/gpt-signed-local-resolvent-257.md",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/study.events.jsonl",
+      "stderr_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/study.stderr",
+      "status": "frozen",
+      "requested_utc_epoch": 1795937083.8478248,
+      "pid": 7426,
+      "codex_thread_id": "01a22631-2204-7300-94a3-dd3816f5c7cf",
+      "execution": "01a22631-2204-7300-94a3-dd3816f5c7cf",
+      "thread_started_observed_utc_epoch": 1795937084.001626,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T15-24-43-01a22631-2204-7300-94a3-dd3816f5c7cf.jsonl",
+      "actual_started_utc": "2026-11-29T07:24:45.487Z",
+      "started_utc_epoch": 1795937085.487,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T07:37:32.374Z",
+      "report": {
+        "path": "research/gpt-signed-local-resolvent-257.md",
+        "sha256": "d37bd4df52f917f73db5468c4844c9617c45ea8c3cf3c80673400dee775af045"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-257-signed-local-resolvent-replay.py",
+          "sha256": "b2939e5a15f90d4695e09f660403a23990f786611042a04ae20b33d20d548d79"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/study.events.jsonl",
+        "sha256": "607761a77930c3ec557e93fd143ea744696da85f7f3791d9255b3155d6f939cf"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795937860.577803,
+      "pid": 8838,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/blind.prompt.md",
+        "sha256": "ac576cb1e4b55da9d93fc592850edd0c6ec4efe9d35c0d040cc11f7d8e6b57ea"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795937860.79037,
+      "started_utc": "2026-11-29T07:37:42.256Z",
+      "completed_utc": "2026-11-29T07:38:32.327Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T15-37-40-01a2263c-fc72-77f3-be79-56d27fd2fce4.jsonl",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/blind.events.jsonl",
+        "sha256": "c7054292332fb1edd63c0e5ffbeb780fc271538813c2f0c26fff4f672dd32c9e"
+      },
+      "frozen_prefix": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/isolate/blind-assessment.md",
+        "sha256": "6427b0d30a90eeb23521733e576bd46ed821d2d57e0e0f3758cdaaa4e6285d52"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-257-blind-assessment.md",
+        "sha256": "6427b0d30a90eeb23521733e576bd46ed821d2d57e0e0f3758cdaaa4e6285d52"
+      }
+    },
+    "codex_thread_id": "01a2263c-fc72-77f3-be79-56d27fd2fce4",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/checkpoints/round-256.md",
+        "sha256": "3cb1ea587707f2c99e602ee96b88c83ef1415c18991ee363d1e899316747c9e6"
+      },
+      {
+        "path": "coordination/drafts/round-256-hold-before-signed-local-resolvent.json",
+        "sha256": "e24dfa45a39cf9ec601d81b082f334a5b965131aed7c72e81913e2b7ae1f95f1"
+      },
+      {
+        "path": "coordination/drafts/round-256-projected-activation-band.md",
+        "sha256": "d2f6d426228ad3e97ce560607c07e4189e402667e8f32ed3c64e1780f7a700f7"
+      },
+      {
+        "path": "coordination/drafts/round-256-weighted-occupation-truncation.md",
+        "sha256": "fa9dd935d23b11987f902ecf9e6c2bbf9fbc0619987e67af33f13b99baea69cc"
+      },
+      {
+        "path": "coordination/drafts/round-257-activation-projection-completion.md",
+        "sha256": "2fcdc3c77805fcf764337e854a0f369fbb9c34fd6de0e107bfee093c8d1c6621"
+      },
+      {
+        "path": "coordination/drafts/round-257-dependency-assessment.json",
+        "sha256": "aaca90ba42fbf5a7c84ab8a8a46c72fd008f7deeaf3fd41382e70e2975f2f4e7"
+      },
+      {
+        "path": "coordination/drafts/round-257-opposite-column-completion-control.md",
+        "sha256": "8c51b81ef62f5ca31da7487e715fca5b91dd1417fc400a2767a4ea1184b9092f"
+      },
+      {
+        "path": "coordination/drafts/round-257-signed-local-resolvent.md",
+        "sha256": "7e4491471b815a3cc70e561cd30f51932d2464b9d6c342a932190d3c0e7585c0"
+      },
+      {
+        "path": "coordination/drafts/round-257-soft-sign-sector-loss.md",
+        "sha256": "907bad31798bdb1bc89582a3d9d5acefdb8604e8325aeff95e48bbca88f13c0e"
+      },
+      {
+        "path": "coordination/missions/round-257/signed-local-resolvent.brief.md",
+        "sha256": "f8b0249f0ae15a45ce7e86e9c36038dc6fc55f3ea227d3717cbf09830042fe6a"
+      },
+      {
+        "path": "coordination/missions/round-257/signed-local-resolvent.md",
+        "sha256": "b0097c0b444c3465cae8fec0da385ccc524e014a73cf0e70a965c76786b991c6"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-check.py",
+        "sha256": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b"
+      },
+      {
+        "path": "coordination/round-256.json",
+        "sha256": "8c9ee2fc62d5ddf24743f2250e41a6b2a9b34a25f370c56c076f7a8ec8eaf339"
+      },
+      {
+        "path": "coordination/round-257-inflight.json",
+        "sha256": "90c9f6f5143d53e01386b03159057b739273faa5ad86e7914107aa5d2c877e52"
+      },
+      {
+        "path": "coordination/shared-obligations/round-257-before.json",
+        "sha256": "bb71a90c756283862dde82fcf1cfefd739645352d8a66c6747c8561db41d9b9e"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/smoothing.py",
+        "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/gpt-blockwise-credit-absorption-255.md",
+        "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+      },
+      {
+        "path": "research/gpt-independent-audit-255.md",
+        "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+      },
+      {
+        "path": "research/gpt-independent-audit-256.md",
+        "sha256": "ece587c244b4aae16afeefc22ca14b98649538fe378c4d0ceba35e1ddf0b8e6e"
+      },
+      {
+        "path": "research/gpt-isolated-audit-220.md",
+        "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+      },
+      {
+        "path": "research/gpt-positive-floor-adjoint-credit-254.md",
+        "sha256": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c"
+      },
+      {
+        "path": "research/gpt-receiver-activation-band-256.md",
+        "sha256": "ec1d2c000b45da7b145147240ae7e077429393ba716c6e47c9088331509d3893"
+      },
+      {
+        "path": "research/gpt-signed-local-resolvent-257.md",
+        "sha256": "d37bd4df52f917f73db5468c4844c9617c45ea8c3cf3c80673400dee775af045"
+      },
+      {
+        "path": "research/paley-218-tail-scaling-run.py",
+        "sha256": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c"
+      },
+      {
+        "path": "research/paley-255-blockwise-credit-absorption-check.py",
+        "sha256": "2433b4c14e9c9cf92e6a7dd2ebe738682ebe08a8d8617f128c9be1f96af08e34"
+      },
+      {
+        "path": "research/paley-256-receiver-activation-band-replay.py",
+        "sha256": "f60e0eabd8c32519dd8a46c213469b331dafc0f6b9df5c8dcd33537be289ba71"
+      },
+      {
+        "path": "research/paley-257-signed-local-resolvent-replay.py",
+        "sha256": "b2939e5a15f90d4695e09f660403a23990f786611042a04ae20b33d20d548d79"
+      },
+      {
+        "path": "research/round-255-acceptance.json",
+        "sha256": "417cc2d1860fb83596302ccfd8a34a9e16a48421be495fea1c1dd8851cac52db"
+      },
+      {
+        "path": "research/round-256-acceptance.json",
+        "sha256": "9f16137a4c11a9639c5e88199f4dfd3eff6b642345dc9aadcd4c250828a28cc6"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795937919.928421,
+      "pid": 9068,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/math.prompt.md",
+        "sha256": "1f7850caf9fe252cb9b8ea26aeb58404d51b1c1ce2d94bf4909eb68815c95c30"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795937920.14048,
+      "started_utc": "2026-11-29T07:38:41.626Z",
+      "completed_utc": "2026-11-29T07:49:37.642Z",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/math.events.jsonl",
+        "sha256": "5a0f0bf7b77d362788deb01d11fce26f9b27d66088f7050b2bef7d1dba7ab0ec"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-257.md",
+        "sha256": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428"
+      },
+      "worker_report": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/isolate/audit-257.md",
+        "sha256": "71442cc54a357efcb52fa2735cdfa92b629dba20aa63088d786528fd94a8c885"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 24 relative Markdown link targets rebased from the isolated package root to research/."
+    }
+  },
+  "post_dispatch_sector_loss": {
+    "path": "coordination/drafts/round-257-soft-sign-sector-loss.md",
+    "sha256": "907bad31798bdb1bc89582a3d9d5acefdb8604e8325aeff95e48bbca88f13c0e"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-257-after.json",
+    "sha256": "c426b008aee773dc333e577fc5d7bd7722e5c9158a3c2033bdc1aac541abf092"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-257-closeout-assessment.json",
+    "sha256": "60faccb6eb15e7baa8cdb1d6e03098d126545c2cf20b5c9935c24053d4500786"
+  },
+  "coordinator_historical_comparison": {
+    "source": {
+      "path": "coordination/roadmaps/delayed-window-passage-receiver-static-diagonals.md",
+      "sha256": "269e553b55d2bf7811eaa6793cf0a894365f6706b5382843c8f5b947044765bd"
+    },
+    "comparison": "The old short-block static-diagonal calculation already treats the complete offset multipliers, including the square-column d=0 bound. R257 applies this case to the actual singleton warm adjoint and the combined original/corrective exterior with complete debit."
+  },
+  "coordinator_replays": [
+    {
+      "name": "bands",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--bands",
+        "--primes",
+        "5",
+        "17",
+        "53",
+        "97",
+        "373",
+        "997",
+        "3253",
+        "5077",
+        "9413"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-bands.txt",
+        "sha256": "19d9af9f2c7459541ebd52996078c6c39dc025708f852ab597626ffeb1c3732d"
+      }
+    },
+    {
+      "name": "larger-bands",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--cap",
+        "64",
+        "--bands",
+        "--primes",
+        "65537",
+        "100049"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-larger-bands.txt",
+        "sha256": "cdc826c3ed90221dd9c927adb94df8261b3ea68e90f9f8e377cc21755c691905"
+      }
+    },
+    {
+      "name": "returns",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--returns",
+        "--primes",
+        "5",
+        "53",
+        "97",
+        "373",
+        "997",
+        "3253"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-returns.txt",
+        "sha256": "32e576a90108591ead4f7a5c2d70e34e4e5a6ee377421a9fbb17a34db456a4d8"
+      }
+    },
+    {
+      "name": "threshold",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--eta",
+        ".1",
+        "--primes",
+        "373",
+        "9413"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-threshold.txt",
+        "sha256": "dc29e8321e017a625bc25b93920611609701d1612955984360f0efdf5c802633"
+      }
+    },
+    {
+      "name": "forward-only",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--forward-only",
+        "--primes",
+        "1000033"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-forward-only.txt",
+        "sha256": "f4af12e0f4fd9c23aa121682b14f741767d2e8be4ea2d35016303da877bfd5f4"
+      }
+    },
+    {
+      "name": "controls",
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "research/paley-257-signed-local-resolvent-replay.py",
+        "--controls",
+        "1024",
+        "16384",
+        "262144",
+        "1048576"
+      ],
+      "environment": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-study-controls.txt",
+        "sha256": "377eaf189caa1ddc62721897949b0435a71579cc00e45a59e4409a9abb8bc23d"
+      }
+    }
+  ],
+  "coordinator_audit_replays": [
+    {
+      "code": "prime",
+      "report": {
+        "path": "research/gpt-independent-audit-257.md",
+        "sha256": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428"
+      },
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "-"
+      ],
+      "python_sha256": "62a56d486610dda83eac2e79c0e6553d4e76b2012afd509eaa932713bd39d02d",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-audit-prime.txt",
+        "sha256": "1803cdc8c615b642c8ed7d3050ffd32ad4f8182b5a0735d4ed0a574929ea7b7c"
+      }
+    },
+    {
+      "code": "six",
+      "report": {
+        "path": "research/gpt-independent-audit-257.md",
+        "sha256": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428"
+      },
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "-"
+      ],
+      "python_sha256": "c6d3f8570b281e06c99939c06025182f662e2397abb34bc015a18401516fa55b",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-audit-six.txt",
+        "sha256": "9bd6d730976c26ce34132f1d23787475034b9fb41d9647e1e3de2ffe73a2e125"
+      }
+    },
+    {
+      "code": "inherited-five-cell",
+      "report": {
+        "path": "research/gpt-independent-audit-257.md",
+        "sha256": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428"
+      },
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/roadmaps/delayed-window-signed-sector-check.py"
+      ],
+      "python_sha256": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r257-5vs_xino/replay-audit-inherited-five-cell.txt",
+        "sha256": "1f27bc71ec4895118721e45995a55e6f201ca5fa1cd184a2f8052fdfc0a2a9db"
+      }
+    }
+  ]
+}

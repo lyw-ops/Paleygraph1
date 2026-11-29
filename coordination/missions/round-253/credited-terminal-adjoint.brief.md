@@ -1,0 +1,5 @@
+# R253 original credited terminal tail role
+
+Use the checked same-stem mission. Own only research/gpt-credited-terminal-adjoint-253.md and, if needed, research/paley-253-credited-terminal-adjoint-*.py (native Claude may replace the report prefix with native-claude). Return the final frozen report SHA-256. Do not edit earlier proofs, inputs, coordinator, ledger or acceptance.
+
+Use the actual original window, trajectory starting at zero, explicit floor 1/T for the occupation and zero-floor endpoints, the actual normalized deficit receiver off the mark, and every fixed positive threshold. Keep all credits in the test. Try a concrete prime-specific signed cancellation on the surviving R218 adjoint terms before taking absolute values. Report exactly what is removed and what remains, or a matched obstruction. The R250 true spectral window and R252 fixed-uniform-bias scalar are backup observables, not replacements for the original released task. Do not open a third stationary bias formulation or the ordered nonzero-frequency Jacobi phase.

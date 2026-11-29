@@ -1,0 +1,68 @@
+{
+  "round": 263,
+  "accepted_at_utc": "2026-11-29T11:15:49.401476+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a226d6-99c8-7113-827c-4ee3f0706bbc after separate GPT zero-tool blind comparison and a mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-262-acceptance.json",
+  "previous_sha256": "4b6cd116185198a7d8ecd1b79d97a831c042a6af80e3f9a829ed00c1a91bc61c",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-262.json",
+    "sha256": "c8c46fb532d07e4248dcfd56917be13fefe49a234f0412263ebeda8150a0d494"
+  },
+  "proof_scope": [
+    "For every fixed η>0 through p≡1 mod 4, use n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), l=a+1, b=4T, d=b−a, m=d−1, I={l,…,b−1}. Both genuine orbits start at zero with unit marked weight, warm bulk floor 1/(nT) and cold bulk floor zero. Set g_0=0 and g_i=[−x_b(i)−|x_a(i)|−Σ_I A_t^warm(i)−ηd/√n]_+ off the mark. Use H=||g|| and v=g/H for H>0, zero otherwise. The exact forward ledger is H=−m⟨δ_b,v⟩−Z−E_v on all visit histories, with genuine δ_b=x_(b+1)−x_b, full Z=D+C_v+⟨x_l+|x_a|,v⟩, all d threshold units D, all m warm activations C_v and signed E_v=Σ_I⟨δ_t−δ_b,v⟩. The original adjoint prefix and other signed costs remain governed by the inherited payment hypotheses. Subcritical (E_v)_− is sufficient for dropping E_v in an upper comparison. Two-sided small E_v gives equivalence.",
+    "On the centered space P=I−J set C=KM_b, where M_b uses the true terminal smooth marked slope and honest terminal binary bulk slopes, and A=(I+C)/2. Let B=(I+(K+J)D_b)/2 use positive binary mark with identical bulk slopes and F=A−B. With tangent residual r_t=(φ_t−φ_b−M_b(x_t−x_b))/2, r_b=0, define Y_U=Σ_[s,b−1]U^(b−1−t)KΔr_t. The joint B-propagated root and mean vector is (A^L−B^L)δ_s+Y_A−Y_B. Adding Y_B leaves (A^L−B^L)δ_s+Y_A, and restoring B^Lδ_s gives the complete centered endpoint. The audit qualifies the prose following the frozen study's equation (1) accordingly. For U=A or B the activity contains −U^(L−1)Kr_s, the (U−I) interior sum and a vanishing right endpoint.",
+    "Writing ε_b=2/γ_b, ξ_s=δ_s−Kr_s=(A−I)x_s+ε_b k, S_L(A)=Σ_{j<L}A^j and W_s=Σ_[s,b−1]A^(b−1−t)Kr_t gives δ_b=A^Lξ_s+(A−I)W_s and x_b−x_s=S_L(A)ξ_s+W_s. For the full original window s=l, L=m the paired ledger is H+D+C_v+⟨A^m x_l+|x_a|+ε_b S_m(A)k+W_l,v⟩=0. A late-block drift formula still requires the earlier displacement and the earlier outgoing debit. The old scalar static-root resolvent and R262 binary orthogonal arc supply no signed centered-power bound.",
+    "The exact defect of C*=PM_bK on centered w is ||w||²−||C*w||²=ε_b²|⟨k,w⟩|²+|⟨KM_bj,w⟩|² with j=𝟙/√n. The midpoint duality and hyperbolic marked identity give the exact forward price via ℓ_t=8 sinh²((u_(t+1)−u_t)/2), u_t=arsinh(x_t(0)/2), and r_t(0)/ε_b=cosh(u_t−u_b)−1. At s=3T, L=T, the weaker radius R_s=o(T^(−1/2)) suffices via the forward price, and actual Q_s=Σℓ_t=o(T^(−5/4)) suffices without another excursion hypothesis.",
+    "Telescoping the unsmoothed adjoint defect gives ||ε_bΣ f_j C^j k||≤||f||₂. Expand A^h by the binomial theorem and sum by parts in h against a_h=cosh(u_(b−h)−u_b)−1, with a_0=0. The truncated binomial coefficient variation including −p_(L−1)(j)a_L costs O((j+1)^(−1/2)) times max a_h. For U_s=max_[s,b]|u_t−u_b|, the entire centered marked endpoint activity Y_0 therefore satisfies ||Y_0||≪sqrt(log(2+L))(cosh U_s−1). For L=T this is subcritical after multiplication by m if U_s=o(T^(−3/8)log(2+T)^(−1/4)). The same sufficient bound on R_s follows from |u_t−u_b|≤|x_t(0)−x_b(0)|/2. The actual coefficient bound ||f||₂=o(T^(−3/4)) also suffices. These are uniform implications for every visit history and both energy branches. They leave bulk activity and the prime-uniform sufficient premises open.",
+    "On genuine primes, the signed pairing of the j=0 marked coefficient is unconditionally O_η(T^(−1/2)√E_b) after multiplication by m, by geometric time weights, late speed, the inherited prime marked-column bound and D≤√E_b. This is O_η(T^(−1/4)) at critical energy and O_η(1) through E_b≤8T. The other marked coefficients retain their signed sum without a separate payment. The marked part of the unmultiplied W_s is bounded by sqrt(2L)(cosh U_s−1), which gives a distinct displacement-only sufficient radius U_s=o(T^(−1/8)) for L≍T.",
+    "Outward exact-input checks use p=5,13,53,389 with η fixed for each case. At p=53 the drift-restored homogeneous centered score is below −0.0056 whereas H>0.0088. At p=389 the signed homogeneous difference of powers is below −0.0126 and the joint B-propagated forcing exceeds 0.0144. Empty visits hold on the charged receiver in those cases. These exclude exact deletions in those finite cases and establish no asymptotic premise or prime sequence. At p=13 constant late bulk signs coexist with a nonzero marked-propagator difference.",
+    "In the inherited centered flat Walsh model at fixed L=T and critical energy, the activity is subcritical and the signed drift is two-sided subcritical. The full centered homogeneous score minus the original debit and drift has a positive T^(1/4)-normalized limit on the model sequence. The audited binary rotation subsequence also forces a decision-scale centered minus binary homogeneous difference. This obstructs inference from contraction and small activity alone within that model.",
+    "For all visits the clipped original comparison is [V_A−m⟨Y_0+Y_bulk,v⟩−Z−E_v]_+ where V_A=−m⟨A^Tδ_(3T),v⟩. Pay the marked and bulk activity either by the original variation hypothesis or by separate proved prices. Honest empty receiver visits leave possible donor switches outside the receiver. The phase-controlled signed centered estimate remains open on primes at E_b≍√T and √T≪E_b≤8T. H≤√E_b handles E_b=o(√T). The ordinary prime theta limit remains open.",
+    "The four frozen R263 enclosure rows replayed byte for byte. All four independent checks passed, covering bound package integrity and historical replays, separate finite Arb and exact binomial checks, finite five-cell Walsh diagnostics, and strict UTF-8 with Markdown and TeX verification."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Outward exact-input checks use p=5,13,53,389 with η fixed for each case. At p=53 the drift-restored homogeneous centered score is below −0.0056 whereas H>0.0088. At p=389 the signed homogeneous difference of powers is below −0.0126 and the joint B-propagated forcing exceeds 0.0144. Empty visits hold on the charged receiver in those cases. These exclude exact deletions in those finite cases and establish no asymptotic premise or prime sequence. At p=13 constant late bulk signs coexist with a nonzero marked-propagator difference.",
+    "In the inherited centered flat Walsh model at fixed L=T and critical energy, the activity is subcritical and the signed drift is two-sided subcritical. The full centered homogeneous score minus the original debit and drift has a positive T^(1/4)-normalized limit on the model sequence. The audited binary rotation subsequence also forces a decision-scale centered minus binary homogeneous difference. This obstructs inference from contraction and small activity alone within that model.",
+    "For all visits the clipped original comparison is [V_A−m⟨Y_0+Y_bulk,v⟩−Z−E_v]_+ where V_A=−m⟨A^Tδ_(3T),v⟩. Pay the marked and bulk activity either by the original variation hypothesis or by separate proved prices. Honest empty receiver visits leave possible donor switches outside the receiver. The phase-controlled signed centered estimate remains open on primes at E_b≍√T and √T≪E_b≤8T. H≤√E_b handles E_b=o(√T). The ordinary prime theta limit remains open."
+  ],
+  "main_ranked_closeout": [
+    "Hold after the exact centered endpoint and displacement reduction, conditional full marked payment, unconditional j=0 payment and finite/model obstructions. The signed centered response and unpriced activities still require prime bounds.",
+    "Rank the signed binomial average −m Σ_{|j−T/2|≤√(T log T)} 2^(−T) binom(T,j)⟨C^j δ_(3T),v⟩ against Z+E_v+o(T^(1/4)) on honest empty visits, starting with critical energy and L=T, once the actual endpoint activity is subcritical by the original phase variation or separate bulk and marked prices. Contraction and the late speed pay the discarded binomial weights at O(T^(−5/4)) after multiplication by m. A proof settles this subcase. A positive normalized limsup on qualifying primes violates the first charged tail there. The higher-energy branch and all unpriced activity remain in the full score. Recorded without dispatch."
+  ],
+  "proof_and_code_sha256": {
+    "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+    "coordination/checkpoints/round-262.md": "47433345a60b914dd8a0d28140aa7f85d90a9843187b16bfaee6085a07b32557",
+    "coordination/drafts/round-262-hold-before-centered-root-mean-response.json": "3d0e6bbb9b4fa1adb34d3628f2679da43bfbc5d7f33848a8ca532078e186a267",
+    "coordination/drafts/round-263-blind-assessment.md": "dbc5f5efe0d590dc0f4dc9799eb6255b22f2fba944aaf1b4366067c43001b1fc",
+    "coordination/drafts/round-263-centered-root-mean-response.md": "1edf78359b9e3d2a7fbf3684f009a81b482b0d578410939177c26733624b3c14",
+    "coordination/drafts/round-263-closeout-assessment.json": "20bc704b125694dd5b9ea96cb772e447569a47693e32fe19ff7c17f730dd2fb2",
+    "coordination/drafts/round-263-dependency-assessment.json": "cb7c9cf3da68c8b0ab6930b3e52c6f4c8ef5064f58a99c8f65b058bb9ad7cb04",
+    "coordination/missions/round-263/centered-root-mean-response.brief.md": "1ea0961cd8c6763d906fa41b4644afb30b48f7c46fffcd0cd84d280acd1e4e27",
+    "coordination/missions/round-263/centered-root-mean-response.md": "b76097008d04933ed5ca3acebbf1db50ad89d3216edb039348ef525350a405e3",
+    "coordination/roadmaps/delayed-window-frozen-root.md": "6adb8f90a9203051400ebbcfed3ae516d7ecf951542321595da00ffd288e6c57",
+    "coordination/round-262.json": "c8c46fb532d07e4248dcfd56917be13fefe49a234f0412263ebeda8150a0d494",
+    "coordination/round-263-inflight.json": "643bc567f61ce75cb8f1ede97d824384e5b526c79a30303fbecad7fabd4bb577",
+    "coordination/shared-obligations/round-263-after.json": "2748682204d8c49185951d3c877ff9741151abe23e7411f36c9d08624e145726",
+    "coordination/shared-obligations/round-263-before.json": "450da38ab0358f14ad339ecbf9213fc2af47b39e53f4097a98189b1eea8ba481",
+    "docs/WORKFLOW.md": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-centered-root-mean-response-263.md": "a1ab7e84cff11a0a7ae61894f739082404dc56347c5fb9983eb16bea1682097f",
+    "research/gpt-independent-audit-260.md": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b",
+    "research/gpt-independent-audit-261.md": "0843d79da693726e22dd38c3ec3926db239d2709eabb00033a74d0c6b5b47950",
+    "research/gpt-independent-audit-262.md": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c",
+    "research/gpt-independent-audit-263.md": "37e9dc04979e06f4bcd3b92853f4aa5180acc35b353d4922ef1b06532eec19eb",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-outgoing-velocity-freeze-262.md": "eff04f2cb3d5af5645222da6341ec850696614c58935be922da518ccbc28046e",
+    "research/paley-262-outgoing-velocity-freeze-prime.jsonl": "219785d79796ffc27859acd42b12f56e5667e469132740f6f8a197bb9843b8d1",
+    "research/paley-262-outgoing-velocity-freeze-prime.py": "826fc64f3953537b06e64f6d3a1146d2e1d1c65521625b53bfb4cb2aacadc940",
+    "research/paley-262-outgoing-velocity-freeze-walsh.jsonl": "c69fc9321a558c61b60b092b42d164ecc0df83228d819af840c1769d69459528",
+    "research/paley-262-outgoing-velocity-freeze-walsh.py": "3ed44e72d6f6ee0fbe7f9ed6adb41320c91b1f368bd5afb5ce01e994d021d94a",
+    "research/paley-263-centered-root-mean-response-check.py": "bcef038e816b8677738d610926124c32c45ce694801410d82e44a27e6b4d475f",
+    "research/paley-263-centered-root-mean-response-enclosures.jsonl": "d9712547be88da12fb092a977a12adf6c605ad1a20fe8aa839716bbc4c68b4f8",
+    "research/round-261-acceptance.json": "9d69b73c9265df5928a5beef0ce882eb2a4ce40af89c71f200606d147732aff5"
+  }
+}

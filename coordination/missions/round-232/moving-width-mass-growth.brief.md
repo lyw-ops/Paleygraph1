@@ -1,0 +1,9 @@
+# R232 moving-width mass growth
+
+Read docs/WORKFLOW.md and the exported mission plus its bound inputs. The canonical setup is in research/gpt-damped-trial-audit-227.md and research/gpt-canonical-factor-autocorrelation-229.md. The earlier inverse in coordination/roadmaps/delayed-window-intermediate-root.md holds the mask fixed when testing a second width. This mission varies the actual canonical solution, including its sign mask.
+
+For each t≥0 set δ=tanh(t), u=Φ(δKu), g=<j,u>/2, h=Hu, q=sech(t)h/2, β=atanh(g), ξ=log X_0. The cross pairing <X_t,Y_s> has constant term g_tg_s, symmetric term (1−δ_tδ_s)<h_t,h_s>/4 and antisymmetric term (δ_t−δ_s)<h_t,Kh_s>/4. Its root alone equals exp(ξ_t−ξ_s). Keep the two nonnegative bulk cross terms and check their second-order size at the true finite-n state, including coordinate zeros. Derive the differential geometry or state the precise limitations. The canonical energy is 4 cosh²(t) sech²(β); at t_*=(log(4T+1))/2 the energy criterion is β(t_*)−t_*/2→+∞.
+
+Go beyond a derivative identity by testing whether a genuine width interval has monotone β or controlled signed energy direction. Try the bulk fixed-sign linear response as a starting point. The bulk operator D K_BB has a rank-two defect in its square norm because K²=H and the omitted row is the root. A quantitative local or integrated result, a rigorous limitation, or a tightly scoped finite sign diagnostic is acceptable. Preserve the distinction between true moving masks and frozen masks and between eligible primes and square controls. State precisely any additional estimate needed for the first credited tail. The ordered Jacobi pairing remains outside this mission.
+
+Write only research/gpt-moving-width-mass-growth-232.md and optionally its own matching diagnostic files. No archive edits, delegation, commits or pushes.

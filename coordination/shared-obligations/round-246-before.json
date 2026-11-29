@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T22:05:15.111967Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-245.json#next_calls",
+  "coordinator_sha256": "cd63a67decdbffbe9db13ac2a7d1760c9d7a948e5f23328cbf9d143386e81184",
+  "call_ids": [
+    "balanced-scalar-residual",
+    "two-width-scalar-prime-bound"
+  ],
+  "routes": {
+    "r246/balanced-scalar-residual": {
+      "question": "Is the true R236 hard residual pointwise comparable to U′(t) for U=(α/ρ)E/(1−rE/(2ρ)), and does the two-endpoint criterion transport to an explicit polynomial stationary floor?",
+      "scope": "Use the actual hard Paley families on I and R236 constants, finite width partition per prime, full E=O(T). Derive the exact formula, control the low rE and high rE ranges, and state necessary hypotheses for any normalized smooth endpoint statistic. Do not equate the result to the credited tail in the converse direction.",
+      "remaining": "Test whether the hard residual is comparable to the increase of a scalar energy statistic, uniform through every hard width and the full energy range, and whether prime arithmetic bounds that increase."
+    },
+    "r246/two-width-scalar-prime-bound": {
+      "question": "Can the actual two-width increase of the proposed balanced scalar be bounded by o(T^(−1/2)) through eligible primes via the R232–R233 exact cross-width structure or other prime-specific cancellation?",
+      "scope": "Use true hard or explicitly transported polynomial-floor families on I, all eligible primes and exact endpoint widths. Attempt the uniform estimate, or a new quantitative arithmetic reduction. Distinguish any finite replay or general-kernel obstruction. Keep ordered nonzero-frequency Jacobi pairing out.",
+      "remaining": "Test whether the hard residual is comparable to the increase of a scalar energy statistic, uniform through every hard width and the full energy range, and whether prime arithmetic bounds that increase."
+    }
+  },
+  "candidate_ids_by_call": {
+    "balanced-scalar-residual": [
+      "cand:balanced-two-width-scalar-increment"
+    ],
+    "two-width-scalar-prime-bound": [
+      "cand:balanced-two-width-scalar-increment"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:balanced-two-width-scalar-increment",
+      "statement": "For the genuine hard Paley row along p≡1 mod 4, let E=||w(t,0)||², r=e^(−2t), ρ=1−r and α=1+r. Prove that the increase of U(t)=(α/ρ)E/(1−rE/(2ρ)) from t_*−1/16 to t_* is o(T^(−1/2)). The first call tests sufficiency and comparison with R236, and the second tests this bound.",
+      "routes": [
+        "r246/balanced-scalar-residual",
+        "r246/two-width-scalar-prime-bound"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "The two calls share cand:balanced-two-width-scalar-increment. One proves or delimits its analytic comparison with the existing hard residual, and the other directly investigates the prime-uniform scalar upper bound. The R245 soft candidate remains a separate route."
+}

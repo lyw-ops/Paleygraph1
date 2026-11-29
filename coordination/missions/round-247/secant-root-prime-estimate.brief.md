@@ -1,0 +1,5 @@
+# R247 prime secant root role
+
+Use the checked same-stem mission. Own only research/gpt-secant-root-prime-estimate-247.md and return its frozen SHA-256. Work on cand:stationary-secant-rooted-response at genuine adjacent widths and floor τ=T^−2. The other call owns the implication to the original tail; attempt the actual rooted estimate, with verified partial localization if needed.
+
+On the centered space let P=I−jjᵀ, F=PDP, A_v=K−δ_v F. Then R_t R_s K e_0=A_t^−1 K A_s^−1 P e_0 with symmetric pencils A_v. One possible simplification for short edges is to replace R_t R_s by R_s² with O(h) relative operator error in W norm, via the resolvent identity and counting-to-W bound O(r_*^−1). Use actual D and rooted spectral information. A general norm gap is not the target. Check any positive spectral reduction for the noncommuting K and F and separate the soft harmonic gain from an arithmetically new bound. The R246 coherent Walsh example is a control and makes no prime claim. Preserve existing notes and the ordered first-tail phase.

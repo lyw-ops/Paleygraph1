@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "round": 270,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2277f-d8e4-7d63-9f60-80af7155b583 after independent R270 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-269-acceptance.json",
+      "sha256": "b1a453d36c7fadcf2f505420102a237c9e825287abbbcd92962b87ca99900109"
+    },
+    "current": {
+      "path": "research/round-270-acceptance.json",
+      "sha256": "07b30ff038d3f7a4290d7c3aea92ad78f870ba3bff04d0d2cd5560ef72104514"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-real-schur-gram-support",
+      "route": "Critical signed Schur and genuine central annulus",
+      "effect": "weakened",
+      "before": "R269 replaces the shortened real left resolvent by its zero-shift value with three real input scalars at the original Gram support.",
+      "after": "On genuine critical primes retain the R269 zero-shift real left vector x₀=√ρ ℋ⁻¹ᐟ² Vᵀk with ρ=T⁻²G⁻², k supported on the audited upper band of the uncentered negative compression, and the same three real scalars a′,b′,c′. The singular-value bound ||(C_N⁻¹𝟙_(ε,1](C_N))¹ᐟ² P_N|ran Q₊||≤1, ε=T⁻³ᐟ²G⁻², and ||P_Sj||=O_η(√ε) give ||Vᵀk||=O_η(1). Apply 𝟙_(0,γ₀)(ℋ) directly to x₀ before the original D_g, J and Schur maps. Its multiplied loss is O_η(1/(G√γ₀)); γ₀=T⁻¹ᐟ² gives O_η(T^(1/4)/G) and γ₀=T⁻¹ᐟ²/G gives O_η(T^(1/4)/√G). Any γ₀√T G²→∞ gives o(T^(1/4)). The original full normalized inverse, exterior space, right input, phase, compressed diagonal, explicit constant, binary baseline, genuine central binomial annulus and signed ledger apply with their original definitions.",
+      "remaining": "Pay the surviving signed comparison at the original ledger.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        },
+        {
+          "path": "coordination/drafts/round-269-terminal-receiver-identity.md",
+          "sha256": "71db246860fe717c71f90e308512fbe2eda7ef79b11bf878b8f472ff3f8cf915"
+        }
+      ]
+    },
+    {
+      "id": "critical-centered-signed-rows",
+      "route": "Centered marked determinant and constant receiver",
+      "effect": "weakened",
+      "before": "R269 conditionally pays the constant part by the negative-velocity criterion and retains a signed positive-bulk pairing. The bound atom draft proposes two signed rows under s≥cT⁻³ᐟ⁴/G.",
+      "after": "For the same physical mean the exact marked pivot gives M=Im{G_*j_NᵀR_nv+K_*′u_eᵀR_nv}, with C_c=P_NQ_cP_N, Q_c=(P+K)/2, R_n=(C_c−itI)⁻¹, t=ρ/4 and u_e=P_NQ_ce. Use the actual coefficients of study (3) and its full marked determinant, including the D_z A_m term in K_*′. Its constant row includes the exact atom and all phases. Under sTG→∞ for s=|α|, the original marked cuts are valid with K_*′ at O(T^(1/4)/√G): the real part of the hinge pairing uses J_m∩(tT⁻¹ᐟ⁶,∞), its imaginary part J_m∩(−∞,(t²/(TG))^(1/3)), where J_m=(T⁻⁵ᐟ²G⁻²,(TG)⁻¹). The marked source is ξ=Q_cP_(B°)δ_b/c₋ and b(J)=vᵀ𝟙_J(C_c)R_n(P_N|ran Q_c)ξ. The constant upper-band loss is O(mμρ min{h⁻¹,(s h)⁻¹ᐟ²}) by the full rank-one pivot at j_N. With h=min{T⁻⁵ᐟ⁴/G,T⁻⁵ᐟ²G⁻²/s}, or fixed h=T⁻³ᐟ²/G under sTG→∞, the signed formula in study (12) retains G_*j_Nᵀ𝟙_[0,h)(C_c)R_nv and K_*′b_cut with total error O(T^(1/4)/√G). The original marked coefficient can instead be simplified to K_* at this price under the stronger s≥cT⁻³ᐟ⁴/G. With that stronger mass hypothesis a fixed h=T⁻⁷ᐟ⁴/G suffices for the constant band. The hypothesis on s and the remaining genuine signed comparison are open.",
+      "remaining": "Bound the mass on actual primes or resolve the unconditional smaller-Gram comparison. In the conditional route bound the two signed rows jointly with the original annulus and debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        },
+        {
+          "path": "coordination/drafts/round-270-centered-constant-atoms.md",
+          "sha256": "b17a3113b8fa77c5d2ba5f4874695b8beb228c1c2a74b607c3f8caffa1c34373"
+        }
+      ]
+    },
+    {
+      "id": "critical-centered-atom-overlap",
+      "route": "Genuine zero and near-zero overlap",
+      "effect": "weakened",
+      "before": "R269’s negative-velocity norm criterion requires the squared zero-atom mass to be small. The draft keeps the actual signed overlap.",
+      "after": "Let a₀=⟨𝟙_{0}(C_c)j_N,v⟩. The exact zero term in the constant row is (Re G_*/t)a₀, and the mark row has zero input there. Its positive part is o(T^(1/4)) under s≥cT⁻³ᐟ⁴/G and μ[−a₀]_+=o(T⁻³ᐟ⁴). The same one-sided hypothesis on ⟨𝟙_[0,tT⁻¹ᐟ⁸](C_c)j_N,v⟩ pays that short band at the stronger mass threshold, using the zero-shifted i/t resolvent with absolute price O_c(T^(1/4)/√G). On the wider sTG→∞ branch keep the exact signed atom. An additional sufficient rate for the favorable-overlap error in a one-sided payment there is s T^(5/6) G^(4/3)→∞ for bounded μ. The exact identity 𝟙_{0}(C_c)δ_N=μ𝟙_{0}(C_c)j_N and ||𝟙_{0}(C_c)j_N||²≤t/s preserve its actual scale. Neither favorable overlap nor uniform near-zero control follows on genuine primes.",
+      "remaining": "Control the overlap or its combined contribution with the marked row and the signed ledger on qualifying primes.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        },
+        {
+          "path": "coordination/drafts/round-270-centered-constant-atoms.md",
+          "sha256": "b17a3113b8fa77c5d2ba5f4874695b8beb228c1c2a74b607c3f8caffa1c34373"
+        }
+      ]
+    },
+    {
+      "id": "critical-combined-terminal-projection",
+      "route": "Combined terminal hinge comparison",
+      "effect": "reformulated",
+      "before": "R269 recorded a proposed combined terminal identity as pending independent review.",
+      "after": "The combined terminal identity on the actual hinge is H+mμ jᵀv+Z+E_v=−m⟨f,Q_cv⟩, f=φ⁰(x_b), for all visit histories. Its receiver contribution with 𝟙_[0,T⁻²G⁻²](C_c)v costs O(T^(1/4)/G) at critical energy. For H>0, if λ_v=⟨v,C_cv⟩→1 then H=o(T^(1/4)), and any decision-scale failing subsequence has 1−λ_v bounded below and positive centered-minus mass. Under honest empty visits, H+Z+(jᵀv)Σ_I μ_t=−⟨Σ_I f_t,Q_cv⟩ for the actual cold f_t and μ_t=jᵀf_t/2. At γ=T⁻⁵ᐟ²G⁻², the combined receiver contribution below γ costs O(T^(1/4)/G). If the whole receiver is in that band the first tail follows. These identities test the combined score at the original debit.",
+      "remaining": "Bound the retained centered terminal pairing for general eligible hinge receivers and histories.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        },
+        {
+          "path": "coordination/drafts/round-269-terminal-receiver-identity.md",
+          "sha256": "71db246860fe717c71f90e308512fbe2eda7ef79b11bf878b8f472ff3f8cf915"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-constant-atom",
+      "route": "Exact-input prime masks and diagnostics",
+      "effect": "evidence_only",
+      "before": "The audited R269 finite examples had positive definite even centered negative compression. The R270 atom draft tests actual rank defects and overlap signs.",
+      "after": "Finite exact-input scope. The even constant atom vanishes at p=53 and 181, and modular rank plus ball enclosures certify a positive atom at p=97,389,997,2417. On p=97 and 389 at η=1/200 with honest empty visits, the exact atom contributes approximately +0.06362051 and −0.02678626 respectively to the marked mean. At p=53,181 with η=119/1000 the extra Gram cut removes a nonzero part of the real left vector before D_g, where the inherited D_g already removes those directions. At these two finite inputs the signed exterior comparison is identical before and after the new cut. The seven real-shift diagnostics have finite floating-point scope. On p=181 an Arb check gives the corrected rounded normalized positive diagnostic 0.02998318. The Walsh mass order is model scope. These calculations establish neither a qualifying infinite sequence nor the uniform mass, overlap or signed bound. At p=97 the study's reported overlap −0.0057559211 and contribution +0.0737101677 are the totals for the low interval including the exact zero and its positive mode. The sole positive mode separately contributes about −0.00078782513125184 to overlap and +0.01008965608458704 to the constant mean. The isolated atom has the stated positive sign.",
+      "remaining": "A prime-uniform comparison needs a bound along qualifying sequences.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        },
+        {
+          "path": "coordination/drafts/round-270-centered-constant-atoms.md",
+          "sha256": "b17a3113b8fa77c5d2ba5f4874695b8beb228c1c2a74b607c3f8caffa1c34373"
+        },
+        {
+          "path": "coordination/drafts/round-270-centered-constant-atoms.py",
+          "sha256": "be419bed00d96ce35ee491c093f53a93e1d130b2d7eeb712618e652c324bfc63"
+        },
+        {
+          "path": "research/paley-270-schur-centered-constant-atoms-check.py",
+          "sha256": "1c251eb7852ebf9abbd49948af7132ca2e9b827ebf14eff6523f2f2b8834c401"
+        },
+        {
+          "path": "research/paley-270-schur-centered-constant-atoms-prime.jsonl",
+          "sha256": "13ccd66770c107308739660fd7b016721893d747557fd2619eca6b8c1f97864b"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "Growing-energy branch and ordinary theta target",
+      "effect": "unchanged",
+      "before": "The growing-energy branch √T≪E_b≤8T has its own shifted comparison and the ordinary theta target is open.",
+      "after": "The growing-energy branch √T≪E_b≤8T has its own shifted comparison and the ordinary theta target is open.",
+      "remaining": "Use the original growing-energy hypotheses and shifts.",
+      "evidence": [
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold. Test the joint signed excess with the smaller real left Gram support, the complete normalized Schur inverse and the genuine central annulus on fixed-η critical primes with honest empty visits and matching activity payment. Keep the full signed debit and original receiver. For subjects satisfying sTG→∞ use the two exact-phase receiver rows as an equivalent comparison at subcritical cost. Track the sign of the exact atom with the near-zero overlap and other signed terms. A uniform excess upper bound o(T^(1/4)) settles that subclass. A positive normalized limsup on qualifying primes violates that bound. Inconclusive evidence leaves the comparison open.",
+  "next_calls": []
+}

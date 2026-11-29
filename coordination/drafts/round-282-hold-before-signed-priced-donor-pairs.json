@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "round": 282,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228e4-2b31-7d60-99ef-9688dd087495 after independent R282 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-281-acceptance.json",
+      "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+    },
+    "current": {
+      "path": "research/round-282-acceptance.json",
+      "sha256": "33e15c95e1ef5b83c90c21ecabc4e6d138107cae246c62c12348c762e1e9310a"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R281 (10) retains the signed centered narrow-window displacement sum against the exact charge P_M*.",
+      "after": "R282 (7)–(8) express any decision-size excess by charged positive receiver rows and signed retained distinct-donor products, with the exact nonnegative scalar slack.",
+      "remaining": "On every genuine decision-size family H≥εT^(1/4), bound the signed distinct-donor sum X_Ξ=Σ_i (v_i/π_i)1_{z_i>0} Σ_{h,h′:h′−h∉Ξ}u_h u_h′ L_hi L_h′i by P_M*+o(T^(1/4)) in iterated positive-part limsup, with qualifying primes first at each fixed sufficiently large M. Use the actual even narrow Schur lift, coefficient and donor–receiver displacement cuts, and π_i=b_i+β_i−d_i*, z_i=Σ_h u_h L_hi. One choice of Ξ is the symmetric cyclic interval of radius floor(√T/G). Retain the exact nonnegative row slack 𝒱 in (7) when interpreting any excess of X_Ξ alone.",
+      "evidence": [
+        {
+          "path": "research/round-281-acceptance.json",
+          "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+        },
+        {
+          "path": "research/gpt-signed-retained-displacements-282.md",
+          "sha256": "94f3f2353841ade8ed97013298c4f3a9830239c13eba284bcb7960da18bf6ffb"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "R281 pays arbitrary o(T^(3/4)) donor–receiver classes on the decision-size family.",
+      "after": "R282 controls the off-diagonal coefficient tail in Frobenius norm and pays adaptive o(T) whole donor–receiver classes and o(√T) donor–donor separations at their respective scales.",
+      "remaining": "Control the signed sum over the remaining distinct donors with the exact receiver price.",
+      "evidence": [
+        {
+          "path": "research/round-281-acceptance.json",
+          "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+        },
+        {
+          "path": "research/gpt-signed-retained-displacements-282.md",
+          "sha256": "94f3f2353841ade8ed97013298c4f3a9830239c13eba284bcb7960da18bf6ffb"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R281 encloses the double-factor centered displacement sum on ten archived cases.",
+      "after": "R282 checks the direct narrow-window Fourier coefficients, signed cuts and scalar square identity on the finite allocations.",
+      "remaining": "The finite examples do not bound the iterated positive-part limsup.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retained-displacements-282.md",
+          "sha256": "94f3f2353841ade8ed97013298c4f3a9830239c13eba284bcb7960da18bf6ffb"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/paley-282-signed-retained-displacements-interval.jsonl",
+          "sha256": "0232b2420fd210e197368aa55425fcd234722437d598bd85d8120f5f90df7804"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-281-acceptance.json",
+          "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+        },
+        {
+          "path": "research/gpt-signed-retained-displacements-282.md",
+          "sha256": "94f3f2353841ade8ed97013298c4f3a9830239c13eba284bcb7960da18bf6ffb"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R282 at the signed distinct-donor bound with the true receiver prices for cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "round": 279,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228b5-e1ea-7d21-8955-4438f1ff9af9 after independent R279 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-278-acceptance.json",
+      "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+    },
+    "current": {
+      "path": "research/round-279-acceptance.json",
+      "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R278 (9) retains the normalized signed residual.",
+      "after": "R279 (11) gives a two-sided localization at normalized prime-limsup error O_η(M^(−1/2)).",
+      "remaining": "Prove the zero iterated normalized positive-part limsup for R279 (11) on the original genuine critical class, first along qualifying primes at each fixed M. Jointly bound the signed common-mask flux and the original matched subtraction on 𝒫={W≤M³|A_b−A_a|}, with the actual time correction d_i*, remaining debit ρ_i, original shallow return and exact denominator (1−c_M)T^(1/4).",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "The signed effects of the selectors were open.",
+      "after": "The height gate is priced and the retained time correction is localized with its exact threshold-surplus price.",
+      "remaining": "Bound the remaining signed common-mask flux on the physical sending set.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "The gate signs were diagnostic.",
+      "after": "Genuine finite controls show opposite centered time signs and an active final gate.",
+      "remaining": "The finite controls leave the asymptotic sign open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        },
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+          "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-278-acceptance.json",
+          "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+        },
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R279. The ranked discriminator is the exact signed normalized comparison (11) on the true sending set, with its retained time correction and full ledger. cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

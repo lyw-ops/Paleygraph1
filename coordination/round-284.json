@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "round": 284,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22911-8d07-7ce2-975f-026157180298 after scoped R284 acceptance and authorized R285 dispatch preparation",
+  "sources": {
+    "baseline": {
+      "path": "research/round-283-acceptance.json",
+      "sha256": "e07d92662cad1fd71ece7fc10e76728863d89e2af602eda33a667cc055b32ad8"
+    },
+    "current": {
+      "path": "research/round-284-acceptance.json",
+      "sha256": "3e75b18307f23dc93d692450806af57aaed283e5a71b95bd48844b1dfd221d82"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R283 (12) retains the phased donor and Fourier differences between the actual two lag blocks and the full price.",
+      "after": "R284 (2)–(4) and (9)–(10) express exactly the same iterated excess by the real tapered cold occupation on the compensated bulk, tested against the early-block adjoint with the full charge.",
+      "remaining": "For each genuine decision-size family, form q=floor(a₀/G), actual source means f,h on B_f=[1,floor(q/4)] and B_h=[ceil(3q/4),q], and freeze the original Schur-positive ν. Use J from (5), R_J from (7), w_J=R_J aK(ν Kf) and γ_h(t)=#{k in B_h:k<b−t}/|B_h|. Prove zero iterated normalized positive-part limsup of Σ_(t∈I) γ_h(t) Σ_(i∉J∪S) C_t(i)w_J(i)−P_M*, with qualifying primes first at fixed sufficiently large M, then M→∞. This is (10), with the positive and negative summands retained. The full original P_M*=Σ_S v_iπ_i stays in the comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-compensated-forcing-projection",
+      "route": "physical bulk source space",
+      "effect": "weakened",
+      "before": "Both R283 lag legs use the full physical sources inside the frozen receiver product.",
+      "after": "R284 (5)–(9) price the component of the total negative-sector forcing along the actual mark and high-occupation columns. The tested complement vanishes there and the interior cold forcing vanishes on S.",
+      "remaining": "Bound the signed cold occupation on (J∪S)^c against the full P_M*. The bounded time-averaged occupation supplies no sign for its pairing with w_J.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-two-lag-polarization",
+      "route": "actual separated time blocks",
+      "effect": "weakened",
+      "before": "R283 established the mixed representation with two different sources from one orbit.",
+      "after": "R284 keeps both true tapered time rows and pays their polarization difference at O(N_T/G²) using the terminal speed.",
+      "remaining": "Control the signed mixed level of the shared history. Small lag separation error alone does not bound its size against the physical charge.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-forcing-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R283 checked the phased expansion on ten genuine prime allocations.",
+      "after": "R284 checks time-boundary signs, projected and complementary forcing, and the compensated polarization at finite parameters. An auxiliary non-singleton timing control exercises distinct blocks.",
+      "remaining": "The finite interval values give no uniform signed bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy estimate and ordered Jacobi retain their original hypotheses.",
+      "after": "The growing-energy estimate and ordered Jacobi retain their original hypotheses.",
+      "remaining": "Prove the original growing-energy estimate and complete ordered Jacobi at its original stage.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "R285 tests one remaining obligation under cand:delayed-window-negative-tail. R284 (9)–(10) leave the net signed cold occupation on the compensated complement against the full physical charge.",
+  "next_calls": [
+    {
+      "id": "signed-cold-bulk-occupation",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "Can a new joint constraint from the same actual trajectory pay the retained positive and negative cold-occupation pairing in R284 (10) by the full P_M* under cand:delayed-window-negative-tail, or reduce it to a precisely smaller sufficient signed estimate?",
+      "why_now": "R284 checks the actual timed boundaries and prices the projection of the total interior forcing along the marked and high-occupation columns. The compensated complement is equivalent to the original slack-corrected test, and the signed allocation of cold visits on it remains the first unpaid contribution.",
+      "scope": "Fix η, ε>0 and both constants in c_*√T≤||x_b||²≤C_*√T. Use genuine qualifying p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), G=log(2+T), N_T=T^(1/4), a₀=floor(√T), l=a₀+1, b=4T and I=[l,b) in integers. Keep the actual cold and warm zero-start orbits, original mark and bulk floors 0 and 1/(nT), and H≥εN_T. Take the qualifying-prime limsup at each sufficiently large fixed M before M→∞. Keep the actual W, gate 𝒫={W≤M³|U|}, a=1_E m₀, and even narrow Schur lift with the original cuts. Freeze ν_i=1_{i∈S,z_i>0}v_i/max(g_i+π_i,z_i), π_i=β_i+b_i−d_i*, and keep full P_M*=Σ_Sv_iπ_i and the R282 exact slack in transfer. Use q=floor(a₀/G), the actual early and late means f,h of ψ_k=a(x_(a₀−k)−x_(b−k)) on [1,floor(q/4)] and [ceil(3q/4),q]. Preserve the donor and frequency deletion intervals of radius floor(T^(3/2)/G), with no extra cells in the ranked comparison. Use γ_h(t)=#{k∈B_h:k<b−t}/|B_h|, O_h=Σ_(t∈I)γ_h(t)C_t, and O_h^bulk=1_((J∪S)^c) O_h for the actual cold positive factor. With B_p=max(1,√(8(1+L_K))||W||/n^(1/4)) and J={0}∪{W>B_p}, preserve R_J=Q_-−Q_-I_J(I_JᵀQ_-I_J)⁻¹I_JᵀQ_-, w_J=R_J aK(νKf), and the compensation of the total Q_-O_h. Pay the signed pairing 〈w_J,O_h^bulk〉 by the full P_M* in iterated normalized positive-part limsup. Retain the original warm and deep payments, exact signed time rectangle, finite compensation, shallow return and R272/R273 transfer conditions.",
+      "if_yes": "A uniform full-price bound excludes the decision-size hinge on this critical class. A smaller sufficient estimate counts as a reduction after its implication, scales and hypotheses have been verified, and its remaining sign must be stated.",
+      "if_no": "A genuine positive iterated excess transfers to the original observable with the exact slack. A counterexample to a proposed intermediate estimate locates the failed mechanism, with its retained or relaxed trajectory assumptions stated.",
+      "if_inconclusive": "Identify the first unpriced signed contribution or insufficient true-trajectory hypothesis and rank one discriminating test. Record finite or necessary inequalities at their exact scope.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        },
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-signed-depth-band-comparison-276.md",
+          "sha256": "db6e827342f38198c941b4aa00f9ea07743a48c91cc4e249b57804eedc507581"
+        },
+        {
+          "path": "research/gpt-signed-middle-height-pairing-275.md",
+          "sha256": "9744cb777a349238bf027660d89dc7ce3a5cd3aaf5433c5a9d0c559e725ebdab"
+        },
+        {
+          "path": "research/gpt-signed-real-mark-warm-ledger-274.md",
+          "sha256": "bc0e813be1467cd26accc7668c4cfd437202643b8326c7864cc02cc8a41ea432"
+        },
+        {
+          "path": "research/gpt-augmented-negative-receiver-273.md",
+          "sha256": "04359036595505bb5bcf729090f88ea7ef5d7b81723d00b970ca955e5261c8df"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        }
+      ]
+    }
+  ]
+}

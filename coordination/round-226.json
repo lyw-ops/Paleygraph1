@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "round": 226,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-225-acceptance.json",
+      "sha256": "e1bf98c3ee2c89ecf2800e376803e1bba9ec1b307e62b5e8c0f1f343d0803e33"
+    },
+    "current": {
+      "path": "research/round-226-acceptance.json",
+      "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+    }
+  },
+  "changes": [
+    {
+      "id": "direct-static-defect",
+      "route": "Positive competitors for the actual signed defect",
+      "effect": "new_obstruction",
+      "before": "R225 proposed an actual q_d-weighted low-energy cone competitor beyond sector-and-height-only arguments.",
+      "after": "R226 rules out the specific sparse projected-translate construction by a quantitative prime estimate. Dense coefficient variation alone does not obstruct feasibility, and the low-leakage competitor is still unconstructed.",
+      "remaining": "Find a genuinely nonnegative same-sector mass-√n row of bulk energy O(T) with actual earlier positive-part leakage O(T^−1/2) at the prescribed small constant; an unrestricted reparametrization is not such a construction.",
+      "evidence": [
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        },
+        {
+          "path": "research/gpt-independent-audit-226.md",
+          "sha256": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc"
+        },
+        {
+          "path": "research/codex-dense-projected-representation-226.md",
+          "sha256": "09d2f793ce96690d6359cffcad6c0dc4de648391278022f809d62853c44afa60"
+        }
+      ]
+    },
+    {
+      "id": "damped-positive-trial",
+      "route": "Archived endpoint-free first-tail criterion",
+      "effect": "unchanged",
+      "before": "The first credited tail was open; the positive activation criterion was an unreviewed roadmap draft.",
+      "after": "The first credited tail remains open; the positive activation criterion is a candidate independent audit, not an accepted lemma.",
+      "remaining": "On eligible primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), b=4T, width r=1/(4T+1), the unreviewed positive activation trial would suffice for the first credited tail if its minimum centered squared norm is o(√T). Audit the proposed trial, paired residual dual and transfer at the original window a=floor(√T), b=4T, positive floor 1/T. It is not known necessary for the original credited tail.",
+      "evidence": [
+        {
+          "path": "research/round-226-acceptance.json",
+          "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Do not repeat the blocked sparse construction or test coefficient variation alone. A bounded independent audit of the archived endpoint-free positive activation route can determine whether it is a sound alternative within the same first estimate.",
+  "next_calls": [
+    {
+      "id": "damped-trial-audit",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Independently audit the archived damped energy comparison and positive-trial paired residual dual through the original first credited tail. In particular check the exact scale and obstruction alternatives; identify one arithmetic quantity a new construction would actually need beyond a static near-optimal endpoint.",
+      "why_now": "This is a deliberately bounded route audit. The actual q sparse branch failed and unrestricted representation does not make a trial. The damped primal and dual avoid uncapped endpoint values and may offer a genuinely different quantity.",
+      "scope": "First ordered estimate only. Use eligible primes, exact width, original floor and window. Mark whether each deduction is exact, conditioned on D2, finite, or remains a proposal. Do not claim equivalence to the credited tail and do not work on the second Jacobi estimate.",
+      "if_yes": "Freeze the proof of the sufficient comparison and rank only an arithmetically distinct follow-up with a stated target; do not treat the audit as a uniform proof.",
+      "if_no": "Identify the exact invalid transfer or missing comparison; retain the static route status without replacing it by a false criterion.",
+      "if_inconclusive": "List the precise lemma needing a new proof and flag which original obligations are unchanged.",
+      "inputs": [
+        {
+          "path": "research/round-226-acceptance.json",
+          "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+        },
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        },
+        {
+          "path": "research/gpt-independent-audit-226.md",
+          "sha256": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc"
+        },
+        {
+          "path": "research/codex-dense-projected-representation-226.md",
+          "sha256": "09d2f793ce96690d6359cffcad6c0dc4de648391278022f809d62853c44afa60"
+        }
+      ]
+    }
+  ]
+}

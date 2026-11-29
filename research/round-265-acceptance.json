@@ -1,0 +1,61 @@
+{
+  "round": 265,
+  "accepted_at_utc": "2026-11-29T12:08:57.254128+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22733-2191-7132-865b-3db344d6f283 after separate GPT zero-tool blind comparison and a mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-264-acceptance.json",
+  "previous_sha256": "7abce0448d464d596934f859917d6d43c0c44234ad863adaf66dadc759b8466f",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-264.json",
+    "sha256": "97e4afe66100829be9243697342d50074817c205357e3c3ff590c47372cc4a25"
+  },
+  "proof_scope": [
+    "For each fixed η>0 through primes p≡1 mod 4, keep n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), l=a+1, b=4T, d=b−a, m=d−1, I={l,…,b−1}, both genuine zero starts and the unit root with cold bulk floor zero and warm bulk floor 1/(nT). With c_t=(z_t+φ^warm(z_t))/2 for the actual warm state z_t, and θ=ηd/√n, set D=θ||v||₁ and C_v=Σ_I⟨c_t,v⟩. Off the mark, g=[−x_b−|x_a|−Σ_I c_t−θ]_+, with g_0=0 and v=g/H if H=||g||>0, zero otherwise. Keep the whole Z=D+C_v+⟨x_l+|x_a|,v⟩, all threshold and warm units, and signed E_v=Σ_I⟨δ_t−δ_b,v⟩ for genuine δ_b=x_(b+1)−x_b. With u=δ_(3T), w=Pv and complete centered activity Y, H=−m⟨A^Tu+Y,w⟩−Z−E_v on all visits. The first-rectangle interpretation uses its inherited adjoint hypotheses.",
+    "Use true centered Λ=K(I−C)^2, C=KPM_bP, A=(I+C)/2 and smooth L_t=t²/(Λ²+t²I). The genuine power stays between KL_τK and L_τ(I−L_ρ), with the true terminal bulk signs, minus on ties on each inversion atom, and marked slope x_b(0)/√(4+x_b(0)^2). With G=log(2+T), τ=G/√T, outer truncation costs O(T^(1/4)/G), and the binomial time cut costs O(T^(−5/4)) after multiplying by m. The exact smooth complementary activity is −m⟨Y,(I−L_ρ)w⟩. A norm payment or a separate smooth complementary payment suffices to drop it at decision scale. The R264 sharp-only payment stays with the sharp comparison, or the smooth ledger retains its exact activity. All unpriced terms retain their signs.",
+    "Set j=𝟙/√n, h=PM_bj and μ=⟨j,φ^0(x_b)⟩/2. The inner actual step is mμ⟨h,L_ρw⟩ with multiplied error O(m√(E_b+4)√ρ). The critical radii are ρ=T^−2G^−2 and ρ₀=T^−3G^−4, and the growing-energy radii are T^(−5/2)G^−2 and T^(−7/2)G^−4. The smaller radius pays the complete inner step at O(T^(1/4)/G) in each branch. The unperturbed full binary mean uses uncentered v and is O(mμ√ρ), hence O(1/G) at critical energy and O(T^(−1/8)/G) through 8T. The true tested mean is the binary baseline plus the exact signed Woodbury correction of rank at most 11, with the complex bilinear transposes and the sign from the imaginary part. The audit also bounds the full perturbation range by span(j,e₀,M_bj)+D_bK span(j,e₀,M_bj), of dimension at most five. This range inclusion leaves the weighted estimate open.",
+    "Replacing the small inverse by the bare perturbation is exactly the first resolvent insertion. At the genuine prime p=181, η=119/1000, holding the exact annulus, both cutoff remainders, complementary activity and original debit fixed, the actual excess is about +0.0020063711 and the once-inserted substitute about −0.51346399. The test is a finite wrong-sign result. On the inherited corrected five-cell Walsh sequence with q=2^k, n=2q², and fixed 0<η<γ the opposite small binary eigenvalues give a zero off-diagonal divided difference of the even filter, and the diagonal term is quadratic in the relevant overlap. The once-inserted surrogate loses (c_γ+o(1))T^(1/4) on the whole model sequence, γ=√2−1, c_γ=4·2^(−1/4)γ. This model obstruction leaves the corresponding prime-uniform comparison open.",
+    "The true signed joint annular and inner comparison, at the full original debit and signed E_v, remains open on both E_b≍√T and √T≪E_b≤8T. Keep all unpaid smooth or sharp activity on its matching receiver. Small energy follows from H≤√E_b. The ordinary prime theta limit remains open. Define A_c=−mΣ_{i∈J_T}2^(−T)binom(T,i)⟨C^i K L_τ K u,L_τ(I−L_ρ)w⟩ with J_T={0≤i≤T: |i−T/2|≤√(T log T)}. Let M=mμ⟨h,L_ρw⟩ and Y_s=−m⟨Y,(I−L_ρ)w⟩. At the respective branch radii the open estimate is [A_c+M+Y_s−Z−E_v]_+=o(T^(1/4)) for each fixed η>0 through the qualifying primes. Use the exact inverse at growing energy, or the audited cutoff T^(7/8)G, and the matching receiver whenever a complementary scalar price is available."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Replacing the small inverse by the bare perturbation is exactly the first resolvent insertion. At the genuine prime p=181, η=119/1000, holding the exact annulus, both cutoff remainders, complementary activity and original debit fixed, the actual excess is about +0.0020063711 and the once-inserted substitute about −0.51346399. The test is a finite wrong-sign result. On the inherited corrected five-cell Walsh sequence with q=2^k, n=2q², and fixed 0<η<γ the opposite small binary eigenvalues give a zero off-diagonal divided difference of the even filter, and the diagonal term is quadratic in the relevant overlap. The once-inserted surrogate loses (c_γ+o(1))T^(1/4) on the whole model sequence, γ=√2−1, c_γ=4·2^(−1/4)γ. This model obstruction leaves the corresponding prime-uniform comparison open.",
+    "The true signed joint annular and inner comparison, at the full original debit and signed E_v, remains open on both E_b≍√T and √T≪E_b≤8T. Keep all unpaid smooth or sharp activity on its matching receiver. Small energy follows from H≤√E_b. The ordinary prime theta limit remains open. Define A_c=−mΣ_{i∈J_T}2^(−T)binom(T,i)⟨C^i K L_τ K u,L_τ(I−L_ρ)w⟩ with J_T={0≤i≤T: |i−T/2|≤√(T log T)}. Let M=mμ⟨h,L_ρw⟩ and Y_s=−m⟨Y,(I−L_ρ)w⟩. At the respective branch radii the open estimate is [A_c+M+Y_s−Z−E_v]_+=o(T^(1/4)) for each fixed η>0 through the qualifying primes. Use the exact inverse at growing energy, or the audited cutoff T^(7/8)G, and the matching receiver whenever a complementary scalar price is available."
+  ],
+  "main_ranked_closeout": [
+    "Hold after the smooth reduction and the exact first-insertion obstruction.",
+    "On the honest empty-visit critical prime subclass with a norm or smooth complementary activity payment, keep the central genuine annulus jointly with the signed matrix inverse. With R_0=(Λ_0−iρI)^−1, X spanning the perturbation range, V=Im(XᵀR_0X), U=√ρ R_0 XV^−1/2 and B=V^−1/2(B_Δ^−1+Re(XᵀR_0X))V^−1/2, retain the actual exterior weights on directions |λ(B)|≤T^(3/4)G of (B+iI)^−1. The discarded paired cost is O(T^(1/4)/G). Compare A_c−mμ Im[hᵀ U(B+iI)^−1 P_* Uᵀv] to Z+E_v+o(T^(1/4)), restoring any unpaid complementary activity. A bound settles the qualifying first-tail subcase. A positive normalized limsup there violates it. The cutoff may retain every direction. Recorded without dispatch. At rank zero the correction is zero. The central score uses J_T={0≤i≤T: |i−T/2|≤√(T log T)} and the original endpoint weights K L_τ K and L_τ(I−L_ρ)."
+  ],
+  "proof_and_code_sha256": {
+    "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+    "coordination/checkpoints/round-264.md": "d7e441aad6de97c17f11b0fff0c0b5048e4df125fa3421ae90945570c9048936",
+    "coordination/drafts/round-264-hold-before-smooth-mean-rank-correction.json": "259ea2b81c67e069d8f5bd5076ccd020a7ba12af54218727cfc5a9195153414e",
+    "coordination/drafts/round-265-blind-assessment.md": "4dfbf7ed9584c88ef9ee6ca4787b17d52309f7c9b091cf1e1feae9486cd2f410",
+    "coordination/drafts/round-265-closeout-assessment.json": "1c55ce7020020d73eadc2756ce01740c13f6a9294a1367116942705f1c387290",
+    "coordination/drafts/round-265-dependency-assessment.json": "ec67719b439f28edb83b7b0dd564493d1aa237144b90abad6d8d06fc3d71b8a3",
+    "coordination/drafts/round-265-smooth-mean-rank-correction.md": "205941b5db843c8a8f2cb1f7cb6930b1ccda534dcd94d2d7d1eaf54876584a3a",
+    "coordination/missions/round-265/smooth-mean-rank-correction.brief.md": "80bdc7c496e304740d3b1dcf4c8ffbe91e08b5cce2b66a2751fbed284e332a8e",
+    "coordination/missions/round-265/smooth-mean-rank-correction.md": "c0d37c4b818f327f0735511a9768677abe6616983aa3f6ff98ff17a5f0c7aa63",
+    "coordination/round-264.json": "97e4afe66100829be9243697342d50074817c205357e3c3ff590c47372cc4a25",
+    "coordination/round-265-inflight.json": "985765add3decb3cdeccb8dda6a12985f41880a43976c48a8a25ebe8e0225a23",
+    "coordination/shared-obligations/round-265-after.json": "94dc53ac6af3ff3f70b0c1a71efd08dda11671250fbdae2f207d86d062f1ab9e",
+    "coordination/shared-obligations/round-265-before.json": "827d82b58339bafb701813d0c9889d469cb06227c5855a150bc166bcac90e166",
+    "docs/WORKFLOW.md": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-centered-root-mean-response-263.md": "a1ab7e84cff11a0a7ae61894f739082404dc56347c5fb9983eb16bea1682097f",
+    "research/gpt-independent-audit-262.md": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c",
+    "research/gpt-independent-audit-263.md": "37e9dc04979e06f4bcd3b92853f4aa5180acc35b353d4922ef1b06532eec19eb",
+    "research/gpt-independent-audit-264.md": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c",
+    "research/gpt-independent-audit-265.md": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967",
+    "research/gpt-real-pencil-binomial-cut-264.md": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616",
+    "research/gpt-smooth-mean-rank-correction-265.md": "ee25e9bc1a934b02de295e232ad109992012dcf7ec0c3e47a84da77ba3b7fce4",
+    "research/paley-264-real-pencil-binomial-cut-check.jsonl": "4f9f0adfdab423526dcc5132fbbcce281598030b6a6bf25be0c8074deb0de4c4",
+    "research/paley-264-real-pencil-binomial-cut-check.py": "8c91957662f81c5663b7c5c82022544bf09ffd55ff23f5f0651a32ff2e6eb5bb",
+    "research/paley-264-real-pencil-binomial-cut-prime.jsonl": "86c416a7750a6e7747cbfbf610f6258b052a580a76d8840ae660cb30239cff6a",
+    "research/paley-264-real-pencil-binomial-cut-prime.py": "f8e4a8c5435ad49a026bdbafe866c14ffc4d3ac66a2adc718bed64c415befd34",
+    "research/paley-265-smooth-mean-rank-correction-check.py": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e",
+    "research/paley-265-smooth-mean-rank-correction-prime.jsonl": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746",
+    "research/round-263-acceptance.json": "85f2ae9f23ea9ff849fc376bc4ed1d36d5501e97c4dc3afc41b467efe3a2da83"
+  }
+}

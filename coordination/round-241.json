@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "round": 241,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-240-acceptance.json",
+      "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+    },
+    "current": {
+      "path": "research/round-241-acceptance.json",
+      "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Translated signed cubic and the all-amplitude soft observation",
+      "effect": "reformulated",
+      "before": "R240 localizes the actual bottom-scale donor and compensation for an energetic top.",
+      "after": "R241 supplies a positive E²/√n mixed cubic on actual top and clipped complement after substantial short-relation deletion.",
+      "remaining": "Test the spatial localization of that signed cubic and its relation to exact stationary complementarity. Independently examine the soft positive-floor observation at all amplitudes, including the lower-only case.",
+      "evidence": [
+        {
+          "path": "research/gpt-true-top-mixed-cubic-241.md",
+          "sha256": "eb32abca97e028add6fffed31a16b361eac2b53ec81e6a457986f6e264f1fc96"
+        },
+        {
+          "path": "research/gpt-independent-audit-241.md",
+          "sha256": "19584f6b516f795601855847712cb48b3fcedd6c393394ef321efb2ddcf53e4e"
+        },
+        {
+          "path": "research/round-241-acceptance.json",
+          "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, for each fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-241-acceptance.json",
+          "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The signed cubic can be tested through its actual translation profile with a sharper squared-output Fourier bound. A separate positive-floor observation addresses the full energy range, where an energetic top is not known.",
+  "next_calls": [
+    {
+      "id": "translated-stationary-cubic",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Can the true R241 mixed cubic be localized to relatively few translations of the actual complement, and how does the positive untranslated value pair with the centered true factors? Retain any same-sector correction that is not negligible.",
+      "why_now": "The squared top response has a pointwise bound at nonidentity Fourier coordinates from the quadratic-character sum behind the two-column product. Paired with the actual clipped complement, this should improve the raw spatial mean-square bound.",
+      "scope": "Eligible primes on genuine R241 widths, fixed energetic top premise, actual clipped source and variable E=O(T), counting and normalized units. Study only the first credited tail signed cubic. Do not start the later ordered Jacobi pairing.",
+      "if_yes": "State the localization and exact physical compatibility relation, with the ranges where each error vanishes.",
+      "if_no": "Identify the missing Fourier, translation, or compatibility factor.",
+      "if_inconclusive": "Prove the valid localization claim and state the remaining signed term explicitly.",
+      "inputs": [
+        {
+          "path": "research/gpt-true-top-mixed-cubic-241.md",
+          "sha256": "eb32abca97e028add6fffed31a16b361eac2b53ec81e6a457986f6e264f1fc96"
+        },
+        {
+          "path": "research/gpt-bottom-scale-top-compensation-240.md",
+          "sha256": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e"
+        },
+        {
+          "path": "research/round-241-acceptance.json",
+          "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+        }
+      ]
+    },
+    {
+      "id": "soft-damping-all-amplitudes",
+      "priority": 2,
+      "change_id": "damped-positive-trial",
+      "question": "Does the soft observation formed by the two actual positive-floor factor ratios have a useful root and constant comparison at all amplitudes? Prove the harmonic forcing estimate and what it preserves in the paired ridge or damping identities.",
+      "why_now": "The two soft masks partition the bulk pointwise, retain exact factor compatibility, and avoid hard zero choices. Their extra source is an explicit harmonic bulk term with a weighted norm bound.",
+      "scope": "Actual genuine positive-floor stationary family near t_*, eligible primes and counting norms, all critical-or-larger states E=O(T) with no top hypothesis. Separate exact identities, permitted floor ranges, and any unproved transfer to the zero-floor R236 residual. First credited tail only.",
+      "if_yes": "State a verified soft observation comparison or sufficient criterion and exact floor scope.",
+      "if_no": "Quantify the floor forcing or hard-to-soft obstruction.",
+      "if_inconclusive": "Give the exact soft root equation and strongest justified energy or norm comparison.",
+      "inputs": [
+        {
+          "path": "research/gpt-bottom-scale-top-compensation-240.md",
+          "sha256": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e"
+        },
+        {
+          "path": "research/gpt-true-top-mixed-cubic-241.md",
+          "sha256": "eb32abca97e028add6fffed31a16b361eac2b53ec81e6a457986f6e264f1fc96"
+        },
+        {
+          "path": "research/round-241-acceptance.json",
+          "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+        }
+      ]
+    }
+  ]
+}

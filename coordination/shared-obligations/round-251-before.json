@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-29T04:25:17.401526Z",
+  "prepared_by": "Codex coordinator assessment, chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e",
+  "coordinator": "coordination/round-250.json#next_calls",
+  "coordinator_sha256": "a49287e8730d468b159257c723452e1ff2ed8783a95b9a8cf4d928b490a35215",
+  "call_ids": [
+    "fixed-bias-root-identity",
+    "prime-biased-root-column"
+  ],
+  "routes": {
+    "r251/fixed-bias-root-identity": {
+      "question": "For a fixed real marked bias of the same damped hard system and a compensating positive marked product, derive a bias-normalized signed root increment valid across sign switches. Prove the exact transfer to the unbiased first-tail criterion, or delimit why it fails.",
+      "scope": "Keep p≡1 mod 4 prime, n=(p−1)/2, counting norms, the real symmetric centered Paley K, T=ceil(n^(1/3)), t*=log(4T+1)/2, δ=tanh(t*), and zero bulk floor in the stationary comparison. The original orbit is unchanged: a=floor(√T), b=4T, floor 1/T, every fixed positive threshold. Bias is fixed independently of p in a compact admissible interval, and must recover the true unbiased endpoint at bias zero. Use actual stationary rows, including their changed signs; separate finite checks and abstract controls from the prime-uniform claim. Do not start the ordered nonzero-frequency Jacobi phase. State the bias and compensation explicitly and prove existence/normalization. Account for signed and nonnegative switch overlaps. Calibrate any residual against the critical r^(1/2) root-drift scale or an explicitly equivalent renormalization.",
+      "remaining": "Find an exact bias-normalized comparison valid across actual moving stationary signs, and determine whether an eligible-prime antisymmetric root-column bound yields a genuinely weaker sufficient test or just relabels the same open estimate. Failure of the proposed family is not failure of the prime tail."
+    },
+    "r251/prime-biased-root-column": {
+      "question": "Seek an eligible-prime antisymmetric estimate for the actual difference of the two biased stationary root-column responses, after necessary normalization and with sign switches intact.",
+      "scope": "Keep p≡1 mod 4 prime, n=(p−1)/2, counting norms, the real symmetric centered Paley K, T=ceil(n^(1/3)), t*=log(4T+1)/2, δ=tanh(t*), and zero bulk floor in the stationary comparison. The original orbit is unchanged: a=floor(√T), b=4T, floor 1/T, every fixed positive threshold. Bias is fixed independently of p in a compact admissible interval, and must recover the true unbiased endpoint at bias zero. Use actual stationary rows, including their changed signs; separate finite checks and abstract controls from the prime-uniform claim. Do not start the ordered nonzero-frequency Jacobi phase. For a shared starting family, W_h=δ K U_h+h e₀, (U_h)_bulk=|W_h| and (U_h)_0²=(W_h)_0²+4−h² for fixed |h|<2 (positive root product 1−h²/4); use h=0 and h fixed, or symmetric ±h with stated reasons. This is a test model, not a proved useful bias. State the exact amplitude being paired with K e₀, isolate trivial root drift/scaling, and calibrate any proposed o(T^(-1/2)) estimate.",
+      "remaining": "Find an exact bias-normalized comparison valid across actual moving stationary signs, and determine whether an eligible-prime antisymmetric root-column bound yields a genuinely weaker sufficient test or just relabels the same open estimate. Failure of the proposed family is not failure of the prime tail."
+    }
+  },
+  "candidate_ids_by_call": {
+    "fixed-bias-root-identity": [
+      "cand:fixed-bias-antisymmetric-root"
+    ],
+    "prime-biased-root-column": [
+      "cand:fixed-bias-antisymmetric-root"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:fixed-bias-antisymmetric-root",
+      "statement": "At fixed real marked bias and compensating positive root product at t*=log(4T+1)/2, isolate the same bias-normalized antisymmetric root-column residual of the two actual stationary rows (switches allowed) and determine if it is prime-uniform o(T^(-1/2)) at the root-increment normalization, or at the proved equivalent rescaled size. Its implication for the original tail must be shown, not presumed.",
+      "routes": [
+        "r251/fixed-bias-root-identity",
+        "r251/prime-biased-root-column"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Exact cross-sign transfer and prime arithmetic intentionally share the fixed marked-bias residual under cand:fixed-bias-antisymmetric-root. Both use the same explicit exploratory bias family and keep the stationary width and original tail fixed; neither output is a prerequisite to deriving the other's partial results. The arithmetic result may transfer to the original tail only after the two outputs match in bias and normalization. Latest R250 two lanes and their separate audit are recorded completed; no R251 inflight manifest found."
+}

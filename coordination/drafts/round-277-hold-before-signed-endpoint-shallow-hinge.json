@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "round": 277,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22867-b312-7a40-96fa-6a3b8ec352f3 after independent R277 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-276-acceptance.json",
+      "sha256": "adf2f0749c99e0367b021258f185a427307ab214308b3f21a1f025a2ecf299ee"
+    },
+    "current": {
+      "path": "research/round-277-acceptance.json",
+      "sha256": "55b52907ef5aa2dc7338fe019961056bb0a0a958f2b098d5cd7f13fa197d19af"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R276 (11) left the full signed warm score to compare against the exact residual debit.",
+      "after": "R277 (8) gives a two-sided equivalent score at each fixed M up to O_{η,M}(T^(1/4)/log(2+G)), preserving the original actual masks and full debits.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p→∞} T^(−1/4)[𝒥_M]₊=0 for R277 (8), taking the prime limsup first at each fixed M. Jointly compare signed intermediate exterior cold endpoint changes and the shallow hinge weighted by g+θ1_S+β with the exact timed credit V, signed threshold B_th and shallow return ⟨u₀,y⟩.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        },
+        {
+          "path": "research/gpt-independent-audit-277.md",
+          "sha256": "a010cddbafa3efb981a561fc2d6613121861df8080a752866010688b48d47e11"
+        }
+      ]
+    },
+    {
+      "id": "critical-exterior-warm-transport",
+      "route": "exterior signed warm pairing",
+      "effect": "weakened",
+      "before": "Comparable adverse and favorable warm fields could both be large on exterior sites.",
+      "after": "Equations (3)–(6) price compensated deletion and reduce the entire exterior to intermediate signed cold endpoint changes and the actual hinge correction. The nested masks give ||y||=O_η(log(2+G)).",
+      "remaining": "Control the remaining intermediate exterior endpoint pairing jointly with the shallow hinge and original debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        },
+        {
+          "path": "research/gpt-independent-audit-277.md",
+          "sha256": "a010cddbafa3efb981a561fc2d6613121861df8080a752866010688b48d47e11"
+        }
+      ]
+    },
+    {
+      "id": "critical-matched-warm-debit",
+      "route": "timed warm credit on the hinge",
+      "effect": "weakened",
+      "before": "The R276 ledger matched the sitewise timed units but retained the original physical warm occupation on the whole hinge.",
+      "after": "R277 (7) gives a counting-norm bound for the difference with the actual unweighted timed-state sum β, allowing its use on the shallow hinge against k while retaining the entire timed debit.",
+      "remaining": "Compare the explicitly weighted shallow hinge with the signed exterior endpoint field and the exact residual prices.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        },
+        {
+          "path": "research/gpt-independent-audit-277.md",
+          "sha256": "a010cddbafa3efb981a561fc2d6613121861df8080a752866010688b48d47e11"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-exterior-controls",
+      "route": "genuine finite phase controls",
+      "effect": "evidence_only",
+      "before": "The inherited R276 outward data checked the occupation cuts, endpoint transport and matched warm units.",
+      "after": "Seven R277 interval rows replay the compensated signed exterior and endpoint comparisons and the finite difference between (1) and (8).",
+      "remaining": "The finite rows leave the uniform prime-limsup sign open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        },
+        {
+          "path": "research/paley-277-signed-warm-transport-interval.jsonl",
+          "sha256": "db60983da41e0ede269c7ed7c76d6c662e4507789a71b8849236dea169196e6a"
+        },
+        {
+          "path": "research/gpt-independent-audit-277.md",
+          "sha256": "a010cddbafa3efb981a561fc2d6613121861df8080a752866010688b48d47e11"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy comparison requires its original signed solve and keeps the full debits.",
+      "after": "The growing-energy comparison requires its original signed solve and keeps the full debits.",
+      "remaining": "Prove the growing-energy comparison with its original shifts, signed solver and exact ledger.",
+      "evidence": [
+        {
+          "path": "research/round-276-acceptance.json",
+          "sha256": "adf2f0749c99e0367b021258f185a427307ab214308b3f21a1f025a2ecf299ee"
+        },
+        {
+          "path": "research/gpt-signed-warm-transport-277.md",
+          "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R277. The ranked discriminator is the full signed score (8) on the actual intermediate exterior endpoint band and shallow hinge, with the complete original debits and no new mass premise. cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

@@ -1,0 +1,82 @@
+{
+  "round": 222,
+  "dispatch_status": "both lanes complete and scoped independent audit done; no proof or refutation of the shared static criterion",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-221.json",
+    "sha256": "d7c1e194d858ce7d368bbd75d68e4ba174051869c5dd61b6a1e5c5d5876a5bb1"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-221-acceptance.json",
+    "sha256": "42a0895da2333aa8bd3d034f8a4c1f4de01cdb11eafabc31a9352e6ef46f74be"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-222-before.json",
+    "sha256": "b8fa0edcecdae18063d473adc4c75c3cafcd3b1698176ae88dcf18f8562a0296"
+  },
+  "lanes": [
+    {
+      "call_id": "rooted-prefix",
+      "candidate_id": "cand:static-signed-defect",
+      "provider": "Claude Desktop",
+      "mission": {
+        "path": "coordination/missions/round-222/rooted-prefix.md",
+        "sha256": "3ed14b241782efcb463b793dc0b090777fb774d44fee00c32326edbe065ac49d"
+      },
+      "brief": {
+        "path": "coordination/missions/round-222/rooted-prefix.brief.md",
+        "sha256": "4960d5a04539a0af3d04ade44dbd2ebba9c0241f1f8fbe4e54a06aa5d7a34b03"
+      },
+      "output": "research/native-claude-rooted-prefix-222.md",
+      "status": "research complete; mathematical review passed for the central equivalence, with documented scope corrections",
+      "model": "Claude Opus 5.5 High",
+      "execution": "local_4bf5d76d-2407-4a84-859b-693668aca9a6",
+      "started_utc_epoch": 1795889410.653208,
+      "timestamp_scope": "first coordinator record after UI confirmed the session was running; exact start not exposed",
+      "quota_choice": "Fable weekly 88%; Opus on all-model weekly 60% at dispatch",
+      "research_note": {
+        "path": "research/native-claude-rooted-prefix-222.md",
+        "sha256": "ca98473648707bcefeb4319122bff5f9268b50132389a24e7d9b201a556b5e76"
+      },
+      "audit": {
+        "path": "research/gpt-independent-rooted-audit-222.md",
+        "sha256": "c085e5d1efc95bd5cd055f77cfeff63dbf255ddb12d6063a7c9325219e562312"
+      }
+    },
+    {
+      "call_id": "mixed-contact",
+      "candidate_id": "cand:static-signed-defect",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-222/mixed-contact.md",
+        "sha256": "b8d5ba13f7cc41069cdc800a4f16f080f72ab3efc575502f15a23ec82176af1b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-222/mixed-contact.brief.md",
+        "sha256": "f4f8b8d8af4aa70cf716579205bcc4d62728d5b0afd85ec829ef4bd4305647bb"
+      },
+      "output": "research/gpt-mixed-contact-222.md",
+      "status": "research complete; isolated mathematical review passed in scoped claims",
+      "execution": "/root/r222_mixed_contact",
+      "started_utc_epoch": 1795889370.294237,
+      "timestamp_scope": "first coordinator observation after returned launch; exact fractional tool time was not exposed",
+      "research_note": {
+        "path": "research/gpt-mixed-contact-222.md",
+        "sha256": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651"
+      },
+      "audit": {
+        "path": "research/gpt-independent-mixed-audit-222.md",
+        "sha256": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r222_independent_review",
+    "scope": "Mixed-contact frozen research note, then rooted-prefix note when available. Review is not a research lane.",
+    "status": "complete; see both lane audit references, with the source reports kept immutable"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-222-after.json",
+    "sha256": "7495514b84aaa291b68e9a85280470e29bc958f76632c5616d56925920ec0fac"
+  }
+}

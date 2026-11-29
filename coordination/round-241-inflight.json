@@ -1,0 +1,43 @@
+{
+  "round": 241,
+  "dispatch_status": "R241 true mixed cubic completed and independently reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-240.json",
+    "sha256": "befd6188da310d9a9e5d58885bb6d9ff204987c421e4f880ee598a0b94b40a4f"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-240-acceptance.json",
+    "sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-241-before.json",
+    "sha256": "e06d6cc20f1c0dd22e98a994cd681c56e4a20f1046067acf1cc4496f91920faa"
+  },
+  "lanes": [
+    {
+      "call_id": "true-top-mixed-cubic",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-241/true-top-mixed-cubic.md",
+        "sha256": "09bd73dabca5e008f05b18f5e2eb5482ce073dbe7f8f5109f14cce3a3b71602a"
+      },
+      "brief": {
+        "path": "coordination/missions/round-241/true-top-mixed-cubic.brief.md",
+        "sha256": "2d7045ac2f3c381ca71ff5e0c2ae5c440c2ec83a7a87ac019c50af82b70acfe8"
+      },
+      "output": "research/gpt-true-top-mixed-cubic-241.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r241_true_top_mixed_cubic",
+      "started_utc_epoch": 1795900617.221018,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "eb32abca97e028add6fffed31a16b361eac2b53ec81e6a457986f6e264f1fc96"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-241.md",
+    "sha256": "19584f6b516f795601855847712cb48b3fcedd6c393394ef321efb2ddcf53e4e",
+    "recorded_utc_epoch": 1795901055.171911
+  }
+}

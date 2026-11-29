@@ -1,0 +1,9 @@
+# R234 adaptive paired damping scale
+
+Read docs/WORKFLOW.md and the checked mission with bound inputs. Keep the exact zero-floor state at t_* and the stationary sign masks fixed while evaluating each shifted inverse. Let h=2/(b+1) in the archived stationary notation, Z_σ its rooted observation, D_σ=h²||M_σ^−1P_σe_0||², and B=min_σ||P_σw||². My provisional proof is as follows.
+
+The constant fit gives ||P_σw||²≲x_σ+D_σ, where paired x_++x_−=E_stat. Check that the rank-one denominator is bounded below by a positive constant even if E_stat≍T, using the entry-bound lower bound on actual mass g. The paired formula gives U_σ≳x_−σ and hence Z_σ≳x_−σ−1. If B is sufficiently large relative to 1+max D_σ, both Z_σ≳B. Set the *common* observation width r=1/B, which is ≥h² because E_stat=O(T). The two-width estimate gives Z_σ≤m_σ/r+h^−1√(m_σD_σ). Cauchy–Schwarz at h² also gives D_σ≳h²B². Deduce m_σ≳h²B²/D_σ in either branch, then use m_+m_-≤r/κ to deduce D_+D_-≳h⁴B⁵. This would give the proposed B bound without a selected sign.
+
+Check each algebraic step, exact scales, and the case of bulk zeros. If it passes, max D_σ=o(√T) and D_+D_-=o(T^−3/2) would imply B=o(√T). With uniform positive-floor o(T^−1/2) drift at ℓ=1/8 and τ=o(T^−1/2), the R233 relative error is o(k_*²) on any E_stat≳√T branch, so the new product test would suffice without a separate O(√T) cap. Seek a supplementary deterministic or arithmetic inequality pricing one factor of the product, or clearly isolate the uniform missing estimate. If useful, briefly compare square controls without treating them as prime counterexamples.
+
+Write only research/gpt-adaptive-paired-damping-234.md and optionally matching diagnostic files. Do not edit coordination, historical evidence or acceptances. No further delegation, commits, pushes or ordered Jacobi pairing.

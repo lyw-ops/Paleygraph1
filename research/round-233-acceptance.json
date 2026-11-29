@@ -1,0 +1,43 @@
+{
+  "round": 233,
+  "accepted_at_utc": "2026-11-28T20:13:02.796341+00:00",
+  "previous": "research/round-232-acceptance.json",
+  "previous_sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-232.json",
+    "sha256": "32e42667c5bb73bcb685c063cf49c43ba4153d6a1d5b4a28dfd1a52d2a6e5bc2"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after independent read-only review, a narrow independent replay and a full coordinator replay. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39",
+    "research/gpt-positive-floor-root-drift-233-check.py": "e7d41e5b778084c8aacb37a5c397fff2adfc6df950f8f4926c9dcd0b01413a01",
+    "research/gpt-positive-floor-root-drift-233-checks.jsonl": "4f70552137bd381b8dd1634b8fdcf8467a30bdafa21c5de67d13bb127b3a99fa",
+    "research/gpt-independent-audit-233.md": "8d62500faa9e1a5115badbfea9c991acd534262084bf509eb3691113978d85cd",
+    "coordination/round-233-inflight.json": "5fe4ef867b84a5c7059e08f6b653f823c3a3555e23aa7230dbbc61c0fbb485ec",
+    "coordination/shared-obligations/round-233-after.json": "d3e7bca6f69b1fa584a603a5c39c3f8d0a221179cf21ffe9a517de44390c3646",
+    "research/paley-damped-window-certificate.py": "3bc953c036100d7c7bc072f8de7107ac7414d3bffdb83c905f4f6583fe7c61ab",
+    "research/paley-220-pair-spread-census-orbit.py": "eb5664024b069c258c9fd10b2587e5eb6415b0ac57b9e66ff1f2aad660204747",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "coordination/roadmaps/delayed-window-paired-root-observation.md": "befc5ea6af6b89414c701613f59694f9b51194749fa72d884d6385e86dc4423b",
+    "coordination/roadmaps/delayed-window-root-band.md": "dfbe553d18b713bc43781d7dd3a0a4064f3f01c57549060f031116d885f44d30",
+    "coordination/roadmaps/delayed-window-stationary-root.md": "144140bcb4e7f4926558c37b16369332e022d9fe6e586504e7556e04726a33b6"
+  },
+  "proof_scope": [
+    "Exact two-floor and two-width cross identities for the actual damped fixed points at root floor one and bulk floor τ/n. At a fixed width the scaled state and root log differences are bounded by √(1−1/n)|√τ_1−√τ_2|. The exact weighted-log derivatives hold at positive floors, with the floor derivative integrated to zero using the logarithmic bound.",
+    "Across a fixed logarithmic-width difference ℓ ending at t, both the ordinary root log and the weighted total log have drift-transfer error O_ℓ(√τ k_0(t)+τ) from the zero floor. For τ=o(k_0(t)^2), a nonvanishing sector-imbalance drift is preserved in sign and scale. At critical energy and τ=o(T^−1/2) the absolute comparison error is o(T^−1/2), with no logarithmic loss.",
+    "Under both archived stationary D_σ=O(T^−1) estimates and their one-sector implication, the uniform bound o(T^−1/2) on either positive-floor width difference at ℓ=1/8 suffices at τ=o(T^−1/2). The separately stated ordered double-limit test applies at floors τ=ε/√T.",
+    "On a critical-or-larger subsequence at genuinely positive floors 0<τ=o(T^−1/2), the local counting operator norm has the original leading damping gap and m=o(T^1/4) Jacobian powers retain norm 1−o(1) on centered even rows.",
+    "The 18 outward enclosures concern actual specified fixed-point endpoint drifts at four primes and two square controls and three floors. The full saved records reproduced byte for byte. Finite enclosures give no prime-uniform decay."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Smoothing at transferable floors does not by itself give a fixed counting-norm contraction over a subcritical short block.",
+    "The required uniform signed drift and stationary observation bounds remain open. The first credited tail remains open and ordered nonzero-frequency Jacobi pairing has not started."
+  ],
+  "main_ranked_closeout": [
+    "Use an energy-adaptive width in the two-sign rooted observations to test whether a product bound on the stationary D_+ and D_- suffices for the sector-imbalance branch.",
+    "Check the exact algebra relating rooted response and the two sector energies; test a weaker quantitative requirement than separate O(T^−1) bounds at both signs, without treating the product estimate or the root drift as proved."
+  ]
+}

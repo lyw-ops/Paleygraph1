@@ -1,0 +1,53 @@
+{
+  "round": 232,
+  "dispatch_status": "R232 moving-width research and abstract control completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-231.json",
+    "sha256": "dbe0853bab20e14ecd6693fdd6fe1e86b7640d672c9cd6502c577eb0ae1511a2"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-231-acceptance.json",
+    "sha256": "913229c0315eebde0e3da87e281eb94f34573e1621c225de587ad43a47b71b27"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-232-before.json",
+    "sha256": "2f8baee69ab7a6af98cc318284609fae358c259cd273b7449b8533e346f2feb3"
+  },
+  "lanes": [
+    {
+      "call_id": "moving-width-mass-growth",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-232/moving-width-mass-growth.md",
+        "sha256": "e7d5f58eb8f961f8bac83dc9b1ee2884743bacec51ab3f19f137773c89b372d4"
+      },
+      "brief": {
+        "path": "coordination/missions/round-232/moving-width-mass-growth.brief.md",
+        "sha256": "2a5f3ecc523e6f1af8ab98663348e0e90f64e27fef32e06ddc0099789bd5cc89"
+      },
+      "output": "research/gpt-moving-width-mass-growth-232.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r232_moving_width",
+      "started_utc_epoch": 1795895660.06593,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+    }
+  ],
+  "coordinator_supplement": [
+    {
+      "path": "research/codex-width-monotonicity-control-232.md",
+      "sha256": "e72e9077b7ac9d77cd86c5b966d6009291905ef3fba369969cc1b0b45dbab0a1"
+    },
+    {
+      "path": "research/codex-width-monotonicity-control-232.py",
+      "sha256": "ad08591860a10a0d4d1a3999e38b150bdddd61d336175e2e7a56550b4ed14346"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-232.md",
+    "sha256": "d3c6348712949d3c52fabb92df0104b64221f2286b1c2c8418d86b06152efb6f",
+    "recorded_utc_epoch": 1795896208.3310301
+  }
+}

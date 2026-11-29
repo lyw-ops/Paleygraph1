@@ -1,0 +1,366 @@
+{
+  "round": 265,
+  "coordinator_chat": "01a226d6-99c8-7113-827c-4ee3f0706bbc",
+  "dispatch_status": "Research and independent two-stage audit terminal; coordinator replays and shared closeout verified",
+  "coordinator": {
+    "path": "coordination/round-264.json",
+    "sha256": "97e4afe66100829be9243697342d50074817c205357e3c3ff590c47372cc4a25"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-264-acceptance.json",
+    "sha256": "7abce0448d464d596934f859917d6d43c0c44234ad863adaf66dadc759b8466f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-265-before.json",
+    "sha256": "827d82b58339bafb701813d0c9889d469cb06227c5855a150bc166bcac90e166"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-265-dependency-assessment.json",
+    "sha256": "ec67719b439f28edb83b7b0dd564493d1aa237144b90abad6d8d06fc3d71b8a3"
+  },
+  "unreviewed_coordinator_calculation": {
+    "path": "coordination/drafts/round-265-smooth-mean-rank-correction.md",
+    "sha256": "205941b5db843c8a8f2cb1f7cb6930b1ccda534dcd94d2d7d1eaf54876584a3a"
+  },
+  "preserved_hold": {
+    "path": "coordination/drafts/round-264-hold-before-smooth-mean-rank-correction.json",
+    "sha256": "259ea2b81c67e069d8f5bd5076ccd020a7ba12af54218727cfc5a9195153414e"
+  },
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8",
+  "lanes": [
+    {
+      "call_id": "smooth-mean-rank-correction",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-265/smooth-mean-rank-correction.md",
+        "sha256": "c0d37c4b818f327f0735511a9768677abe6616983aa3f6ff98ff17a5f0c7aa63"
+      },
+      "brief": {
+        "path": "coordination/missions/round-265/smooth-mean-rank-correction.brief.md",
+        "sha256": "80bdc7c496e304740d3b1dcf4c8ffbe91e08b5cce2b66a2751fbed284e332a8e"
+      },
+      "unreviewed_calculation": {
+        "path": "coordination/drafts/round-265-smooth-mean-rank-correction.md",
+        "sha256": "205941b5db843c8a8f2cb1f7cb6930b1ccda534dcd94d2d7d1eaf54876584a3a"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/study.prompt.md",
+        "sha256": "65dde8dbfb0c1aa1d093e9b84c478e37a0978166ae4b0cc98c37a88db629aaee"
+      },
+      "output": "research/gpt-smooth-mean-rank-correction-265.md",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/study.events.jsonl",
+      "stderr_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/study.stderr",
+      "status": "frozen",
+      "requested_utc_epoch": 1795952793.49084,
+      "pid": 36610,
+      "codex_thread_id": "01a22720-d849-7663-9c35-d9a73f94d229",
+      "execution": "01a22720-d849-7663-9c35-d9a73f94d229",
+      "thread_started_observed_utc_epoch": 1795952793.81216,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T19-46-33-01a22720-d849-7663-9c35-d9a73f94d229.jsonl",
+      "actual_started_utc": "2026-11-29T11:46:35.432Z",
+      "started_utc_epoch": 1795952795.432,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T11:54:16.340Z",
+      "report": {
+        "path": "research/gpt-smooth-mean-rank-correction-265.md",
+        "sha256": "ee25e9bc1a934b02de295e232ad109992012dcf7ec0c3e47a84da77ba3b7fce4"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-265-smooth-mean-rank-correction-check.py",
+          "sha256": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e"
+        },
+        {
+          "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+          "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/study.events.jsonl",
+        "sha256": "9f67c50cc22f9a6b74e7d03d78efa3105fa2f4d2e9b5d717b960e32e9e3dad3a"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795953265.26929,
+      "pid": 37367,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/blind.prompt.md",
+        "sha256": "2bce5b65893cb323454065c0a77db30cf04877405d8b14ed1466b1630f9a77eb"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795953265.3759308,
+      "started_utc": "2026-11-29T11:54:26.881Z",
+      "completed_utc": "2026-11-29T11:55:28.997Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T19-54-25-01a22728-0ab1-71e0-aaac-15bee3f3dc65.jsonl",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/blind.events.jsonl",
+        "sha256": "2ecd1a3a18864671846ba0afa6a516a9afee00e0e31da0f656cf9e1cbfac9527"
+      },
+      "frozen_prefix": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/isolate/blind-assessment.md",
+        "sha256": "4dfbf7ed9584c88ef9ee6ca4787b17d52309f7c9b091cf1e1feae9486cd2f410"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-265-blind-assessment.md",
+        "sha256": "4dfbf7ed9584c88ef9ee6ca4787b17d52309f7c9b091cf1e1feae9486cd2f410"
+      }
+    },
+    "codex_thread_id": "01a22728-0ab1-71e0-aaac-15bee3f3dc65",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/checkpoints/round-264.md",
+        "sha256": "d7e441aad6de97c17f11b0fff0c0b5048e4df125fa3421ae90945570c9048936"
+      },
+      {
+        "path": "coordination/drafts/round-264-hold-before-smooth-mean-rank-correction.json",
+        "sha256": "259ea2b81c67e069d8f5bd5076ccd020a7ba12af54218727cfc5a9195153414e"
+      },
+      {
+        "path": "coordination/drafts/round-265-dependency-assessment.json",
+        "sha256": "ec67719b439f28edb83b7b0dd564493d1aa237144b90abad6d8d06fc3d71b8a3"
+      },
+      {
+        "path": "coordination/drafts/round-265-smooth-mean-rank-correction.md",
+        "sha256": "205941b5db843c8a8f2cb1f7cb6930b1ccda534dcd94d2d7d1eaf54876584a3a"
+      },
+      {
+        "path": "coordination/missions/round-265/smooth-mean-rank-correction.brief.md",
+        "sha256": "80bdc7c496e304740d3b1dcf4c8ffbe91e08b5cce2b66a2751fbed284e332a8e"
+      },
+      {
+        "path": "coordination/missions/round-265/smooth-mean-rank-correction.md",
+        "sha256": "c0d37c4b818f327f0735511a9768677abe6616983aa3f6ff98ff17a5f0c7aa63"
+      },
+      {
+        "path": "coordination/round-264.json",
+        "sha256": "97e4afe66100829be9243697342d50074817c205357e3c3ff590c47372cc4a25"
+      },
+      {
+        "path": "coordination/round-265-inflight.json",
+        "sha256": "330ec8dccdf7625dd50afe0406aad2805d656217606a9d8ef141cc8f3d3d11a1"
+      },
+      {
+        "path": "coordination/shared-obligations/round-265-before.json",
+        "sha256": "827d82b58339bafb701813d0c9889d469cb06227c5855a150bc166bcac90e166"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/smoothing.py",
+        "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/gpt-centered-root-mean-response-263.md",
+        "sha256": "a1ab7e84cff11a0a7ae61894f739082404dc56347c5fb9983eb16bea1682097f"
+      },
+      {
+        "path": "research/gpt-independent-audit-262.md",
+        "sha256": "d02b657af079927cfc37e793164a81310113233c177233fa40885df0b8bbaf9c"
+      },
+      {
+        "path": "research/gpt-independent-audit-263.md",
+        "sha256": "37e9dc04979e06f4bcd3b92853f4aa5180acc35b353d4922ef1b06532eec19eb"
+      },
+      {
+        "path": "research/gpt-independent-audit-264.md",
+        "sha256": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c"
+      },
+      {
+        "path": "research/gpt-real-pencil-binomial-cut-264.md",
+        "sha256": "4741a00c83cc34d50b00929fac5d67c75ffb1cd77db258f1a69bb8c8967e3616"
+      },
+      {
+        "path": "research/gpt-smooth-mean-rank-correction-265.md",
+        "sha256": "ee25e9bc1a934b02de295e232ad109992012dcf7ec0c3e47a84da77ba3b7fce4"
+      },
+      {
+        "path": "research/paley-264-real-pencil-binomial-cut-check.jsonl",
+        "sha256": "4f9f0adfdab423526dcc5132fbbcce281598030b6a6bf25be0c8074deb0de4c4"
+      },
+      {
+        "path": "research/paley-264-real-pencil-binomial-cut-check.py",
+        "sha256": "8c91957662f81c5663b7c5c82022544bf09ffd55ff23f5f0651a32ff2e6eb5bb"
+      },
+      {
+        "path": "research/paley-264-real-pencil-binomial-cut-prime.jsonl",
+        "sha256": "86c416a7750a6e7747cbfbf610f6258b052a580a76d8840ae660cb30239cff6a"
+      },
+      {
+        "path": "research/paley-264-real-pencil-binomial-cut-prime.py",
+        "sha256": "f8e4a8c5435ad49a026bdbafe866c14ffc4d3ac66a2adc718bed64c415befd34"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-check.py",
+        "sha256": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      {
+        "path": "research/round-263-acceptance.json",
+        "sha256": "85f2ae9f23ea9ff849fc376bc4ed1d36d5501e97c4dc3afc41b467efe3a2da83"
+      },
+      {
+        "path": "research/round-264-acceptance.json",
+        "sha256": "7abce0448d464d596934f859917d6d43c0c44234ad863adaf66dadc759b8466f"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795953335.957986,
+      "pid": 37553,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/math.prompt.md",
+        "sha256": "cdf38c9de44e06f6fe18786966dfc48235861f249a490cd427b9e274690c3a76"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795953336.178602,
+      "started_utc": "2026-11-29T11:55:38.285Z",
+      "completed_utc": "2026-11-29T12:06:39.824Z",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/math.events.jsonl",
+        "sha256": "d4b3ebed200865dbeda179706e5a6992a2ffb291e3c0ac51ea2df342029c91bf"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-265.md",
+        "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+      },
+      "worker_report": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/isolate/audit-265.md",
+        "sha256": "46ccc0864bc6119edf4240697bcb359ad751f93c1e04861e9b063b58cbeffe43"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 6 Markdown link targets adjusted for the repository archive. Isolate-sibling receipt links, when present, resolve through the inflight manifest. The worker report is stored byte-for-byte in the isolate."
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-265-after.json",
+    "sha256": "94dc53ac6af3ff3f70b0c1a71efd08dda11671250fbdae2f207d86d062f1ab9e"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-265-closeout-assessment.json",
+    "sha256": "1c55ce7020020d73eadc2756ce01740c13f6a9294a1367116942705f1c387290"
+  },
+  "coordinator_replays": [
+    {
+      "name": "exact-input prime enclosures",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-265-smooth-mean-rank-correction-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/replay-study-prime.json",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      "frozen_reference": {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      }
+    },
+    {
+      "name": "final Markdown and TeX parse",
+      "commands": [
+        [
+          "pandoc",
+          "-f",
+          "markdown+tex_math_dollars",
+          "-t",
+          "json",
+          "research/gpt-smooth-mean-rank-correction-265.md"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/replay-study-pandoc.json",
+        "sha256": "0a9193c9c61ad1d154abfa871206ab677d3afcf86a8540ea74c088d0afe45573"
+      }
+    }
+  ],
+  "coordinator_audit_replays": [
+    {
+      "code": "independent-1",
+      "report": {
+        "path": "research/gpt-independent-audit-265.md",
+        "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/isolate",
+      "python_sha256": "f7a957a1a2d603ba19d8c50436dda78f9be77b6628606898bfb4e3394bf64256",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/replay-audit-package-independent-1.txt",
+        "sha256": "78034b898f38dca74d5de15fd9e055c6d59c5fa29ca186d17a2281686cb55c94"
+      }
+    },
+    {
+      "code": "independent-2",
+      "report": {
+        "path": "research/gpt-independent-audit-265.md",
+        "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/isolate",
+      "python_sha256": "eeb436c9a7b289da6b0716e4491e954672ff1c99a110e4400e49a5aa84257254",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/replay-audit-package-independent-2.txt",
+        "sha256": "67c0ec0d097effc876561dfa06ed767fb35c69801c67884fe754a4d0caccb608"
+      }
+    },
+    {
+      "code": "independent-3",
+      "report": {
+        "path": "research/gpt-independent-audit-265.md",
+        "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/isolate",
+      "python_sha256": "bc88775db6246a9b451756a9eb09d28bc6cf9e5af2fb6d2aff2b13cf4e53ff35",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r265-5ggci4f8/replay-audit-package-independent-3.txt",
+        "sha256": "4b381c2f10ca7e32f00b26e73360e1daeb351150265237933c88a62e81262c3d"
+      }
+    }
+  ]
+}

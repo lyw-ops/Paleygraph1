@@ -1,0 +1,5 @@
+# R229 canonical damped factor autocorrelation
+
+Read docs/WORKFLOW.md, the exported mission, and its hash-bound sources. Retrieve the R227 audit from the explicit R228 citations. Write only research/gpt-canonical-factor-autocorrelation-229.md.
+
+For u_*=Phi(w), w=δKu_*, g_*=⟨j,u_*⟩/2, use X_*=(u_*+δKu_*)/2 and Y_*=(u_*−δKu_*)/2. On the primal with normalized mass budget g_*, try f_+=Y_*, f_-=X_* in the weak dual at that budget. Derive the exact minimizer by crossed pairing. Test R(s)=⟨Y_*,τ_sX_*⟩=g_*²+α⟨Hu_*,τ_sHu_*⟩=1−(α/2)‖τ_su_*−u_*‖², α=(1−δ²)/4. Operator commutation and cancellation of the two cross terms should retain all s. The nonnegative activation gives R(s)≥δ²g_*², with R(0)=1 and no R(0) bulk product. Derive the resulting relative root-height bound using only genuine factors. Look for a quantitative restriction which also covers isolated roots, or state the precise remaining effect. Do not change any previous file, delegate, commit, push, or study the ordered Jacobi estimate.

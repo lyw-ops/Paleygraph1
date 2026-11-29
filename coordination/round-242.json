@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "round": 242,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-241-acceptance.json",
+      "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+    },
+    "current": {
+      "path": "research/round-242-acceptance.json",
+      "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Uniform thin-floor comparison of soft and hard observations",
+      "effect": "reformulated",
+      "before": "R241 recorded a true top mixed cubic and left the lower amplitudes and full ridge bound open.",
+      "after": "R242 localizes the mixed cubic and gives an exact all-amplitude soft observation with explicit harmonic and fit costs.",
+      "remaining": "Prove or delimit a uniform quantitative transfer of the actual positive-floor and zero-floor observation integrals on an explicit thin-floor schedule. The uniform arithmetic damping and signed-value bounds remain separate.",
+      "evidence": [
+        {
+          "path": "research/gpt-translated-stationary-cubic-242.md",
+          "sha256": "dd2fd7aac0995ff72965c74601115439823862ec141e3bbc4f7135aca4289256"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-independent-audit-242.md",
+          "sha256": "29b7bdd87eb83e6e42dd2debb0f31f257b56197437f8ae8f0296374eabe375d7"
+        },
+        {
+          "path": "research/round-242-acceptance.json",
+          "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, under every fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-242-acceptance.json",
+          "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Each zero-floor bulk coordinate at a fixed sign mask has a rational numerator with a sign-mask-independent constant coefficient. Nonvanishing of the prime root column may yield a sublevel measure bound and hence a uniform thin-floor comparison of the all-amplitude integrals.",
+  "next_calls": [
+    {
+      "id": "thin-floor-hard-transport",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Can the positive-floor soft observations be transferred uniformly to the true zero-floor interval on an explicit thin-floor schedule by bounding the measure of small zero-floor coordinates? Prove the quantitative comparison or give its precise obstruction.",
+      "why_now": "The R242 soft formulas are verified but lack a width-integral transfer. The true hard stationary branches share the constant numerator coefficient K_{i0}; distinct Jacobi lifts and the cyclotomic field at p may make it nonzero for every coordinate.",
+      "scope": "True real widths on the same fixed intervals near t_*, eligible primes, actual zero and positive floors and counting operators. No energetic top premise. Keep the original R220 orbit unchanged. Separate a very thin analytic floor schedule from the open polynomial-floor regime. First credited tail only.",
+      "if_yes": "State the full-prime floor scale, which integrals it transfers, and any residual that still needs a new uniform estimate.",
+      "if_no": "Identify the exact Jacobi nonvanishing, polynomial sublevel, or matrix perturbation step preventing transfer.",
+      "if_inconclusive": "Prove the strongest valid fixed-prime or explicit sublevel statement and delimit its uniformity.",
+      "inputs": [
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-242-acceptance.json",
+          "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+        }
+      ]
+    }
+  ]
+}

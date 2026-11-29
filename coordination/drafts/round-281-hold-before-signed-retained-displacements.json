@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "round": 281,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228e4-2b31-7d60-99ef-9688dd087495 after independent R281 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-280-acceptance.json",
+      "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+    },
+    "current": {
+      "path": "research/round-281-acceptance.json",
+      "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R280 (C) retains the even bottom paired overlap against the original debit.",
+      "after": "R281 factors the exact bottom flux through a second Paley operator and gives the narrower two-sided direct H comparison with its exact signed charge.",
+      "remaining": "On every actual qualifying family with H≥εT^(1/4), use the single-mask lift for the even B_E spectral interval [0,λ_M] with λ_M=M⁻²log²(2+M). Bound the remaining signed centered displacement sum above by P_M*=V+Σ_S v_i(b_i−d_i*) plus o(T^(1/4)) in the iterated sense, with primes first at each fixed M. One admissible choice discards the floor of T^(3/4)/log(2+T) largest absolute displacement contributions, with arbitrary tie breaking. The exact two-shift multipliers must be paired against the centered mask and actual u_h v_(h+d).",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "R280 localizes to the genuine time set and sending band.",
+      "after": "R281 pays any o(T^(3/4)) displacement classes under the physical receiver estimate and obstructs spatial-mean replacement on the lifted bottom space.",
+      "remaining": "Bound signed cancellation among the remaining displacements of the actual masked Paley pairing.",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R280 encloses finite even spectral scores.",
+      "after": "R281 checks the lift, signed double factor and displacement decomposition on ten archived cases.",
+      "remaining": "The finite cases leave the uniform sign open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        },
+        {
+          "path": "research/paley-281-signed-even-bottom-overlap-interval.jsonl",
+          "sha256": "859926230b37d126cf1a9119b042c03ac9a5d2d8717a62a2607c4602877f2fa6"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R281 at the retained-displacement signed upper bound against P_M* for cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

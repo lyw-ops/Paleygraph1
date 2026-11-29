@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "round": 222,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-221-acceptance.json",
+      "sha256": "42a0895da2333aa8bd3d034f8a4c1f4de01cdb11eafabc31a9352e6ef46f74be"
+    },
+    "current": {
+      "path": "research/round-222-acceptance.json",
+      "sha256": "1fcc32e74c310efc96be7b98fa538e9715867939892749ed4c68d318bbc083fa"
+    }
+  },
+  "changes": [
+    {
+      "id": "direct-static-defect",
+      "route": "Contact-energy formulation of the signed defect",
+      "effect": "reformulated",
+      "before": "R221 reduced the static test to fixed-offset divergence of the minimum signed defect, with the true contact constrained by translated pairing.",
+      "after": "R222 independently reviewed the corrected fractional variational program, monotonicity, and two-offset sandwich; a pointwise bulk-energy test replaces the support integral. The fast-vanishing regime F(D)=o(T^(-1/2)) makes the completed and difference-only tests too small relative to the actual marked one.",
+      "remaining": "At primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), for each fixed d>0 and both signs prove F_{p,σ}(d)→∞, where F=√n min ||(v_bulk)_-||² over real even v∈U_{−σ} with v_0=1 and √n mean(v)=r_σ−d/√T at the actual uncapped endpoint. Equivalently E_{p,σ}(d)=o(n^(1/6)) for each fixed d>0. This is S⁻, a sufficient criterion for, not a necessary condition of, the actual first credited tail.",
+      "evidence": [
+        {
+          "path": "research/native-claude-rooted-prefix-222.md",
+          "sha256": "ca98473648707bcefeb4319122bff5f9268b50132389a24e7d9b201a556b5e76"
+        },
+        {
+          "path": "research/gpt-independent-rooted-audit-222.md",
+          "sha256": "c085e5d1efc95bd5cd055f77cfeff63dbf255ddb12d6063a7c9325219e562312"
+        },
+        {
+          "path": "research/gpt-mixed-contact-222.md",
+          "sha256": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651"
+        },
+        {
+          "path": "research/gpt-independent-mixed-audit-222.md",
+          "sha256": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb"
+        }
+      ]
+    },
+    {
+      "id": "low-early-donors",
+      "route": "Genuine earlier affine rows and high one-sign masks",
+      "effect": "weakened",
+      "before": "Prior donor localization was an endpoint-only draft, and the marked convolution test remained open.",
+      "after": "R222 reviewed the global one-sided Gram bound and the extension of the localized signed donor identity to every earlier genuine affine row for masks satisfying the explicit high-mode, low-relative-amplitude and sign conditions.",
+      "remaining": "Under the assumptions of R222 (4)–(6), bound the actual opposite-sign low-early-amplitude donor sum by o(L_B^(1)) for at least one t∈[0,s], or explain which exact prime obstacle precludes that test. Excluding these masks does not give the full contact-energy estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-mixed-contact-222.md",
+          "sha256": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651"
+        },
+        {
+          "path": "research/gpt-independent-mixed-audit-222.md",
+          "sha256": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited negative tail and theta constants",
+      "effect": "unchanged",
+      "before": "First credited tail open; ordered Jacobi estimate held.",
+      "after": "First credited tail open; ordered Jacobi estimate held.",
+      "remaining": "Prove the fixed-threshold credited squared tail o(n^(7/6)) in unscaled window units for every fixed η>0 at n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, floor 1/T, keeping the actual credit C_i; only then revisit nonzero-frequency Jacobi pairing.",
+      "evidence": [
+        {
+          "path": "research/round-222-acceptance.json",
+          "sha256": "1fcc32e74c310efc96be7b98fa538e9715867939892749ed4c68d318bbc083fa"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Work on distinct parameter regimes of one signed-defect obligation: the faster-vanishing high-energy case and the explicit surviving high-mode masks. No second-ordered assignment.",
+  "next_calls": [
+    {
+      "id": "energy-cap-fast-vanishing",
+      "priority": 1,
+      "change_id": "direct-static-defect",
+      "question": "Test E_{p,σ}(d)=O_d(T) at each fixed positive d, equivalently the lower defect scale F_{p,σ}(D)≳_D T^(-1/2) at every fixed positive D. Is there a prime-specific reason the actual optimizing contact cannot have E_d/T→∞, or an eligible prime construction exhibiting the opposite?",
+      "why_now": "This is weaker than the full energy estimate. It precisely separates the fast-vanishing branch where no R222 high-mode masks survive, without relying on frozen supports.",
+      "scope": "cand:static-signed-defect. Eligible primes only, exact uncapped endpoints, counting norm, both signs unless proving a stated one-sign partial result. No second-ordered Jacobi pairing. Cite the corrected R222 audits; distinguish finite evidence, branches and original proof.",
+      "if_yes": "Remove only the faster-vanishing regime, and retain the quantitative hypotheses and the remaining energy scales.",
+      "if_no": "Document the unbounded eligible subsequence and offset; only a true energy lower bound on genuine contacts has the claimed effect.",
+      "if_inconclusive": "Identify one exact inequality in the E/T→∞ regime that would distinguish the next strategy; reject routes that only cover E comparable to √n or exactly flat caps unless yielding new scoped bounds.",
+      "inputs": [
+        {
+          "path": "research/native-claude-rooted-prefix-222.md",
+          "sha256": "ca98473648707bcefeb4319122bff5f9268b50132389a24e7d9b201a556b5e76"
+        },
+        {
+          "path": "research/gpt-independent-rooted-audit-222.md",
+          "sha256": "c085e5d1efc95bd5cd055f77cfeff63dbf255ddb12d6063a7c9325219e562312"
+        },
+        {
+          "path": "research/gpt-mixed-contact-222.md",
+          "sha256": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651"
+        },
+        {
+          "path": "research/gpt-independent-mixed-audit-222.md",
+          "sha256": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb"
+        }
+      ]
+    },
+    {
+      "id": "actual-low-donor-cancellation",
+      "priority": 2,
+      "change_id": "low-early-donors",
+      "question": "Audit the exact prerequisites in the frozen mixed report, then use the full choice of t in [0,s] or of an actual minimizing row on the earlier face to estimate the off-block signed low-donor sum in (6) under condition (5), or identify a new rigorous restriction on this mask regime.",
+      "why_now": "The R222 extension creates freedom in the earlier row, so this tests a specific sign-sensitive arithmetic condition without repeating an absolute Gram bound. It does not duplicate the high-energy fast vanishing lane.",
+      "scope": "cand:static-signed-defect. Eligible primes only, exact uncapped endpoints, counting norm, both signs unless proving a stated one-sign partial result. No second-ordered Jacobi pairing. Cite the corrected R222 audits; distinguish finite evidence, branches and original proof.",
+      "if_yes": "Remove the indicated high one-sign mask regime and explicitly track dispersed and fast-vanishing branches.",
+      "if_no": "Explain whether the obstruction concerns only the proposed shortcut or actual eligible-prime masks; do not change the status of the credited tail from a generic adversarial model.",
+      "if_inconclusive": "Recover one genuine mask restriction or the exact remaining prime arithmetic at the required scale, not another equivalent global condition.",
+      "inputs": [
+        {
+          "path": "research/gpt-mixed-contact-222.md",
+          "sha256": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651"
+        },
+        {
+          "path": "research/gpt-independent-mixed-audit-222.md",
+          "sha256": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb"
+        },
+        {
+          "path": "research/native-claude-rooted-prefix-222.md",
+          "sha256": "ca98473648707bcefeb4319122bff5f9268b50132389a24e7d9b201a556b5e76"
+        },
+        {
+          "path": "research/gpt-independent-rooted-audit-222.md",
+          "sha256": "c085e5d1efc95bd5cd055f77cfeff63dbf255ddb12d6063a7c9325219e562312"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:static-signed-defect",
+      "statement": "At primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), for each fixed d>0 and both signs prove F_{p,σ}(d)→∞, where F=√n min ||(v_bulk)_-||² over real even v∈U_{−σ} with v_0=1 and √n mean(v)=r_σ−d/√T at the actual uncapped endpoint. Equivalently E_{p,σ}(d)=o(n^(1/6)) for each fixed d>0. This is S⁻, a sufficient criterion for, not a necessary condition of, the actual first credited tail.",
+      "calls": [
+        "energy-cap-fast-vanishing",
+        "actual-low-donor-cancellation"
+      ]
+    }
+  ]
+}

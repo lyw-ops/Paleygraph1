@@ -1,0 +1,65 @@
+{
+  "round": 256,
+  "accepted_at_utc": "2026-11-29T07:11:18.847851+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a225d7-d8a5-7f21-9d1d-12a05a30acd4 after independent GPT zero-tool blind assessment and mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-255-acceptance.json",
+  "previous_sha256": "417cc2d1860fb83596302ccfd8a34a9e16a48421be495fea1c1dd8851cac52db",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-255.json",
+    "sha256": "5c0960ebb0b44551633d574f7813860edca8c4edd15a49c2409f1f3c591aa0a6"
+  },
+  "proof_scope": [
+    "For every fixed η>0 through primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a, I={a+1,…,b−1}, use zero starts, warm marked weight 1 and bulk weight 1/(nT), and cold endpoints. Keep actual normalized D2 receiver v, its support S, signed prefix B, threshold D, warm credit C_v and actual outside signed row. For E_b=‖z_b^0‖², F_i=Σ_I A_{+,t}(i), F_S=Σ_S F_i and c_0=ηd/√n, the receiver gives |S|≤E_b/c_0² and F_S≤E_b/(4c_0). On s_ti=√n A_{+,t}(i)>U the sum of individual absolute plus inside terms is O_η(√(E_b/U)), at all energies and with the full credit retained. The inherited weak cut and the stated all-energy large cut have subcritical cost.",
+    "At E_b≤C₀√T, times with q_t=A_{−,t}(0)>Q cost O_η,C₀(T^(1/4)/Q), the normalized upper activation cut costs O_η,C₀(T^(1/4)/√U), and s_ti<u with q_t≤Q costs O_η,C₀(Q√u T^(1/4)). Choose constants Q,U large then u small for each error tolerance. The remaining weighted band mass Σ_{t∈I:q_t≤Q}Σ_{i∈S:u≤s_ti≤U}k_i²=o(T^(−1/2)) for every fixed band suffices for subcritical plus inside. The unweighted o(n/√T) cell count is stronger. F_S=o(T) also suffices on this energy branch, by the cubic-root bound for normalized absolute inside. F_S=o(T/log(2+T)) suffices at all energies. E_b=o(√T) implies the same-threshold tail directly from H≤√E_b.",
+    "The actual forward suffix has a required negative P_+ deficit on good-endpoint fixed-band receiver cells. The warm-to-cold exceptional endpoint set costs O_η(T^(−1)) in weighted band mass. The prevalence of the signed event on the prime Legendre sector remains open. The genuine tilted five-cell reflection at n=2m² with m a power of two, both original floors and its true charged receiver has critical E_b, F_S/T bounded away from zero and positive liminf √T K_{.05,.16,2} at η=.005. This refutes the raw sufficient counts and occupation saving under the shared reflection and flatness hypotheses. The model uses a different operator from prime Paley. The split weak masks cost O_η(λ√r) on r blocks plus O(r log²(2+T)+1) telescope error and leave opposite-terminal cross terms.",
+    "Separate post-dispatch weighted-occupation supplement on E_b≤C₀√T: for W_p=(√n/d)Σ_i v_i²F_i, keeping F_i≤ρd/√n loses at most W_p/ρ in squared hinge mass. Recompute the true adjoint from Pv′, its full debit and its exterior including removed old receiver sites. The retained inside costs O_η,C₀(ρ^(1/3)T^(1/4)); for W_p=o(1), choosing ρ=W_p^(3/4) controls both losses at order W_p^(1/4) relative to scale. Neither W_p nor the resulting signed exterior bound is established on primes.",
+    "Separate projected-band supplement: for A_t={i∈S:u≤s_ti≤U} at q_t≤Q and empty otherwise, the time-summed absolute masked scalar inside is O(√(TΣ_t‖P_+(1_{A_t}k)‖²))+O_η(1). The projection acts after the mask. Its mass o(T^(−1/2)) suffices on the critical branch and is weaker than the raw count criterion. The tilted model gives strict separation with a subcritical projected mass and O(T^(−1/4)) absolute inside rate for its actual whole receiver. The prime projected-mass saving remains open.",
+    "All five frozen study replays and the three archived audit checks passed, including independent FFT and truncated-receiver checks, plus projected tilted-model replay. Numerical orbit and projection outputs are double precision. The scan through 20000 at η=.005 has 1125 eligible primes, 1122 nonempty receivers and 28 doubly ineligible block-coordinate pairs. This corrects the denominator label in the preserved frozen coordinator note. No parallel study overlapped."
+  ],
+  "failed_paths_and_open_bounds": [
+    "On primes with energy comparable to √T, the inside criteria remain unproved, and the actual joint exterior, prefix and full debit still need a signed bound. The intermediate inside for E_b/√T growing remains open. The original first tail and ordinary Lovász theta limit remain open."
+  ],
+  "main_ranked_closeout": [
+    "Retain the audited projected-mask criterion as the weaker critical-energy inside test. The separate R257 temporal-average proposal is an unreviewed candidate for future selection. The tilted control prevents using raw prevalence and unweighted occupation alone under generic reflection assumptions.",
+    "Keep R250 actual two-sided spectral window and equivalent R252 scalar as sufficient backups. Ordered Jacobi remains pending after the first tail."
+  ],
+  "proof_and_code_sha256": {
+    "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+    "coordination/drafts/round-256-blind-assessment.md": "92fee54b4acc77319453f1a53cc69cfe9e16806f5faea626ae570e7e2758ce83",
+    "coordination/drafts/round-256-closeout-assessment.json": "2b07b57e262028db53b97183c80655a64dcd84c9cfeef7f7fd92da073a13026f",
+    "coordination/drafts/round-256-dependency-assessment.json": "de4e5786d8e5dde8354b3f4a8bfb852664c04bd54d4573d10f7a5f30be164065",
+    "coordination/drafts/round-256-projected-activation-band.md": "d2f6d426228ad3e97ce560607c07e4189e402667e8f32ed3c64e1780f7a700f7",
+    "coordination/drafts/round-256-receiver-activation-band.md": "e5f6aafe0010d93345646ee0a0296602e3591c5e56a9529793d896f518eee6ff",
+    "coordination/drafts/round-256-weighted-occupation-truncation.md": "fa9dd935d23b11987f902ecf9e6c2bbf9fbc0619987e67af33f13b99baea69cc",
+    "coordination/missions/round-256/receiver-activation-band.brief.md": "46ad3eacca6a11000da5da8214892bf10dd806b3b53e042d6ee7a01f75e2dcfd",
+    "coordination/missions/round-256/receiver-activation-band.md": "49e2ccc57ad3c9104421bd532123cae51089070821615bc4c41e0c53eead3880",
+    "coordination/roadmaps/delayed-window-signed-sector-check.py": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b",
+    "coordination/round-255.json": "5c0960ebb0b44551633d574f7813860edca8c4edd15a49c2409f1f3c591aa0a6",
+    "coordination/round-256-inflight.json": "b15cbdf2650f15ae8a8fa334f17370906f7ea53b2fbb2c8ec3e370ce76531acd",
+    "coordination/shared-obligations/round-256-after.json": "ef61caa13796aab8c00577d48487db12e87277805527ee01088bf14517dea933",
+    "coordination/shared-obligations/round-256-before.json": "94db6efc2c9c2d1376ce555c8b8374c3035611376b16047127348f6ce659afc9",
+    "docs/WORKFLOW.md": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-blockwise-credit-absorption-255.md": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff",
+    "research/gpt-independent-audit-254.md": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83",
+    "research/gpt-independent-audit-255.md": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98",
+    "research/gpt-independent-audit-256.md": "ece587c244b4aae16afeefc22ca14b98649538fe378c4d0ceba35e1ddf0b8e6e",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-positive-floor-adjoint-credit-254.md": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c",
+    "research/gpt-prime-mixed-boundary-saturation-250.md": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5",
+    "research/gpt-receiver-activation-band-256.md": "ec1d2c000b45da7b145147240ae7e077429393ba716c6e47c9088331509d3893",
+    "research/gpt-uniform-mean-forcing-transfer-252.md": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0",
+    "research/paley-218-tail-scaling-run.py": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c",
+    "research/paley-254-positive-floor-adjoint-credit-check.py": "33e88fe7106d22bc356f17eb39426a55eabce4275600d160a43924fff25c3da9",
+    "research/paley-255-blockwise-credit-absorption-check.py": "2433b4c14e9c9cf92e6a7dd2ebe738682ebe08a8d8617f128c9be1f96af08e34",
+    "research/paley-256-receiver-activation-band-replay.py": "f60e0eabd8c32519dd8a46c213469b331dafc0f6b9df5c8dcd33537be289ba71",
+    "research/round-218-acceptance.json": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561",
+    "research/round-250-acceptance.json": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d",
+    "research/round-252-acceptance.json": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a",
+    "research/round-254-acceptance.json": "73da93452c5090f37178931f378613f7729c41749c95fe05541ef649b629bb5c"
+  }
+}

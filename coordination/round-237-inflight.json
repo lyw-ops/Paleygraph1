@@ -1,0 +1,43 @@
+{
+  "round": 237,
+  "dispatch_status": "R237 weighted middle-band research completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-236.json",
+    "sha256": "6e27ef304c1768e670d475a75a6ad95df2f43cfb94ba9d5d0c18119708d63dcb"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-236-acceptance.json",
+    "sha256": "5c426115f32ddbea7a259a1c61a6b00b9efc2703146228567703fe3099e9b1f7"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-237-before.json",
+    "sha256": "0c381657c21be9f78197588c70f0032e194f00470cdfdb7f8c2bdf74c2e3f84b"
+  },
+  "lanes": [
+    {
+      "call_id": "middle-band-bilinear",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-237/middle-band-bilinear.md",
+        "sha256": "57c5aea00df7b04ccbaeb37c01dc937c4e5ce1490c9524c1308eabcbdd1a2cb0"
+      },
+      "brief": {
+        "path": "coordination/missions/round-237/middle-band-bilinear.brief.md",
+        "sha256": "1fc4e81b31425821f54cf9d8ee3648b6239dd9b53b93397def48672e746c1bb0"
+      },
+      "output": "research/gpt-middle-band-bilinear-237.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r237_middle_bilinear",
+      "started_utc_epoch": 1795898731.385368,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-237.md",
+    "sha256": "9b59c6faa218ec6826120d77f4edf77ca9ae50e7cb20b6090bb2d8bf077a401b",
+    "recorded_utc_epoch": 1795899209.6710038
+  }
+}

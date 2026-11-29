@@ -1,0 +1,261 @@
+{
+  "round": 251,
+  "coordinator_chat": "01a218f7-707a-7da2-a9e3-f7cf5d261c75",
+  "dispatch_status": "Two research lanes, isolated blind and detailed mathematical audit, and scoped coordinator replays completed",
+  "coordinator": {
+    "path": "coordination/round-250.json",
+    "sha256": "a49287e8730d468b159257c723452e1ff2ed8783a95b9a8cf4d928b490a35215"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-250-acceptance.json",
+    "sha256": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-251-before.json",
+    "sha256": "048be52713d03d934f1adeb9c0993bd71d0068a5634e9320d0b17df4e8cf0919"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-251-dependency-assessment.json",
+    "sha256": "d82eb766d9642b2c7b67b3021b261d921cd9c131d4b656b96ad99cf6954b4ee4"
+  },
+  "lanes": [
+    {
+      "call_id": "fixed-bias-root-identity",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-251/fixed-bias-root-identity.md",
+        "sha256": "6e8f168a0d96ee342445050aa8ebfd983c83098ddb799b89f8f8388747c523a0"
+      },
+      "brief": {
+        "path": "coordination/missions/round-251/fixed-bias-root-identity.brief.md",
+        "sha256": "0588d8fc5398cb5e76dc232b5aba023a0c3e2b7dbea345714d04b8930a5b1f7f"
+      },
+      "output": "research/gpt-fixed-bias-root-identity-251.md",
+      "prompt_sha256": "ca3a05b3ca92f7ec43669435d9367dec34c8d644a950007697d026d621ceda14",
+      "events_local": "/tmp/paley-r251-MrRC4j/fixed-bias-root-identity.events.jsonl",
+      "stderr_local": "/tmp/paley-r251-MrRC4j/fixed-bias-root-identity.stderr",
+      "status": "completed; report audited and replayed",
+      "requested_utc_epoch": 1795926409.018283,
+      "pid": 82950,
+      "codex_thread_id": "01a2258e-3fa7-7e31-850b-902b1f580163",
+      "execution": "01a2258e-3fa7-7e31-850b-902b1f580163",
+      "thread_started_observed_utc_epoch": 1795926410.023135,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T12-26-49-01a2258e-3fa7-7e31-850b-902b1f580163.jsonl",
+      "actual_started_utc": "2026-11-29T04:26:50.590Z",
+      "started_utc_epoch": 1795926410.59,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "exit_code": 0,
+      "exit_observed_utc_epoch": 1795926651.056055,
+      "actual_completed_utc": "2026-11-29T04:30:47.175Z",
+      "report": {
+        "path": "research/gpt-fixed-bias-root-identity-251.md",
+        "sha256": "f942aaaf6fda08596b350e5a9988b75f78b0cd01c349661bef2cba2e6ca332cc"
+      },
+      "output_artifacts": [],
+      "final_report_digest_confirmed": true
+    },
+    {
+      "call_id": "prime-biased-root-column",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-251/prime-biased-root-column.md",
+        "sha256": "d0fa884155a06b234a5cf65899b5eadde294f6604bc35803cf846d5cad7c1145"
+      },
+      "brief": {
+        "path": "coordination/missions/round-251/prime-biased-root-column.brief.md",
+        "sha256": "c080980a3b47ce53cf27a74260b12e56ced7b586d07aad965c04b8d1c3f93a26"
+      },
+      "output": "research/gpt-prime-biased-root-column-251.md",
+      "prompt_sha256": "0898d58164ed95c00656e2474047b1fec9710ea1d0a634dd3cb066ef33858f23",
+      "events_local": "/tmp/paley-r251-MrRC4j/prime-biased-root-column.events.jsonl",
+      "stderr_local": "/tmp/paley-r251-MrRC4j/prime-biased-root-column.stderr",
+      "status": "completed; report audited and replayed",
+      "requested_utc_epoch": 1795926409.0201669,
+      "pid": 82951,
+      "codex_thread_id": "01a2258e-3fa7-75b3-ad38-24f2e107cdd4",
+      "execution": "01a2258e-3fa7-75b3-ad38-24f2e107cdd4",
+      "thread_started_observed_utc_epoch": 1795926410.028335,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T12-26-49-01a2258e-3fa7-75b3-ad38-24f2e107cdd4.jsonl",
+      "actual_started_utc": "2026-11-29T04:26:50.729Z",
+      "started_utc_epoch": 1795926410.729,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "exit_code": 0,
+      "exit_observed_utc_epoch": 1795926700.265307,
+      "actual_completed_utc": "2026-11-29T04:31:36.303Z",
+      "report": {
+        "path": "research/gpt-prime-biased-root-column-251.md",
+        "sha256": "9372a3bcce049e6d96c1248d62d314dc98b03f3150c786c54ee3b4c2ebec1036"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-251-prime-biased-root-column-check.py",
+          "sha256": "dede1285e77aad8fa2e4c1fa4c3c87f191b9882d6e78536b9dc9ac321b58d542"
+        }
+      ],
+      "final_report_digest_confirmed": true
+    }
+  ],
+  "independent_review": {
+    "codex_thread_id": "01a22592-c632-7480-9f9c-398c32d85409",
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "started_utc": "2026-11-29T04:31:47.266Z",
+      "completed_utc": "2026-11-29T04:32:08.444Z",
+      "prompt": {
+        "path": "/tmp/paley-r251-MrRC4j/blind.prompt.md",
+        "sha256": "1d031f669cd1d550afdb097eac0fdcee73333e827480e7a6503d094b7daa6a84"
+      },
+      "zero_tool_calls_verified": true,
+      "events": {
+        "path": "/tmp/paley-r251-MrRC4j/blind.events.jsonl",
+        "sha256": "998332f1886326ef247abf250e2a0845fd96187a6c6c88e3c369d8e4c5313ca2"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T12-31-45-01a22592-c632-7480-9f9c-398c32d85409.jsonl",
+      "frozen_prefix": {
+        "path": "/tmp/paley-r251-MrRC4j/blind/blind-assessment.md",
+        "sha256": "96de2fb3842e99452f82d51200954210f79f00831398728bf24c97f902ad04f6"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-251-blind-assessment.md",
+        "sha256": "96de2fb3842e99452f82d51200954210f79f00831398728bf24c97f902ad04f6"
+      }
+    },
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "coordination/round-250.json",
+        "sha256": "a49287e8730d468b159257c723452e1ff2ed8783a95b9a8cf4d928b490a35215"
+      },
+      {
+        "path": "research/round-250-acceptance.json",
+        "sha256": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d"
+      },
+      {
+        "path": "coordination/shared-obligations/round-251-before.json",
+        "sha256": "048be52713d03d934f1adeb9c0993bd71d0068a5634e9320d0b17df4e8cf0919"
+      },
+      {
+        "path": "coordination/drafts/round-251-dependency-assessment.json",
+        "sha256": "d82eb766d9642b2c7b67b3021b261d921cd9c131d4b656b96ad99cf6954b4ee4"
+      },
+      {
+        "path": "research/gpt-hard-root-schur-reduction-248.md",
+        "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+      },
+      {
+        "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+        "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+      },
+      {
+        "path": "research/gpt-damped-trial-audit-227.md",
+        "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+      },
+      {
+        "path": "research/gpt-isolated-audit-220.md",
+        "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+      },
+      {
+        "path": "research/gpt-two-width-scalar-prime-bound-246.md",
+        "sha256": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5"
+      },
+      {
+        "path": "research/gpt-root-column-moment-trial-231.md",
+        "sha256": "4911264e0aa531fd7bd1ca7ded099681db55e78bb5ac08a6a7e860498ca51e74"
+      },
+      {
+        "path": "research/gpt-actual-opposite-leakage-226.md",
+        "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+        "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+      },
+      {
+        "path": "research/gpt-fixed-bias-root-identity-251.md",
+        "sha256": "f942aaaf6fda08596b350e5a9988b75f78b0cd01c349661bef2cba2e6ca332cc"
+      },
+      {
+        "path": "coordination/missions/round-251/fixed-bias-root-identity.md",
+        "sha256": "6e8f168a0d96ee342445050aa8ebfd983c83098ddb799b89f8f8388747c523a0"
+      },
+      {
+        "path": "coordination/missions/round-251/fixed-bias-root-identity.brief.md",
+        "sha256": "0588d8fc5398cb5e76dc232b5aba023a0c3e2b7dbea345714d04b8930a5b1f7f"
+      },
+      {
+        "path": "research/gpt-prime-biased-root-column-251.md",
+        "sha256": "9372a3bcce049e6d96c1248d62d314dc98b03f3150c786c54ee3b4c2ebec1036"
+      },
+      {
+        "path": "coordination/missions/round-251/prime-biased-root-column.md",
+        "sha256": "d0fa884155a06b234a5cf65899b5eadde294f6604bc35803cf846d5cad7c1145"
+      },
+      {
+        "path": "coordination/missions/round-251/prime-biased-root-column.brief.md",
+        "sha256": "c080980a3b47ce53cf27a74260b12e56ced7b586d07aad965c04b8d1c3f93a26"
+      },
+      {
+        "path": "research/paley-251-prime-biased-root-column-check.py",
+        "sha256": "dede1285e77aad8fa2e4c1fa4c3c87f191b9882d6e78536b9dc9ac321b58d542"
+      },
+      {
+        "path": "/tmp/paley-r251-MrRC4j/prime.replay.txt",
+        "sha256": "9067637243995b139d0f85c67979077a927046810a36dc2fd50d63db5ca8627a"
+      },
+      {
+        "path": "/tmp/paley-r251-MrRC4j/identity.replay.txt",
+        "sha256": "2d9fd9e425bff33229dd6308d6876426aad09956961710b64d4ccda3677b14ac"
+      }
+    ],
+    "math_stage": {
+      "started_utc": "2026-11-29T04:33:02.164Z",
+      "completed_utc": "2026-11-29T04:38:53.874Z",
+      "prompt": {
+        "path": "/tmp/paley-r251-MrRC4j/audit.prompt.md",
+        "sha256": "687532cd88ae987f6f8deb03ef6f92fb0ba744efd8c9c4f0f796d2883f4f04bc"
+      },
+      "events": {
+        "path": "/tmp/paley-r251-MrRC4j/audit.events.jsonl",
+        "sha256": "3c28c0ca3187f6b25b0a9b0a2b30ce8387f943edc321410738e7e631f5492ce4"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-251.md",
+        "sha256": "b6421777eace9aa872d04fcf764c4c9e6110561b50fb0c15893dd6a7ba7c1d02"
+      },
+      "worker_report_digest_confirmed": true
+    }
+  },
+  "replays": [
+    {
+      "command": "Extract and run the inline p=5 Decimal code from research/gpt-fixed-bias-root-identity-251.md",
+      "exit_code": 0,
+      "output_sha256": "2d9fd9e425bff33229dd6308d6876426aad09956961710b64d4ccda3677b14ac",
+      "output": "p=5 passed\n",
+      "scope": "rounded Decimal diagnostic"
+    },
+    {
+      "command": "PYTHONPATH=python .venv/bin/python -B research/paley-251-prime-biased-root-column-check.py",
+      "exit_code": 0,
+      "output_sha256": "9067637243995b139d0f85c67979077a927046810a36dc2fd50d63db5ca8627a",
+      "output": "p=5 T=2 W_minus=[-1.69176267 +/- 4.84e-9] m=[-0.596284794 +/- 9e-14] W_plus=[0.486015113 +/- 3.89e-10] B=[0.0888888889 +/- 1.12e-11] max_error=[1.892e-14 +/- 1.24e-18]\np=13 T=2 W_minus=[-1.28989158 +/- 4.51e-10] m=[-0.270921292 +/- 2.25e-10] W_plus=[0.746807594 +/- 2.60e-10] B=[0.0183495866 +/- 4.53e-11] max_error=[2.435e-14 +/- 5.96e-19]\np=97 T=4 W_minus=[-0.991137924 +/- 2.92e-12] m=[0.00888177559 +/- 3.73e-12] W_plus=[1.00890152 +/- 1.04e-9] B=[1.97214844e-5 +/- 8.46e-14] max_error=[7.747e-14 +/- 1.89e-18]\np=997 T=8 W_minus=[-0.976803389 +/- 4.03e-10] m=[0.0233323129 +/- 3.15e-11] W_plus=[1.02346881 +/- 9.91e-10] B=[0.000136099206 +/- 2.70e-13] max_error=[2.332e-13 +/- 3.70e-17]\np=4093 T=13 W_minus=[-1.03014296 +/- 1.78e-9] m=[-0.0299183445 +/- 2.29e-11] W_plus=[0.970304595 +/- 4.46e-10] B=[0.000223776835 +/- 8.16e-13] max_error=[5.585e-13 +/- 1.72e-17]\n",
+      "scope": "outward Arb finite enclosure"
+    }
+  ]
+}

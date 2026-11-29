@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T18:09:20.562415Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-221.json#next_calls",
+  "coordinator_sha256": "d7c1e194d858ce7d368bbd75d68e4ba174051869c5dd61b6a1e5c5d5876a5bb1",
+  "call_ids": [
+    "rooted-prefix",
+    "mixed-contact"
+  ],
+  "routes": {
+    "r222/rooted-prefix": {
+      "question": "Independently check the rooted inverse and reciprocal-prefix reduction on actual minimizing contacts. Can prime arithmetic bound the actual rooted inverse on a sufficient fraction of a common shrinking prefix, uniformly across support switches, or is there a rigorous obstruction to the proposed shortcut?",
+      "scope": "cand:static-signed-defect. Preserve both signs, actual endpoints, fixed positive offsets and the prime restriction. Include the branch where all inner defects tend to zero; finite diagnostics and square controls are not prime asymptotics. Do not work on nonzero-frequency Jacobi pairing.",
+      "remaining": "For each fixed d>0 and both σ, F_{p,σ}(d)=√n min ||(v_bulk)_-||²→∞ as p≡1 mod 4 tends to infinity through primes. Here n=(p−1)/2, T=ceil(n^(1/3)), v is real and even in U_{−σ}, v_0=1, √n mean(v)=r_σ−d/√T, r_σ is the actual uncapped endpoint, and the norm counts coordinates. Equivalently S⁻: E_p(8T)=o(n^(1/6)); sufficient for, not asserted necessary for, the actual credited tail."
+    },
+    "r222/mixed-contact": {
+      "question": "Audit the two-offset clipped mixed-contact integral and try to obtain its o(√T) bound (or a genuine prime obstruction) using the actual affine rows, one fixed receiver, and the exact opposite endpoint where useful.",
+      "scope": "cand:static-signed-defect. Preserve both signs, actual endpoints, fixed positive offsets and the prime restriction. Include the branch where all inner defects tend to zero; finite diagnostics and square controls are not prime asymptotics. Do not work on nonzero-frequency Jacobi pairing.",
+      "remaining": "For each fixed d>0 and both σ, F_{p,σ}(d)=√n min ||(v_bulk)_-||²→∞ as p≡1 mod 4 tends to infinity through primes. Here n=(p−1)/2, T=ceil(n^(1/3)), v is real and even in U_{−σ}, v_0=1, √n mean(v)=r_σ−d/√T, r_σ is the actual uncapped endpoint, and the norm counts coordinates. Equivalently S⁻: E_p(8T)=o(n^(1/6)); sufficient for, not asserted necessary for, the actual credited tail."
+    }
+  },
+  "candidate_ids_by_call": {
+    "rooted-prefix": [
+      "cand:static-signed-defect"
+    ],
+    "mixed-contact": [
+      "cand:static-signed-defect"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:static-signed-defect",
+      "statement": "For each fixed d>0 and both σ, F_{p,σ}(d)=√n min ||(v_bulk)_-||²→∞ as p≡1 mod 4 tends to infinity through primes. Here n=(p−1)/2, T=ceil(n^(1/3)), v is real and even in U_{−σ}, v_0=1, √n mean(v)=r_σ−d/√T, r_σ is the actual uncapped endpoint, and the norm counts coordinates. Equivalently S⁻: E_p(8T)=o(n^(1/6)); sufficient for, not asserted necessary for, the actual credited tail.",
+      "routes": [
+        "r222/rooted-prefix",
+        "r222/mixed-contact"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both selected lanes intentionally address cand:static-signed-defect. One uses an actual active-support rooted inverse and constant samples; the other uses the clipped same-sign convolution of the genuine affine pair across offsets. They share the signed-defect divergence, not intermediate estimates. R221 research and its independent audit have closed; recently listed Paley Codex chats are idle or historical, prior Claude coordinator is not being resumed."
+}

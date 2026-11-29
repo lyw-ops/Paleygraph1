@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "round": 250,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator assessment, chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e; not human or formal certification",
+  "sources": {
+    "baseline": {
+      "path": "research/round-249-acceptance.json",
+      "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+    },
+    "current": {
+      "path": "research/round-250-acceptance.json",
+      "sha256": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d"
+    }
+  },
+  "changes": [
+    {
+      "id": "hard-mixed-response",
+      "route": "Actual zero-floor endpoint: half-regularized signed mixed and mean response",
+      "effect": "reformulated",
+      "before": "R249 left a prime-uniform signed mixed-boundary or compressed hard root bound at half-regularization open. The exact canonical minimum rules out a bulk-only saving at the projected canonical trace.",
+      "after": "R250 proves 1-C12 ≍ r²E(1+E) at η₀²=γ²/δ on the actual hard endpoint over the full stationary range. The actual mean inverse response has counting squared norm ≍E. Both endpoint cutoff errors are o(r^(-1/2)), leaving only the signed weighted pairing on the retained two-sided true spectrum. Independent report review; no numerical evidence.",
+      "remaining": "cand:signed-mixed-boundary-saturation remains open: for p≡1 mod 4 prime, n=(p−1)/2, T=ceil(n^(1/3)), r=(4T+1)^−1, and fixed 0<θ<1/2 and β>0, the true R250 pairing |<KDj,D Π(A²+γ²I)^−1 PDj>| must be o(r^(-1/2)), with Π=1_{γ+r^(3/2+β)<|A|≤r^(1/2−θ)}. It is equivalent to E=o(√T), a sufficient (not known necessary) condition for the o(n^(7/6)) credited squared tail on [floor(√T),4T) at floor 1/T and every fixed positive threshold. Ordered nonzero-frequency Jacobi pairing is not started.",
+      "evidence": [
+        {
+          "path": "research/gpt-mixed-boundary-deficit-250.md",
+          "sha256": "f15c7bc80ae0c8d8eac56c8f6fea9e58042fc9a51608bbe6e3e7b45499fc651f"
+        },
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-independent-audit-250.md",
+          "sha256": "18221a3257065401cd6f9cc8df63141d75daa9de95aa19c0694f971daedd7d00"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        }
+      ]
+    },
+    {
+      "id": "fixed-bias-root",
+      "route": "Fixed real root bias at the same damped width",
+      "effect": "unchanged",
+      "before": "The already reviewed width comparison allows moving masks but needs a uniform signed estimate and prior assumptions; the unbiased hard energy estimate remains open.",
+      "after": "R250 motivates a new comparison with a deliberately perturbed marked equation at the same width and compensating positive root product. No biased-row theorem or implication is accepted yet.",
+      "remaining": "Find an exact bias-normalized comparison valid across actual moving stationary signs, and determine whether an eligible-prime antisymmetric root-column bound yields a genuinely weaker sufficient test or just relabels the same open estimate. Failure of the proposed family is not failure of the prime tail.",
+      "evidence": [
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-mixed-boundary-deficit-250.md",
+          "sha256": "f15c7bc80ae0c8d8eac56c8f6fea9e58042fc9a51608bbe6e3e7b45499fc651f"
+        },
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-independent-audit-250.md",
+          "sha256": "18221a3257065401cd6f9cc8df63141d75daa9de95aa19c0694f971daedd7d00"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the ranked R250 fixed-bias comparison with two complementary roles, exact algebra and prime arithmetic, not two attempts at the identical calculation. Preserve the unbiased R250 flat mean/spectral equivalent as a separate available criterion. Do not promote a new sufficient condition onto an exclusive critical path unless its obstruction and actual coverage are checked.",
+  "next_calls": [
+    {
+      "id": "fixed-bias-root-identity",
+      "priority": 1,
+      "change_id": "fixed-bias-root",
+      "question": "For a fixed real marked bias of the same damped hard system and a compensating positive marked product, derive a bias-normalized signed root increment valid across sign switches. Prove the exact transfer to the unbiased first-tail criterion, or delimit why it fails.",
+      "why_now": "R250 isolates an energy-equivalent one-point spectral estimate rather than proving it. An exact two-row identity can tell whether varying a marked boundary datum gives a genuinely different detectable quantity.",
+      "scope": "Keep p≡1 mod 4 prime, n=(p−1)/2, counting norms, the real symmetric centered Paley K, T=ceil(n^(1/3)), t*=log(4T+1)/2, δ=tanh(t*), and zero bulk floor in the stationary comparison. The original orbit is unchanged: a=floor(√T), b=4T, floor 1/T, every fixed positive threshold. Bias is fixed independently of p in a compact admissible interval, and must recover the true unbiased endpoint at bias zero. Use actual stationary rows, including their changed signs; separate finite checks and abstract controls from the prime-uniform claim. Do not start the ordered nonzero-frequency Jacobi phase. State the bias and compensation explicitly and prove existence/normalization. Account for signed and nonnegative switch overlaps. Calibrate any residual against the critical r^(1/2) root-drift scale or an explicitly equivalent renormalization.",
+      "if_yes": "Expose a new signed residual or sufficient criterion, with all hypotheses and a proved implication rather than a formal re-expression.",
+      "if_no": "Record the exact obstruction (including scaling or cancellation that would make the comparison tautological), preserving the R250 flat mean route.",
+      "if_inconclusive": "Record exact identities and the smallest missing step; do not infer that fixed bias implies energy control.",
+      "inputs": [
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-mixed-boundary-deficit-250.md",
+          "sha256": "f15c7bc80ae0c8d8eac56c8f6fea9e58042fc9a51608bbe6e3e7b45499fc651f"
+        },
+        {
+          "path": "research/gpt-independent-audit-250.md",
+          "sha256": "18221a3257065401cd6f9cc8df63141d75daa9de95aa19c0694f971daedd7d00"
+        }
+      ]
+    },
+    {
+      "id": "prime-biased-root-column",
+      "priority": 2,
+      "change_id": "fixed-bias-root",
+      "question": "Seek an eligible-prime antisymmetric estimate for the actual difference of the two biased stationary root-column responses, after necessary normalization and with sign switches intact.",
+      "why_now": "A true signed column estimate can be pursued on two well-defined stationary rows before the algebraic transfer is audited. The two reports must be compared at the same bias and scale.",
+      "scope": "Keep p≡1 mod 4 prime, n=(p−1)/2, counting norms, the real symmetric centered Paley K, T=ceil(n^(1/3)), t*=log(4T+1)/2, δ=tanh(t*), and zero bulk floor in the stationary comparison. The original orbit is unchanged: a=floor(√T), b=4T, floor 1/T, every fixed positive threshold. Bias is fixed independently of p in a compact admissible interval, and must recover the true unbiased endpoint at bias zero. Use actual stationary rows, including their changed signs; separate finite checks and abstract controls from the prime-uniform claim. Do not start the ordered nonzero-frequency Jacobi phase. For a shared starting family, W_h=δ K U_h+h e₀, (U_h)_bulk=|W_h| and (U_h)_0²=(W_h)_0²+4−h² for fixed |h|<2 (positive root product 1−h²/4); use h=0 and h fixed, or symmetric ±h with stated reasons. This is a test model, not a proved useful bias. State the exact amplitude being paired with K e₀, isolate trivial root drift/scaling, and calibrate any proposed o(T^(-1/2)) estimate.",
+      "if_yes": "Prove a prime-specific gain for the actual weight and identify what it yields when combined with the algebraic reduction.",
+      "if_no": "Give a rigorous obstruction to the proposed prime shortcut or cancellation, and delimit its scope; keep R250 as the fallback.",
+      "if_inconclusive": "Identify the exact remaining signed weighted prime sum and which trivial or finite bounds fail to meet its scale; do not credit a new asymptotic.",
+      "inputs": [
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-mixed-boundary-deficit-250.md",
+          "sha256": "f15c7bc80ae0c8d8eac56c8f6fea9e58042fc9a51608bbe6e3e7b45499fc651f"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-independent-audit-250.md",
+          "sha256": "18221a3257065401cd6f9cc8df63141d75daa9de95aa19c0694f971daedd7d00"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:fixed-bias-antisymmetric-root",
+      "statement": "At fixed real marked bias and compensating positive root product at t*=log(4T+1)/2, isolate the same bias-normalized antisymmetric root-column residual of the two actual stationary rows (switches allowed) and determine if it is prime-uniform o(T^(-1/2)) at the root-increment normalization, or at the proved equivalent rescaled size. Its implication for the original tail must be shown, not presumed.",
+      "calls": [
+        "fixed-bias-root-identity",
+        "prime-biased-root-column"
+      ]
+    }
+  ]
+}

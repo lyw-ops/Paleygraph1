@@ -1,0 +1,58 @@
+{
+  "round": 254,
+  "accepted_at_utc": "2026-11-29T05:55:36.277348+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a225d7-d8a5-7f21-9d1d-12a05a30acd4 following independent GPT zero-tool blind assessment and mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-253-acceptance.json",
+  "previous_sha256": "7868520ad6a5c0ce5cf48f1a4032cef2cd1faf5504534772bed56b7d7ae0f472",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-253.json",
+    "sha256": "cd6826e52f2fd25fe288cee367367535d9a81bd9b4e3609d0b93ce126bd97d26"
+  },
+  "proof_scope": [
+    "For primes p≡1 (mod 4), fix η>0, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and I={a+1,…,b−1}. Start both orbits at zero with marked weight one. The warm bulk weight is 1/(nT) and the cold bulk weight is zero. In unscaled counting units H is the bulk norm of (−z_b^0−|z_a^0|−Σ_I A_{+,t}−ηd/√n)_+ with the genuine warm activations, and v is its normalization, zero when H=0. The audited endpoint projection, eventually harmless mark and O(n^(1/6) log(2+T)) bulk error in divided scaled units give the inherited same-threshold equivalence among H=o(T^(1/4)), the undivided scaled D2 squared tail nH²=o(n^(7/6)), and the original spectrum squared tail o(√n).",
+    "With S=supp v, F_o=Sᶜ∖{0}, u_b=(I−J)v and u_t the actual warm adjoint, the exact loss controls the bulk source. The two marked identities reproduce the same whole source after O(log²(2+T)) Abel errors. Let B=⟨z_a^0,u_{a+1}⟩+⟨|z_a^0|,v⟩, D=ηd‖v‖₁/√n and C_v=Σ_I⟨A_{+,t},v⟩. For k=Ke₀, h=Ku_{t+1}, θ_t=A_{−,t}(0) and ϑ_t=A_{+,t}(0), X_F=2Σ_I θ_t⟨1_F k,(A_{+,t}/φ_t)h⟩ and Y_F=−2Σ_I ϑ_t⟨1_F k,(A_{−,t}/φ_t)h⟩. After the mark and errors, the coupled signed requirement is [−B−D−C_v−X_S−X_{F_o}]_+=o(T^(1/4)), or use both Y terms with the same C_v. The weak signed inside summands, where the respective unscaled activation is at most λ/√(nT), cost O_η(λ) in absolute sum. At λ=T^(1/8) they can be dropped at subcritical cost. All of C_v is retained.",
+    "The signed exterior in each representation is a pairing of the actual time-weighted adjoint row with the corresponding Legendre sector and the inside-mask subtraction, up to O_η(log²(2+T)). Reused R218 arithmetic pays for balanced block means and any M≤p^(1/8−δ) selected Haar details for fixed 0<δ<1/8. The surviving detail sum has no established sign bound. On the original charged range I, the separately audited post-dispatch supplement replaces the external soft weights by sign indicators on the bulk set |z_t(i)|≥L/√(nT), at absolute cost O(√T/L) per representation. At L=T^(1/4+ε) with 0<ε<1/4, the remaining band is |√n z_t(i)|<T^(−1/4+ε). The true recurrence, hard-indicator contribution and full occupation remain in the estimate.",
+    "For the genuine five-cell Walsh reflection with n=2m², m a power of two tending to infinity, and the same floors and window, fix 0<η<γ=√2−1. Eventually the receiver is uniform on the nonroot distinguished axis. Its inside plus contribution is subcritical, X_{F_o}=−(γ+o(1))d/√(2m), and (−X_{F_o})_+/T^(1/4)→4γ·2^(−1/4). The opposite inside is Y_S=−(2+o(1))d/√m, and Y_{F_o}=(2−γ/√2+o(1))d/√m. This obstructs a model-uniform isolated plus exterior saving. The reflection gives no prime counterexample. The opposite exterior alone already has subcritical negative part in this model despite failure of the full bound.",
+    "Both original checker commands replayed byte-identically in the real checkout. The archived audit reproduces the Walsh checker inside the isolated package with a fail-if-called shim for an unused smoothing import. Its separate dense pass at p=5,53,997 and η=.005,.1 verifies endpoint and marked identities, the actual warm telescope, both sector formulas, and the absolute exterior deletion bound at L=T^(3/8). Both archived audit commands were replayed from their saved code. The numerical evidence uses double precision. The single research lane and the later intentional independent review are documented in the shared-obligation closeout."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The Walsh obstruction rules out proving the isolated plus-exterior bound solely from properties shared with that model. On primes, its negative-part rate is still open. Even that isolated rate would also require control of the negative part of B+D+C_v+X_S to prove the coupled criterion, and the coupled tail is not known to imply it. Switching source signs changes both paired terms.",
+    "The all-prime coupled signed D2 estimate and the ordinary Lovász theta limit remain open. The R250 actual two-sided spectral-window estimate, equivalent to the R252 finite-bias measurement and sufficient for the first tail, also remains open. Ordered nonzero-frequency Jacobi pairing is pending."
+  ],
+  "main_ranked_closeout": [
+    "Retain the original D2 hinge and its coupled warm-adjoint expression. Reopen a direct study only with a distinct prime-specific estimate that controls the actual weighted operator, or a signed inequality comparing the genuine exterior with B+D+C_v+X_S at the same fixed-threshold scale. This audit identifies no such estimate ready for a new call.",
+    "Retain the R250 true two-sided spectral window as the sufficient backup, with the R252 finite-bias scalar as an equivalent measurement. Seek a concrete arithmetic mechanism on the actual operator before another assignment. Ordered Jacobi pairing stays pending."
+  ],
+  "proof_and_code_sha256": {
+    "coordination/drafts/round-254-blind-assessment.md": "098a208a798fde4324034cb59fac3cd95660e8738ac890e0b7f696a9716c3357",
+    "coordination/drafts/round-254-closeout-assessment.json": "6ecf95bf8a827440d1662fa970adeccc18fa232b3f81c1b10041d14195d09fad",
+    "coordination/drafts/round-254-dependency-assessment.json": "2ee9b79ed53aeecbb31b6ea80a8ab9fbcdaf1edaab581397400f33bcd1e9e124",
+    "coordination/drafts/round-254-positive-floor-adjoint-transfer.md": "bc25a3faa4678161a1d428553c6a4eee57b26c8ed50f517442fa6276cd7bfe70",
+    "coordination/drafts/round-254-soft-sign-supplement.md": "c01e5d4ca590416d0b62d4574f03fde2a0e381448e74a97c55ed9939fffdd108",
+    "coordination/missions/round-254/positive-floor-adjoint-credit.brief.md": "ea0c268695e08637a6c43606ce4606087a2b90e51b0345b4534953fb62d8ec39",
+    "coordination/missions/round-254/positive-floor-adjoint-credit.md": "b97f55b0a7a6fc2fd1b20d27481baf93330f37c3c6e33954ac9c7fc8fd0a4b47",
+    "coordination/roadmaps/delayed-window-signed-sector-check.py": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b",
+    "coordination/roadmaps/delayed-window-signed-sector-obstruction.md": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366",
+    "coordination/round-254-inflight.json": "6b81872bde23db7f88b0224691713401a4fdc6e48829b58fbb3f943f64235ec3",
+    "coordination/shared-obligations/round-254-after.json": "be589720742753c368b82cc1baa021073885c44e9473fd3b132e03d1b32e59c7",
+    "coordination/shared-obligations/round-254-before.json": "6f8965e20413cda2a07558dfeaf2b04dbe8576067ef43b725d25ddd38ad8335b",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-credited-terminal-adjoint-253.md": "4556f43397ef0fac4a03132d5eb9123d17935264b826316798fdb10838a8cc5e",
+    "research/gpt-delayed-window-tail-prime-input-218.md": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f",
+    "research/gpt-independent-audit-253.md": "1fdd84147ed823bfa3a7db5f01c86c0738973dc3b64475575391c2cd5b8b89f7",
+    "research/gpt-independent-audit-254.md": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-positive-floor-adjoint-credit-254.md": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c",
+    "research/gpt-prime-mixed-boundary-saturation-250.md": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5",
+    "research/gpt-uniform-mean-forcing-transfer-252.md": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0",
+    "research/paley-218-tail-scaling-run.py": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c",
+    "research/paley-254-positive-floor-adjoint-credit-check.py": "33e88fe7106d22bc356f17eb39426a55eabce4275600d160a43924fff25c3da9",
+    "research/round-218-acceptance.json": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561",
+    "research/round-250-acceptance.json": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d",
+    "research/round-252-acceptance.json": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a"
+  }
+}

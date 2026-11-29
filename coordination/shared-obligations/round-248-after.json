@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "comparison": "Both reports use the actual hard t_* marked Schur gap with the same two defect columns and regularization. The transfer checks endpoint energy; the arithmetic lane gives a signed equivalent, high input removal and a scoped relaxation.",
+  "groups": [
+    {
+      "id": "cand:hard-root-schur-gap",
+      "routes": [
+        "r248/hard-root-schur-reduction",
+        "r248/prime-hard-root-gap"
+      ],
+      "classification": "recognized",
+      "math_evidence": "The reduction report (5) and arithmetic report (7) connect to the same σ_z at z=(1−δ)^2 on the actual hard mask. The prime lower bound remains open.",
+      "prior_evidence": "The shared candidate and both call IDs are bound in the before snapshot taken ahead of actual launch.",
+      "dispatch_effect": "same",
+      "effect_reason": "The split between transfer and arithmetic consequences is substantive and avoids duplicating the proof of a shared sufficient estimate."
+    }
+  ],
+  "dispatch": "coordination/round-248-inflight.json",
+  "launched_at_utc": "2026-11-28T22:25:10.804381Z",
+  "launched_calls": [
+    "hard-root-schur-reduction",
+    "prime-hard-root-gap"
+  ],
+  "before_sha256": "27539751ba4032922adb609eb292d37eaa8793dc7243e96a19ffc38bdb2e361b"
+}

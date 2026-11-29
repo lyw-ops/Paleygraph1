@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "round": 237,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-236-acceptance.json",
+      "sha256": "5c426115f32ddbea7a259a1c61a6b00b9efc2703146228567703fe3099e9b1f7"
+    },
+    "current": {
+      "path": "research/round-237-acceptance.json",
+      "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Same-sign transfer on the true smoothed amplitude bands",
+      "effect": "reformulated",
+      "before": "R236 reduced the genuine smoothed drift to a weighted middle-band Jacobi quadratic.",
+      "after": "R237 removes the upper self and upper–central pairings. Surviving mixed weight requires the lowest middle support and a large distinct-center fourth sum.",
+      "remaining": "Use the two true positive-floor factors to distinguish same-sign lower contributions from opposite-sign contributions. Quantify the remaining arithmetic bound required for the first tail.",
+      "evidence": [
+        {
+          "path": "research/gpt-middle-band-bilinear-237.md",
+          "sha256": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf"
+        },
+        {
+          "path": "research/gpt-independent-audit-237.md",
+          "sha256": "9b59c6faa218ec6826120d77f4edf77ca9ae50e7cb20b6090bb2d8bf077a401b"
+        },
+        {
+          "path": "research/round-237-acceptance.json",
+          "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, every fixed η>0, prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-237-acceptance.json",
+          "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The genuine positive-floor factors have small forbidden-sector components at every width. Splitting the trimmed amplitude rows by physical sign may force a much more specific same-sign transfer than the absolute fourth-moment test alone.",
+  "next_calls": [
+    {
+      "id": "same-sign-amplitude-transfer",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Do the two genuine damped factors force upper-middle energy to be received from the lowest retained piece of the same physical sign, while the opposite-sign mixed pairing is negligible? Prove the quantitative transfer or give its exact scope and derive a consequence for the remaining Jacobi estimate.",
+      "why_now": "The high and central terms have a uniform moment saving by R237. The live factor A_s has forbidden Fourier norm O(r√E), and on its own bulk sign it differs from the positive activation by at most a floor-size error.",
+      "scope": "True smoothed stationary states on the R237 widths, eligible primes, genuine transferable floors and critical-or-larger energies up to O(T). Keep the actual R237 cuts and sign selection, counting norms and fixed cutoff ordering. First credited tail only.",
+      "if_yes": "State the amount of unavoidable same-sign lower energy, the shape at near equality, and the signed term that remains open.",
+      "if_no": "Give the exact floor, sector, or omitted-tail error preventing such a transfer.",
+      "if_inconclusive": "Prove a rigorously scoped same-sign reduction and identify what prevents the full conclusion.",
+      "inputs": [
+        {
+          "path": "research/gpt-middle-band-bilinear-237.md",
+          "sha256": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-237-acceptance.json",
+          "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "round": 226,
+  "accepted_at_utc": "2026-11-28T19:07:27.264998+00:00",
+  "previous": "research/round-225-acceptance.json",
+  "previous_sha256": "e1bf98c3ee2c89ecf2800e376803e1bba9ec1b307e62b5e8c0f1f343d0803e33",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-225.json",
+    "sha256": "e338b4baef5cae42c02ce955a9aa2d9c20c987994b63980b399e5efc07d69714"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after isolated mathematical review. Not human acceptance or formal certification.",
+  "proof_and_code_sha256": {
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073",
+    "research/gpt-independent-audit-226.md": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc",
+    "research/codex-dense-projected-representation-226.md": "09d2f793ce96690d6359cffcad6c0dc4de648391278022f809d62853c44afa60",
+    "coordination/round-226-inflight.json": "5295d16ac1c481185d24f9f9667b7287fe89c79f2f28a30cac3156c2e19803b9",
+    "coordination/shared-obligations/round-226-after.json": "1836a290c03862109949004c977d2778a9cdf34293ef09690b0498ef7042b18b"
+  },
+  "proof_scope": [
+    "For actual fixed-offset opposite positive rows in eligible primes, the nonnegative linear projected-translate trial with at most (log p)/12 shifts has mark at most 5/(4√2)+o(1), uniformly over real signed coefficients and adaptive shifts. This gives a fixed positive leakage obstruction on an endpoint sign r_σ≥1. A sparse signed trial with mark ≥15/16 also needs positive normalized padding exceeding the target T^(−1/2) budget.",
+    "Without a sparsity constraint, a nonnegative trial at mark ≥15/16 requires coefficient variation Ω((m_d+n^(−1/2))^−1). In the fast-vanishing branch this becomes Ω(√n), and the reviewed geometric representation attains that order for each already feasible row without bounding the output energy or leakage. Exact arguments only; no numerical replay."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The tested sparse projected-translate construction cannot solve the leakage budget on both signs. Large coefficient variation alone is not a dense obstruction.",
+    "The actual low-energy, low-leakage cone construction and the cap E_d=O_d(T) remain open. The stronger S⁻, first credited fixed-threshold tail, and the theta target remain open. The ordered Jacobi pairing has not been assigned."
+  ],
+  "main_ranked_closeout": [
+    "Reassess the two surviving first-estimate options: a genuinely constructive low-leakage positive trial beyond sparse projected translates, or a route avoiding the uncapped endpoints through the archived damped positive activation criterion. Do not reissue a sparse trial or attempt a total-variation-only dense obstruction.",
+    "Any new constructive mission must record a concrete arithmetic mechanism beyond the current auxiliary formulations. Retain the original credited estimate and second-estimate ordering."
+  ]
+}

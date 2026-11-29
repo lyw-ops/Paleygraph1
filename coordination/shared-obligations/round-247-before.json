@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T22:15:19.546248Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-246.json#next_calls",
+  "coordinator_sha256": "5ded88d3998a63341b7dd50123d34bfff418f4bc97704084f2427aaca16fd1d3",
+  "call_ids": [
+    "finite-secant-root-reduction",
+    "secant-root-prime-estimate"
+  ],
+  "routes": {
+    "r247/finite-secant-root-reduction": {
+      "question": "Can the normalized scalar increment be compared to a positive finite-difference norm, and its actual secant response reduced to two resolvents applied only to the marked column on a short fixed partition?",
+      "scope": "Real counting norms, genuine τ=T^−2 fixed positive stationary floor, eligible primes, I=[t_*−1/16,t_*] split into finitely many equal intervals of small fixed width. State and prove the harmonic loss and any absorption constants. The analytic floor is distinct from the original orbit.",
+      "remaining": "Bound the scalar through eligible primes. Test an exact weighted two-state norm and its reduction to a marked-column response on an explicit positive floor."
+    },
+    "r247/secant-root-prime-estimate": {
+      "question": "Can the actual secant rooted two-resolvent response be bounded below the critical scale through eligible primes by exploiting its real diagonal, the true forcing, and Paley structure?",
+      "scope": "Genuine fixed τ=T^−2 at actual adjacent endpoints of a sufficiently fine fixed partition of I. Target the candidate directly. Distinguish the root forcing bound, real symmetric pencil reformulations, prime estimates and abstract obstructions. No artificial change of masks or ordered pairing.",
+      "remaining": "Bound the scalar through eligible primes. Test an exact weighted two-state norm and its reduction to a marked-column response on an explicit positive floor."
+    }
+  },
+  "candidate_ids_by_call": {
+    "finite-secant-root-reduction": [
+      "cand:stationary-secant-rooted-response"
+    ],
+    "secant-root-prime-estimate": [
+      "cand:stationary-secant-rooted-response"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:stationary-secant-rooted-response",
+      "statement": "For τ=T^(−2) on the actual stationary family, split I into a fixed sufficiently fine equal partition. On each edge s<t define D=diag((w_t+w_s)/(u_t+u_s)), R_v=(I−δ_v K D)^(−1) for v=s,t and W=I+r_*^(−1)(I−D²). Test sum_edges ||R_t R_s K e_0||_W²=o(T^(3/2)) through eligible primes. One call tests the transfer and the other the arithmetic estimate.",
+      "routes": [
+        "r247/finite-secant-root-reduction",
+        "r247/secant-root-prime-estimate"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both calls share cand:stationary-secant-rooted-response. One verifies the actual two-state comparison and absorbing bulk error, the other seeks the prime-uniform rooted estimate. The proof of the reduction and the arithmetic proof are distinct."
+}

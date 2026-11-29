@@ -1,0 +1,60 @@
+{
+  "round": 266,
+  "accepted_at_utc": "2026-11-29T12:34:27.617617+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22733-2191-7132-865b-3db344d6f283 after separate GPT zero-tool blind comparison and a mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-265-acceptance.json",
+  "previous_sha256": "6eb884948187fa97dc77e4ba252e5cb4aa4f6468b035168aea6fe40e133cd774",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-265.json",
+    "sha256": "2d6cb0b19043576ff40619acc1a1f12ff73d885838f862372ec646925b2247a5"
+  },
+  "proof_scope": [
+    "For fixed η>0 through primes p≡1 mod 4 use n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), l=a+1, b=4T, s=3T, d=b−a, m=d−1, and I={l,…,b−1}. Keep the two genuine zero-start orbits with unit mark, cold bulk floor zero, warm bulk floor 1/(nT), and actual terminal slope M_b (minus at bulk ties by inversion atom). For c_t=(z_t+φ^warm(z_t))/2 and θ=ηd/√n, the bulk hinge is g=[−x_b−|x_a|−Σ_I c_t−θ]_+, g_0=0, v=g/||g|| when positive and zero otherwise, w=Pv. Retain Z=θ||v||₁+Σ_I⟨c_t,v⟩+⟨x_l+|x_a|,v⟩ and signed E_v=Σ_I⟨δ_t−δ_b,v⟩ for actual outgoing δ_b=x_(b+1)−x_b. With C=KPM_bP, Λ=K(I−C)^2 on the centered space, smooth L_t=t²/(Λ²+t²I), A=(I+C)/2, u=δ_s and δ_b=A^T u+Y, retain the true central annulus A_c=−m Σ_{i∈J_T}2^(−T)binom(T,i)⟨C^i K L_τ K u,L_τ(I−L_ρ)w⟩, τ=G/√T, G=log(2+T), J_T={0≤i≤T:|i−T/2|≤√(T log T)}. The exact matching complementary score is Y_s=−m⟨Y,(I−L_ρ)w⟩. Include the original signed prefix and any unpaid marked or bulk activity. The exact decomposition holds for all visits, with the inherited rectangle hypotheses required for its first-rectangle interpretation.",
+    "On the full space put Q=K+jjᵀ, D the binary mask with D(0)=1, L_0=Q−D, y=PDj, q=Pe₀, and V=[j,y,q,L_0Qy,L_0Qq]. The exact perturbation to Λ₀=L_0QL_0 is VΓ₀Vᵀ. With R₀=(Λ₀−iρI)^−1 and H_G=Im(VᵀR₀V), the inverse is normalized on (ker V)^⊥ using U=√ρ R₀V H_G^−1/2. On ran Γ for Γ=H_G^1/2 Γ₀ H_G^1/2 the real B=Γ_ran^−1+JΘJ gives K_s=J(B+iI_ran)^−1J, with J the range projector, Θ=H_G^−1/2 Re(VᵀR₀V) H_G^−1/2. The exact difference is ρ(R−R₀)=−U K_s Uᵀ, with bilinear transpose and zero correction at rank zero. Put h=PM_bj, μ=⟨j,φ^0(x_b)⟩/2, c_M=jᵀM_bj, h′=h−(1−c_M)j and α=jᵀv. The mean carries the explicit term mμ(1−c_M)α and a binary h′ baseline O(mμ√ρ). Project the exterior vectors Uᵀh′ and Uᵀv onto 0<H_G≤γ at cost O(T^(1/4)/G), preserving the entire small inverse. The separate cutoff F=1_[−b*,b*](B) inside the inverse has the same price. Critical energy uses (ρ,ρ₀,γ,b*)=(T^−2 G^−2,T^−3 G^−4,T^(3/2) G²,T^(3/4)G); growing energy √T≪E_b≤8T uses (T^(−5/2) G^−2,T^(−7/2) G^−4,T^(3/2) G⁴,T^(7/8)G). For the larger branch the same-cold-floor dyadic lag bound supplies μ=O(G), and the energy law gives μ=O(T^(1/8)) for the inherited inverse-tail cutoff.",
+    "On genuine primes the isolated quadratic marked coefficient is d*=s₀²qᵀQq=−s₀²/n with s₀=1−M_b(0). Remove exactly d*qqᵀ from the pencil while retaining its other coefficients. With fixed U, equality of operator norms for the normalized inverse difference transfers the rank-one bound to every exterior pairing. The true terminal defect, the outgoing centered contraction, and ε^−1=O(G) for ε=√(1−M_b(0)²) give ||Rq||≪ε^−1 ρ^−3/4. The quadratic deletion costs O(T^−1 G³) at critical energy and O(T^−3/4 G⁴) at growing energy, with both original projections kept fixed. The accepted scope covers this operator bound and the identified coefficient. The two linear marked couplings and their interaction with the inverse and annulus remain.",
+    "For the fixed columns there are at most two Gram eigenvalues above one. On the active coefficient space, let E=ran(J D_g) for exterior projection D_g and D′=ran Γ⊖E, so dim D′≤2. For A_E=B_EE+iI_E, A_D=B_D′D′+iI_D′ and W_c=B_ED′, the exterior restriction of the exact inverse is (A_E−W_c A_D^−1 W_cᵀ)^−1. Its difference from A_E^−1 is A_E^−1 W_c (A_D−W_cᵀ A_E^−1 W_c)^−1 W_cᵀ A_E^−1. The middle inverse contracts and its signed tested effect remains open. With fixed η=119/1000 at p=53 and 181 under the critical-radius prescription, strictly negative visits on the actual hinge support and the full original finite ledger, exterior restriction with the full B cutoff gives excess about +0.51832900 and +0.09449418. Compressing B first and then applying the same inverse cutoff gives −1.17209162 and −1.13605519. The finite wrong sign also occurs without the inverse-tail cutoff. Compressing the coefficient before forming B is a distinct shortcut with positive excess in these rows. Both finite primes retain activity and both finite remainder terms; the enclosures establish only a finite obstruction for the specified substitutions. The independent 640-bit Arb check reconstructs both actual orbits and both activity streams and evaluates the Schur block in an explicit orthogonal basis. The singular-support binary64 check has rank-three Gram and rank-two correction with noncommuting support projectors. Its scope is an algebraic diagnostic.",
+    "Use A_c+mμ(1−c_M)α−mμ Im[x_Lᵀ F K_s^∘ F z_L]+Y_s−Z−E_v with x_L=D_g Uᵀh′, z_L=D_g Uᵀv and K_s^∘ the normalized inverse after the quadratic deletion, using the original F. Its positive part must be o(T^(1/4)) at the branch radii. At critical fixed η, first test honest empty visits and a norm or matching smooth scalar activity payment. Any unpaid Y_s remains signed. Both critical and growing energy branches and the ordinary prime theta limit remain open. Small E_b=o(√T) follows from H≤√E_b."
+  ],
+  "failed_paths_and_open_bounds": [
+    "For the fixed columns there are at most two Gram eigenvalues above one. On the active coefficient space, let E=ran(J D_g) for exterior projection D_g and D′=ran Γ⊖E, so dim D′≤2. For A_E=B_EE+iI_E, A_D=B_D′D′+iI_D′ and W_c=B_ED′, the exterior restriction of the exact inverse is (A_E−W_c A_D^−1 W_cᵀ)^−1. Its difference from A_E^−1 is A_E^−1 W_c (A_D−W_cᵀ A_E^−1 W_c)^−1 W_cᵀ A_E^−1. The middle inverse contracts and its signed tested effect remains open. With fixed η=119/1000 at p=53 and 181 under the critical-radius prescription, strictly negative visits on the actual hinge support and the full original finite ledger, exterior restriction with the full B cutoff gives excess about +0.51832900 and +0.09449418. Compressing B first and then applying the same inverse cutoff gives −1.17209162 and −1.13605519. The finite wrong sign also occurs without the inverse-tail cutoff. Compressing the coefficient before forming B is a distinct shortcut with positive excess in these rows. Both finite primes retain activity and both finite remainder terms; the enclosures establish only a finite obstruction for the specified substitutions. The independent 640-bit Arb check reconstructs both actual orbits and both activity streams and evaluates the Schur block in an explicit orthogonal basis. The singular-support binary64 check has rank-three Gram and rank-two correction with noncommuting support projectors. Its scope is an algebraic diagnostic.",
+    "Use A_c+mμ(1−c_M)α−mμ Im[x_Lᵀ F K_s^∘ F z_L]+Y_s−Z−E_v with x_L=D_g Uᵀh′, z_L=D_g Uᵀv and K_s^∘ the normalized inverse after the quadratic deletion, using the original F. Its positive part must be o(T^(1/4)) at the branch radii. At critical fixed η, first test honest empty visits and a norm or matching smooth scalar activity payment. Any unpaid Y_s remains signed. Both critical and growing energy branches and the ordinary prime theta limit remain open. Small E_b=o(√T) follows from H≤√E_b."
+  ],
+  "main_ranked_closeout": [
+    "Hold after the exterior Gram price, the prime quadratic deletion and the finite compression obstruction.",
+    "On the genuine prime critical subclass with honest empty visits and paid matching smooth activity, test −mμ Im[x_Eᵀ S_W z_E] ≤ Z+E_v−A_c−mμ(1−c_M)α−M₀′+mμ Im[x_Eᵀ A_E^−1 z_E]−Y_s+o(T^(1/4)), where x_E=J x_L, z_E=J z_L and S_W=A_E^−1 W_c (A_D−W_cᵀ A_E^−1 W_c)^−1 W_cᵀ A_E^−1. Use the actual full inverse and its two exterior tests. A matching payment absorbs Y_s, and otherwise its signed contribution remains. The established inverse-tail and quadratic prices compare the full and doubly cut formulations. A uniform upper bound settles the qualifying first-tail subcase, and a positive normalized limsup of the full excess violates it there. The candidate stays on hold."
+  ],
+  "proof_and_code_sha256": {
+    "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+    "coordination/checkpoints/round-265.md": "fcb2695d9ff7f48741ffdfaf560e02da4f5780746dd8993bbaadc9301e9a89b3",
+    "coordination/drafts/round-265-five-terminal-boundary-columns.md": "2836e9f5ea120c9c23345b82d0e491aa84d206e9195f14639222ba4e52057b42",
+    "coordination/drafts/round-265-hold-before-gram-resonant-weights.json": "7a2b119e01eedc4ec9b33da99d449aa8dd47b02a4c3e80bf64602e0fdce9597c",
+    "coordination/drafts/round-266-blind-assessment.md": "e02caa98febc5a7f244a8bb4686b3f14edacb8bb6aa4f1a5264565c72ab160b8",
+    "coordination/drafts/round-266-closeout-assessment.json": "c887ec77ce3553ce852a58c11e2db175eebfca0ae8ef25deda6d20a6f75e33dc",
+    "coordination/drafts/round-266-dependency-assessment.json": "512f075863f5f9548653ea3f154f87998cc4dd325108826c7f50563cb1e3e75a",
+    "coordination/drafts/round-266-gram-resonant-weights.md": "f7d58c7c34c62503995247a374bfc91b11a7a6b3e58c58dc5ce6c3914132e732",
+    "coordination/missions/round-266/gram-resonant-weights.brief.md": "948efc6004c61207b6cdde7df56b8f7667216169233bdbfc0a37b7b2c1637bad",
+    "coordination/missions/round-266/gram-resonant-weights.md": "c43449e3ce7725dbfa43177c7d93e1cd27b58ac0ec2171221140961cc47ce482",
+    "coordination/round-265.json": "2d6cb0b19043576ff40619acc1a1f12ff73d885838f862372ec646925b2247a5",
+    "coordination/round-266-inflight.json": "49e2a8f0c94ccabbcf2b1521245aefc93b6fbfcec21af18774b9ae995d90d846",
+    "coordination/shared-obligations/round-266-after.json": "445dedb8051ff469ad29752199d04a72d2ad5854195fe2a902a637cdfe326d27",
+    "coordination/shared-obligations/round-266-before.json": "9af727617534a1948835e0ca587fdedcc4a854ac6a439a98107c782c2fd47e0d",
+    "docs/WORKFLOW.md": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-gram-resonant-weights-266.md": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0",
+    "research/gpt-independent-audit-259.md": "7ef358c362917a121f1b4a847a0b295a44f4b114cc1b06b486b4c3e0449201c3",
+    "research/gpt-independent-audit-264.md": "f5f3c0b00464dd9958aa9a0af98631d4332edbdb34bfdc26b529a6f575c6a76c",
+    "research/gpt-independent-audit-265.md": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967",
+    "research/gpt-independent-audit-266.md": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b",
+    "research/gpt-smooth-mean-rank-correction-265.md": "ee25e9bc1a934b02de295e232ad109992012dcf7ec0c3e47a84da77ba3b7fce4",
+    "research/paley-265-smooth-mean-rank-correction-check.py": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e",
+    "research/paley-265-smooth-mean-rank-correction-prime.jsonl": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746",
+    "research/paley-266-gram-resonant-weights-check.py": "6df38456b0c9bb84ab8115e626124662c12c8263ea3fcc4ec326bdf9007da343",
+    "research/paley-266-gram-resonant-weights-prime.jsonl": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc",
+    "research/round-259-acceptance.json": "c38b186e177c6d82bff7a3cb6624a0ccd0473becb3f392c3e9b1925eada3fa45",
+    "research/round-264-acceptance.json": "7abce0448d464d596934f859917d6d43c0c44234ad863adaf66dadc759b8466f"
+  }
+}

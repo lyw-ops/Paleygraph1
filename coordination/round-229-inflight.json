@@ -1,0 +1,51 @@
+{
+  "round": 229,
+  "dispatch_status": "canonical-factor research and independent mathematical review completed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-228.json",
+    "sha256": "3afa935dd277eed4fdc8e647d6e260f3b3c8f058c8d9545dc6f02e6c6662ddc7"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-228-acceptance.json",
+    "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-229-before.json",
+    "sha256": "a2e3796bfa73be36ef1fa64e5de2de6eb8bd9d063f8059bcc7c71cdc947e2959"
+  },
+  "lanes": [
+    {
+      "call_id": "canonical-factor-autocorrelation",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-229/canonical-factor-autocorrelation.md",
+        "sha256": "a77a8dd37328fb8f2af06c88516a8047728009095d70c0e33dd5c38909302ae2"
+      },
+      "brief": {
+        "path": "coordination/missions/round-229/canonical-factor-autocorrelation.brief.md",
+        "sha256": "ebbf6358901b4a89a2e18f35222bfe80b0fc12bef5ab97aa78e26000a6610e76"
+      },
+      "output": "research/gpt-canonical-factor-autocorrelation-229.md",
+      "status": "complete with independent mathematical review",
+      "execution": "/root/r229_canonical_factors",
+      "started_utc_epoch": 1795894073.577282,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "research_note": {
+        "path": "research/gpt-canonical-factor-autocorrelation-229.md",
+        "sha256": "6f7cc58a0270b628530fab474c00d76f7b62df159efbad0bf60c9f6913d61ec1"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r227_damped_audit",
+    "audit": {
+      "path": "research/gpt-independent-audit-229.md",
+      "sha256": "e300b608fa718d5800d2f503b6832bbd22b3b7c3588d89e45258a1334f319b69"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-229-after.json",
+    "sha256": "5dcdc6ef8d1b212e602ced713ef426aa1d25aaa0eb2dc43ef1d0ace15137e4ba"
+  }
+}

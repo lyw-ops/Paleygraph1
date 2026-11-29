@@ -1,0 +1,52 @@
+{
+  "round": 224,
+  "dispatch_status": "one lane completed; independent scoped review passed; no prime energy cap",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-223.json",
+    "sha256": "b2cd75101d829206d4daa7a1c646b1f02d0daa1bf4afff13e7c5b5dce25d3bcb"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-223-acceptance.json",
+    "sha256": "d0c2e4e246ad44140ec08a0b02c8acfb4c3e3c35468e8e13caacd80e2a31eec3"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-224-before.json",
+    "sha256": "57d0ca16a55587216e3e422e6047b0c25b4ef0901809e14e85076a3c70f148c9"
+  },
+  "lanes": [
+    {
+      "call_id": "masked-two-step",
+      "candidate_id": "cand:static-signed-defect",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-224/masked-two-step.md",
+        "sha256": "fdf0a515de234857388b3dae924e28254acabb12f5e9201c037ec86acf26fc47"
+      },
+      "brief": {
+        "path": "coordination/missions/round-224/masked-two-step.brief.md",
+        "sha256": "6fd85be3b214bb1f2279374d4b83ff0f3263a62f68c1418cd5ae9cf318797fc5"
+      },
+      "output": "research/gpt-masked-two-step-224.md",
+      "status": "research complete; isolated mathematical review passed",
+      "execution": "/root/r224_masked_two_step",
+      "started_utc_epoch": 1795891370.326445,
+      "timestamp_scope": "first coordinator record after returned launch; exact tool time was not exposed",
+      "research_note": {
+        "path": "research/gpt-masked-two-step-224.md",
+        "sha256": "09153050d9e5f21374a43dc4b557fdc592075177adbb71403fb5d3cb8a29abdb"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r222_independent_review",
+    "audit": {
+      "path": "research/gpt-independent-audit-224.md",
+      "sha256": "17fdf2e9fe417bf4f5c29967b4154782a18f75741600f601793915ea228e919e"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-224-after.json",
+    "sha256": "d3a9fb0ba99b3fb9bbefbd33dd3f83763cd3eb7eacadfbb8bf8e4f1d09a08e41"
+  }
+}

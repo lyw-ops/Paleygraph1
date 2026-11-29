@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "round": 249,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-248-acceptance.json",
+      "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+    },
+    "current": {
+      "path": "research/round-249-acceptance.json",
+      "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+    }
+  },
+  "changes": [
+    {
+      "id": "frozen-actual-response",
+      "route": "Signed marked and constant boundary response",
+      "effect": "reformulated",
+      "before": "R248 gave the marked Schur gap and an equivalent signed low-root pairing.",
+      "after": "R249 places the same response in two reciprocal positive boundary inverses and in an exact signed effective matrix C_eta.",
+      "remaining": "Test whether the single actual mixed entry C_12 at the special scale isolates the full critical deficit, and prove the resulting prime-uniform bound or retain its exact obstacle.",
+      "evidence": [
+        {
+          "path": "research/gpt-frozen-pair-boundary-identity-249.md",
+          "sha256": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956"
+        },
+        {
+          "path": "research/gpt-prime-frozen-boundary-bound-249.md",
+          "sha256": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/round-249-acceptance.json",
+          "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+        }
+      ]
+    },
+    {
+      "id": "canonical-boundary-trial",
+      "route": "Actual trace in the positive sector trial",
+      "effect": "new_obstruction",
+      "before": "Optimizing the bulk of the canonical projected factors might yield a strict leading-order saving.",
+      "after": "R249 computes the canonical trace cost up to O(r²) and proves that bulk optimization at that trace cannot give the critical saving.",
+      "remaining": "Find an arithmetic argument for the actual response or a definitively new affordable boundary trace. Keep exact kernel results distinct from the regularized estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-frozen-boundary-bound-249.md",
+          "sha256": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef"
+        },
+        {
+          "path": "research/gpt-frozen-pair-boundary-identity-249.md",
+          "sha256": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956"
+        },
+        {
+          "path": "research/round-249-acceptance.json",
+          "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original first credited negative tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "Prove the original unscaled o(n^(7/6)) first credited tail for each fixed threshold with a=floor(√T), b=4T and original floor 1/T through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-249-acceptance.json",
+          "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "At the exact canonical half-regularization the mixed effective entry appears to measure the full defect on a smaller scalar scale. It is a real signed first-resolvent pairing of the true marked column and the actual sign-weighted mean.",
+  "next_calls": [
+    {
+      "id": "mixed-boundary-deficit",
+      "priority": 1,
+      "change_id": "frozen-actual-response",
+      "question": "Does the actual mixed effective entry satisfy 1−(C_eta0)_12≍r² E(1+E), giving equivalent signed and positive-root scalar tests for the endpoint energy?",
+      "why_now": "The canonical centered equations at η0 cancel the mixed term with K w. The positive update at this regularization and the exact boundary involution defect may give a full-range threshold without a matrix orientation estimate.",
+      "scope": "Genuine hard t_*, actual normalized factors, real counting units, prescribed zero convention and η0²=γ²/δ. Prove the quantitative threshold, and distinguish equivalence to endpoint energy from its sufficient transfer to the credited tail.",
+      "if_yes": "Give the exact marked-mean identity, a full-range two-sided comparison and the true prime arithmetic condition.",
+      "if_no": "Identify the exact failing cancellation or lower-bound step and retain valid formulas.",
+      "if_inconclusive": "Give the proved range and its precision without claiming the prime bound.",
+      "inputs": [
+        {
+          "path": "research/round-249-acceptance.json",
+          "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+        },
+        {
+          "path": "research/gpt-frozen-pair-boundary-identity-249.md",
+          "sha256": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956"
+        },
+        {
+          "path": "research/gpt-prime-frozen-boundary-bound-249.md",
+          "sha256": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        }
+      ]
+    },
+    {
+      "id": "prime-mixed-boundary-saturation",
+      "priority": 2,
+      "change_id": "frozen-actual-response",
+      "question": "Can the genuine signed marked and mean response at η0 attain 1−o(r) through eligible primes, or can a sharper prime estimate bound its exact positive-root remainder?",
+      "why_now": "One column is the true marked coordinate and the other is the centered sign-weighted mean, whose entries are bounded by 2/sqrt(n). The required signed first-resolvent comparison permits exact cancellations absent in the unsigned spectral norm approach.",
+      "scope": "Actual frozen hard t_* mask, all eligible primes, η0²=γ²/δ, prescribed normalization and original first-tail scope. Test a new arithmetic mechanism beyond unweighted column moments, or give a rigorous quantitative localization of the signed remainder and identify the surviving true weight.",
+      "if_yes": "Prove the actual uniform bound, or exhibit a substantive new prime estimate sufficient for it with exact errors.",
+      "if_no": "Give the precise obstruction to a motivated shortcut on the actual or a clearly stated relaxed family.",
+      "if_inconclusive": "Keep the real mask and near-zero constraints and narrow the remaining arithmetic obligation explicitly.",
+      "inputs": [
+        {
+          "path": "research/round-249-acceptance.json",
+          "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+        },
+        {
+          "path": "research/gpt-frozen-pair-boundary-identity-249.md",
+          "sha256": "899b7707088b07047e75e73f7995f4f94dc1747c01e41f3a2e2b282e57d6e956"
+        },
+        {
+          "path": "research/gpt-prime-frozen-boundary-bound-249.md",
+          "sha256": "edffc72f56f4343ee1cced18287cce05095b2d285e218daad63be5b5cf512bef"
+        },
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:signed-mixed-boundary-saturation",
+      "statement": "For actual eligible-prime hard t_* write P=I−jjᵀ, q=P e0, v=P D j, F=PDP, L=K−F on the centered space, ε=1−D_0², γ=1−δ and η0²=γ²/δ. Prove 1−[sqrt(ε)/sqrt(n)+sqrt(ε)⟨q,L(L²+η0²)^−1 v⟩]=o(r). One call verifies the quantitative transfer, the other seeks the arithmetic estimate.",
+      "calls": [
+        "mixed-boundary-deficit",
+        "prime-mixed-boundary-saturation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "round": 248,
+  "dispatch_status": "R248 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-247.json",
+    "sha256": "d24ed36e8c3467ea475b8621e7b56b1e51edb5c885359c2902c8afb9454b6764"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-247-acceptance.json",
+    "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-248-before.json",
+    "sha256": "27539751ba4032922adb609eb292d37eaa8793dc7243e96a19ffc38bdb2e361b"
+  },
+  "lanes": [
+    {
+      "call_id": "hard-root-schur-reduction",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-248/hard-root-schur-reduction.md",
+        "sha256": "53a3296fc295fea585e821c85d5b5f09e628578defdd4ee3700c0e31bddfa296"
+      },
+      "brief": {
+        "path": "coordination/missions/round-248/hard-root-schur-reduction.brief.md",
+        "sha256": "034c2d63c95ed7106f2272844f2d7ad9368bc394f1046a2f1ffcda51c961dff3"
+      },
+      "output": "research/gpt-hard-root-schur-reduction-248.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r248_hard_root_schur",
+      "started_utc_epoch": 1795904710.804381,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+    },
+    {
+      "call_id": "prime-hard-root-gap",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-248/prime-hard-root-gap.md",
+        "sha256": "0f13dfca9dc06ae6bdbde9d7a9b36dd85f192cff55ca40bb7e63ae2171e3ce84"
+      },
+      "brief": {
+        "path": "coordination/missions/round-248/prime-hard-root-gap.brief.md",
+        "sha256": "aa5bfcac865fd79d94727a8f541ca5bbf75d4ea77923095c639cf54901cc0876"
+      },
+      "output": "research/gpt-prime-hard-root-gap-248.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r248_prime_root_gap",
+      "started_utc_epoch": 1795904710.804381,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-248.md",
+    "sha256": "ce1081a3e0ee2ab9a72ffa9c8e616a2497ef9cdd2b7fde839e058403c4803832",
+    "recorded_utc_epoch": 1795905104.748806
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "round": 258,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22626-c6d8-78d1-bf7b-77dede4fbf2d after independent R258 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-257-acceptance.json",
+      "sha256": "d99557c8677cf862561f9d7cf1fdd19b66c5539890adfb8eba597bad007cfa96"
+    },
+    "current": {
+      "path": "research/round-258-acceptance.json",
+      "sha256": "2a9b2490dcbfaa6d5c64efbf493360e441c9a586a94417c39ba1a0c9b1ffbe11"
+    }
+  },
+  "changes": [
+    {
+      "id": "credited-terminal-tail",
+      "route": "First fully charged same-threshold negative tail",
+      "effect": "reformulated",
+      "before": "R257 gives the true singleton residual and pays the main-diagonal slope discrepancy.",
+      "after": "R258 preserves the original charged scalar on a selectable capped partition over all allowed cold energies. Cross-terminal terms in the transverse correction can be paid while retaining the propagated diagonal or within-atom contribution.",
+      "remaining": "cand:delayed-window-negative-tail. Fix η>0, through primes p≡1 mod 4 put n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a, x_i=(-√n z_b⁰(i))₊ and C_i=|√n z_a⁰(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i). Prove Σ_{i≠0}(x_i−C_i−ηd)₊²=o(n^(7/6)), equivalently the original squared tail o(√n) or the fully charged [−B₀−D−C_v−Z]₊=o(T^(1/4)). E_b comparable to √T and growing E_b/√T up to E_b≤8T both remain.",
+      "evidence": [
+        {
+          "path": "research/gpt-random-piece-column-return-258.md",
+          "sha256": "430e13bfad97b772388af41a05bb25ac5c7eb4a33ec1f19f225c5d295c6b1a21"
+        },
+        {
+          "path": "research/gpt-independent-audit-258.md",
+          "sha256": "0323bbb8616e3f9edff007d17695f947accad5223c881b138d48480c732a7222"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        }
+      ]
+    },
+    {
+      "id": "signed-local-resolvent",
+      "route": "Arbitrary-offset receiver pieces and signed parallel return",
+      "effect": "weakened",
+      "before": "R257 uses singleton centered return and smaller deterministic Schur caps. The earlier block candidate needs a common set of relative offsets.",
+      "after": "The frozen random-site calculation and independent audit produce one partition with log n=o(L), L=o(√n), paying both price terms at O_η(1+T√(L/n)). Bounded fixed atoms can be kept at the same rate with the stated arithmetic. Mirror atoms preserve exact evenness.",
+      "remaining": "No localization or uniform sign is proved for the propagated diagonal or within-atom score and the first genuine transverse exterior together with the distinct-column and mean-slope terms and complete debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-random-piece-column-return-258.md",
+          "sha256": "430e13bfad97b772388af41a05bb25ac5c7eb4a33ec1f19f225c5d295c6b1a21"
+        },
+        {
+          "path": "research/gpt-independent-audit-258.md",
+          "sha256": "0323bbb8616e3f9edff007d17695f947accad5223c881b138d48480c732a7222"
+        },
+        {
+          "path": "coordination/drafts/round-258-random-piece-column-return.md",
+          "sha256": "21bf20b96c891f6261d0f3e0c40ae4ed146c7dab0b2fa2c852e217a7495a8fac"
+        },
+        {
+          "path": "coordination/drafts/round-258-block-column-return.md",
+          "sha256": "363e78b5c612ee83558aa3f68ebf9307334a32f0cc39f53481c99716153b787a"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-passage-receiver-static-diagonals.md",
+          "sha256": "269e553b55d2bf7811eaa6793cf0a894365f6706b5382843c8f5b947044765bd"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-receiver-fourth-moment.md",
+          "sha256": "27a94573ed65ade6169dc305f246a2b264f5f41a994c1b6a055ceb9954854a7a"
+        }
+      ]
+    },
+    {
+      "id": "receiver-projected-band",
+      "route": "Actual warm positive-sector inside",
+      "effect": "unchanged",
+      "before": "R257 pays the negative sector and gives a sufficient weighted inverse-price condition for the positive inside.",
+      "after": "The R257 criterion and box-completion obstruction remain in their original scopes. R258 treats a distinct actual signed decomposition.",
+      "remaining": "Prime weighted inverse price or another true positive-sector saving remains open. An inside-only bound still needs a joint exterior and debit bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-258.md",
+          "sha256": "0323bbb8616e3f9edff007d17695f947accad5223c881b138d48480c732a7222"
+        },
+        {
+          "path": "coordination/drafts/round-257-soft-sign-sector-loss.md",
+          "sha256": "907bad31798bdb1bc89582a3d9d5acefdb8604e8325aeff95e48bbca88f13c0e"
+        },
+        {
+          "path": "research/gpt-independent-audit-257.md",
+          "sha256": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428"
+        }
+      ]
+    },
+    {
+      "id": "hard-mixed-response",
+      "route": "Stationary signed spectral window backup",
+      "effect": "unchanged",
+      "before": "R250 and equivalent R252 remain sufficient stationary backups.",
+      "after": "Same stationary backups remain, and the ordered Jacobi is downstream of the first tail.",
+      "remaining": "cand:signed-mixed-boundary-saturation remains open. For r=(4T+1)^(−1), fixed 0<θ<1/2, β>0, prove |⟨KDj,DΠ(A²+γ²I)^(−1)PDj⟩|=o(r^(−1/2)) with Π=1_{γ+r^(3/2+β)<|A|≤r^(1/2−θ)}, equivalent to E=o(√T).",
+      "evidence": [
+        {
+          "path": "research/round-257-acceptance.json",
+          "sha256": "d99557c8677cf862561f9d7cf1fdd19b66c5539890adfb8eba597bad007cfa96"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independent audit verifies a quantitative arbitrary-offset price and a partial decomposition of the signed transverse correction. The actual residual with first exterior, genuine propagated within-atom or diagonal return, two coherent terms, and full debit still has no prime saving. The audit provides no new separable closing test. Further candidates remain for selection, with ordered Jacobi downstream of the first tail.",
+  "next_calls": []
+}

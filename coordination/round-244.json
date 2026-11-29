@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "round": 244,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-243-acceptance.json",
+      "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+    },
+    "current": {
+      "path": "research/round-244-acceptance.json",
+      "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+    }
+  },
+  "changes": [
+    {
+      "id": "native-residual",
+      "route": "Native paired interval formula",
+      "effect": "reformulated",
+      "before": "R243 had a transported positive-floor proxy without its own integrated identity.",
+      "after": "The soft proxy has an exact native boundary-minus-cost identity, with harmonic terms and signed motion explicitly separated.",
+      "remaining": "Prove the prime-uniform o(T^(−1/2)) residual upper bound. For a polynomial-floor boundary-only estimate, prove the corresponding signed motion bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-native-soft-residual-244.md",
+          "sha256": "8b8d4c39794df8660648669a5262434b81326422bde5e5e0d7386188df1df497"
+        },
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        },
+        {
+          "path": "research/round-244-acceptance.json",
+          "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+        }
+      ]
+    },
+    {
+      "id": "soft-overlap",
+      "route": "Actual mixed-root overlap and damping",
+      "effect": "reformulated",
+      "before": "No direct polynomial-floor analogue of hard scalar conservation or coercive absorption was available.",
+      "after": "The conditional absorption follows from the true fit identities with loss O(r^(−1)|Θ|+T^(−3/2)) at 0<τ≤T^(−8).",
+      "remaining": "Sharpen the overlap error at critical energies and bound the actual weighted product on the chosen positive-floor schedule, while retaining the separate proxy upper bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-soft-ridge-coercivity-244.md",
+          "sha256": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-244-acceptance.json",
+          "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T and original floor 1/T, under every fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) along eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-244-acceptance.json",
+          "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The R244 soft change of variables reduces the missing scalar conservation to one weighted mixed-root overlap. The paired absorption can potentially lose less at critical energies, while a separate arithmetic investigation tests the actual overlap on the width interval.",
+  "next_calls": [
+    {
+      "id": "energy-scaled-soft-test",
+      "priority": 1,
+      "change_id": "soft-overlap",
+      "question": "Can R244 soft absorption lose only O(rE|Σ−E|+(Σ−E)^2/E), plus harmonic errors, and thereby reduce the first-tail sufficient test to its energy-scaled overlap?",
+      "why_now": "The R244 proof used a uniform Lipschitz error for the signed coefficients and used the worst-case square-root change. The width derivatives are O(rE+√τ) and proportional scaling has a sharper square-root change on the relevant E>0 subsequences.",
+      "scope": "Genuine soft masks at τ=T^−8 or another explicit polynomial floor bounded by T^−8, t in I, eligible primes, all E on a failing subsequence with endpoint E_*≳√T. Keep H^τ upper bound as a separate unproved input. Reconstruct soft rooted height lower bounds and transfer E to the zero-floor endpoint without estimating individual sign stability.",
+      "if_yes": "State the precise relative mixed-root norm and arithmetic proxy upper bound that together imply the original first tail.",
+      "if_no": "Identify which square-root, height, comparability or coercive step prevents the softer critical scale.",
+      "if_inconclusive": "Write the sharpest common coercive inequality and retain the unproved transfer step.",
+      "inputs": [
+        {
+          "path": "research/round-244-acceptance.json",
+          "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+        },
+        {
+          "path": "research/gpt-soft-ridge-coercivity-244.md",
+          "sha256": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-native-soft-residual-244.md",
+          "sha256": "8b8d4c39794df8660648669a5262434b81326422bde5e5e0d7386188df1df497"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        }
+      ]
+    },
+    {
+      "id": "weighted-root-overlap",
+      "priority": 2,
+      "change_id": "soft-overlap",
+      "question": "Can the actual mixed-root overlap at a polynomial stationary floor be bounded at the relative failure scale by signed Fourier structure, width averaging or a quantitative sublevel argument?",
+      "why_now": "R244 isolates the diagonal C_+C_-=ω/u² and gives both the mixed-root form and an exact scalar counterpart. This localizes the arithmetic question to the near-zero widths and rooted sector probes.",
+      "scope": "Use actual Paley states and probes on I along eligible primes. Seek an explicit polynomial schedule τ=T^−B with fixed B≥8, and do not use the superthin floor alone as a polynomial result. Examine the mixed-root bound independently of the consequence and residual upper bound. Distinguish proved uniform estimates, controlled countermodels and finite diagnostics.",
+      "if_yes": "Provide a uniform bound at the stated relative scale and the actual mechanism, including any hypothesis that is needed.",
+      "if_no": "Show the precise quantitative obstacle in a candidate argument, or give a proved obstruction with its scope.",
+      "if_inconclusive": "Prove a quantitative reduction to a narrower near-zero width or signed root-correlation estimate and distinguish it from the original target.",
+      "inputs": [
+        {
+          "path": "research/round-244-acceptance.json",
+          "sha256": "89d9ee1b219e3337e438a5fea9e3b94428804f3160ddd19c864340562891ead4"
+        },
+        {
+          "path": "research/gpt-soft-ridge-coercivity-244.md",
+          "sha256": "f60c1eaab203e2d1f96d85802209cd5383e514cf111c0c45aefb369e21847011"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        },
+        {
+          "path": "research/gpt-native-soft-residual-244.md",
+          "sha256": "8b8d4c39794df8660648669a5262434b81326422bde5e5e0d7386188df1df497"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:stationary-mixed-root-relative-overlap",
+      "statement": "On an eligible-prime subsequence with E_*=E(t_*,τ)≳√T at one explicit polynomial stationary floor τ=T^(−B), B≥8, test whether the actual Θ(t)=⟨C_+(t)C_-(t)f_+(t), f_-(t)⟩ satisfies ||Θ||_L²(I)=o(r_*² E_*²). One call tests sufficiency at this scale, and the other tests the estimate.",
+      "calls": [
+        "energy-scaled-soft-test",
+        "weighted-root-overlap"
+      ]
+    }
+  ]
+}

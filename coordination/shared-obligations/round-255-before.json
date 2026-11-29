@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-11-29T06:09:02.887330Z",
+  "prepared_by": "Codex chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e",
+  "coordinator": "coordination/round-254.json#next_calls",
+  "coordinator_sha256": "6c3511482e54b8ebc1a739e45887770b8d3b428474b3f15e1a9b1eaced89e848",
+  "call_ids": [
+    "blockwise-credit-absorption"
+  ],
+  "routes": {
+    "r255/blockwise-credit-absorption": {
+      "question": "Independently check the low-ratio credit absorption and the observation-weighted Abel boundaries of coordination/drafts/round-255-blockwise-credit-absorption.md. Can the actual Legendre-sector exterior together with the retained high-ratio inside and the unspent D2 credit be bounded from below by −o(T^(1/4)) after the signed start debit, using the actual positive-floor forward and backward rows? Test the joint signed lower envelope, rather than either isolated exterior.",
+      "scope": "Use every eligible prime p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a, I={a+1,…,b−1}, root weight one and bulk weight 1/(nT) in unscaled counting units, and zero-floor endpoints for D2. Keep the actual normalized hinge receiver for every fixed η>0. Verify the split of the threshold by |I| versus d and keep the full C_v with only the explicitly spent allocation. Use the actual two Legendre sectors from R254, the 1_S k correction, the high-ratio terms, and the signed prefix. Try an arithmetic estimate on the retained signed block source that exploits the true sector and its correlation with the charge; do not replace the source by unconstrained values or take positive parts of the exterior. Explicitly delimit the coherent Walsh control. Do not advance the ordered later Jacobi phase.",
+      "remaining": "cand:delayed-window-negative-tail remains open for every fixed η>0 as p≡1 (mod 4) runs over primes. With n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and positive floor 1/T, R220 D2 requires Σ_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), where x_i=(-y_b^0(i))_+, y_t^0=√n z_t^0 is the true zero-floor trajectory, and C_i=|y_a^0(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i) is the original credit. This is equivalent to the o(√n) tail in the original scaled spectrum."
+    }
+  },
+  "candidate_ids_by_call": {
+    "blockwise-credit-absorption": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "R254 and its audits are terminal. The single new call retains the original D2 obligation, using an actual-observation choice of time boundaries and a one-sided use of genuine in-receiver credit. The two signs are representations within that call. R254's isolated exterior obstruction and R253's unconstrained matching obstruction motivate this comparison. R250/R252 remain sufficient backups and are not simultaneous research calls."
+}

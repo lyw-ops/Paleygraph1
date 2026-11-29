@@ -1,0 +1,36 @@
+{
+  "round": 231,
+  "accepted_at_utc": "2026-11-28T19:52:55.839812+00:00",
+  "previous": "research/round-230-acceptance.json",
+  "previous_sha256": "7f6a2dc9c307ccfb3401eb7af2a1bb97e9ee70a56dd15a8b64e0da5c2f71391e",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-230.json",
+    "sha256": "1797699bad553acb61789ce479c016eedeb8c0a62c828eefab619fcaeedc2d07"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only mathematical review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-root-column-moment-trial-231.md": "4911264e0aa531fd7bd1ca7ded099681db55e78bb5ac08a6a7e860498ca51e74",
+    "research/gpt-independent-audit-231.md": "d022bf15a948a7ee593b3ebc03e7c4fddde4d4b11b2339b9faf75e70256f66fb",
+    "coordination/round-231-inflight.json": "79e6665a0a6d5e50eb52baf2f4485d7b020850ed849c8bb5d0ea0f1e5ae6fe56",
+    "coordination/shared-obligations/round-231-after.json": "e4ff16ef0372bf4a72c92eaf6337a060e67fb574e7d1b9cf3f82d7d5fbd5a973",
+    "research/smoothing.md": "cb2490c00d5bf8a01e41a0c86ff8facdf27d990dec2859a3019092b6a5140d95",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/scalar-seed-25.md": "0cc963d6ac0575aa6c0423ba8de4280ae97dac1ba38023f55f5677736359e28c"
+  },
+  "proof_scope": [
+    "For sufficiently large primes p≡1 mod 4, at T=ceil(n^(1/3)), b=4T, δ=b/(b+2) and α=(1−δ²)/4, the specified convex mixture of two quartic root-column densities gives an even nonnegative row of bounded counting energy. It matches the exact canonical mass, root activation and marked Paley response.",
+    "With V=√n v and W=δ√n Kv, the normalized bulk sum of (|W|−V)_+ is at least 1/(1600π). The fixed signed band proof uses the archived one-column arcsine moments and fixed-degree Chebyshev compression. The archived R23/R25 joint law also suffices qualitatively. R25 already excludes related scalar corrections, including qualitative obstruction for this family after discarding the vanishing damping perturbation.",
+    "Every R227 majorant for this row forces d_0≥c/4 or L≥c/(12√α), with c=1/(3200π). This scoped obstruction is uniform in the actual canonical energy and uses no finite orbit replay."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The positive bounded-energy quartic activation does not retain bulk positivity in both damped factors. A bulk-positive replacement with the same root data must make the displayed signed order-one change.",
+    "The uniform bound E=o(√T), the original credited squared tail o(n^(7/6)) at each fixed threshold, and ordinary theta remain open. Ordered nonzero-frequency Jacobi pairing has not been started."
+  ],
+  "main_ranked_closeout": [
+    "Compare the actual canonical factors at two damping widths. Retain the signed cross-bulk overlap and test a formula for the true logarithmic-width derivative of the root ratio.",
+    "See whether the same identities on the actual moving sign mask control the increase of the mass parameter towards the critical width. Isolate the unresolved signed or prime-uniform estimate if they do not."
+  ]
+}

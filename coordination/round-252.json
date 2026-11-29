@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "round": 252,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2259b-bcdd-7ae1-8a51-6bce5a640b4e following independent blind and mathematical agent review",
+  "sources": {
+    "baseline": {
+      "path": "research/round-251-acceptance.json",
+      "sha256": "6ed77b87cfcb1e8654f8b88041592768f32d4c4b89a9c439d1cd2ff4cf02351e"
+    },
+    "current": {
+      "path": "research/round-252-acceptance.json",
+      "sha256": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a"
+    }
+  },
+  "changes": [
+    {
+      "id": "uniform-mean-forcing",
+      "route": "Fixed uniform mean forcing with exact bulk sign changes",
+      "effect": "reformulated",
+      "before": "R251 proposed an explicit growing-width bias window linking its true centered mean secant to E=o(√T). A quantitative transfer through actual sign changes was open.",
+      "after": "R252 proves R_h=1−2sinh(ξ_h−ξ_0)/h ≍_H E/T uniformly for every fixed H>0 and all 0<|h|≤H on the eligible primes. The weighted sign-switch identity yields both bounds even when the bulk signs change. The fixed-prime tangent and an auxiliary conditional finite-difference comparison are separate results. The exact p=5 replay checks a nonzero bulk switch. No prime-uniform saving follows from the transfer.",
+      "remaining": "For h=1 the prime-uniform requirement is R_1=o(T^(−1/2)), equivalently ξ_1−ξ_0=asinh(1/2)+o(T^(−1/2)). This is the same stationary obligation as cand:signed-mixed-boundary-saturation, and the coherent Walsh control attains order T^(−1/2). No independent prime saving follows.",
+      "evidence": [
+        {
+          "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+          "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+        },
+        {
+          "path": "research/gpt-independent-audit-252.md",
+          "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "First delayed-window negative tail with the actual positive credit",
+      "effect": "unchanged",
+      "before": "R220 D2 gives an equivalent credited terminal hinge in counting units on the original delayed window. The hard stationary endpoint energy is sufficient for that tail. Its necessity is open.",
+      "after": "R252 gives an equivalent finite scalar for the existing sufficient stationary condition. It does not bound the original credited hinge or weaken the sufficient energy requirement.",
+      "remaining": "cand:delayed-window-negative-tail remains open for every fixed η>0 as p≡1 (mod 4) runs over primes. With n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and positive floor 1/T, R220 D2 requires Σ_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), where x_i=(-y_b^0(i))_+, y_t^0=√n z_t^0 is the true zero-floor trajectory, and C_i=|y_a^0(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i) is the original credit. This is equivalent to the o(√n) tail in the original scaled spectrum.",
+      "evidence": [
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/gpt-independent-audit-252.md",
+          "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+        }
+      ]
+    },
+    {
+      "id": "hard-mixed-response",
+      "route": "Actual zero-floor endpoint: signed mean response",
+      "effect": "unchanged",
+      "before": "R251 supplies no substitute estimate. The actual signed mean pairing on the R250 two-sided spectral window remains an energy-equivalent criterion; the R227/R220 transfer is sufficient for the original first tail.",
+      "after": "The R250 spectral estimate is still equivalent to the same E=o(√T) criterion. R252 gives a second observable at this strength. Retain the true two-sided spectral window as a backup.",
+      "remaining": "cand:signed-mixed-boundary-saturation remains open: for p≡1 mod 4 prime, n=(p−1)/2, T=ceil(n^(1/3)), r=(4T+1)^−1, and fixed 0<θ<1/2 and β>0, the true R250 pairing |<KDj,D Π(A²+γ²I)^−1 PDj>| must be o(r^(-1/2)), with Π=1_{γ+r^(3/2+β)<|A|≤r^(1/2−θ)}. It is equivalent to E=o(√T), a sufficient (not known necessary) condition for the o(n^(7/6)) credited squared tail on [floor(√T),4T) at floor 1/T and every fixed positive threshold. Ordered nonzero-frequency Jacobi pairing is not started.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/gpt-independent-audit-252.md",
+          "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Return to the user's first credited-tail estimate by keeping the full occupation in D2 and using the actual history-dependent terminal witness. The finite bias comparison is mathematically new at fixed bias and leaves the proof requirement at its previous strength. The R250 true spectral window remains available as a backup. This is a proposal for a later batch.",
+  "next_calls": [
+    {
+      "id": "credited-terminal-adjoint",
+      "priority": 1,
+      "change_id": "credited-terminal-tail",
+      "question": "On the original delayed window, can the actual positive-floor occupation appearing in D2 be paired with the zero-floor adjoint expansion of R218 to bound the signed credited terminal defect at o(n^(1/4)) in counting norm? For every fixed η>0 use the actual unit witness v proportional to (x−C−ηd)_+ off the root, with v=0 when the hinge vanishes. The target is −⟨y_b^0,v⟩/d−⟨C/d+η1,v⟩=o(n^(1/4)). Seek a cancellation using the full Paley operator that compares the adjoint contribution with the genuine positive occupation on the same receiver before taking absolute values.",
+      "why_now": "R252 reduces susceptibility to a scalar at equivalent strength and yields no prime-uniform gain. D2 keeps the actual credit and is equivalent to the first ordered estimate. R218 removed the coarse input and a limited number of large terms but its signed fine terms retain the full cost. A pairing between those signed terms and the actual occupation would address that cost directly.",
+      "scope": "Use p≡1 (mod 4) prime, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a, floor 1/T for the original occupation, and zero floor only for the D2 endpoint fields. Keep the endpoint debit, each actual sign, and every fixed η>0. Check correspondence with R218 equations (A), (B) and (J). Identify a new prime-specific cancellation handle at the required scale or a precise obstruction that distinguishes the full-credit argument from the unsigned or field-general one. Apply any claimed mechanism to the R218 opposite-square and coherent Walsh controls within their stated scope. Do not open the ordered nonzero-frequency Jacobi pairing.",
+      "if_yes": "Audit that all error terms are o(n^(1/4)) at the same normalization and that the comparison applies to the actual receiver without an additional energy premise. A proved uniform result would settle the first credited tail.",
+      "if_no": "Record exactly which cancellation fails and what source or receiver dependence is responsible. Preserve the full credited hinge and the R250 actual spectral criterion as a backup.",
+      "if_inconclusive": "Preserve the current proof obligations. A regrouping of the signed sum or a finite computation will not count as progress on the uniform bound.",
+      "inputs": [
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        },
+        {
+          "path": "research/round-218-acceptance.json",
+          "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        },
+        {
+          "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+          "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+        },
+        {
+          "path": "research/gpt-independent-audit-252.md",
+          "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "round": 231,
+  "dispatch_status": "R231 root-column trial research completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-230.json",
+    "sha256": "1797699bad553acb61789ce479c016eedeb8c0a62c828eefab619fcaeedc2d07"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-230-acceptance.json",
+    "sha256": "7f6a2dc9c307ccfb3401eb7af2a1bb97e9ee70a56dd15a8b64e0da5c2f71391e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-231-before.json",
+    "sha256": "9fbbb26ce232b22bfb34f533def0d70dd553162d0db3429122c4c5af6c41ae0f"
+  },
+  "lanes": [
+    {
+      "call_id": "root-column-moment-trial",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-231/root-column-moment-trial.md",
+        "sha256": "5d5a6cba15cdc5833ca7842fe378486a3ef9b168618f5f44a68eaa7300b2f8a2"
+      },
+      "brief": {
+        "path": "coordination/missions/round-231/root-column-moment-trial.brief.md",
+        "sha256": "80b8cf9191f9d7f8c1889aa552e496d1c4bfb9ca2973632f07764432f414230f"
+      },
+      "output": "research/gpt-root-column-moment-trial-231.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r231_root_column_trial",
+      "started_utc_epoch": 1795895134.403212,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "4911264e0aa531fd7bd1ca7ded099681db55e78bb5ac08a6a7e860498ca51e74"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "scope": "read-only audit of frozen R231 proof and cited dependencies",
+    "path": "research/gpt-independent-audit-231.md",
+    "sha256": "d022bf15a948a7ee593b3ebc03e7c4fddde4d4b11b2339b9faf75e70256f66fb",
+    "recorded_utc_epoch": 1795895551.9356532
+  }
+}

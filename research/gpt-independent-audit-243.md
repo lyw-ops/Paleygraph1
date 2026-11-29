@@ -1,0 +1,7 @@
+# R243 independent review
+
+Codex reviewer `/root/r227_damped_audit` reviewed the frozen R243 proof independently of its author `/root/r243_thin_floor_transfer`. The coordinator transcribed the returned review. The frozen SHA-256 is `b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d`.
+
+The trivial root entry is \(-1/n\). In a nontrivial mode the two Gauss-lift products give \(p\), and a vanishing real Jacobi lift would give \(J^2=-p\) in the cyclotomic field of order \(p-1\). The valuation of \(p\) there is odd since \(X^{p-1}-1\) is square-free modulo \(p\). The norm bound \(|K_{i0}|\ge n^{-n}\), the common numerator at zero, and the Lagrange sublevel bound give the stated \(O(e^{-3n})\) bad-width measure after the mask union and the width change of variables. The hard zero convention affects only finitely many widths at each prime.
+
+The diagonal perturbation, resolvent, minimum-cost and differentiated state estimates check at good widths. At bad widths the separate polynomial bounds control the integrals. With the hard ridge identity, the hard proxy is exactly the R236 integrand. Equation (13) has \(O(e^{-2n})\) integrated error uniformly at \(0<\tau\le e^{-16n^2}\). This gives equivalence at the critical scale on the stated floor schedule. Polynomial-floor transfer, a native soft coercive formula, the required residual estimate and the original tail are open. No numerical evidence or changes to the proof were needed.

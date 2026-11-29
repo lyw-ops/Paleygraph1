@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "round": 281,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228e4-2b31-7d60-99ef-9688dd087495 following the scoped R281 acceptance and the authorized R282 dispatch",
+  "sources": {
+    "baseline": {
+      "path": "research/round-280-acceptance.json",
+      "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+    },
+    "current": {
+      "path": "research/round-281-acceptance.json",
+      "sha256": "82b1316eb68e83f7e632a0583febc876cec4d3659ad0469139676453c66bcddd"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R280 (C) retains the even bottom paired overlap against the original debit.",
+      "after": "R281 factors the exact bottom flux through a second Paley operator and gives the narrower two-sided direct H comparison with its exact signed charge.",
+      "remaining": "On every actual qualifying family with H≥εT^(1/4), use the single-mask lift for the even B_E spectral interval [0,λ_M] with λ_M=M⁻²log²(2+M). Bound the remaining signed centered displacement sum above by P_M*=V+Σ_S v_i(b_i−d_i*) plus o(T^(1/4)) in the iterated sense, with primes first at each fixed M. One admissible choice discards the floor of T^(3/4)/log(2+T) largest absolute displacement contributions, with arbitrary tie breaking. The exact two-shift multipliers must be paired against the centered mask and actual u_h v_(h+d).",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "R280 localizes to the genuine time set and sending band.",
+      "after": "R281 pays any o(T^(3/4)) displacement classes under the physical receiver estimate and obstructs spatial-mean replacement on the lifted bottom space.",
+      "remaining": "Bound signed cancellation among the remaining displacements of the actual masked Paley pairing.",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R280 encloses finite even spectral scores.",
+      "after": "R281 checks the lift, signed double factor and displacement decomposition on ten archived cases.",
+      "remaining": "The finite cases leave the uniform sign open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        },
+        {
+          "path": "research/paley-281-signed-even-bottom-overlap-interval.jsonl",
+          "sha256": "859926230b37d126cf1a9119b042c03ac9a5d2d8717a62a2607c4602877f2fa6"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-280-acceptance.json",
+          "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Use the sole R282 call on cand:delayed-window-negative-tail to test the actual narrow-spectrum retained-displacement sum against its exact charge.",
+  "next_calls": [
+    {
+      "id": "signed-retained-displacements",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "For cand:delayed-window-negative-tail, can the actual retained signed centered displacement sum in R281 (10) be bounded by P_M*=V+Σ_{i∈S} v_i(b_i−d_i*)+o(T^(1/4)) on every genuine critical family H≥ε T^(1/4) at λ_M=M⁻²log²(2+M)?",
+      "why_now": "R281 (10) and the displacement deletion bound reduce a decision-size excess to this exact signed comparison. Test the true two-shift Jacobi multipliers jointly with the actual mask and lifted orbit coefficients, or isolate one concrete structural route whose exclusion changes the next decision.",
+      "scope": "Fix η>0, ε>0 and both constants of the original critical class ||x_b||²≍√T. Use genuine primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), the actual zero-start cold and warm orbits, receivers and original time and height sets E,C,L with the inherited R272/R273 transfer premises. Take the qualifying prime limsup at each sufficiently large fixed M before M→∞. Use the even B_E projector Q_λ on [0,λ_M] and the actual R281 Schur lift u of Q_λ D_E. With a=1_E m₀ and G°(a)=K diag(a) K−āP, retain the true u_h v_(h+d). Delete any o(T^(3/4)) displacement classes, for example floor(T^(3/4)/log(2+T)) largest absolute contributions at each prime with arbitrary tie breaking. Compare the remaining signed sum against the exact P_M*, keeping signed d_i*, full V, the original shallow return and signed gate, lift and cut errors, and the entire finite compensation through H. The direct comparison uses T^(1/4) units. Two post-dispatch R281 calculations in the bound brief are optional inputs to this same call. Any relied-on change of window, centering, or coefficient cutoff needs verification.",
+      "if_yes": "A uniform signed upper bound at this scope contradicts every decision-size H family and pays the critical first-tail obligation under the inherited premises. Record precisely which transfer premises remain.",
+      "if_no": "A genuine qualifying family with an asymptotic positive excess would refute the signed test at this scope. If a specified sufficient structural shortcut fails, record its exact counterexample and switch only that route. The surviving signed comparison remains open in the latter case.",
+      "if_inconclusive": "Identify the first unpaid signed term or the least unverified hypothesis and give one discriminating next test. Finite computations, small rank, same-lift quadratic obstructions and unsigned absolute bounds do not decide the sign of the actual weighted remainder.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        },
+        {
+          "path": "research/gpt-signed-common-mask-payment-280.md",
+          "sha256": "b8b0f66bce959e3ab2b881b5ec5fd10c00542193a92ff288be51f5e8200681e6"
+        },
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-independent-audit-279.md",
+          "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+        },
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-signed-middle-height-pairing-275.md",
+          "sha256": "9744cb777a349238bf027660d89dc7ce3a5cd3aaf5433c5a9d0c559e725ebdab"
+        },
+        {
+          "path": "research/gpt-augmented-negative-receiver-273.md",
+          "sha256": "04359036595505bb5bcf729090f88ea7ef5d7b81723d00b970ca955e5261c8df"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "round": 272,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a227d2-cc9f-7de1-a19d-73250ca03320, R272 scoped acceptance with one later dispatch decision",
+  "sources": {
+    "baseline": {
+      "path": "research/round-271-acceptance.json",
+      "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+    },
+    "current": {
+      "path": "research/round-272-acceptance.json",
+      "sha256": "f509dff33d55eaa555c2c2d9fd20880a4a89f0034a882e2a01eb852c6172eaad"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "Genuine critical signed joint comparison",
+      "effect": "weakened",
+      "before": "R271 needed the complete joint bound including the reduced annulus on both projected endpoints.",
+      "after": "For 0<r≤σ with Tr→∞, the signed high-output annulus, its matching activity, velocity debit and original prefix combine to −⟨x_b,t_r⟩ plus the inherited subcritical price. The actual terminal high spectrum is bounded by 13r^(−1/4)+9||δ_b||r^(−1/2). Thus the original full signed comparison is equivalent at scale to study (11) with low output only against both donor types and the complementary ledger, with no mass premise.",
+      "remaining": "On the genuine critical prime class, bound the low-output pairing through the retained original donor cuts jointly with the complete S_270 and complementary signed activity, drift and prefix at their original debit. A qualifying positive normalized limsup remains unestablished.",
+      "evidence": [
+        {
+          "path": "research/round-271-acceptance.json",
+          "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        }
+      ]
+    },
+    {
+      "id": "critical-annulus-high-high",
+      "route": "Two-sided annular time estimate",
+      "effect": "removed",
+      "before": "R271's genuine reduced annulus included the pairing of both explicit high spaces.",
+      "after": "At σ=T^(−3/4)√G the full two high spectral spaces cost O(T^(1/4)/G+T^(−5/4)) in absolute value by two singular inverses and the fourth-difference time bound. The upper part of each mixed low end is also priced as in study (5), with both mixed signs retained.",
+      "remaining": "For the unsplit ledger, test a_LL+a_LH+a_HL jointly. For study (11), the remaining pairings are low-output against the two donor types.",
+      "evidence": [
+        {
+          "path": "research/round-271-acceptance.json",
+          "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        }
+      ]
+    },
+    {
+      "id": "critical-annular-defect-columns",
+      "route": "Actual defect generators and receiver concentration",
+      "effect": "reformulated",
+      "before": "R271 had abstract eight-direction high corrections at q=2 and a separate rank-only bound for smaller radii.",
+      "after": "The q=2 loss factorization identifies the exact filtered span even for dependent columns. The general common generator bounds dimensions by 8q and supports a logarithmic donor radius. The actual terminal bound imposes decision-scale receiver concentration at radius M₀/T along any failing sequence.",
+      "remaining": "Exclude the necessary receiver concentration at a fixed multiple of 1/T or control its true signed overlaps with both donors and the full normalized Schur solve. The mass-localization criterion alone does not control this annular receiver.",
+      "evidence": [
+        {
+          "path": "research/round-271-acceptance.json",
+          "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+        },
+        {
+          "path": "coordination/drafts/round-271-annulus-defect-columns.md",
+          "sha256": "ff10dc5334eb9749b225e067da1598f0c54f7d62df9d6eee91d725597ec68d1b"
+        },
+        {
+          "path": "coordination/drafts/round-271-annulus-linear-exception.md",
+          "sha256": "dd2e9a08f929f660bb556ed4f5f5ebbdf2d18d50d6965bc027a6ff302d340367"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        }
+      ]
+    },
+    {
+      "id": "critical-terminal-mass-activation",
+      "route": "Localized fixed negative bulk activation",
+      "effect": "reformulated",
+      "before": "R271's equivalent weighted fixed-mask test used the full historical window and all of the centered negative spectrum.",
+      "after": "Removing disjoint windows of total square-root length o(√(T/G)) and masking to [0,T^(−3/2)) in the true centered negative compression gives an equivalent weak mass criterion with denominator m. The criterion retains exact zero. The centered mean replacement remains conditional.",
+      "remaining": "Establish the weighted truncated fixed-mask activation rate if using the centered route. Retain the exact signed atom and phases on that conditional branch.",
+      "evidence": [
+        {
+          "path": "research/round-271-acceptance.json",
+          "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+        },
+        {
+          "path": "coordination/drafts/round-271-terminal-mass-time-frequency.md",
+          "sha256": "6e5d97c216f19729ab40f3ab11cc81a4fb6635f356820cd1ced9972d25ef5bcd"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-annular-and-activation-tests",
+      "route": "Exact-input finite controls",
+      "effect": "evidence_only",
+      "before": "R271 checked three annular endpoint splits and four historical prime rows.",
+      "after": "Four R272 exact-input replays verify the explicit column ranks, finite four-block signs, signed ledger cancellation and terminal-state bounds at their tested radii. The sign-indefinite finite compressions rule out an exact semidefinite shortcut on those inputs.",
+      "remaining": "The finite controls give no prime-uniform signed bound or qualifying infinite countersequence.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        },
+        {
+          "path": "research/paley-272-signed-annulus-defect-pairing-check.py",
+          "sha256": "d02d8df48de1092ab80e3727893d5f04bdbeffdfd1aab8c2849ba0ac6befd286"
+        },
+        {
+          "path": "research/paley-272-signed-annulus-defect-pairing-prime.jsonl",
+          "sha256": "eecf97c21356cacb401c2d015350aca36baa6725d3fbcb4359f5bb98d4adff6c"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "Growing-energy branch and ordinary theta target",
+      "effect": "unchanged",
+      "before": "The growing-energy branch remains open at its original shifts.",
+      "after": "The growing-energy branch remains open at its original shifts.",
+      "remaining": "The separate growing-energy comparison remains open with its original shifts. Ordered Jacobi follows only after the first charged tail. The ordinary prime Lovász theta limit remains open.",
+      "evidence": [
+        {
+          "path": "research/round-271-acceptance.json",
+          "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Continue cand:delayed-window-negative-tail through the unresolved R272 low-output bracket. The actual augmented compression tests a necessary receiver concentration near 1/T and gives a concrete way to distinguish a uniform receiver bound from a signed cancellation requirement.",
+  "next_calls": [
+    {
+      "id": "augmented-negative-receiver",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "Can the genuine low receiver at fixed multiples of 1/T be uniformly excluded on the original critical prime class, or can its actual overlap be paid inside the signed R272 (11) comparison after transferring to the augmented negative compression?",
+      "why_now": "R272 prices the matching high-output ledger at r=G/T and shows that a decision-scale failure requires positive pencil receiver mass at M/T for some fixed M. The augmented witness is a concrete candidate for transferring that obstruction to the true centered negative compression including the marked coordinate.",
+      "scope": "Use fixed η>0 through genuine p≡1 mod 4, actual critical E_b≍√T, real zero-start cold and warm orbits with original floors, actual hinge with honest empty cold visits throughout I, and inherited matching norm or smooth scalar activity. Keep the exact R272 (11) at r=G/T, both genuine donor types, full normalized Schur solve and phases, full Z, signed E_v and every unpaid stream in the matching projected ledger, including the carried prefix. Keep the inherited adjoint hypotheses for the first rectangle. The original marked coefficient, mean and inverse stay unchanged. Use Ñ=N∪{0} and C̃_c=P_ÑQ_cP_Ñ only as a true receiver test, with the actual v having zero mark. Allow unproved mass hypotheses only on a separate centered alternative. Distinguish a uniform upper bound, an equivalent or sufficient criterion, an obstruction to a method, and finite or model evidence.",
+      "if_yes": "A uniform bound excluding the necessary mass at every fixed multiple of 1/T pays the assigned critical hinge, as does a uniform bound for the original signed residual. A priced signed regrouping narrows the remaining comparison at its demonstrated scale.",
+      "if_no": "Refuting the sufficient receiver norm criterion or an auxiliary comparison leaves the original joint task open. A qualifying genuine prime sequence with positive normalized excess limsup would refute the assigned signed bound.",
+      "if_inconclusive": "Record the exact verified transfer, scales, each unresolved projected overlap and which test remains discriminating. Keep the original residual open if no prime-uniform comparison advances.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        },
+        {
+          "path": "research/gpt-independent-audit-272.md",
+          "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+        },
+        {
+          "path": "research/paley-272-signed-annulus-defect-pairing-check.py",
+          "sha256": "d02d8df48de1092ab80e3727893d5f04bdbeffdfd1aab8c2849ba0ac6befd286"
+        },
+        {
+          "path": "research/paley-272-signed-annulus-defect-pairing-prime.jsonl",
+          "sha256": "eecf97c21356cacb401c2d015350aca36baa6725d3fbcb4359f5bb98d4adff6c"
+        },
+        {
+          "path": "research/gpt-schur-terminal-activation-271.md",
+          "sha256": "35da69eb49a53e4da9a6d040f08b95c8574f46f77e8bd6efb13523064eabccc3"
+        },
+        {
+          "path": "research/gpt-independent-audit-271.md",
+          "sha256": "714e704dc9d6d14bbe9b44b92e99ec744ab9c08fd2a65802bce30eb13ef1dc39"
+        },
+        {
+          "path": "research/gpt-schur-centered-constant-atoms-270.md",
+          "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+        },
+        {
+          "path": "research/gpt-independent-audit-270.md",
+          "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+        }
+      ]
+    }
+  ]
+}

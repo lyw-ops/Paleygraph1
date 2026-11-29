@@ -1,0 +1,36 @@
+{
+  "round": 237,
+  "accepted_at_utc": "2026-11-28T20:53:55.557002+00:00",
+  "previous": "research/round-236-acceptance.json",
+  "previous_sha256": "5c426115f32ddbea7a259a1c61a6b00b9efc2703146228567703fe3099e9b1f7",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-236.json",
+    "sha256": "6e27ef304c1768e670d475a75a6ad95df2f43cfb94ba9d5d0c18119708d63dcb"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-middle-band-bilinear-237.md": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf",
+    "research/gpt-independent-audit-237.md": "9b59c6faa218ec6826120d77f4edf77ca9ae50e7cb20b6090bb2d8bf077a401b",
+    "coordination/round-237-inflight.json": "c252a9c91fa7904c9c3661fc3fbd2f92a16f3293c885b41545ce32c821fcbc05",
+    "coordination/shared-obligations/round-237-after.json": "d91747a186284828e8895a3a2ec62039d75d4894beca16b937f867fd184683a7",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-paired-ridge-signed-term-236.md": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+  },
+  "proof_scope": [
+    "Weighted R226 fourth moments give the two-sided counting bilinear estimate with effective-support error (R(f)R(v)^2/p^(3/2))^(1/4) and transposition. Fixed higher even moments retain the square-root symmetric support threshold and do not improve the specified mixed error where the larger support is at least √p.",
+    "On the actual smoothed middle row on every critical-or-larger branch, the upper self-pairing and upper–central pairing contribute o(E_*/T) to the signed width integral. A nonvanishing whole drift needs fixed lower-middle energy at positive-measure widths. A persistent upper mixed contribution needs energy below the second cutoff and the stated larger effective-support product.",
+    "The surviving mixed contribution forces a signed aggregate of fourth moments over distinct centers at least of order n/R(lower). It survives deletion of short balanced shift relations with coefficient cutoff D=o(p^(1/24+θ/2)). No numerical evidence is used."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The lower self-pairing and actual upper-to-lowest-middle pairing remain open. The separate full paired ridge residual is also open.",
+    "The original first credited tail and ordinary theta remain open. Ordered nonzero-frequency Jacobi pairing has not started."
+  ],
+  "main_ranked_closeout": [
+    "Split the actual R237 amplitude pieces by physical sign and use exact sector compatibility of the genuine stationary factors. Test whether upper energy forces a same-sign lower donor and makes the opposite-sign mixed contribution negligible.",
+    "Quantify the limiting transfer geometry if lower donor energy nearly equals the upper energy. Keep the residual arithmetic estimate and the full ridge route open."
+  ]
+}

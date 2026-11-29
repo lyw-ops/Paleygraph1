@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "round": 243,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-242-acceptance.json",
+      "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+    },
+    "current": {
+      "path": "research/round-243-acceptance.json",
+      "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+    }
+  },
+  "changes": [
+    {
+      "id": "soft-paired-residual",
+      "route": "Native soft boundary and signed motion",
+      "effect": "reformulated",
+      "before": "The genuine R242 soft observables had no uniform comparison with the moving hard residual.",
+      "after": "R243 proves exponential integral transport, and therefore critical-scale equivalence, on all 0<τ≤exp(−16n²).",
+      "remaining": "Derive a native soft primitive and isolate the integrated signed motion. Obtain a genuine prime-uniform residual bound or state its remaining arithmetic estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/round-243-acceptance.json",
+          "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+        }
+      ]
+    },
+    {
+      "id": "soft-pointwise-coercivity",
+      "route": "Ridge minima at polynomial stationary floor",
+      "effect": "unchanged",
+      "before": "R236 proves strict absorption only for hard complementary masks; R242 supplies soft energy and harmonic comparisons.",
+      "after": "The superthin width comparison retains the hard integrated conclusion. Pointwise absorption at a polynomial floor is open.",
+      "remaining": "Derive or delimit direct absorption for actual smooth weights with a quantitative error, especially the two scalar fit relation and its sector comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        },
+        {
+          "path": "research/round-243-acceptance.json",
+          "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T and orbit floor 1/T, under every fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) along eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-243-acceptance.json",
+          "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The exact positive-floor pair identities can be tested independently for their smooth width-integrated compensation and for pointwise sector coercivity. Neither analysis requires an energetic top.",
+  "next_calls": [
+    {
+      "id": "native-soft-residual",
+      "priority": 1,
+      "change_id": "soft-paired-residual",
+      "question": "Can the genuine R242/R243 soft integrand be expressed as a paired smooth boundary minus nonnegative ridge costs and a quantitatively controlled integrated signed motion term?",
+      "why_now": "The R242 exact soft potential and motion are known, and R243 gives integrated transport at the same endpoints. Weight derivatives, floor mass correction and harmonic defects must be accounted for before comparing signed motions.",
+      "scope": "True positive stationary floor and actual data on I=[t_*-1/16,t_*], full E=O(T), first credited tail only. Prove the exact native identity and test the integrated signed motion at the R243 floor; any polynomial-scale improvement must be justified. Keep the original orbit and existing notes unchanged.",
+      "if_yes": "Give exact costs, signs, floor schedule, and the surviving prime-uniform arithmetic estimate. Distinguish signed-integral smallness from pointwise or absolute estimates.",
+      "if_no": "Identify the precise defect or motion term whose sign or critical scale prevents the boundary comparison.",
+      "if_inconclusive": "Retain the strongest exact formula and explicit uniform bound for each controlled contribution.",
+      "inputs": [
+        {
+          "path": "research/round-243-acceptance.json",
+          "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        }
+      ]
+    },
+    {
+      "id": "soft-ridge-coercivity",
+      "priority": 2,
+      "change_id": "soft-pointwise-coercivity",
+      "question": "Can strict R236 absorption be proved directly for genuine soft Paley masks at an explicit polynomial stationary floor with an o(T^(−1/2)) error, without transferring individual signs?",
+      "why_now": "R243 requires a superthin floor; R242 already has exact harmonic sources and weighted least squares. The hard step to recover is the scalar ridge pair and its comparison to the actual sector energies.",
+      "scope": "Pointwise algebra of the R243 proxy, full E=O(T), I=[t_*-1/16,t_*], actual simultaneous weights on eligible prime Paley fields, τ=T^(−B) for an explicit fixed B if valid. Exclude width-integrated mask motion, which is another call. First credited tail only; orbit floor stays 1/T.",
+      "if_yes": "State the pointwise lower bound, exact floor dependence, and the coefficient margin for strict absorption.",
+      "if_no": "Locate the exact broken hard rank-one or sector comparison and give a valid alternative or a scoped obstruction.",
+      "if_inconclusive": "Supply the sharpest proved soft fit constraints and explain which gap they leave in the original proxy.",
+      "inputs": [
+        {
+          "path": "research/round-243-acceptance.json",
+          "sha256": "5e63af1bcbe66394f7f3d1eea6a68e1e140683061a74978ba24b55d8d018b1a6"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-paired-ridge-signed-term-236.md",
+          "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+        },
+        {
+          "path": "research/gpt-soft-damping-all-amplitudes-242.md",
+          "sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+        },
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-thin-floor-hard-transport-243.md",
+          "sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+        }
+      ]
+    }
+  ]
+}

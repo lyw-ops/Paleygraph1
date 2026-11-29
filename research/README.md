@@ -6,24 +6,197 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **220** — [round-220-acceptance.json](round-220-acceptance.json).
-- Target status reported by this record: `open`.
-- Acceptance timestamp in the record: `2026-11-27T18:42:00.071187+00:00`.
+- Round: **287** — [round-287-acceptance.json](round-287-acceptance.json).
+- Target status reported by this record: `Open. R287 gives an equivalent signed reduction of (17) at subscale cost. Equation (7), growing energy, ordered Jacobi and the ordinary prime theta limit remain open.`.
+- Acceptance timestamp in the record: `2026-11-29T23:06:40.197015+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [gpt-isolated-audit-220.md](gpt-isolated-audit-220.md)
-- [gpt-optimal-pair-spread-census-220.md](gpt-optimal-pair-spread-census-220.md)
-- [native-claude-optimal-pair-spread-220.md](native-claude-optimal-pair-spread-220.md)
+- [AGENTS.md](../AGENTS.md)
+- [round-267.md](../coordination/checkpoints/round-267.md)
+- [round-268.md](../coordination/checkpoints/round-268.md)
+- [round-269.md](../coordination/checkpoints/round-269.md)
+- [round-270.md](../coordination/checkpoints/round-270.md)
+- [round-271.md](../coordination/checkpoints/round-271.md)
+- [round-272.md](../coordination/checkpoints/round-272.md)
+- [round-273.md](../coordination/checkpoints/round-273.md)
+- [round-274.md](../coordination/checkpoints/round-274.md)
+- [round-275.md](../coordination/checkpoints/round-275.md)
+- [round-276.md](../coordination/checkpoints/round-276.md)
+- [round-277.md](../coordination/checkpoints/round-277.md)
+- [round-278.md](../coordination/checkpoints/round-278.md)
+- [round-279.md](../coordination/checkpoints/round-279.md)
+- [round-280.md](../coordination/checkpoints/round-280.md)
+- [round-281.md](../coordination/checkpoints/round-281.md)
+- [round-282.md](../coordination/checkpoints/round-282.md)
+- [round-283.md](../coordination/checkpoints/round-283.md)
+- [round-284.md](../coordination/checkpoints/round-284.md)
+- [round-267-marked-root-observability.md](../coordination/drafts/round-267-marked-root-observability.md)
+- [round-267-walsh-smoothed-constant.md](../coordination/drafts/round-267-walsh-smoothed-constant.md)
+- [round-268-blind-assessment.md](../coordination/drafts/round-268-blind-assessment.md)
+- [round-268-centered-plus-marked-band.md](../coordination/drafts/round-268-centered-plus-marked-band.md)
+- [round-268-positive-marked-band.md](../coordination/drafts/round-268-positive-marked-band.md)
+- [round-269-blind-assessment.md](../coordination/drafts/round-269-blind-assessment.md)
+- [round-269-terminal-receiver-identity.md](../coordination/drafts/round-269-terminal-receiver-identity.md)
+- [round-269-two-velocity-spectral-tests.md](../coordination/drafts/round-269-two-velocity-spectral-tests.md)
+- [round-270-blind-assessment.md](../coordination/drafts/round-270-blind-assessment.md)
+- [round-270-centered-constant-atoms.md](../coordination/drafts/round-270-centered-constant-atoms.md)
+- [round-270-negative-velocity-row.md](../coordination/drafts/round-270-negative-velocity-row.md)
+- [round-271-annulus-defect-columns.md](../coordination/drafts/round-271-annulus-defect-columns.md)
+- [round-271-annulus-linear-exception.md](../coordination/drafts/round-271-annulus-linear-exception.md)
+- [round-271-blind-assessment.md](../coordination/drafts/round-271-blind-assessment.md)
+- [round-271-terminal-mass-activation.md](../coordination/drafts/round-271-terminal-mass-activation.md)
+- [round-271-terminal-mass-time-frequency.md](../coordination/drafts/round-271-terminal-mass-time-frequency.md)
+- [round-272-annulus-boundary-commutator.md](../coordination/drafts/round-272-annulus-boundary-commutator.md)
+- [round-272-annulus-cross-prices.md](../coordination/drafts/round-272-annulus-cross-prices.md)
+- [round-272-blind-assessment.md](../coordination/drafts/round-272-blind-assessment.md)
+- [round-272-low-pencil-negative-compression.md](../coordination/drafts/round-272-low-pencil-negative-compression.md)
+- [round-273-augmented-negative-receiver.md](../coordination/drafts/round-273-augmented-negative-receiver.md)
+- [round-273-blind-assessment.md](../coordination/drafts/round-273-blind-assessment.md)
+- [round-273-signed-real-mark.md](../coordination/drafts/round-273-signed-real-mark.md)
+- [round-273-warm-low-augmented-ledger.md](../coordination/drafts/round-273-warm-low-augmented-ledger.md)
+- [round-274-base-mark-intermediate-band.md](../coordination/drafts/round-274-base-mark-intermediate-band.md)
+- [round-274-blind-assessment.md](../coordination/drafts/round-274-blind-assessment.md)
+- [round-275-blind-assessment.md](../coordination/drafts/round-275-blind-assessment.md)
+- [round-275-matched-height-rectangles.md](../coordination/drafts/round-275-matched-height-rectangles.md)
+- [round-276-blind-assessment.md](../coordination/drafts/round-276-blind-assessment.md)
+- [round-276-signed-endpoint-difference.md](../coordination/drafts/round-276-signed-endpoint-difference.md)
+- [round-276-signed-endpoint-transport.md](../coordination/drafts/round-276-signed-endpoint-transport.md)
+- [round-277-blind-assessment.md](../coordination/drafts/round-277-blind-assessment.md)
+- [round-277-compensated-warm-exterior-mean.md](../coordination/drafts/round-277-compensated-warm-exterior-mean.md)
+- [round-277-low-change-dual-resolvent.md](../coordination/drafts/round-277-low-change-dual-resolvent.md)
+- [round-278-blind-assessment.md](../coordination/drafts/round-278-blind-assessment.md)
+- [round-278-joint-field-centered-gram.md](../coordination/drafts/round-278-joint-field-centered-gram.md)
+- [round-279-blind-assessment.md](../coordination/drafts/round-279-blind-assessment.md)
+- [round-279-fixed-sending-heights-correction.md](../coordination/drafts/round-279-fixed-sending-heights-correction.md)
+- [round-279-fixed-sending-heights.md](../coordination/drafts/round-279-fixed-sending-heights.md)
+- [round-280-blind-assessment.md](../coordination/drafts/round-280-blind-assessment.md)
+- [round-280-inverse-square-spectral-payment.md](../coordination/drafts/round-280-inverse-square-spectral-payment.md)
+- [round-281-blind-assessment.md](../coordination/drafts/round-281-blind-assessment.md)
+- [round-281-centered-exterior-schur-band.md](../coordination/drafts/round-281-centered-exterior-schur-band.md)
+- [round-281-physical-lift-coefficient-cut.md](../coordination/drafts/round-281-physical-lift-coefficient-cut.md)
+- [round-282-blind-assessment.md](../coordination/drafts/round-282-blind-assessment.md)
+- [round-282-low-occupation-endpoint-strips.md](../coordination/drafts/round-282-low-occupation-endpoint-strips.md)
+- [round-282-rowwise-single-factor-compensation.md](../coordination/drafts/round-282-rowwise-single-factor-compensation.md)
+- [round-282-single-Paley-priced-quadratic.md](../coordination/drafts/round-282-single-Paley-priced-quadratic.md)
+- [round-282-synchronized-priced-donor-pairs.md](../coordination/drafts/round-282-synchronized-priced-donor-pairs.md)
+- [round-283-blind-assessment.md](../coordination/drafts/round-283-blind-assessment.md)
+- [round-284-adaptive-forcing-adjoint-cut.md](../coordination/drafts/round-284-adaptive-forcing-adjoint-cut.md)
+- [round-284-blind-assessment.md](../coordination/drafts/round-284-blind-assessment.md)
+- [round-285-adjoint-relative-two-floor-visits.md](../coordination/drafts/round-285-adjoint-relative-two-floor-visits.md)
+- [round-285-blind-assessment.md](../coordination/drafts/round-285-blind-assessment.md)
+- [round-285-coherent-positive-visit-control.md](../coordination/drafts/round-285-coherent-positive-visit-control.md)
+- [round-285-endpoint-relative-adjoint-compression.md](../coordination/drafts/round-285-endpoint-relative-adjoint-compression.md)
+- [round-286-blind-assessment.md](../coordination/drafts/round-286-blind-assessment.md)
+- [round-286-short-order-occupation-balance.md](../coordination/drafts/round-286-short-order-occupation-balance.md)
+- [round-286-sparse-negative-frequency-compression.md](../coordination/drafts/round-286-sparse-negative-frequency-compression.md)
+- [round-286-spatially-translated-occupation-balance.md](../coordination/drafts/round-286-spatially-translated-occupation-balance.md)
+- [round-287-blind-assessment.md](../coordination/drafts/round-287-blind-assessment.md)
+- [schur-positive-marked-band.brief.md](../coordination/missions/round-268/schur-positive-marked-band.brief.md)
+- [schur-positive-marked-band.md](../coordination/missions/round-268/schur-positive-marked-band.md)
+- [schur-two-velocity-tests.brief.md](../coordination/missions/round-269/schur-two-velocity-tests.brief.md)
+- [schur-two-velocity-tests.md](../coordination/missions/round-269/schur-two-velocity-tests.md)
+- [schur-centered-constant-atoms.brief.md](../coordination/missions/round-270/schur-centered-constant-atoms.brief.md)
+- [schur-centered-constant-atoms.md](../coordination/missions/round-270/schur-centered-constant-atoms.md)
+- [schur-terminal-activation.brief.md](../coordination/missions/round-271/schur-terminal-activation.brief.md)
+- [schur-terminal-activation.md](../coordination/missions/round-271/schur-terminal-activation.md)
+- [signed-annulus-defect-pairing.brief.md](../coordination/missions/round-272/signed-annulus-defect-pairing.brief.md)
+- [signed-annulus-defect-pairing.md](../coordination/missions/round-272/signed-annulus-defect-pairing.md)
+- [augmented-negative-receiver.brief.md](../coordination/missions/round-273/augmented-negative-receiver.brief.md)
+- [augmented-negative-receiver.md](../coordination/missions/round-273/augmented-negative-receiver.md)
+- [signed-real-mark-warm-ledger.brief.md](../coordination/missions/round-274/signed-real-mark-warm-ledger.brief.md)
+- [signed-real-mark-warm-ledger.md](../coordination/missions/round-274/signed-real-mark-warm-ledger.md)
+- [signed-middle-height-pairing.brief.md](../coordination/missions/round-275/signed-middle-height-pairing.brief.md)
+- [signed-middle-height-pairing.md](../coordination/missions/round-275/signed-middle-height-pairing.md)
+- [signed-depth-band-comparison.brief.md](../coordination/missions/round-276/signed-depth-band-comparison.brief.md)
+- [signed-depth-band-comparison.md](../coordination/missions/round-276/signed-depth-band-comparison.md)
+- [signed-warm-transport.brief.md](../coordination/missions/round-277/signed-warm-transport.brief.md)
+- [signed-warm-transport.md](../coordination/missions/round-277/signed-warm-transport.md)
+- [signed-endpoint-shallow-hinge.brief.md](../coordination/missions/round-278/signed-endpoint-shallow-hinge.brief.md)
+- [signed-endpoint-shallow-hinge.md](../coordination/missions/round-278/signed-endpoint-shallow-hinge.md)
+- [signed-retention-rate-gap.brief.md](../coordination/missions/round-279/signed-retention-rate-gap.brief.md)
+- [signed-retention-rate-gap.md](../coordination/missions/round-279/signed-retention-rate-gap.md)
+- [signed-common-mask-payment.brief.md](../coordination/missions/round-280/signed-common-mask-payment.brief.md)
+- [signed-common-mask-payment.md](../coordination/missions/round-280/signed-common-mask-payment.md)
+- [signed-even-bottom-overlap.brief.md](../coordination/missions/round-281/signed-even-bottom-overlap.brief.md)
+- [signed-even-bottom-overlap.md](../coordination/missions/round-281/signed-even-bottom-overlap.md)
+- [signed-retained-displacements.brief.md](../coordination/missions/round-282/signed-retained-displacements.brief.md)
+- [signed-retained-displacements.md](../coordination/missions/round-282/signed-retained-displacements.md)
+- [signed-priced-donor-pairs.brief.md](../coordination/missions/round-283/signed-priced-donor-pairs.brief.md)
+- [signed-priced-donor-pairs.md](../coordination/missions/round-283/signed-priced-donor-pairs.md)
+- [signed-lag-two-shift.brief.md](../coordination/missions/round-284/signed-lag-two-shift.brief.md)
+- [signed-lag-two-shift.md](../coordination/missions/round-284/signed-lag-two-shift.md)
+- [signed-cold-bulk-occupation.brief.md](../coordination/missions/round-285/signed-cold-bulk-occupation.brief.md)
+- [signed-cold-bulk-occupation.md](../coordination/missions/round-285/signed-cold-bulk-occupation.md)
+- [signed-persistent-positive-visits.brief.md](../coordination/missions/round-286/signed-persistent-positive-visits.brief.md)
+- [signed-persistent-positive-visits.md](../coordination/missions/round-286/signed-persistent-positive-visits.md)
+- [signed-high-component-crossings.brief.md](../coordination/missions/round-287/signed-high-component-crossings.brief.md)
+- [signed-high-component-crossings.md](../coordination/missions/round-287/signed-high-component-crossings.md)
+- [delayed-window-endpoint-change.md](../coordination/roadmaps/delayed-window-endpoint-change.md)
+- [delayed-window-mixed-difference-spikes.md](../coordination/roadmaps/delayed-window-mixed-difference-spikes.md)
+- [delayed-window-receiver-fourth-moment.md](../coordination/roadmaps/delayed-window-receiver-fourth-moment.md)
+- [delayed-window-signed-sector-obstruction.md](../coordination/roadmaps/delayed-window-signed-sector-obstruction.md)
+- [WORKFLOW.md](../docs/WORKFLOW.md)
+- [codex-dense-projected-representation-226.md](codex-dense-projected-representation-226.md)
+- [gpt-actual-opposite-leakage-226.md](gpt-actual-opposite-leakage-226.md)
+- [gpt-augmented-negative-receiver-273.md](gpt-augmented-negative-receiver-273.md)
+- [gpt-independent-audit-226.md](gpt-independent-audit-226.md)
+- [gpt-independent-audit-237.md](gpt-independent-audit-237.md)
+- [gpt-independent-audit-266.md](gpt-independent-audit-266.md)
+- [gpt-independent-audit-267.md](gpt-independent-audit-267.md)
+- [gpt-independent-audit-268.md](gpt-independent-audit-268.md)
+- [gpt-independent-audit-269.md](gpt-independent-audit-269.md)
+- [gpt-independent-audit-270.md](gpt-independent-audit-270.md)
+- [gpt-independent-audit-271.md](gpt-independent-audit-271.md)
+- [gpt-independent-audit-272.md](gpt-independent-audit-272.md)
+- [gpt-independent-audit-273.md](gpt-independent-audit-273.md)
+- [gpt-independent-audit-274.md](gpt-independent-audit-274.md)
+- [gpt-independent-audit-275.md](gpt-independent-audit-275.md)
+- [gpt-independent-audit-276.md](gpt-independent-audit-276.md)
+- [gpt-independent-audit-277.md](gpt-independent-audit-277.md)
+- [gpt-independent-audit-278.md](gpt-independent-audit-278.md)
+- [gpt-independent-audit-279.md](gpt-independent-audit-279.md)
+- [gpt-independent-audit-280.md](gpt-independent-audit-280.md)
+- [gpt-independent-audit-281.md](gpt-independent-audit-281.md)
+- [gpt-independent-audit-282.md](gpt-independent-audit-282.md)
+- [gpt-independent-audit-283.md](gpt-independent-audit-283.md)
+- [gpt-independent-audit-284.md](gpt-independent-audit-284.md)
+- [gpt-independent-audit-285.md](gpt-independent-audit-285.md)
+- [gpt-independent-audit-286.md](gpt-independent-audit-286.md)
+- [gpt-independent-audit-287.md](gpt-independent-audit-287.md)
+- [gpt-middle-band-bilinear-237.md](gpt-middle-band-bilinear-237.md)
+- [gpt-paired-ridge-signed-term-236.md](gpt-paired-ridge-signed-term-236.md)
+- [gpt-positive-floor-adjoint-credit-254.md](gpt-positive-floor-adjoint-credit-254.md)
+- [gpt-schur-centered-constant-atoms-270.md](gpt-schur-centered-constant-atoms-270.md)
+- [gpt-schur-positive-marked-band-268.md](gpt-schur-positive-marked-band-268.md)
+- [gpt-schur-terminal-activation-271.md](gpt-schur-terminal-activation-271.md)
+- [gpt-schur-two-velocity-tests-269.md](gpt-schur-two-velocity-tests-269.md)
+- [gpt-signed-annulus-defect-pairing-272.md](gpt-signed-annulus-defect-pairing-272.md)
+- [gpt-signed-cold-bulk-occupation-285.md](gpt-signed-cold-bulk-occupation-285.md)
+- [gpt-signed-common-mask-payment-280.md](gpt-signed-common-mask-payment-280.md)
+- [gpt-signed-depth-band-comparison-276.md](gpt-signed-depth-band-comparison-276.md)
+- [gpt-signed-endpoint-shallow-hinge-278.md](gpt-signed-endpoint-shallow-hinge-278.md)
+- [gpt-signed-even-bottom-overlap-281.md](gpt-signed-even-bottom-overlap-281.md)
+- [gpt-signed-high-component-crossings-287.md](gpt-signed-high-component-crossings-287.md)
+- [gpt-signed-lag-two-shift-284.md](gpt-signed-lag-two-shift-284.md)
+- [gpt-signed-middle-height-pairing-275.md](gpt-signed-middle-height-pairing-275.md)
+- [gpt-signed-persistent-positive-visits-286.md](gpt-signed-persistent-positive-visits-286.md)
+- [gpt-signed-priced-donor-pairs-283.md](gpt-signed-priced-donor-pairs-283.md)
+- [gpt-signed-real-mark-warm-ledger-274.md](gpt-signed-real-mark-warm-ledger-274.md)
+- [gpt-signed-retained-displacements-282.md](gpt-signed-retained-displacements-282.md)
+- [gpt-signed-retention-rate-gap-279.md](gpt-signed-retention-rate-gap-279.md)
+- [gpt-signed-schur-annulus-267.md](gpt-signed-schur-annulus-267.md)
+- [gpt-signed-warm-transport-277.md](gpt-signed-warm-transport-277.md)
+- [gpt-smoothed-high-sign-drift-236.md](gpt-smoothed-high-sign-drift-236.md)
+- [opposite-autocorrelation-73.md](opposite-autocorrelation-73.md)
 
 ### Priorities recorded by the research session
 
-1. Continue on the first ordered estimate. Test the uncapping comparison (U) on both theta signs: for primes p≡1 mod 4, n=(p−1)/2, find c_p≥1 with c_p=o(n^(1/6)) and 1−ϑ_+(c_p)ϑ_-(c_p)/n=o(n^(−1/6)), where the unnormalized spectra are capped off the root only. A cofinal obstruction rules out this sufficient construction and calls for returning to the direct pair program or the credited tail.
-2. The weaker direct static sufficient target (S−) is E_p(8T)=o(n^(1/6)) with T=⌈n^(1/3)⌉. Track the actual credited tail separately. Neither cap loss at a finite prime nor an abstract reflection countermodel refutes the prime tail.
-3. The second ordered estimate (nonzero-frequency Jacobi pairing) remains behind the first. The credited tail and a lower root mark give the minus-theta upper half; the plus-theta upper half remains a separate obligation.
+1. Prove limsup_{M→∞} limsup_{p qualifying} [U_ℛ−V_ℛ+∫_𝒞 b_{d(y)}(y)dy−P_M*]_+/N_T=0 in R287 (7), taking the qualifying-prime limsup first at each sufficiently large fixed M. Keep both original crossings, the signed quotient term and the entire price.
+2. Hold after R287 at the user’s request. Research dispatch is paused. Rank one remains the joint signed payment (7).
 
 ## Acceptance record archive
 
@@ -31,6 +204,73 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 287 | [round-287-acceptance.json](round-287-acceptance.json) |
+| 286 | [round-286-acceptance.json](round-286-acceptance.json) |
+| 285 | [round-285-acceptance.json](round-285-acceptance.json) |
+| 284 | [round-284-acceptance.json](round-284-acceptance.json) |
+| 283 | [round-283-acceptance.json](round-283-acceptance.json) |
+| 282 | [round-282-acceptance.json](round-282-acceptance.json) |
+| 281 | [round-281-acceptance.json](round-281-acceptance.json) |
+| 280 | [round-280-acceptance.json](round-280-acceptance.json) |
+| 279 | [round-279-acceptance.json](round-279-acceptance.json) |
+| 278 | [round-278-acceptance.json](round-278-acceptance.json) |
+| 277 | [round-277-acceptance.json](round-277-acceptance.json) |
+| 276 | [round-276-acceptance.json](round-276-acceptance.json) |
+| 275 | [round-275-acceptance.json](round-275-acceptance.json) |
+| 274 | [round-274-acceptance.json](round-274-acceptance.json) |
+| 273 | [round-273-acceptance.json](round-273-acceptance.json) |
+| 272 | [round-272-acceptance.json](round-272-acceptance.json) |
+| 271 | [round-271-acceptance.json](round-271-acceptance.json) |
+| 270 | [round-270-acceptance.json](round-270-acceptance.json) |
+| 269 | [round-269-acceptance.json](round-269-acceptance.json) |
+| 268 | [round-268-acceptance.json](round-268-acceptance.json) |
+| 267 | [round-267-acceptance.json](round-267-acceptance.json) |
+| 266 | [round-266-acceptance.json](round-266-acceptance.json) |
+| 265 | [round-265-acceptance.json](round-265-acceptance.json) |
+| 264 | [round-264-acceptance.json](round-264-acceptance.json) |
+| 263 | [round-263-acceptance.json](round-263-acceptance.json) |
+| 262 | [round-262-acceptance.json](round-262-acceptance.json) |
+| 261 | [round-261-acceptance.json](round-261-acceptance.json) |
+| 260 | [round-260-acceptance.json](round-260-acceptance.json) |
+| 259 | [round-259-acceptance.json](round-259-acceptance.json) |
+| 258 | [round-258-acceptance.json](round-258-acceptance.json) |
+| 257 | [round-257-acceptance.json](round-257-acceptance.json) |
+| 256 | [round-256-acceptance.json](round-256-acceptance.json) |
+| 255 | [round-255-acceptance.json](round-255-acceptance.json) |
+| 254 | [round-254-acceptance.json](round-254-acceptance.json) |
+| 253 | [round-253-acceptance.json](round-253-acceptance.json) |
+| 252 | [round-252-acceptance.json](round-252-acceptance.json) |
+| 251 | [round-251-acceptance.json](round-251-acceptance.json) |
+| 250 | [round-250-acceptance.json](round-250-acceptance.json) |
+| 249 | [round-249-acceptance.json](round-249-acceptance.json) |
+| 248 | [round-248-acceptance.json](round-248-acceptance.json) |
+| 247 | [round-247-acceptance.json](round-247-acceptance.json) |
+| 246 | [round-246-acceptance.json](round-246-acceptance.json) |
+| 245 | [round-245-acceptance.json](round-245-acceptance.json) |
+| 244 | [round-244-acceptance.json](round-244-acceptance.json) |
+| 243 | [round-243-acceptance.json](round-243-acceptance.json) |
+| 242 | [round-242-acceptance.json](round-242-acceptance.json) |
+| 241 | [round-241-acceptance.json](round-241-acceptance.json) |
+| 240 | [round-240-acceptance.json](round-240-acceptance.json) |
+| 239 | [round-239-acceptance.json](round-239-acceptance.json) |
+| 238 | [round-238-acceptance.json](round-238-acceptance.json) |
+| 237 | [round-237-acceptance.json](round-237-acceptance.json) |
+| 236 | [round-236-acceptance.json](round-236-acceptance.json) |
+| 235 | [round-235-acceptance.json](round-235-acceptance.json) |
+| 234 | [round-234-acceptance.json](round-234-acceptance.json) |
+| 233 | [round-233-acceptance.json](round-233-acceptance.json) |
+| 232 | [round-232-acceptance.json](round-232-acceptance.json) |
+| 231 | [round-231-acceptance.json](round-231-acceptance.json) |
+| 230 | [round-230-acceptance.json](round-230-acceptance.json) |
+| 229 | [round-229-acceptance.json](round-229-acceptance.json) |
+| 228 | [round-228-acceptance.json](round-228-acceptance.json) |
+| 227 | [round-227-acceptance.json](round-227-acceptance.json) |
+| 226 | [round-226-acceptance.json](round-226-acceptance.json) |
+| 225 | [round-225-acceptance.json](round-225-acceptance.json) |
+| 224 | [round-224-acceptance.json](round-224-acceptance.json) |
+| 223 | [round-223-acceptance.json](round-223-acceptance.json) |
+| 222 | [round-222-acceptance.json](round-222-acceptance.json) |
+| 221 | [round-221-acceptance.json](round-221-acceptance.json) |
 | 220 | [round-220-acceptance.json](round-220-acceptance.json) |
 | 219 | [round-219-acceptance.json](round-219-acceptance.json) |
 | 218 | [round-218-acceptance.json](round-218-acceptance.json) |

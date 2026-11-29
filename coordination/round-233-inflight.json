@@ -1,0 +1,53 @@
+{
+  "round": 233,
+  "dispatch_status": "R233 positive-floor transport reviewed and 18 outward records replayed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-232.json",
+    "sha256": "32e42667c5bb73bcb685c063cf49c43ba4153d6a1d5b4a28dfd1a52d2a6e5bc2"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-232-acceptance.json",
+    "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-233-before.json",
+    "sha256": "214aa15c0a4b7a1d818831cd785b0b2be9d17e2b77954dcd9550ebdb135d609b"
+  },
+  "lanes": [
+    {
+      "call_id": "positive-floor-root-drift",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-233/positive-floor-root-drift.md",
+        "sha256": "8237cb878d752bc415e12ffd8f42c9fe831a6ba18ee06f5ddf16cb33e7a44acd"
+      },
+      "brief": {
+        "path": "coordination/missions/round-233/positive-floor-root-drift.brief.md",
+        "sha256": "2ca479815253f70350e7b5c331674b352320904e2243a96109f9d9161bde689a"
+      },
+      "output": "research/gpt-positive-floor-root-drift-233.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r233_positive_floor",
+      "started_utc_epoch": 1795896311.9960802,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+    }
+  ],
+  "supporting_artifacts": [
+    {
+      "path": "research/gpt-positive-floor-root-drift-233-check.py",
+      "sha256": "e7d41e5b778084c8aacb37a5c397fff2adfc6df950f8f4926c9dcd0b01413a01"
+    },
+    {
+      "path": "research/gpt-positive-floor-root-drift-233-checks.jsonl",
+      "sha256": "4f70552137bd381b8dd1634b8fdcf8467a30bdafa21c5de67d13bb127b3a99fa"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-233.md",
+    "sha256": "8d62500faa9e1a5115badbfea9c991acd534262084bf509eb3691113978d85cd",
+    "recorded_utc_epoch": 1795896756.376539
+  }
+}

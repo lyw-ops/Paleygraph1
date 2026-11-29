@@ -1,0 +1,537 @@
+{
+  "round": 255,
+  "coordinator_chat": "01a225d7-d8a5-7f21-9d1d-12a05a30acd4",
+  "dispatch_status": "Research and independent two-stage audit terminal; accepted scope, numeric replays, finite-label correction and shared-obligation closeout verified",
+  "coordinator": {
+    "path": "coordination/round-254.json",
+    "sha256": "6c3511482e54b8ebc1a739e45887770b8d3b428474b3f15e1a9b1eaced89e848"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-254-acceptance.json",
+    "sha256": "73da93452c5090f37178931f378613f7729c41749c95fe05541ef649b629bb5c"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-255-before.json",
+    "sha256": "17a9832120cb257f31c396a5bbd1edb7db303b17aebb412730b700512db05d9b"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-255-dependency-assessment.json",
+    "sha256": "f43f6d22fff02c0b42406884ecd26b4383b14dc2b8b0cb232d5ea92324060486"
+  },
+  "unreviewed_coordinator_calculation": {
+    "path": "coordination/drafts/round-255-blockwise-credit-absorption.md",
+    "sha256": "912ab3d6d222794a092ac4e50279ae292d4620213ef9282a752e1fd685533c40"
+  },
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq",
+  "lanes": [
+    {
+      "call_id": "blockwise-credit-absorption",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-255/blockwise-credit-absorption.md",
+        "sha256": "280acdee9529c4dd9313bacf619adcadefe9b4a076bd30ac1bf4cca52db28a4f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-255/blockwise-credit-absorption.brief.md",
+        "sha256": "77416411781bede894e0a8deed3c1f5737fc416f90478d28e0d56ab0dbec58cc"
+      },
+      "unreviewed_calculation": {
+        "path": "coordination/drafts/round-255-blockwise-credit-absorption.md",
+        "sha256": "912ab3d6d222794a092ac4e50279ae292d4620213ef9282a752e1fd685533c40"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/study.prompt.md",
+        "sha256": "86c16a0780176cd655e434f98bd07939d4d6923ce323a14a6fb79f9cb33a2d7f"
+      },
+      "output": "research/gpt-blockwise-credit-absorption-255.md",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/study.events.jsonl",
+      "stderr_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/study.stderr",
+      "status": "frozen",
+      "requested_utc_epoch": 1795932625.3193228,
+      "pid": 98427,
+      "codex_thread_id": "01a225ed-1a04-7e81-b9f6-6d1449895731",
+      "execution": "01a225ed-1a04-7e81-b9f6-6d1449895731",
+      "thread_started_observed_utc_epoch": 1795932625.626976,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T14-10-25-01a225ed-1a04-7e81-b9f6-6d1449895731.jsonl",
+      "actual_started_utc": "2026-11-29T06:10:27.097Z",
+      "started_utc_epoch": 1795932627.097,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T06:19:22.628Z",
+      "report": {
+        "path": "research/gpt-blockwise-credit-absorption-255.md",
+        "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-255-blockwise-credit-absorption-check.py",
+          "sha256": "2433b4c14e9c9cf92e6a7dd2ebe738682ebe08a8d8617f128c9be1f96af08e34"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/study.events.jsonl",
+        "sha256": "a844c5314fb32ebafdce1a75163de4218fa51fd823ed75abf7366085900cdcc2"
+      }
+    }
+  ],
+  "post_dispatch_unreviewed_supplement": {
+    "path": "coordination/drafts/round-255-high-weight-plus-cutoff-supplement.md",
+    "sha256": "acf4646a1ff41ea45e8bf7ea64ca6a94473c83ff19ca0b3341abf1037ea82909",
+    "prepared_from": "Codex chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e",
+    "bound_at_utc": "2026-11-29T06:16:18.163376+00:00",
+    "intended_recipient": "Same independent mathematical audit after its frozen blind stage"
+  },
+  "post_dispatch_finite_label_correction": {
+    "reported_from": "Codex chat 01a2258a-4ee0-7620-90ae-7dfc3c42da0e",
+    "recorded_at_utc": "2026-11-29T06:18:48.912592+00:00",
+    "frozen_source": {
+      "path": "coordination/drafts/round-255-blockwise-credit-absorption.md",
+      "sha256": "912ab3d6d222794a092ac4e50279ae292d4620213ef9282a752e1fd685533c40"
+    },
+    "scope": "The five-sample always-plus label in the pre-dispatch note was misrecorded. Preserve the source bytes and audit the actual constant-sign and adaptive selections, number of switches, and joint values using the final frozen checker. This changes no mission or mathematical hypothesis."
+  },
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795933191.793776,
+      "pid": 99669,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/blind.prompt.md",
+        "sha256": "78fd119b05a58954eaee09009e4f05355cc6f9f963048cb7620a43a6ab024c65"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795933191.900338,
+      "started_utc": "2026-11-29T06:19:53.625Z",
+      "completed_utc": "2026-11-29T06:20:28.373Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T14-19-51-01a225f5-bea8-7142-a912-7672eee1facb.jsonl",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/blind.events.jsonl",
+        "sha256": "630a935b4a0609552022d0b04aa0474d53b51a14b47e458523a9241188fc1b69"
+      },
+      "frozen_prefix": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/isolate/blind-assessment.md",
+        "sha256": "2d28d4f577f1cb2f83b6555c3c32d5fbe6e28e175cdc93f2e91b45e22ec174c5"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-255-blind-assessment.md",
+        "sha256": "2d28d4f577f1cb2f83b6555c3c32d5fbe6e28e175cdc93f2e91b45e22ec174c5"
+      }
+    },
+    "codex_thread_id": "01a225f5-bea8-7142-a912-7672eee1facb",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/drafts/round-255-blockwise-credit-absorption.md",
+        "sha256": "912ab3d6d222794a092ac4e50279ae292d4620213ef9282a752e1fd685533c40"
+      },
+      {
+        "path": "coordination/drafts/round-255-dependency-assessment.json",
+        "sha256": "f43f6d22fff02c0b42406884ecd26b4383b14dc2b8b0cb232d5ea92324060486"
+      },
+      {
+        "path": "coordination/drafts/round-255-high-weight-plus-cutoff-supplement.md",
+        "sha256": "acf4646a1ff41ea45e8bf7ea64ca6a94473c83ff19ca0b3341abf1037ea82909"
+      },
+      {
+        "path": "coordination/missions/round-255/blockwise-credit-absorption.brief.md",
+        "sha256": "77416411781bede894e0a8deed3c1f5737fc416f90478d28e0d56ab0dbec58cc"
+      },
+      {
+        "path": "coordination/missions/round-255/blockwise-credit-absorption.md",
+        "sha256": "280acdee9529c4dd9313bacf619adcadefe9b4a076bd30ac1bf4cca52db28a4f"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-check.py",
+        "sha256": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+        "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+      },
+      {
+        "path": "coordination/round-254.json",
+        "sha256": "6c3511482e54b8ebc1a739e45887770b8d3b428474b3f15e1a9b1eaced89e848"
+      },
+      {
+        "path": "coordination/round-255-inflight.json",
+        "sha256": "4b0d72bd87d2dd95cdad8b0313139960e13068cf0216d9944c6f5110ff0e117c"
+      },
+      {
+        "path": "coordination/shared-obligations/round-255-before.json",
+        "sha256": "17a9832120cb257f31c396a5bbd1edb7db303b17aebb412730b700512db05d9b"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/smoothing.py",
+        "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/gpt-blockwise-credit-absorption-255.md",
+        "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+      },
+      {
+        "path": "research/gpt-credited-terminal-adjoint-253.md",
+        "sha256": "4556f43397ef0fac4a03132d5eb9123d17935264b826316798fdb10838a8cc5e"
+      },
+      {
+        "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+        "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+      },
+      {
+        "path": "research/gpt-independent-audit-254.md",
+        "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+      },
+      {
+        "path": "research/gpt-isolated-audit-220.md",
+        "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+      },
+      {
+        "path": "research/gpt-positive-floor-adjoint-credit-254.md",
+        "sha256": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c"
+      },
+      {
+        "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+        "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+      },
+      {
+        "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+        "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+      },
+      {
+        "path": "research/paley-218-tail-scaling-run.py",
+        "sha256": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c"
+      },
+      {
+        "path": "research/paley-254-positive-floor-adjoint-credit-check.py",
+        "sha256": "33e88fe7106d22bc356f17eb39426a55eabce4275600d160a43924fff25c3da9"
+      },
+      {
+        "path": "research/paley-255-blockwise-credit-absorption-check.py",
+        "sha256": "2433b4c14e9c9cf92e6a7dd2ebe738682ebe08a8d8617f128c9be1f96af08e34"
+      },
+      {
+        "path": "research/round-218-acceptance.json",
+        "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+      },
+      {
+        "path": "research/round-250-acceptance.json",
+        "sha256": "49e87ed50a6089311a233d6c9af96bf6da2cc0a7b01ace99514c69855e264d9d"
+      },
+      {
+        "path": "research/round-252-acceptance.json",
+        "sha256": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a"
+      },
+      {
+        "path": "research/round-253-acceptance.json",
+        "sha256": "7868520ad6a5c0ce5cf48f1a4032cef2cd1faf5504534772bed56b7d7ae0f472"
+      },
+      {
+        "path": "research/round-254-acceptance.json",
+        "sha256": "73da93452c5090f37178931f378613f7729c41749c95fe05541ef649b629bb5c"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795933254.464878,
+      "pid": 99947,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/math.prompt.md",
+        "sha256": "be7c2121bcddb1a9291a0efcfe37a01d9310d3ff1c97aaee6fb69ef2f9779641"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795933254.686753,
+      "started_utc": "2026-11-29T06:20:56.187Z",
+      "completed_utc": "2026-11-29T06:30:07.172Z",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/math.events.jsonl",
+        "sha256": "165a69842de1dc9f432fb587aed464ae9c66a3dc4fd7c0104b46ac7fcc46f144"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-255.md",
+        "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+      },
+      "worker_report": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/isolate/audit-255.md",
+        "sha256": "075e08ee721c25f6989d3006da80c898af6a89a67adc8efac7d9e807914ac242"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 24 relative Markdown link targets rebased from the isolated package root to research/."
+    }
+  },
+  "coordinator_replays": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-255-blockwise-credit-absorption-check.py --primes 5 53 373 997 9413 --fourier",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-small-fourier.txt",
+        "sha256": "9149f8ea8ea14c8eecc9d4bfb81ef3dcd31447030c2827b14fbb0c574388adf6"
+      }
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-255-blockwise-credit-absorption-check.py --primes 65537 100049",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-large.txt",
+        "sha256": "83c8c72e456b9e092ab5728a8b63f658e63f1a209261b1f98182e7273ce46a4a"
+      }
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-255-blockwise-credit-absorption-check.py --primes 9413 65537 --eta .1",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-zero.txt",
+        "sha256": "9ea146f5f010efcef485d344013a26bafb634c151e5bd003e8c321727ea2ab8d"
+      }
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-254-positive-floor-adjoint-credit-check.py --primes 9413 65537 --walsh 4 8 64 1024 16384 262144 --eta .1",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-inherited-walsh.txt",
+        "sha256": "30bb0030446cd69bd1604f40d29ddcc62c37ec8e27d6f0dd4297a73745bf2540"
+      }
+    }
+  ],
+  "coordinator_schedule_replay": {
+    "method": "Run frozen checker check(p,.005,False) under a Python return-event profile and inspect F and tight arrays without changing the frozen source or checker calculations. Use a 1e-12 absolute tie tolerance. Count adjacent sign transitions excluding ties. Normalize by T^(1/4).",
+    "output": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-exact-sign-schedules.json",
+      "sha256": "505dd2f99a89d930862c2ee315500dd07adbfac7e17da0ef6a17f23211417c5b"
+    },
+    "rows": [
+      {
+        "p": 53,
+        "eta": 0.005,
+        "support": 4,
+        "blocks": 5,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.7212007728699331,
+            -0.22484464878781515
+          ],
+          "adaptive_signs": "- - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.22484464878781515,
+          "total_with_unspent_normalized": 0.2263671243366436
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.7377806287231939,
+            -0.22484464878781515
+          ],
+          "adaptive_signs": "- - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.22484464878781515,
+          "total_with_unspent_normalized": 0.2263671243366436
+        }
+      },
+      {
+        "p": 373,
+        "eta": 0.005,
+        "support": 16,
+        "blocks": 11,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.30330509966293523,
+            -0.1876868191623712
+          ],
+          "adaptive_signs": "- - - - - - + + - - -",
+          "adaptive_transitions_no_ties": 2,
+          "total_normalized": -0.18527929677261087,
+          "total_with_unspent_normalized": 0.17307088571474574
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.3040853633266062,
+            -0.1876868191623712
+          ],
+          "adaptive_signs": "- - - - - - + + - - -",
+          "adaptive_transitions_no_ties": 2,
+          "total_normalized": -0.18534031481050522,
+          "total_with_unspent_normalized": 0.1730098676768514
+        }
+      },
+      {
+        "p": 997,
+        "eta": 0.005,
+        "support": 40,
+        "blocks": 15,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.39124923989510324,
+            -0.25172509945966975
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.25172509945966975,
+          "total_with_unspent_normalized": 0.07821259852981798
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.39304318009822714,
+            -0.25172509945966975
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.25172509945966975,
+          "total_with_unspent_normalized": 0.07821259852981798
+        }
+      },
+      {
+        "p": 9413,
+        "eta": 0.005,
+        "support": 212,
+        "blocks": 21,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.22469746833055837,
+            -0.16378401840280415
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.16378401840280415,
+          "total_with_unspent_normalized": 0.09726614684513779
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.22489740921033752,
+            -0.16379612261208226
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.16379612261208226,
+          "total_with_unspent_normalized": 0.09725404263585968
+        }
+      },
+      {
+        "p": 65537,
+        "eta": 0.005,
+        "support": 606,
+        "blocks": 31,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.13212699597976438,
+            -0.09781559355241153
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.09781559355241153,
+          "total_with_unspent_normalized": 0.04643562002814959
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.13215360010201907,
+            -0.09781559530540627
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.09781559530540629,
+          "total_with_unspent_normalized": 0.04643561827515482
+        }
+      },
+      {
+        "p": 100049,
+        "eta": 0.005,
+        "support": 654,
+        "blocks": 36,
+        "F": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.10701275743467013,
+            -0.0773985849412759
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.0773985849412759,
+          "total_with_unspent_normalized": 0.045977194138644144
+        },
+        "tight": {
+          "fixed_sign": "-",
+          "fixed_totals_normalized": [
+            -0.10702722598514502,
+            -0.07740139570618032
+          ],
+          "adaptive_signs": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+          "adaptive_transitions_no_ties": 0,
+          "total_normalized": -0.07740139570618033,
+          "total_with_unspent_normalized": 0.04597438337373971
+        }
+      }
+    ]
+  },
+  "coordinator_audit_replays": [
+    {
+      "audit_report": {
+        "path": "research/gpt-independent-audit-255.md",
+        "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+      },
+      "code": "byte-comparison",
+      "python_sha256": "1e82912bfcf9bf30fe72865b3a8a8a17241992420e62d27c87ea852283ac9e9d",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-audit-byte-comparison.txt",
+        "sha256": "4dbb466d0a9a074f6fdad6c45e40a7ef67581190f9fd6ac570e926836fff61e6"
+      }
+    },
+    {
+      "audit_report": {
+        "path": "research/gpt-independent-audit-255.md",
+        "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+      },
+      "code": "schedule-manifest",
+      "python_sha256": "b8f8bb2d8f946c875d08bb42ef33c54939e3b4733f714e87de6d01c5f606574e",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-audit-schedule-manifest.txt",
+        "sha256": "dc910aa8fb1d28c9aab124cb1f102d26442decb67358f72950c6c2647c4bb202"
+      }
+    },
+    {
+      "audit_report": {
+        "path": "research/gpt-independent-audit-255.md",
+        "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+      },
+      "code": "dense-prime-walsh",
+      "python_sha256": "881fbc8297906033db5bdcf1b09e477ada1d7cbd870d5a8e2fe39c64a6e50c1a",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r255-wjjjzlzq/replay-audit-dense-prime-walsh.txt",
+        "sha256": "a367c3b91dbf55f8be72ac846d3803e72ce0af4f8113cbdb98ea5854af118515"
+      }
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-255-after.json",
+    "sha256": "99366346de04e5974a544b4587aee365b8f965278c93a3d36057746790dbcdca"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-255-closeout-assessment.json",
+    "sha256": "4e4f3dde8229eaf245669fd3f2f06550bc34b0fd990c4197dbebe028d76363cb"
+  }
+}

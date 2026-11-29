@@ -1,0 +1,37 @@
+{
+  "round": 241,
+  "accepted_at_utc": "2026-11-28T21:25:18.902872+00:00",
+  "previous": "research/round-240-acceptance.json",
+  "previous_sha256": "ba10183ef7b1eb0beef27c850ca9041666ff815127820ecb8c1e1aadc1598b62",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-240.json",
+    "sha256": "befd6188da310d9a9e5d58885bb6d9ff204987c421e4f880ee598a0b94b40a4f"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-true-top-mixed-cubic-241.md": "eb32abca97e028add6fffed31a16b361eac2b53ec81e6a457986f6e264f1fc96",
+    "research/gpt-independent-audit-241.md": "19584f6b516f795601855847712cb48b3fcedd6c393394ef321efb2ddcf53e4e",
+    "coordination/round-241-inflight.json": "b99b209eee4fbfe0a7149425c91da724686daa0696ce1c54f7ffb0e961cf8b91",
+    "coordination/shared-obligations/round-241-after.json": "9fbff71b2f695c598f88e3cedab9006593070e9f33dc7f1029ced3cb5662f204",
+    "research/gpt-bottom-scale-top-compensation-240.md": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e",
+    "research/gpt-signed-odd-donor-surplus-239.md": "d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+  },
+  "proof_scope": [
+    "At a true R240 positive-floor width with a fixed energetic top share, the mixed cubic with the squared transformed top and transformed genuine same-factor complement is positive of order E²/√n. The true bottom donor supplies the lower bound. The pure top odd cubic, constant mode, forbidden-sector error and floor error are smaller.",
+    "The same lower bound holds with the complement clipped to the actual same-sign band between εE/√n and M√(1+E)p^(-1/4), for sufficiently small fixed ε and large fixed M. The clipped row and top row have disjoint supports. The low and high input deletion estimates use respectively counting norm and contracted cubic mass.",
+    "After deleting repeated centers and short balanced relations, the normalized column-moment sum retains its positive order E². The relative divisor errors are O(Dν(n)/E + D²S(n)²/(E^(1/4)p^(3/8))). This allows D≤E^(11/16−ρ) for fixed 0<ρ<11/16, including floor E^(2/3), uniformly over the critical-or-larger E=O(T) range."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The energetic-top signed cancellation, lower-only branch, full ridge residual and first credited tail remain open. The ordered nonzero-frequency Jacobi pairing has not started.",
+    "No numerical evidence is used."
+  ],
+  "main_ranked_closeout": [
+    "Measure the actual surviving cubic under translations of the clipped complementary row. Verify whether the prime quadratic-character coefficient bound gives a stronger localization scale than the raw Parseval estimate and pair the untranslated value with true stationary complementary factors.",
+    "Independently test a soft positive-floor root and constant observation based on the actual factor ratios, retaining the extra harmonic source and quantifying what it can do without any energetic top assumption."
+  ]
+}

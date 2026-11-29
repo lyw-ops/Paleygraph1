@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "round": 283,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22911-8d07-7ce2-975f-026157180298 after scoped R283 acceptance and authorized R284 dispatch preparation",
+  "sources": {
+    "baseline": {
+      "path": "research/round-282-acceptance.json",
+      "sha256": "33e15c95e1ef5b83c90c21ecabc4e6d138107cae246c62c12348c762e1e9310a"
+    },
+    "current": {
+      "path": "research/round-283-acceptance.json",
+      "sha256": "e07d92662cad1fd71ece7fc10e76728863d89e2af602eda33a667cc055b32ad8"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "physical signed prices and Schur selectors",
+      "effect": "weakened",
+      "before": "R282 controlled the cut narrow-Schur linear flux against the whole receiver charge, with the original coefficient and class prices.",
+      "after": "R283 (1)–(4) establish the separate physical single-factor linear price and weighted absolute row price for Z=−K(aU), then control the full counting-norm distance of z=Lᵀu from Z on the original even narrow lift.",
+      "remaining": "Keep the exact π_i=β_i+b_i−d_i* on all physical rows. An absolute row error cannot bound the original large wrong-sign priced squares.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R282 (7)–(8) gave the signed distinct-donor comparison with the exact nonnegative row slack.",
+      "after": "R283 (5a) bounds the total variation of the per-receiver slack-corrected excess from 2H v_i². Equations (6)–(12) convert the exact test to a mixed single-Paley product from two separated actual lag blocks with one bounded receiver weight and the full price.",
+      "remaining": "On every genuine decision-size family, use the actual early and late source means f,h of ψ_k=a(x_(a₀−k)−x_(b−k)) for q=floor(a₀/G), over 1≤k≤floor(q/4) and ceil(3q/4)≤k≤q. Freeze ν_i=1_{i∈S,z_i>0}v_i/max(g_i+π_i,z_i) from the original clipped Schur field. In the phased R283 (10) sum delete the cyclic intervals 𝒟=𝒯 of radius floor(T^(3/2)/G) in donor separation and Fourier difference. Prove zero iterated normalized positive-part limsup for Y_rem−P_M*, where Y_rem is the real retained sum and P_M*=Σ_Sv_iπ_i is the full physical charge. This is equivalent through (12) to the exact slack-corrected test for X_Ξ−P_M*−𝒱.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        }
+      ]
+    },
+    {
+      "id": "critical-two-shift-deletions",
+      "route": "signed arithmetic of the mixed lag product",
+      "effect": "weakened",
+      "before": "The original clipped quadratic permits o(√T) omitted donor separations, with o(T) deletions at the donor–receiver cut.",
+      "after": "R283 (10)–(11) pay arbitrary adaptive o(T^(3/2)) donor lines and o(T^(3/2)) Fourier lines simultaneously in the separate mixed single-factor expression, plus o(n) cells.",
+      "remaining": "The remaining sum is signed with its full two-shift phase. Fourier line prices control the signed line sums, while the intersection and extra cell prices use absolute cell bounds.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R282 encloses the narrow Schur comparison and finite receiver slack on ten allocations.",
+      "after": "R283 reuses those ten allocations for outward checks of the new row identities, the frozen multiplier and the weighted mixed-lag Fourier expansion with both marginal identities.",
+      "remaining": "The empty finite signed rectangles and illustrative cuts leave the uniform signs and qualifying-prime comparison open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The original growing-energy branch retains its hypotheses and signed comparison.",
+      "after": "The original growing-energy branch retains its hypotheses and signed comparison.",
+      "remaining": "Prove the original growing-energy estimate. Complete ordered Jacobi at its original stage.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "R284 tests one remaining obligation under cand:delayed-window-negative-tail. R283 (12) supplies the exact two-sided reduction, and (5a) gives a localized receiver comparison at the same price. The retained signed upper bound remains open.",
+  "next_calls": [
+    {
+      "id": "signed-lag-two-shift",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "Can a signed joint estimate on the actual two separated lag blocks and the frozen original Schur-positive receiver ν pay the retained two-shift sum in R283 (12) by the full P_M* under cand:delayed-window-negative-tail?",
+      "why_now": "R283 identifies the exact slack-corrected decision test with this retained arithmetic excess, pays subcritical lines and cells, and localizes the original receiver excess in total variation. A new joint use of the real trajectory and frozen receiver is needed to rule out decision-scale positive excess.",
+      "scope": "Fix η, ε>0 and the two constants in c_*√T≤||x_b||²≤C_*√T. Use genuine qualifying primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), G=log(2+T), N_T=T^(1/4), a₀=floor(√T), b=4T, the true zero-start cold and warm orbits, their original unit mark and bulk floors 0 and 1/(nT), and H≥εN_T. Take the qualifying-prime limsup at each sufficiently large fixed M before M→∞. Keep the actual W, occupation gate, E,C,L, a=1_E m₀, even narrow Schur lift, actual cuts and positive z_i=(Lᵀu)_i rows. Freeze ν_i=1_{i∈S,z_i>0}v_i/max(g_i+π_i,z_i), π_i=β_i+b_i−d_i*, with the true signed time correction and full original P_M*=Σ_Sv_iπ_i. Use ψ_k=a(x_(a₀−k)−x_(b−k)), q=floor(a₀/G), f the mean over 1≤k≤floor(q/4), and h the mean over ceil(3q/4)≤k≤q. The blocks are separated by at least q/2 and come from the same orbit. In the phased ordered sum R283 (10), delete the cyclic intervals 𝒟=𝒯 of radius floor(T^(3/2)/G) in donor separation and Fourier difference. The ranked comparison uses no extra cells. Its goal is zero iterated limsup of [Y_rem−P_M*]_+/N_T. Retain 𝒱 in the original X_Ξ comparison, the warm and deep charges, shallow return, finite compensation, and the full inherited R272/R273 activity, both exterior legs and signed adjoint transfer premises. If using a receiver subset, keep its original rows and actual price and explicitly account for the complement.",
+      "if_yes": "A uniform signed estimate at the stated scope excludes a decision-size hinge on the critical class via R283 (12). State precisely the inherited premises needed for the original transfer.",
+      "if_no": "A genuine qualifying positive iterated excess would transfer to the original test with the exact slack. An obstruction for a relaxed model or sufficient intermediate estimate identifies the exact missing trajectory constraint at that step.",
+      "if_inconclusive": "Identify the first remaining signed term or insufficient real trajectory hypothesis and give one ranked test that distinguishes it. Use complete Weil bounds, full averages and finite signs only at the scopes they support.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-priced-donor-pairs-283.md",
+          "sha256": "9ae9008e396cecc857e03e12f9d050326ef6ffe3073c1d76294636c567ecd879"
+        },
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-signed-retained-displacements-282.md",
+          "sha256": "94f3f2353841ade8ed97013298c4f3a9830239c13eba284bcb7960da18bf6ffb"
+        },
+        {
+          "path": "research/gpt-independent-audit-282.md",
+          "sha256": "4e645a274bff29a82023f418c9005b26306c03bc818549b319608c489c0e51e0"
+        },
+        {
+          "path": "research/gpt-signed-even-bottom-overlap-281.md",
+          "sha256": "db1a49d683427edfaed51fd276e49a5287fd6b80302774d1a895354878089143"
+        },
+        {
+          "path": "research/gpt-independent-audit-281.md",
+          "sha256": "b94398f04a55665b71602376743c1d7e55ba4daaa3850e925f5832046361ad39"
+        },
+        {
+          "path": "research/gpt-signed-retention-rate-gap-279.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        {
+          "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+          "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+        },
+        {
+          "path": "research/gpt-signed-real-mark-warm-ledger-274.md",
+          "sha256": "bc0e813be1467cd26accc7668c4cfd437202643b8326c7864cc02cc8a41ea432"
+        },
+        {
+          "path": "research/gpt-augmented-negative-receiver-273.md",
+          "sha256": "04359036595505bb5bcf729090f88ea7ef5d7b81723d00b970ca955e5261c8df"
+        },
+        {
+          "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+          "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "round": 232,
+  "accepted_at_utc": "2026-11-28T20:03:55.451143+00:00",
+  "previous": "research/round-231-acceptance.json",
+  "previous_sha256": "913229c0315eebde0e3da87e281eb94f34573e1621c225de587ad43a47b71b27",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-231.json",
+    "sha256": "dbe0853bab20e14ecd6693fdd6fe1e86b7640d672c9cd6502c577eb0ae1511a2"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review and independent outward control replay. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-moving-width-mass-growth-232.md": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf",
+    "research/gpt-independent-audit-232.md": "d3c6348712949d3c52fabb92df0104b64221f2286b1c2c8418d86b06152efb6f",
+    "research/codex-width-monotonicity-control-232.md": "e72e9077b7ac9d77cd86c5b966d6009291905ef3fba369969cc1b0b45dbab0a1",
+    "research/codex-width-monotonicity-control-232.py": "ad08591860a10a0d4d1a3999e38b150bdddd61d336175e2e7a56550b4ed14346",
+    "coordination/round-232-inflight.json": "3a51b60a5eb8df97aa9d29330db4d1ba6ed5336fdd4e79e828c29cfa89c5881d",
+    "coordination/shared-obligations/round-232-after.json": "33371bdbca2ac63a34bdea4a711988cb137ececbeb4c2e78420174b755f3975d",
+    "coordination/roadmaps/delayed-window-intermediate-root.md": "ef6fe4c992178c711098fe230b3f8ec62288b50620f4f739155ea09e298cb33a",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+  },
+  "proof_scope": [
+    "For the actual finite-field damped zero-floor canonical solution with δ=tanh(t), both cross-factor pairings across widths have exact symmetric and skew formulas with nonnegative bulk flip costs. The root log derivative is ⟨q,Kq⟩ at every finite width, with right derivative at t=0. The exact speed decomposition and signed moving-mask projector formula hold almost everywhere. At sufficiently large eligible primes β′≥3/5 on the fixed interval [0,atanh(1/8)].",
+    "At the prescribed width t_* with E_t=||Hu_t||², a fixed sector imbalance forces a signed change of the actual root log of size at least a fixed constant times (b+1)E_t/(b+2)² over a suitable fixed width interval. A prime-uniform o(T^−1/2) root-drift bound along each of a fixed sequence of interval lengths decreasing to zero forces balanced normalized sector energies on every subsequence E_t*≳√T.",
+    "Conditional on both archived stationary observation bounds D_σ=O(T^−1) and the corresponding one-sector implication, a single o(T^−1/2) root drift at width separation 1/8 would suffice for the first credited tail. The archived stationary energy is ||w_*||²=δ_*² E_t*.",
+    "An exact 15-coordinate abstract centered reflection has negative canonical dg/dδ; the 192-bit outward checker confirms the sign on its exact constructed state. This control only concerns the abstract reflection hypotheses."
+  ],
+  "failed_paths_and_open_bounds": [
+    "General centered-reflection identities do not enforce positive mass drift at all widths. The Paley-width monotonicity question and prime-uniform signed rotation remain open.",
+    "Both uniform damping bounds and the root-drift bound are open. The first credited tail and ordinary theta remain open. No ordered Jacobi pairing has started."
+  ],
+  "main_ranked_closeout": [
+    "Move the width-drift test onto the actual positive-floor damped family, retaining the exact signed bulk logarithmic term. Quantify the floor scale permitted at the root-drift threshold.",
+    "Find a concrete prime estimate for the smoothed root statistic or a sharper obstruction to proving it. Keep both archived stationary damping bounds explicit."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "round": 258,
+  "accepted_at_utc": "2026-11-29T08:23:35.003270+00:00",
+  "acceptance_authority": "Scoped agent assessment by Codex coordinator 01a22626-c6d8-78d1-bf7b-77dede4fbf2d after separate GPT zero-tool blind comparison and a mathematical audit. Human acceptance and formal certification remain absent.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "active",
+  "target_status": "open",
+  "previous": "research/round-257-acceptance.json",
+  "previous_sha256": "d99557c8677cf862561f9d7cf1fdd19b66c5539890adfb8eba597bad007cfa96",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-257.json",
+    "sha256": "76bfe7010e955949325731fcec3f33d14066004bddec9d26affe8607e3c8d60c"
+  },
+  "proof_scope": [
+    "For each fixed η>0 through primes p≡1 (mod 4), n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and I={a+1,…,b−1}, retain both zero starts and original warm marked and bulk floor weights 1 and 1/(nT), actual charged hinge H, its normalized terminal v and support S, signed prefix B₀, threshold D over d and full warm credit C_v over all I. The full allowed cold energy E_b≤8T is covered by the new prices. E_b=o(√T) already suffices directly by H≤√E_b.",
+    "Let L be an integer with log n=o(L) and L=o(√n). Use one color-independent linear warm terminal map U_t from the genuine unsplit orbit and the exact adjoint from P(1_Bv) on each piece B. If s=|S|≤L use one piece. If s>L, M_c=ceil(2s/L) independent equiprobable colors on sites are chosen once for the window. There exists a choice with every |B|≤L simultaneously paying the leading local Schur replacement and centered parallel return at total O_η(1+T√(L/n))=o(T^(1/4)). The centered loss is absolute on each signed piece scalar. The proof uses the conditional second moment, collapsed-index Bernoulli orthogonality, fixed capped Gram inverse and the older main-diagonal multiplier, without a common offset set. This is existence of a valid partition, not a bound for every partition. The older contiguous calculation pays O(T√(|𝒟|L/n)) using a shared offset set and permits width o(T^(3/4)). The R258 cap L≈√n/log²(2+T) also exceeds the R257 deterministic example of order T^(7/6).",
+    "All mark, Gram, same-piece and completed constant errors are paid at the stated price. F_B consists of the bulk outside B, including other receiver pieces. The exact and leading exterior use the original coefficients and retain the distinct-column slope and true mean-slope terms, with no deletion from the prefix, full threshold or warm credit. The sum of the true signed original inside differs from its singleton (or fixed-atom) value by subcritical cross-terminal price on the same selected partition. The transfer and these prices do not imply smallness of the first transverse exterior.",
+    "Write A_t=K(M_t−m̄_t I)K and let r^B be the true component orthogonal to the matched column span. The signed transverse Schur correction can be replaced at O_η(1+T√(L/n)) by the actual propagated diagonal Σ_{i∈B} ℓ_i(A_tU_t)_{ii}v_i, or its within-atom block analogue, with q_t and the original sign in the bulk source. The intermediate index in A_tU_t ranges over the entire space. The diagonal or atom return itself stays unpaid, as does the signed first transverse exterior. The deterministic matched/transverse norm estimate gives Y≥(1/2−o(1))N if total weighted energy N=X+Y satisfies N/max_I q_t→∞; here Y is the transverse contribution. This is conditional on persistence and supplies no sign bound for the prime residual. Independent coloring retains a fixed cross-site link with probability π=1/M_c, which limits typical preservation when s/L→∞ without excluding a specially chosen coloring.",
+    "Fixed disjoint prescribed atoms of uniformly bounded integer size g can be kept intact at the same total rate. The previous complete per-offset multiplier suffices for bounded internal offset sets; arbitrary offsets use the cited fixed four-distinct-shift bound O(n^(−3/2)) on unnormalized products of four distinct columns. The all-equal-atom term then costs O_{η,g}(T^(−1/4)) in time. The four-shift arithmetic is an inherited input, and the site theorem does not need it. For mirror atoms the true pieces, adjoints and transverse rows are even, since the original operator, slopes and terminal respect reflection. The result does not bound arbitrary growing atom sizes.",
+    "The full D2 comparison retains the signed distinct-column slope, true mean-slope partner, first genuine transverse exterior and the propagated diagonal or within-atom term, coupled to B₀, D and C_v. With Z as in the study, or its replacement using (2), [−B₀−D−C_v−Z]₊=o(T^(1/4)) is the same-threshold remaining condition. The prime weighted inverse-price sufficient inside test and the R250/R252 stationary backup are unchanged.",
+    "Three frozen study commands and two independently authored audits replayed. The audit checks exact rational site and grouped coloring laws and independently reconstructs prime matrices at 53, 97, 373 and 997. Integer complete sums and exact rational probability checks are distinct from double-precision orbit, pairing and size regressions. The final file bytes were selected after the investigator corrected the draft TeX; the audit reviewed the frozen final. Post-launch coordinator drafts on seed coarsening, growing seeds and the odd pairing were outside this independent review."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The conditional persistent-energy norm barrier and sparse retention of cross-site links give no prime signed obstruction. The true first transverse exterior and the actual propagated diagonal or atom block return stay in the signed residual with the two coherent terms and full debit.",
+    "The original first D2 tail on the critical and higher-energy prime branches and the ordinary Lovász theta limit remain open. The ordered Jacobi is outside this round."
+  ],
+  "main_ranked_closeout": [
+    "Retain the verified arbitrary-offset price, charged transverse decomposition and fixed bounded-atom option. The audit supplies no distinct test controlling the actual even signed residual with its entire debit. Hold next dispatch.",
+    "Retain the original weighted inverse-price and R250/R252 stationary alternatives in their audited scopes. Ordered Jacobi remains downstream of the first credited tail."
+  ],
+  "proof_and_code_sha256": {
+    "AGENTS.md": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464",
+    "coordination/checkpoints/round-257.md": "0e0e742fa2555a1f20faca9dfb1b4b6ef8947ce4b5f969fabf604cf77dbb7547",
+    "coordination/drafts/round-257-hold-before-random-piece-column-return.json": "3d0ab8f552cd30f15f4e42de2d8634376619c38eeb0b8024e541d1619d83d3bc",
+    "coordination/drafts/round-257-soft-sign-sector-loss.md": "907bad31798bdb1bc89582a3d9d5acefdb8604e8325aeff95e48bbca88f13c0e",
+    "coordination/drafts/round-258-blind-assessment.md": "aa345e2c8c498c6feeccaa5f712046fb9755a142093fe67eb53fb850610939c9",
+    "coordination/drafts/round-258-block-column-return.md": "363e78b5c612ee83558aa3f68ebf9307334a32f0cc39f53481c99716153b787a",
+    "coordination/drafts/round-258-closeout-assessment.json": "7de8610ebfbfeb88a53c74308d4132c97a33d90cfbd614a0a29685c2f88f9269",
+    "coordination/drafts/round-258-dependency-assessment.json": "5edf6fc26db1d86eb3b1fee50cd286fa3844210fcfc8d2c08d6bdab8218bc8c4",
+    "coordination/drafts/round-258-random-piece-column-return.md": "21bf20b96c891f6261d0f3e0c40ae4ed146c7dab0b2fa2c852e217a7495a8fac",
+    "coordination/missions/round-258/random-piece-column-return.brief.md": "1833e3915c1c02fb9634ca0321682cb37dd0492048bde60c00d6919f1a174574",
+    "coordination/missions/round-258/random-piece-column-return.md": "35173c9c7d01a89d0472d2f74683d00871ef57b7ca0e2bc48fd99977be7caa9d",
+    "coordination/roadmaps/delayed-window-passage-receiver-static-diagonals.md": "269e553b55d2bf7811eaa6793cf0a894365f6706b5382843c8f5b947044765bd",
+    "coordination/roadmaps/delayed-window-receiver-fourth-moment.md": "27a94573ed65ade6169dc305f246a2b264f5f41a994c1b6a055ceb9954854a7a",
+    "coordination/roadmaps/delayed-window-signed-sector-check.py": "509b07f46e12c7555bf48fdc9a874f96aa1efc31e8cdeef4f1dcae1f214caa6b",
+    "coordination/round-257.json": "76bfe7010e955949325731fcec3f33d14066004bddec9d26affe8607e3c8d60c",
+    "coordination/round-258-inflight.json": "09e85580385934798183d66843ed8cf488330c787546a6e7517c0f792eb88762",
+    "coordination/shared-obligations/round-258-after.json": "9b2fdeacb28cf0a801b0bc95d483ee9e6b48d9de8090eb05171d207acbbc7ffb",
+    "coordination/shared-obligations/round-258-before.json": "2894b2a9f9f4ef8f8c0f10a43c82797518c9619c561b8b0f953b770e7a4e1f97",
+    "docs/WORKFLOW.md": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "research/gpt-independent-audit-255.md": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98",
+    "research/gpt-independent-audit-256.md": "ece587c244b4aae16afeefc22ca14b98649538fe378c4d0ceba35e1ddf0b8e6e",
+    "research/gpt-independent-audit-257.md": "6489c888cdf9f05dd97a7e8fb6bfe743e97ba12f639452ee5db45e0a70a23428",
+    "research/gpt-independent-audit-258.md": "0323bbb8616e3f9edff007d17695f947accad5223c881b138d48480c732a7222",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-random-piece-column-return-258.md": "430e13bfad97b772388af41a05bb25ac5c7eb4a33ec1f19f225c5d295c6b1a21",
+    "research/gpt-signed-local-resolvent-257.md": "d37bd4df52f917f73db5468c4844c9617c45ea8c3cf3c80673400dee775af045",
+    "research/paley-256-receiver-activation-band-replay.py": "f60e0eabd8c32519dd8a46c213469b331dafc0f6b9df5c8dcd33537be289ba71",
+    "research/paley-257-signed-local-resolvent-replay.py": "b2939e5a15f90d4695e09f660403a23990f786611042a04ae20b33d20d548d79",
+    "research/paley-258-random-piece-column-return-replay.py": "912aa10a98e54b85501834d34df26d4756af4fd2800e0b06ef921e7ebbe7c233",
+    "research/round-256-acceptance.json": "9f16137a4c11a9639c5e88199f4dfd3eff6b642345dc9aadcd4c250828a28cc6"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "comparison": "Both outputs use the same relative actual mixed-root estimate at a polynomial stationary floor on critical-or-larger subsequences. One proves its conditional consequence, the other narrows the estimate and audits candidate shortcuts.",
+  "groups": [
+    {
+      "id": "cand:stationary-mixed-root-relative-overlap",
+      "routes": [
+        "r245/energy-scaled-soft-test",
+        "r245/weighted-root-overlap"
+      ],
+      "classification": "recognized",
+      "math_evidence": "The energy-scaled implication (6) uses exactly the relative L2 bound appearing in the overlap report (2) and (4). Neither report proves that bound.",
+      "prior_evidence": "The exact candidate, both call IDs and division of work are bound in the pre-dispatch capture.",
+      "dispatch_effect": "same",
+      "effect_reason": "The recognized shared estimate had separate tasks for establishing sufficiency and testing the bound itself."
+    }
+  ],
+  "dispatch": "coordination/round-245-inflight.json",
+  "launched_at_utc": "2026-11-28T21:57:00.901380Z",
+  "launched_calls": [
+    "energy-scaled-soft-test",
+    "weighted-root-overlap"
+  ],
+  "before_sha256": "b5ab1e1f617806ada1e845d774c6fb58c31104703e9b2e8e3215f9687e60831f"
+}

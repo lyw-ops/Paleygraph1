@@ -1,0 +1,29 @@
+{
+  "captured_at_utc": "2026-11-28T20:32:22.653992Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-235.json#next_calls",
+  "coordinator_sha256": "39545d3a4e7d23162ffee99accd6b416f0aecc55a792edba9a1afd7e952030e5",
+  "call_ids": [
+    "paired-ridge-signed-term",
+    "smoothed-high-sign-drift"
+  ],
+  "routes": {
+    "r236/paired-ridge-signed-term": {
+      "question": "Can the two weighted ridge identities jointly control the root-rate part of the damping integral? Check whether the a0_s²-weighted pair has a nonnegative main term proportional to r(E_+−E_−)², with a remainder absorbable by the damping budget on sublinear energy branches.",
+      "scope": "Actual zero-floor canonical widths over [t_*−1/16,t_*] with true masks, eligible primes and counting norms. Separate E=o(T) from E=O(T), and retain independent signed drift estimate. First credited tail only.",
+      "remaining": "Prove the averaged damping budget o(T^−1/2) and the independent true smoothed signed drift o(T^−1/2), at their actual masks and widths. Test the paired signed ridge correction separately from the high-amplitude drift."
+    },
+    "r236/smoothed-high-sign-drift": {
+      "question": "Can a prime-specific weighted sign or Jacobi moment estimate control the genuine positive-floor width drift at the critical scale after discarding a uniformly small low-amplitude piece? Prove one concrete nontrivial arithmetic estimate, or a precise limitation for the proposed moment test.",
+      "scope": "Eligible primes at the actual damped fixed point, logarithmic widths [t_*−1/8,t_*] and a genuine positive floor in the R233 transfer range. Retain actual signed amplitude weights. Fixed-degree or fixed-depth asymptotics must keep that scope. The ordered Jacobi pairing remains outside the first-tail route.",
+      "remaining": "Prove the averaged damping budget o(T^−1/2) and the independent true smoothed signed drift o(T^−1/2), at their actual masks and widths. Test the paired signed ridge correction separately from the high-amplitude drift."
+    }
+  },
+  "candidate_ids_by_call": {
+    "paired-ridge-signed-term": [],
+    "smoothed-high-sign-drift": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "The ridge call bounds the signed derivative term in the hard-mask damping integral. The smoothed drift call bounds the independent signed activation tail on the genuinely positive-floor orbit. They share known R232 definitions and target the separate summands of the R235 first-tail criterion. Neither call is assigned the other estimate."
+}

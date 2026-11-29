@@ -1,0 +1,248 @@
+{
+  "round": 253,
+  "coordinator_chat": "01a2259b-bcdd-7ae1-8a51-6bce5a640b4e",
+  "dispatch_status": "One research lane frozen and independently audited; three scoped coordinator replays completed",
+  "coordinator": {
+    "path": "coordination/round-252.json",
+    "sha256": "c776ec8cdd4bc78d29f9ac5b93c44e6a7da06953aff0db12ce45d68e85d5040d"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-252-acceptance.json",
+    "sha256": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-253-before.json",
+    "sha256": "46624353f6d4a09e501c44cf64c13d2bc9cb6070bb4856a52abce5d6ac231ba4"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-253-dependency-assessment.json",
+    "sha256": "5d3be6838c673a0e4c5957a4dd0833df8778d86d59ebbf21d6f0d542a2e32ac1"
+  },
+  "lanes": [
+    {
+      "call_id": "credited-terminal-adjoint",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-253/credited-terminal-adjoint.md",
+        "sha256": "c4265f1b7fb7cb51dcccbe622ae2cf5eb52aa6ca2050154a5bf6957b992e4ed8"
+      },
+      "brief": {
+        "path": "coordination/missions/round-253/credited-terminal-adjoint.brief.md",
+        "sha256": "c8048f996398f91515de90b601841c4a36ec460d42f0f84245c2f32fda43f39b"
+      },
+      "output": "research/gpt-credited-terminal-adjoint-253.md",
+      "prompt": {
+        "path": "/tmp/paley-r253-1qax_1sh/study.prompt.md",
+        "sha256": "33a6ce1e51e19511b33caecf68a370605b6530bd2e0128e2f4250e00051d0d07"
+      },
+      "events_local": "/tmp/paley-r253-1qax_1sh/study.events.jsonl",
+      "stderr_local": "/tmp/paley-r253-1qax_1sh/study.stderr",
+      "status": "completed; report audited and three scoped replays completed",
+      "requested_utc_epoch": 1795928460.190557,
+      "pid": 89085,
+      "codex_thread_id": "01a225ad-8be4-76d2-9c18-7f07ecab4a80",
+      "execution": "01a225ad-8be4-76d2-9c18-7f07ecab4a80",
+      "thread_started_observed_utc_epoch": 1795928460.3966599,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T13-01-00-01a225ad-8be4-76d2-9c18-7f07ecab4a80.jsonl",
+      "actual_started_utc": "2026-11-29T05:01:02.196Z",
+      "started_utc_epoch": 1795928462.196,
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T05:13:39.593Z",
+      "report": {
+        "path": "research/gpt-credited-terminal-adjoint-253.md",
+        "sha256": "4556f43397ef0fac4a03132d5eb9123d17935264b826316798fdb10838a8cc5e"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-253-credited-terminal-adjoint-check.py",
+          "sha256": "b710e5b6d191fa0400a51cfc16ac2421ddcf777f6efa0ee5c9717e8da77a4164"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/tmp/paley-r253-1qax_1sh/study.events.jsonl",
+        "sha256": "a356c49820be54d19e75d4c24d4e064c0ee9265c6c4f586c3bea1cd1640923c4"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795929231.157873,
+      "pid": 90651,
+      "prompt": {
+        "path": "/tmp/paley-r253-1qax_1sh/blind.prompt.md",
+        "sha256": "811dabea9cb305113cfe26bcd6a34aea76860ee5784c67378620720153ac6e50"
+      },
+      "events_local": "/tmp/paley-r253-1qax_1sh/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795929231.26762,
+      "started_utc": "2026-11-29T05:13:52.903Z",
+      "completed_utc": "2026-11-29T05:14:18.537Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/29/rollout-2026-11-29T13-13-51-01a225b9-4f6c-7603-ad42-38f5eb605910.jsonl",
+      "events": {
+        "path": "/tmp/paley-r253-1qax_1sh/blind.events.jsonl",
+        "sha256": "7ce3c88c3733af9eaed6a4f0051cab05b696705629ff68483d43bb5173c0c57a"
+      },
+      "frozen_prefix": {
+        "path": "/tmp/paley-r253-1qax_1sh/isolate/blind-assessment.md",
+        "sha256": "cc859c63363e973b72aecf765db123711e5ebea077480f19ae3192991a54e9b2"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-253-blind-assessment.md",
+        "sha256": "cc859c63363e973b72aecf765db123711e5ebea077480f19ae3192991a54e9b2"
+      }
+    },
+    "codex_thread_id": "01a225b9-4f6c-7603-ad42-38f5eb605910",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/drafts/round-253-dependency-assessment.json",
+        "sha256": "5d3be6838c673a0e4c5957a4dd0833df8778d86d59ebbf21d6f0d542a2e32ac1"
+      },
+      {
+        "path": "coordination/missions/round-253/credited-terminal-adjoint.brief.md",
+        "sha256": "c8048f996398f91515de90b601841c4a36ec460d42f0f84245c2f32fda43f39b"
+      },
+      {
+        "path": "coordination/missions/round-253/credited-terminal-adjoint.md",
+        "sha256": "c4265f1b7fb7cb51dcccbe622ae2cf5eb52aa6ca2050154a5bf6957b992e4ed8"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+        "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+      },
+      {
+        "path": "coordination/round-252.json",
+        "sha256": "c776ec8cdd4bc78d29f9ac5b93c44e6a7da06953aff0db12ce45d68e85d5040d"
+      },
+      {
+        "path": "coordination/round-253-inflight.json",
+        "sha256": "0e9e2af83cbf48ff163970a708de0da26c4a665071b8269fb3a8804af5c6ff5b"
+      },
+      {
+        "path": "coordination/shared-obligations/round-253-before.json",
+        "sha256": "46624353f6d4a09e501c44cf64c13d2bc9cb6070bb4856a52abce5d6ac231ba4"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/gpt-credited-terminal-adjoint-253.md",
+        "sha256": "4556f43397ef0fac4a03132d5eb9123d17935264b826316798fdb10838a8cc5e"
+      },
+      {
+        "path": "research/gpt-damped-trial-audit-227.md",
+        "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+      },
+      {
+        "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+        "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+      },
+      {
+        "path": "research/gpt-independent-audit-252.md",
+        "sha256": "62cc2632695d254410ccc0275091b1757af9c224ad080b39efa14692532a0e10"
+      },
+      {
+        "path": "research/gpt-isolated-audit-220.md",
+        "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+      },
+      {
+        "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+        "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+      },
+      {
+        "path": "research/paley-218-tail-scaling-run.py",
+        "sha256": "8ce4a720ea9103f057e097d37d6352bedb936833d7b3bad8cca63001872e180c"
+      },
+      {
+        "path": "research/paley-253-credited-terminal-adjoint-check.py",
+        "sha256": "b710e5b6d191fa0400a51cfc16ac2421ddcf777f6efa0ee5c9717e8da77a4164"
+      },
+      {
+        "path": "research/round-218-acceptance.json",
+        "sha256": "0905ac9f2e6952939a6d2896e39b4bc49f3b17c3b687061ea4001ab4d5863561"
+      },
+      {
+        "path": "research/round-251-acceptance.json",
+        "sha256": "6ed77b87cfcb1e8654f8b88041592768f32d4c4b89a9c439d1cd2ff4cf02351e"
+      },
+      {
+        "path": "research/round-252-acceptance.json",
+        "sha256": "8edb030f6c1aa96b1b338beebb4d4f6e9ca4647e80bcaf696dcb2ed2c14ee54a"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795929268.106687,
+      "pid": 90866,
+      "prompt": {
+        "path": "/tmp/paley-r253-1qax_1sh/math.prompt.md",
+        "sha256": "82c8a84dd9a689b453ec2d7e6756ce9ea5fe19566cc2dc8eb9105b4fdefd54b5"
+      },
+      "events_local": "/tmp/paley-r253-1qax_1sh/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795929268.425387,
+      "started_utc": "2026-11-29T05:14:29.797Z",
+      "completed_utc": "2026-11-29T05:22:46.098Z",
+      "events": {
+        "path": "/tmp/paley-r253-1qax_1sh/math.events.jsonl",
+        "sha256": "570452c14f7629f605a9b1b5f28b0155c09cb84504b4909dae65161d0b3ea5ff"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-253.md",
+        "sha256": "1fdd84147ed823bfa3a7db5f01c86c0738973dc3b64475575391c2cd5b8b89f7"
+      },
+      "worker_report": {
+        "path": "/tmp/paley-r253-1qax_1sh/isolate/audit-253.md",
+        "sha256": "166ac4882dae3351939114ff7ba4159f93548134242168c5b036bfe1c29476fb"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 18 relative Markdown link targets rebased from the isolated package root to research/."
+    }
+  },
+  "replays": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-253-credited-terminal-adjoint-check.py --primes 53 997 9413 65537 --square-roots 47 97",
+      "exit_code": 0,
+      "output": "p eta test terminal_affine support H q signed exact_local balanced_local reverse global imbalance root_offset (scaled by n^1/4)\n53 0.005 B none 4 0.1315007 0.1663103 0.1315007 0.1853558 0.1978121 0.0266125 0.1739805 -0.0185773 -0.0211216\n997 0.005 B none 40 0.0620973 0.1088767 0.0620973 0.3561279 0.3518525 0.2801309 0.3138900 -0.0022090 -0.0074154\n9413 0.005 B 10/0 212 0.0207136 0.0818637 0.0207136 0.1054664 0.1031890 0.0782772 0.0797191 -0.0012125 -0.0029857\n9413 0.005 J-retained 10/0 212 0.0207136 0.0818637 0.0243652 0.1063643 0.1042346 0.0757821 0.0807076 -0.0011107 -0.0029766\n65537 0.005 B 3/0 606 0.0091641 0.0459245 0.0091641 0.0555940 0.0513299 0.0418838 0.0352219 0.0003877 -0.0006697\n65537 0.005 J-retained 3/0 606 0.0091641 0.0459245 0.0080458 0.0556103 0.0513725 0.0430637 0.0356235 0.0004054 -0.0006684\nopposite-square r=47 support=29 H=0.2935785 q=0.0753866 global=1.0137925\nopposite-square r=97 support=58 H=0.3282309 q=0.0565390 global=1.1099117\n",
+      "local_output": {
+        "path": "/tmp/paley-r253-1qax_1sh/replay-main.txt",
+        "sha256": "48ba410d1adb39aec3c7655d6feab27e381ae47645bcd739e9d9cde6c266e789"
+      },
+      "scope": "exact integer Cayley assertions and double precision orbit, adjoint and credit identities on four primes and two opposite squares at fixed eta 0.005"
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-253-credited-terminal-adjoint-check.py --primes 9413 65537 --eta .1",
+      "exit_code": 0,
+      "output": "p eta test terminal_affine support H q signed exact_local balanced_local reverse global imbalance root_offset (scaled by n^1/4)\n9413 0.1 B 10/0 0 0.0000000 0.0000000 -0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000\n9413 0.1 J-retained 10/0 0 0.0000000 0.0000000 -0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000\n65537 0.1 B 3/0 0 0.0000000 0.0000000 -0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000\n65537 0.1 J-retained 3/0 0 0.0000000 0.0000000 -0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000\n",
+      "local_output": {
+        "path": "/tmp/paley-r253-1qax_1sh/replay-empty.txt",
+        "sha256": "0651d7b3b6c97600c8d109a6fc8a06743be38e33b4920a42bf26fd7686f7b3de"
+      },
+      "scope": "double precision empty receiver diagnostics on two primes at fixed eta 0.1"
+    },
+    {
+      "command": "Extract and run the independent audit’s dense Mellin D2 Python heredoc with .venv/bin/python -B - and one BLAS thread",
+      "exit_code": 0,
+      "output": "5 0.005 mark -1.1063652 projection residual 0 off-root D2 error 0.07350958 original norm 0 H 0\n5 0.1 mark -1.1063652 projection residual 0 off-root D2 error 0.07350958 original norm 0 H 0\n53 0.005 mark -4.9056495 projection residual 1.22e-14 off-root D2 error 0.39447552 original norm 0.083088068 H 0.29694191\n53 0.1 mark -4.9056495 projection residual 1.22e-14 off-root D2 error 0.39447552 original norm 0 H 0.15964654\n997 0.005 mark -22.409704 projection residual 1.91e-12 off-root D2 error 0.42794329 original norm 0.20426579 H 0.29334589\n997 0.1 mark -22.409704 projection residual 1.91e-12 off-root D2 error 0.42794329 original norm 0 H 0.016794946\n",
+      "local_output": {
+        "path": "/tmp/paley-r253-1qax_1sh/replay-d2.txt",
+        "sha256": "fc00d4fef1270dddf3f560f2c3b0bc8c194cdc1902441db206c1642a6519cbd1"
+      },
+      "scope": "dense floating-point check of original and D2 hinges at p=5,53,997 and thresholds 0.005,0.1"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "round": 243,
+  "dispatch_status": "R243 thin-floor comparison completed and independently reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-242.json",
+    "sha256": "14dd2155a581f298c2c3b24eb44a4980d18b5c67f7dfc191150dcbb29d470f41"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-242-acceptance.json",
+    "sha256": "c26e039f966e6c264105801665b22c93c3df9b6160f0e4d7a1449d7102102e75"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-243-before.json",
+    "sha256": "40ff0a2e41597cae2a10e3fc87e1d061b82c71434a7e3c4232f26bfa4d312ff7"
+  },
+  "lanes": [
+    {
+      "call_id": "thin-floor-hard-transport",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-243/thin-floor-hard-transport.md",
+        "sha256": "a546c2945ac148f47404655e85e117186fbe252a4c2653bfcfe3e24e6c3e13ce"
+      },
+      "brief": {
+        "path": "coordination/missions/round-243/thin-floor-hard-transport.brief.md",
+        "sha256": "04ffc644de5ff74e1d5a6365d60803f15643aac01afc83d43bbd807093dc3779"
+      },
+      "output": "research/gpt-thin-floor-hard-transport-243.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r243_thin_floor_transfer",
+      "started_utc_epoch": 1795901868.503864,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "b5dc1b7757866077f370e0c6060c0e7a1094822ed7a3345739f2065a6e251b6d"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-243.md",
+    "sha256": "58e51b8d701dd85d1eda406bf25f61cd156cf59cba71d59abbd74699e8d39643",
+    "recorded_utc_epoch": 1795902303.074309
+  }
+}

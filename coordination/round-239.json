@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "round": 239,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-238-acceptance.json",
+      "sha256": "476b886f82bf424dfff3dbe3f1c017f4e819af2790664014b5286574692f0f87"
+    },
+    "current": {
+      "path": "research/round-239-acceptance.json",
+      "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Bottom-scale transfer from an energetic top subpiece",
+      "effect": "reformulated",
+      "before": "R238 identified genuine same-sign transfer and near equality of donor and upper energy.",
+      "after": "R239 forces a fixed opposite response at a fixed fraction of the top trim when the upper sign has a fixed energy share, and locates that response at amplitude E/√n.",
+      "remaining": "Adapt the R237 central cutoff to the top-cutoff effective support. Test whether the positive donor and the required complementary response both occur at the bottom scale, and quantify the actual compensation.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-odd-donor-surplus-239.md",
+          "sha256": "d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d"
+        },
+        {
+          "path": "research/gpt-independent-audit-239.md",
+          "sha256": "4dcd0dc83ea3dc93271454ff1fa8bd290188f943ed5a338f65803349a6810f08"
+        },
+        {
+          "path": "research/round-239-acceptance.json",
+          "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, for each fixed η>0 prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-239-acceptance.json",
+          "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Near the top trim the source supports are smaller than the preliminary R237 upper mask. The fourth-moment bound then permits a central cutoff only a fixed factor above the low scale, and the R239 negative shell can be compared with the exact compatibility of the same true stationary factor.",
+  "next_calls": [
+    {
+      "id": "bottom-scale-top-compensation",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "For a genuine energetic top subpiece at a fixed fraction of the R236 upper trim, prove or correct the bottom-scale same-sign donor transfer and the required compensating response outside the top mask. Quantify its amplitudes, count, and disjointness from the high output.",
+      "why_now": "At the top trim the upper cardinality is O(√E p^(1/4)), so the two-sided R237 estimate has relative saving against the central mask starting at L E/√n. R239 forces a negative response shell at the lower scale, and the exact stationary factor must compensate it.",
+      "scope": "Eligible primes, true smoothed stationary states on the R238 interval, critical-or-larger E≤O(T), transferable positive floor and fixed top amplitude and energy fractions. Keep the physical stationary sign and transformed response sign distinct. First credited tail only.",
+      "if_yes": "State the fixed-factor donor band and the robust opposite shell compensation, with the explicit energy-share premise.",
+      "if_no": "Give the precise amplitude, support, or floor loss that prevents the transfer or compensation.",
+      "if_inconclusive": "Prove one of the quantitative restrictions and state which part remains unresolved.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-odd-donor-surplus-239.md",
+          "sha256": "d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d"
+        },
+        {
+          "path": "research/gpt-same-sign-amplitude-transfer-238.md",
+          "sha256": "0793337a18273dee3b7b9f8b219644bcb02439327988920b7195839a8a3506c7"
+        },
+        {
+          "path": "research/gpt-middle-band-bilinear-237.md",
+          "sha256": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf"
+        },
+        {
+          "path": "research/gpt-smoothed-high-sign-drift-236.md",
+          "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+        },
+        {
+          "path": "research/round-239-acceptance.json",
+          "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+        }
+      ]
+    }
+  ]
+}

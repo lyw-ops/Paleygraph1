@@ -1,0 +1,45 @@
+{
+  "round": 222,
+  "accepted_at_utc": "2026-11-28T18:33:14.766506+00:00",
+  "previous": "research/round-221-acceptance.json",
+  "previous_sha256": "42a0895da2333aa8bd3d034f8a4c1f4de01cdb11eafabc31a9352e6ef46f74be",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-221.json",
+    "sha256": "d7c1e194d858ce7d368bbd75d68e4ba174051869c5dd61b6a1e5c5d5876a5bb1"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 after isolated reviewer checks and coordinator replays. This records no human acceptance or formal certification.",
+  "proof_and_code_sha256": {
+    "research/native-claude-rooted-prefix-222.md": "ca98473648707bcefeb4319122bff5f9268b50132389a24e7d9b201a556b5e76",
+    "research/gpt-independent-rooted-audit-222.md": "c085e5d1efc95bd5cd055f77cfeff63dbf255ddb12d6063a7c9325219e562312",
+    "research/gpt-mixed-contact-222.md": "d2197b0cad3c38b34aee3fb5fa17ae457158c05633d730f6565c02df46779651",
+    "research/gpt-independent-mixed-audit-222.md": "f1d0f260c2ef8fc40c40beaf6c838a372c94160966e34a7db4b5dd93a118d7fb",
+    "research/paley-222-rooted-prefix-check.py": "7b453f6aaf6af43fb5fdf7edf82464d20c11f6b26ffcb7e4b2f0af91ab66ef6b",
+    "research/paley-222-rooted-prefix-check.jsonl": "a3328d4e6d4ebc88162c24f9fb6e6eacc1e96ab9bb7ecf845bb7318440fd34f3",
+    "research/paley-222-coordinator-contact-energy-replay.jsonl": "a3328d4e6d4ebc88162c24f9fb6e6eacc1e96ab9bb7ecf845bb7318440fd34f3",
+    "research/paley-222-coordinator-complement-gram.py": "8fd0f6f10e243abb227bb1510fd2ca13a3f2c87b0a8b6234cc12dab6d7013e41",
+    "research/paley-222-coordinator-complement-gram.jsonl": "8329f0e977fd808488d7363de74cd5167eda3650f34ee1ef23911d6818f8b343",
+    "research/paley-222-coordinator-rooted-replay.jsonl": "2d8ab8ea4921ace84086a402a3ea4c38567552c285049f6007789d6b94f92a03",
+    "research/paley-222-coordinator-mixed-replay.jsonl": "38063cc1a0b6039b874c8595ea1568df99ddba12f497bab7e9aaefaae832aac7",
+    "coordination/round-222-inflight.json": "a00b3e01e674fb0d7d30080acd4cb8cd878a6f465e87c27af7dc083a56edac8b",
+    "coordination/shared-obligations/round-222-after.json": "7495514b84aaa291b68e9a85280470e29bc958f76632c5616d56925920ec0fac"
+  },
+  "proof_scope": [
+    "On eligible primes p≡1 mod 4 and both signs at the actual uncapped endpoints (n=(p−1)/2, T=ceil(n^(1/3))), the reviewed fractional and regularized contact programs and the two-offset sandwich make the static sufficient criterion S⁻ equivalent to E_d=o(n^(1/6)) at every fixed d>0 or at a common shrinking offset. The rooted-inverse control and full energy compare at shifted offsets, not pointwise. The rooted review lists the precise corrections to the frozen author report.",
+    "On the same actual minimizing rows, the mixed-contact Gram estimate and localized low-amplitude donor identity (1)–(6) are independently reviewed. The one-sided Gram contraction is global; the two-sided approximation is on the stated compressions and for the product Gram. Donor localization applies only under the stated mask conditions and preserves the genuine signs and amplitudes.",
+    "The marked moving-receiver integral and the fixed-receiver pairs are independently checked; a completed or difference-only replacement is conditionally too small relative to E_d if F(D)=o(T^(-1/2)). This is not evidence for such a prime subsequence. In the valid pair, the later marked test is retained.",
+    "Four-prime both-sign contact-energy replay is floating point (40 contacts); the R222 complementary Gram symbol (residual below 1.1e-10) and both archived near-offset tests at p=997 are scoped outward or mixed finite checks described in the audit notes. No finite result implies a prime-uniform bound."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No all-prime contact-energy bound and no eligible unbounded-prime bounded-defect subsequence is established. The rooted reformulation is quantitatively comparable to the bulk-energy test, not a weakening that bypasses the missing arithmetic.",
+    "The high-mode one-sign donor mask uses explicit cutoffs; even ruling it out does not cover dispersed amplitudes or the fast-vanishing regime. The second ordered Jacobi estimate remains behind the first credited fixed-threshold negative tail.",
+    "The unmarked two-copy return formula and general support exits beyond the reviewed claims were not accepted. Both leading constants and the ordinary Lovász theta target remain open."
+  ],
+  "main_ranked_closeout": [
+    "Test the weaker actual contact-energy threshold E_d=O(T) for each fixed d>0 and both signs. By the reviewed sandwich this is equivalent, with offset shifts, to F(D) bounded below by a fixed-D positive multiple of T^(-1/2) for every fixed D>0, so it exactly tests the fast-vanishing regime.",
+    "For the complementary high-mask regime, test the explicit low-early-amplitude signed donor estimate from the mixed report: seek an o(L_B^(1)) result for at least one genuine earlier affine row while maintaining condition (5). This would eliminate just that regime.",
+    "Do not launch nonzero-frequency Jacobi pairing unless the actual first credited tail is established."
+  ]
+}

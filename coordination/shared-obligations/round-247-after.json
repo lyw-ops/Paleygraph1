@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "comparison": "The transfer and spectral reports concern the same actual weighted rooted two-resolvent criterion on a sufficiently fine fixed width partition. Both also identify the one-inverse endpoint-energy criterion; that is an additional route.",
+  "groups": [
+    {
+      "id": "cand:stationary-secant-rooted-response",
+      "routes": [
+        "r247/finite-secant-root-reduction",
+        "r247/secant-root-prime-estimate"
+      ],
+      "classification": "recognized",
+      "math_evidence": "The transfer report (7) is the same weighted double-root target as the spectral report (1) and (3); the latter gives rigorous high input removal and a spectral sufficient bound but does not prove the prime target.",
+      "prior_evidence": "The exact shared target, floor T^−2 and distinct division of work were bound by the existing pre-dispatch snapshot.",
+      "dispatch_effect": "same",
+      "effect_reason": "The transfer and spectral localization serve separate parts of the actual bound, even though they both identify a useful one-inverse variant."
+    }
+  ],
+  "dispatch": "coordination/round-247-inflight.json",
+  "launched_at_utc": "2026-11-28T22:15:42.706057Z",
+  "launched_calls": [
+    "finite-secant-root-reduction",
+    "secant-root-prime-estimate"
+  ],
+  "before_sha256": "95bc792394056404cda4d230c8b263b9d2eda59540e53a7190fcbdaad0a20bbf"
+}

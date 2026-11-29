@@ -1,0 +1,51 @@
+{
+  "round": 230,
+  "dispatch_status": "separate-kernel research and independent mathematical review completed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-229.json",
+    "sha256": "afea5050fd6b43cd9be1d414d4c92875e9869e432da3259f2c526b9cb6da97be"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-229-acceptance.json",
+    "sha256": "16f95f78a67dd2cb0496fec1ccbf5fb9305f3996be90003d51402cc3a1babae0"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-230-before.json",
+    "sha256": "0839e49c7cde52f74512ae8d286c5d9d66739f41280b712d7b055e67f8f4b4f0"
+  },
+  "lanes": [
+    {
+      "call_id": "separate-factor-kernels",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-230/separate-factor-kernels.md",
+        "sha256": "44898f9135844c5606007f7e0e6e800c26c71dbbf956915420a71a8aa0fc7ade"
+      },
+      "brief": {
+        "path": "coordination/missions/round-230/separate-factor-kernels.brief.md",
+        "sha256": "d85dcdb43bf37e95c80515679ca97076191eab29096c486a425ebe77e1a3a627"
+      },
+      "output": "research/gpt-separate-factor-kernels-230.md",
+      "status": "complete with independent mathematical review",
+      "execution": "/root/r230_separate_kernels",
+      "started_utc_epoch": 1795894658.816368,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "research_note": {
+        "path": "research/gpt-separate-factor-kernels-230.md",
+        "sha256": "869a627504e4bf9f5d49330e7d5e1f4f74c1732de0a1f0f768928445c29c15ef"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r227_damped_audit",
+    "audit": {
+      "path": "research/gpt-independent-audit-230.md",
+      "sha256": "c2876183ccfc387d0031b3a5cd16dfd5faf70b77b2f51052f2dc1c17a7b83037"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-230-after.json",
+    "sha256": "f24257dd2cc29fb86a132fedcd43bb10e7cd5a5a6010556173adb4a55dde106c"
+  }
+}

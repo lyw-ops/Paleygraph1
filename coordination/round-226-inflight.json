@@ -1,0 +1,52 @@
+{
+  "round": 226,
+  "dispatch_status": "one lane complete; reviewed obstruction to sparse linear trial, actual uniform estimate still open",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-225.json",
+    "sha256": "e338b4baef5cae42c02ce955a9aa2d9c20c987994b63980b399e5efc07d69714"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-225-acceptance.json",
+    "sha256": "e1bf98c3ee2c89ecf2800e376803e1bba9ec1b307e62b5e8c0f1f343d0803e33"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-226-before.json",
+    "sha256": "8e1b2308fa3318fceb4ed4b2d7e954b615c3848691608f287877cb57a8ce1565"
+  },
+  "lanes": [
+    {
+      "call_id": "actual-opposite-leakage",
+      "candidate_id": "cand:static-signed-defect",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-226/actual-opposite-leakage.md",
+        "sha256": "de4d9d604ee033edff9d605d7418a64619cfce215b54ad079d74732f7b76de03"
+      },
+      "brief": {
+        "path": "coordination/missions/round-226/actual-opposite-leakage.brief.md",
+        "sha256": "11563174fbf8ef2e108e71d0808770895d60ecce7a6e3638d84e0c682f2acac0"
+      },
+      "output": "research/gpt-actual-opposite-leakage-226.md",
+      "status": "research complete; isolated mathematical review passed",
+      "execution": "/root/r226_actual_leakage",
+      "started_utc_epoch": 1795892388.2686741,
+      "timestamp_scope": "first coordinator record after returned launch; exact service timestamp not exposed",
+      "research_note": {
+        "path": "research/gpt-actual-opposite-leakage-226.md",
+        "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r222_independent_review",
+    "audit": {
+      "path": "research/gpt-independent-audit-226.md",
+      "sha256": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-226-after.json",
+    "sha256": "1836a290c03862109949004c977d2778a9cdf34293ef09690b0498ef7042b18b"
+  }
+}

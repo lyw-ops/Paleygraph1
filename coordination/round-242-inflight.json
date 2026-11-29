@@ -1,0 +1,61 @@
+{
+  "round": 242,
+  "dispatch_status": "R242 translated cubic and soft observation completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-241.json",
+    "sha256": "c2008bbe5e0b62459e800b5f7d19098125e2d3bce64fc6788092ad55a4832319"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-241-acceptance.json",
+    "sha256": "0d0c3da7d3b0cd36a43e10f7ae3dca02ffd6087201393a1da0430ad9846cc8ee"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-242-before.json",
+    "sha256": "027e7abdabc4541cfdce97072359484813bbcd601955b7031dd4c8e286cd80be"
+  },
+  "lanes": [
+    {
+      "call_id": "translated-stationary-cubic",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-242/translated-stationary-cubic.md",
+        "sha256": "8433d464d3fc28bd225e38c47f589f3fc0af1d7d58a90361a7d9506b784c1b84"
+      },
+      "brief": {
+        "path": "coordination/missions/round-242/translated-stationary-cubic.brief.md",
+        "sha256": "f6d8dbcaeff3610c886428dd84f965897295f72afbedc9e69112b4a987c12a6d"
+      },
+      "output": "research/gpt-translated-stationary-cubic-242.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r242_translated_cubic",
+      "started_utc_epoch": 1795901230.1915798,
+      "timestamp_scope": "first coordinator observation after returned launches",
+      "result_sha256": "dd2fd7aac0995ff72965c74601115439823862ec141e3bbc4f7135aca4289256"
+    },
+    {
+      "call_id": "soft-damping-all-amplitudes",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-242/soft-damping-all-amplitudes.md",
+        "sha256": "2d6d09e2fe4a98315fcbec41675143cf250b03d2ca73959a7ae72155825442e7"
+      },
+      "brief": {
+        "path": "coordination/missions/round-242/soft-damping-all-amplitudes.brief.md",
+        "sha256": "c9c10aa104e42423fee69404be1402854b8a8dd6f6e136e839a8b8c6541bfcb2"
+      },
+      "output": "research/gpt-soft-damping-all-amplitudes-242.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r242_soft_damping",
+      "started_utc_epoch": 1795901230.1915798,
+      "timestamp_scope": "first coordinator observation after returned launches",
+      "result_sha256": "5e1f671f829d9d2d792b015945170187aa5fdff729fa54ddeae4722d60b8a813"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-242.md",
+    "sha256": "29b7bdd87eb83e6e42dd2debb0f31f257b56197437f8ae8f0296374eabe375d7",
+    "recorded_utc_epoch": 1795901767.325016
+  }
+}

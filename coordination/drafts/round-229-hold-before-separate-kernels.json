@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "round": 229,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-228-acceptance.json",
+      "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+    },
+    "current": {
+      "path": "research/round-229-acceptance.json",
+      "sha256": "16f95f78a67dd2cb0496fec1ccbf5fb9305f3996be90003d51402cc3a1babae0"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Actual damped factors and their translated cross overlap",
+      "effect": "reformulated",
+      "before": "At the mass-one optimum the critical near-root test needed control of extra overlap and a secondary peak.",
+      "after": "The canonical factor pair attains the dual at mass g_*. Its exact centered autocorrelation and disjoint bulk factors give clipped first-norm separation for every nonzero shift, including when both marks are isolated. The overlap gap has only the unconditional α scale.",
+      "remaining": "At every eligible prime the target remains E=||Hu_*||²=o(√T). An energy-scale gap for a relevant shift uses localization onto O(n/(E+1)) sites. The current route also needs a mechanism producing a relevant near-maximal shift, or a different construction working with isolated marks.",
+      "evidence": [
+        {
+          "path": "research/gpt-canonical-factor-autocorrelation-229.md",
+          "sha256": "6f7cc58a0270b628530fab474c00d76f7b62df159efbad0bf60c9f6913d61ec1"
+        },
+        {
+          "path": "research/gpt-independent-audit-229.md",
+          "sha256": "e300b608fa718d5800d2f503b6832bbd22b3b7c3588d89e45258a1334f319b69"
+        },
+        {
+          "path": "research/round-229-acceptance.json",
+          "sha256": "16f95f78a67dd2cb0496fec1ccbf5fb9305f3996be90003d51402cc3a1babae0"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original first credited tail",
+      "effect": "unchanged",
+      "before": "The first uniform credited estimate and theta target were open.",
+      "after": "The first uniform credited estimate and theta target are open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T and every fixed η>0, bound the actual credited unscaled squared tail by o(n^(7/6)) over eligible primes. Ordered Jacobi pairing comes after this estimate.",
+      "evidence": [
+        {
+          "path": "research/round-229-acceptance.json",
+          "sha256": "16f95f78a67dd2cb0496fec1ccbf5fb9305f3996be90003d51402cc3a1babae0"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold the next proposed overlap-only dispatch. The canonical factors supply an unconditional first-norm displacement and a conditional energy-scale overlap gap. The current route lacks a prime-field argument that forces a relevant near-maximal nonzero shift on a failing family, or a construction that handles isolated marks. Another general translate identity would repeat the gap. The app goal remains active.",
+  "next_calls": []
+}

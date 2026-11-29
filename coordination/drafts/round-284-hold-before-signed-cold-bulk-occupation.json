@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "round": 284,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22911-8d07-7ce2-975f-026157180298 after independent R284 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-283-acceptance.json",
+      "sha256": "e07d92662cad1fd71ece7fc10e76728863d89e2af602eda33a667cc055b32ad8"
+    },
+    "current": {
+      "path": "research/round-284-acceptance.json",
+      "sha256": "3e75b18307f23dc93d692450806af57aaed283e5a71b95bd48844b1dfd221d82"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R283 (12) retains the phased donor and Fourier differences between the actual two lag blocks and the full price.",
+      "after": "R284 (2)–(4) and (9)–(10) express exactly the same iterated excess by the real tapered cold occupation on the compensated bulk, tested against the early-block adjoint with the full charge.",
+      "remaining": "For each genuine decision-size family, form q=floor(a₀/G), actual source means f,h on B_f=[1,floor(q/4)] and B_h=[ceil(3q/4),q], and freeze the original Schur-positive ν. Use J from (5), R_J from (7), w_J=R_J aK(ν Kf) and γ_h(t)=#{k in B_h:k<b−t}/|B_h|. Prove zero iterated normalized positive-part limsup of Σ_(t∈I) γ_h(t) Σ_(i∉J∪S) C_t(i)w_J(i)−P_M*, with qualifying primes first at fixed sufficiently large M, then M→∞. This is (10), with the positive and negative summands retained. The full original P_M*=Σ_S v_iπ_i stays in the comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-compensated-forcing-projection",
+      "route": "physical bulk source space",
+      "effect": "weakened",
+      "before": "Both R283 lag legs use the full physical sources inside the frozen receiver product.",
+      "after": "R284 (5)–(9) price the component of the total negative-sector forcing along the actual mark and high-occupation columns. The tested complement vanishes there and the interior cold forcing vanishes on S.",
+      "remaining": "Bound the signed cold occupation on (J∪S)^c against the full P_M*. The bounded time-averaged occupation supplies no sign for its pairing with w_J.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-two-lag-polarization",
+      "route": "actual separated time blocks",
+      "effect": "weakened",
+      "before": "R283 established the mixed representation with two different sources from one orbit.",
+      "after": "R284 keeps both true tapered time rows and pays their polarization difference at O(N_T/G²) using the terminal speed.",
+      "remaining": "Control the signed mixed level of the shared history. Small lag separation error alone does not bound its size against the physical charge.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-forcing-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R283 checked the phased expansion on ten genuine prime allocations.",
+      "after": "R284 checks time-boundary signs, projected and complementary forcing, and the compensated polarization at finite parameters. An auxiliary non-singleton timing control exercises distinct blocks.",
+      "remaining": "The finite interval values give no uniform signed bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-lag-two-shift-284.md",
+          "sha256": "d040cd1ecbe647602f35dd64322840bc1e5cf011d9058e5bf19b475faf95cb7e"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy estimate and ordered Jacobi retain their original hypotheses.",
+      "after": "The growing-energy estimate and ordered Jacobi retain their original hypotheses.",
+      "remaining": "Prove the original growing-energy estimate and complete ordered Jacobi at its original stage.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-283.md",
+          "sha256": "93aa05ae69931b54e4c3d5eab3e65084ff010176a4f5c6d79036a34e03b10bfc"
+        },
+        {
+          "path": "research/gpt-independent-audit-284.md",
+          "sha256": "4f63ec63b1fc3f0b474fa3d46db63b98183ffe302085513ea21d1bb6fee871b9"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The remaining joint signed cold-occupation price is unproved. R284 closeout records the ranked test at its audited scope.",
+  "next_calls": []
+}

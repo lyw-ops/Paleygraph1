@@ -1,0 +1,9 @@
+# R233 positive-floor transport of root drift
+
+Read docs/WORKFLOW.md and the exported mission plus its bound inputs. Work at fixed t with δ=tanh(t) for zero and genuine positive bulk floors τ/n and the same root floor one. With q_τ=sech(t) H u_τ/2 and x_τ=g_τ j+q_τ, derive the exact two-floor cross identity. Their squared norms are 1+(1−1/n)τ. The symmetrized crossed bulk product at any common t is at least (1−1/n)√(τ_1τ_2). Test the resulting bound ||x_{τ_1}−x_{τ_2}||≤√(1−1/n)|√τ_1−√τ_2|, and retain the root-log term too.
+
+For τ>0 use Ψ_τ(t)=log X_τ(0)+ (τ/n) ∑_{i≠0} asinh(w_τ(i)/(2√(τ/n))). Show exactly how its t-derivative relates to ⟨q_τ,Kq_τ⟩. Use integration across a fixed logarithmic width difference near t_* to estimate Ψ drift against zero-floor root drift. On the critical branch k_0(t_*)² asymptotic to a nonzero bounded multiple of T^(−1/2), the target absolute error is o(T^(−1/2)) for τ=o(T^(−1/2)). Also derive a relative error in any supercritical branch where k_0(t_*)²≫T^(−1/2), if available. For the unweighted root, test the bound O(τ log(2+1/τ)) on the weighted bulk value using nonnegativity, mass and concavity. At larger floor or without the critical energy hypothesis state the explicit error terms.
+
+Look for one new rigorous quantitative consequence or one concrete finite diagnostic that tests the availability of a prime estimate on the genuinely positive-floor statistic, after accounting for the original floor/width scales. Earlier fixed-depth or fixed-floor cancellations cannot be invoked at moving floor or growing depth without fresh estimates. Keep the old damping hypotheses explicit. The ordered Jacobi pairing remains outside this mission.
+
+Write only research/gpt-positive-floor-root-drift-233.md and optionally its own matching diagnostic files. No archive edits, delegation, commits or pushes.

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "round": 266,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22733-2191-7132-865b-3db344d6f283 retaining the R266 assessment and recording the authorized R267 proposal",
+  "sources": {
+    "baseline": {
+      "path": "research/round-265-acceptance.json",
+      "sha256": "6eb884948187fa97dc77e4ba252e5cb4aa4f6468b035168aea6fe40e133cd774"
+    },
+    "current": {
+      "path": "research/round-266-acceptance.json",
+      "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+    }
+  },
+  "changes": [
+    {
+      "id": "cold-gram-exterior-cut",
+      "route": "delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "R265 bounds the discarded real inverse tail in an orthonormal basis of the perturbation range.",
+      "after": "On the full space put Q=K+jjᵀ, D the binary mask with D(0)=1, L_0=Q−D, y=PDj, q=Pe₀, and V=[j,y,q,L_0Qy,L_0Qq]. The exact perturbation to Λ₀=L_0QL_0 is VΓ₀Vᵀ. With R₀=(Λ₀−iρI)^−1 and H_G=Im(VᵀR₀V), the inverse is normalized on (ker V)^⊥ using U=√ρ R₀V H_G^−1/2. On ran Γ for Γ=H_G^1/2 Γ₀ H_G^1/2 the real B=Γ_ran^−1+JΘJ gives K_s=J(B+iI_ran)^−1J, with J the range projector, Θ=H_G^−1/2 Re(VᵀR₀V) H_G^−1/2. The exact difference is ρ(R−R₀)=−U K_s Uᵀ, with bilinear transpose and zero correction at rank zero. Put h=PM_bj, μ=⟨j,φ^0(x_b)⟩/2, c_M=jᵀM_bj, h′=h−(1−c_M)j and α=jᵀv. The mean carries the explicit term mμ(1−c_M)α and a binary h′ baseline O(mμ√ρ). Project the exterior vectors Uᵀh′ and Uᵀv onto 0<H_G≤γ at cost O(T^(1/4)/G), preserving the entire small inverse. The separate cutoff F=1_[−b*,b*](B) inside the inverse has the same price. Critical energy uses (ρ,ρ₀,γ,b*)=(T^−2 G^−2,T^−3 G^−4,T^(3/2) G²,T^(3/4)G); growing energy √T≪E_b≤8T uses (T^(−5/2) G^−2,T^(−7/2) G^−4,T^(3/2) G⁴,T^(7/8)G). For the larger branch the same-cold-floor dyadic lag bound supplies μ=O(G), and the energy law gives μ=O(T^(1/8)) for the inherited inverse-tail cutoff.",
+      "remaining": "Control retained joint Gram and inverse weights with the original signed annulus.",
+      "evidence": [
+        {
+          "path": "research/gpt-gram-resonant-weights-266.md",
+          "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        }
+      ]
+    },
+    {
+      "id": "cold-marked-quadratic-inverse-price",
+      "route": "delayed-window-negative-tail",
+      "effect": "weakened",
+      "before": "The unreviewed precursor proposed a marked quadratic payment in the physical mean, and R265 retained the full normalized inverse.",
+      "after": "On genuine primes the isolated quadratic marked coefficient is d*=s₀²qᵀQq=−s₀²/n with s₀=1−M_b(0). Remove exactly d*qqᵀ from the pencil while retaining its other coefficients. With fixed U, equality of operator norms for the normalized inverse difference transfers the rank-one bound to every exterior pairing. The true terminal defect, the outgoing centered contraction, and ε^−1=O(G) for ε=√(1−M_b(0)²) give ||Rq||≪ε^−1 ρ^−3/4. The quadratic deletion costs O(T^−1 G³) at critical energy and O(T^−3/4 G⁴) at growing energy, with both original projections kept fixed. The accepted scope covers this operator bound and the identified coefficient. The two linear marked couplings and their interaction with the inverse and annulus remain.",
+      "remaining": "Bound the remaining linear marked couplings, center and true annulus at the original debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-gram-resonant-weights-266.md",
+          "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        }
+      ]
+    },
+    {
+      "id": "cold-normalized-inverse-compression",
+      "route": "delayed-window-negative-tail",
+      "effect": "new_obstruction",
+      "before": "The exterior Gram deletion did not decide whether one could compress B before inversion.",
+      "after": "For the fixed columns there are at most two Gram eigenvalues above one. On the active coefficient space, let E=ran(J D_g) for exterior projection D_g and D′=ran Γ⊖E, so dim D′≤2. For A_E=B_EE+iI_E, A_D=B_D′D′+iI_D′ and W_c=B_ED′, the exterior restriction of the exact inverse is (A_E−W_c A_D^−1 W_cᵀ)^−1. Its difference from A_E^−1 is A_E^−1 W_c (A_D−W_cᵀ A_E^−1 W_c)^−1 W_cᵀ A_E^−1. The middle inverse contracts and its signed tested effect remains open. With fixed η=119/1000 at p=53 and 181 under the critical-radius prescription, strictly negative visits on the actual hinge support and the full original finite ledger, exterior restriction with the full B cutoff gives excess about +0.51832900 and +0.09449418. Compressing B first and then applying the same inverse cutoff gives −1.17209162 and −1.13605519. The finite wrong sign also occurs without the inverse-tail cutoff. Compressing the coefficient before forming B is a distinct shortcut with positive excess in these rows. Both finite primes retain activity and both finite remainder terms; the enclosures establish only a finite obstruction for the specified substitutions. The independent 640-bit Arb check reconstructs both actual orbits and both activity streams and evaluates the Schur block in an explicit orthogonal basis. The singular-support binary64 check has rank-three Gram and rank-two correction with noncommuting support projectors. Its scope is an algebraic diagnostic.",
+      "remaining": "Bound the signed lower-dimensional Schur term with its actual exterior weights and the other signed scores.",
+      "evidence": [
+        {
+          "path": "research/gpt-gram-resonant-weights-266.md",
+          "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        },
+        {
+          "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+          "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "delayed-window-negative-tail",
+      "effect": "unchanged",
+      "before": "The qualifying first charged tail remains open in the two energy branches.",
+      "after": "Use A_c+mμ(1−c_M)α−mμ Im[x_Lᵀ F K_s^∘ F z_L]+Y_s−Z−E_v with x_L=D_g Uᵀh′, z_L=D_g Uᵀv and K_s^∘ the normalized inverse after the quadratic deletion, using the original F. Its positive part must be o(T^(1/4)) at the branch radii. At critical fixed η, first test honest empty visits and a norm or matching smooth scalar activity payment. Any unpaid Y_s remains signed. Both critical and growing energy branches and the ordinary prime theta limit remain open. Small E_b=o(√T) follows from H≤√E_b.",
+      "remaining": "On the genuine prime critical subclass with honest empty visits and paid matching smooth activity, test −mμ Im[x_Eᵀ S_W z_E] ≤ Z+E_v−A_c−mμ(1−c_M)α−M₀′+mμ Im[x_Eᵀ A_E^−1 z_E]−Y_s+o(T^(1/4)), where x_E=J x_L, z_E=J z_L and S_W=A_E^−1 W_c (A_D−W_cᵀ A_E^−1 W_c)^−1 W_cᵀ A_E^−1. Use the actual full inverse and its two exterior tests. A matching payment absorbs Y_s, and otherwise its signed contribution remains. The established inverse-tail and quadratic prices compare the full and doubly cut formulations. A uniform upper bound settles the qualifying first-tail subcase, and a positive normalized limsup of the full excess violates it there. The candidate stays on hold.",
+      "evidence": [
+        {
+          "path": "research/gpt-gram-resonant-weights-266.md",
+          "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the signed Schur term through the actual omitted active Gram directions jointly with the genuine central annulus and all original charges.",
+  "next_calls": [
+    {
+      "id": "signed-schur-annulus",
+      "priority": 1,
+      "change_id": "credited-terminal-tail",
+      "question": "For cand:delayed-window-negative-tail, can genuine prime structure pay part of the signed Schur correction with its true exterior weights in the joint central-annulus comparison?",
+      "why_now": "R266 pays the exterior Gram and real inverse tails and the quadratic marked update. Its finite witnesses show the Schur term cannot simply be discarded. The intermediate inverse has dimension at most two and a supporting centered binary marked decomposition may isolate a payable contribution.",
+      "scope": "Fix η>0 through actual primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), l=a+1, b=4T, s=3T, d=b−a, m=d−1 and I={l,…,b−1}. Keep the genuine zero starts with unit mark and cold bulk floor zero, warm 1/(nT), the actual normalized hinge and terminal slope, genuine δ_b=x_(b+1)−x_b, full Z with all threshold, warm and signed prefix terms, signed E_v and every unpaid activity on the matching receiver. First test honest empty visits and E_b≍√T under a norm price or payment on the matching smooth complementary activity. Use G=log(2+T), τ=G/√T, original ρ=T^−2G^−2 and ρ₀=T^−3G^−4, original Gram and normalized inverse projections, true central binomial sum and the explicit recentering constant. Keep the actual support-aware Schur complement and its bilinear weights. Higher energy retains its own radii and full open comparison. The two supplemental drafts are unreviewed, and any scalar route concerns the same mean in this study.",
+      "if_yes": "State a precise genuine prime estimate, the spectral contribution and quantitative price, with the exact remaining signed inequality at Z+E_v.",
+      "if_no": "Give a precise obstruction or a conditional criterion whose unresolved prime hypothesis identifies the mechanism. Distinguish exact identities, finite or model evidence, and prime-uniform estimates.",
+      "if_inconclusive": "Record what the Schur test and the optional scalar reduction verify, the missing genuine prime estimate, and one ranked future test without dispatch.",
+      "inputs": [
+        {
+          "path": "research/round-266-acceptance.json",
+          "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+        },
+        {
+          "path": "research/gpt-gram-resonant-weights-266.md",
+          "sha256": "912c78ea5e68e477813273b7fa131bae6d7a2eda6b9b30e6e49e6558e4a263f0"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        },
+        {
+          "path": "research/paley-266-gram-resonant-weights-check.py",
+          "sha256": "6df38456b0c9bb84ab8115e626124662c12c8263ea3fcc4ec326bdf9007da343"
+        },
+        {
+          "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+          "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+        },
+        {
+          "path": "research/gpt-independent-audit-265.md",
+          "sha256": "3dbc65bdbdea3b2f07004649015a791a89f2b75d77cc8556680eedc726540967"
+        },
+        {
+          "path": "research/round-265-acceptance.json",
+          "sha256": "6eb884948187fa97dc77e4ba252e5cb4aa4f6468b035168aea6fe40e133cd774"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# R231 root-column moment trial
+
+Read docs/WORKFLOW.md and the exported mission with its hashed inputs. Read the R226 fixed-degree Jacobi moment estimate at research/gpt-actual-opposite-leakage-226.md SHA-256 77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073.
+
+For canonical u, w=δKu, Kw=δHu implies δ(u_0−2g/√n)≤2g√(p/n). Combine u_0²=w_0²+4 with g≤1 to bound |w_0|/(2g)≤1+o(1), and note g is bounded below. Let x_i=√n K_{0i}, γ_i=x_i/√(p/n) for i≠0, M=2g−u_0/√n, and m=((Ku)_0−K_{00}u_0)/M. Then |m|≤1+o(1). The tilts (1±γ)^4 have limiting x-means ±4√2/5 by fixed-degree moments. Mix their normalized bulk rows to match m exactly. Keep v_0=u_0, bulk normalized mass M and (Kv)_0=(Ku)_0 exactly. Check positivity of v itself and centered squared norm O(1).
+
+Do one bounded bulk test. For example, writing V_i=√n v_i, W_i=δ√n (Kv)_i, the inequality V≥|W| off root would require E_bulk |x|V≥δu_0+o(1); the quartic tilt integral gives a concrete threshold. Look for an additional signed estimate or explicit limitation beyond this scalar condition, using only relevant reviewed prime inputs. You may do a narrowly reproducible finite comparison if it answers a separate question. Keep all field, energy and magnitude scopes. Write only research/gpt-root-column-moment-trial-231.md and optionally its own named checker/output. No archive edits, delegation, commits or ordered Jacobi pairing.

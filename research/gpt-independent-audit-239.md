@@ -1,0 +1,7 @@
+# Independent review of the signed donor surplus
+
+The read-only reviewer `/root/r227_damped_audit` verified the frozen report at SHA-256 `d0a01ecd1601d67f71209d2bc1f8cc79e809701e824d3a754bc65c3364fa927d`. The counting normalization, contracted odd cubic and fourth moment bounds, and Hölder interpolation with the actual lower donor give the displayed leakage inequality. When the effective-support product is bounded at scale \(p^{3/2}\), the cubic error is negligible under the stated upper support condition. The opposite response has a fixed energy fraction and survives deletion of \(o(R_d)\) coordinates on its stated amplitude band. [R239 proof](gpt-signed-odd-donor-surplus-239.md)
+
+At a fixed fraction of the upper trim, the cubic error relative to \(\sqrt E\) is \(O(p^{-1/24})\) through \(E=O(T)\). A fixed positive share of upper energy then requires donor effective support comparable to \(n/E\) and mass comparable to \(\sqrt n\). The opposite response has counting amplitudes of order \(E/\sqrt n\). Its sign is the sign of the transformed upper row, with no specified relation to the physical sign of the stationary activation on those coordinates.
+
+The whole upper row has a strict donor surplus under the bounded-product and energy-share hypotheses after the sufficiently small fixed cutoff. For a proper top subpiece, the donor surplus and the remaining upper energy cannot both vanish at relative scale. The ordered cutoff and large-product limitations are as stated. The uniform signed drift, full ridge residual, and first credited tail remain open.

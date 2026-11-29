@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "round": 254,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a225d7-d8a5-7f21-9d1d-12a05a30acd4, scoped agent assessment after independent audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-253-acceptance.json",
+      "sha256": "7868520ad6a5c0ce5cf48f1a4032cef2cd1faf5504534772bed56b7d7ae0f472"
+    },
+    "current": {
+      "path": "research/round-254-acceptance.json",
+      "sha256": "73da93452c5090f37178931f378613f7729c41749c95fe05541ef649b629bb5c"
+    }
+  },
+  "changes": [
+    {
+      "id": "credited-terminal-tail",
+      "route": "First delayed-window negative tail with the actual positive credit",
+      "effect": "unchanged",
+      "before": "R253 requires the signed R220 D2 hinge using the original positive-floor occupation, true zero-floor endpoints and every fixed threshold, over primes p≡1 (mod 4).",
+      "after": "R254 confirms the same-threshold warm-adjoint representation. In unscaled counting units it is the coupled signed positive part [−B−D−C_v−X_S−X_{F_o}]_+=o(T^(1/4)), with the actual signed prefix, threshold and complete C_v. Both Y terms give another representation with the same credit.",
+      "remaining": "cand:delayed-window-negative-tail remains open for every fixed η>0 as p≡1 (mod 4) runs over primes. With n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and positive floor 1/T, R220 D2 requires Σ_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), where x_i=(-y_b^0(i))_+, y_t^0=√n z_t^0 is the true zero-floor trajectory, and C_i=|y_a^0(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i) is the original credit. This is equivalent to the o(√n) tail in the original scaled spectrum.",
+      "evidence": [
+        {
+          "path": "research/gpt-positive-floor-adjoint-credit-254.md",
+          "sha256": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c"
+        },
+        {
+          "path": "research/gpt-independent-audit-254.md",
+          "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+        },
+        {
+          "path": "research/gpt-independent-audit-253.md",
+          "sha256": "1fdd84147ed823bfa3a7db5f01c86c0738973dc3b64475575391c2cd5b8b89f7"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        }
+      ]
+    },
+    {
+      "id": "warm-adjoint-deletions",
+      "route": "Low activations and exterior interpolation in the actual warm adjoint",
+      "effect": "weakened",
+      "before": "The proposed actual warm-adjoint comparison used soft occupation weights. The supplied pre-dispatch estimate for weak signed inside summands cost O_η(λ log(2+T)).",
+      "after": "The squared time bound on the root weights improves the weak signed inside cost to O_η(λ), with λ=T^(1/8) and all occupation credit retained. The separately audited post-dispatch calculation replaces the external soft weights by sign indicators on |z_t(i)|≥L/√(nT) in the bulk on a<t<b at cost O(√T/L) per sign. For L=T^(1/4+ε), 0<ε<1/4, the unaltered soft recurrence is used on the full window and the pairing keeps soft weights in |√n z_t(i)|<T^(−1/4+ε).",
+      "remaining": "Prove the same coupled D2 bound after paying the weak inside and exterior interpolation errors. The hard-indicator pairing and in-band soft pairing both remain, with genuine prefix and occupation.",
+      "evidence": [
+        {
+          "path": "research/gpt-positive-floor-adjoint-credit-254.md",
+          "sha256": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c"
+        },
+        {
+          "path": "research/gpt-independent-audit-254.md",
+          "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+        },
+        {
+          "path": "coordination/drafts/round-254-positive-floor-adjoint-transfer.md",
+          "sha256": "bc25a3faa4678161a1d428553c6a4eee57b26c8ed50f517442fa6276cd7bfe70"
+        },
+        {
+          "path": "coordination/drafts/round-254-soft-sign-supplement.md",
+          "sha256": "c01e5d4ca590416d0b62d4574f03fde2a0e381448e74a97c55ed9939fffdd108"
+        }
+      ]
+    },
+    {
+      "id": "warm-adjoint-exterior",
+      "route": "Isolated plus exterior of the warm adjoint",
+      "effect": "new_obstruction",
+      "before": "The proposed test investigated (−X_{F_o})_+=o(T^(1/4)) for the genuine D2 receiver. The inherited Walsh reflection gave a whole-tail obstruction.",
+      "after": "For the genuine Walsh reflection n=2m², m=2^k→∞ and 0<η<√2−1, (−X_{F_o})_+/T^(1/4)→4(√2−1)2^(−1/4). Switching signs gives a positive exterior and critical negative inside. On eligible primes specific Legendre-sector formulas link the actual inside and outside masks, and the block means and selected Haar details have subcritical cost.",
+      "remaining": "The prime sign of the surviving details is open. The model excludes use of the shared abstract hypotheses alone. An isolated exterior result would still need a bound on the negative part of B+D+C_v+X_S to imply D2. An admissible next direct test needs a distinct prime mechanism on the actual row or a quantitative joint comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-positive-floor-adjoint-credit-254.md",
+          "sha256": "652e41afb0692ffcaa2ff8d236f55395e985e68b7593fac1e70707d5a3e49e3c"
+        },
+        {
+          "path": "research/gpt-independent-audit-254.md",
+          "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-signed-sector-obstruction.md",
+          "sha256": "6fa69b86d6545d2514657436808c603e1f35a8ea604cba4fb0fd922a4d3cd366"
+        }
+      ]
+    },
+    {
+      "id": "hard-mixed-response",
+      "route": "Actual zero-floor endpoint and signed spectral window",
+      "effect": "unchanged",
+      "before": "R250 provides a true two-sided spectral-window test of the endpoint energy. The R252 finite uniform-bias measurement is equivalent at the required rate.",
+      "after": "Both forms remain sufficient for the credited D2 tail. R254 leaves the stationary criteria at their original strength.",
+      "remaining": "cand:signed-mixed-boundary-saturation remains open. For p≡1 (mod 4) prime, n=(p−1)/2, T=ceil(n^(1/3)), r=(4T+1)^−1, fixed 0<θ<1/2 and β>0, the actual R250 pairing |⟨KDj,D Π(A²+γ²I)^−1 PDj⟩| must be o(r^(−1/2)), with Π=1_{γ+r^(3/2+β)<|A|≤r^(1/2−θ)}. Equivalently E=o(√T). This suffices for the first tail. Ordered Jacobi pairing follows only after that first estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+          "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+        },
+        {
+          "path": "research/gpt-independent-audit-254.md",
+          "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The isolated plus exterior is obstructed under model-uniform hypotheses. The signed prime-sector reformulation and audited deletions leave the original coupled estimate open. The independent audit identifies no distinct quantitative next test on the actual prime operator. Retain the R250/R252 sufficient backup until there is a specific eligible-prime estimate. Ordered Jacobi pairing remains pending.",
+  "next_calls": []
+}

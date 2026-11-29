@@ -1,0 +1,13 @@
+## Bound supplementary inputs
+
+- coordination/drafts/round-273-augmented-negative-receiver.md (SHA-256 52eb37ef16aa0e0800d96827b324eb8a0443019da15bf655044d404d49a89e57)
+- coordination/drafts/round-272-low-pencil-negative-compression.md (SHA-256 47b6d69b48c62859a00973c5e58a3aaa5a8331bb9f7330a776449b32c4b93230)
+- coordination/drafts/round-272-annulus-cross-prices.md (SHA-256 3561ae933811b5c1ef8c1d1ac62f4c854143be1712c09690e20f4d128f1d0c34)
+- coordination/drafts/round-272-annulus-boundary-commutator.md (SHA-256 9a1604ccdc3dcfee1249903bde6ad5a538f56444254f763175f2451b25223810)
+- coordination/checkpoints/round-272.md (SHA-256 7c0e35279d2a4bcaf2e7c0bea8c1b92d16e571b452dc57892440c2b18fa89689)
+- coordination/round-272-inflight.json (SHA-256 1a7838f2c7fa6c39230547b5913dc3f18a4029cfd7b17743db93ce7877de7d8c)
+- coordination/drafts/round-272-hold-before-augmented-negative-receiver.json (SHA-256 b6b490bf36b81e6247d22c6d35455ddf88ec34defc87637c2e3f1f8d86713434)
+
+First target the genuine mass-unrestricted R272 (11) at output r=G/T. Independently audit the ordinary and augmented negative-mask transfers, especially the exact mark and constant correction in the actual witness. Quantify the distinction between ruling out failure at each fixed M/T and making the sufficient norm test at G²/T small. One narrow entrance is the receiver pairing with (I_Ñ−C̃_c)^k for fixed integer k. Check the order lim_(k→∞) limsup_(qualifying primes p→∞), prove its actual implication for the moving scale, and do not promote it to a necessary condition without proof. Another entrance is the positive real-shift inverse of C̃_c, decomposed into the genuine C_c+λI solve and a normalized actual mark term. Preserve both signs and the scaling of λ, G and the tested coefficient. Seek a genuine prime-uniform estimate or a priced signed combination; a failure of a sufficient norm criterion alone leaves the original signed task. The cross-price and boundary-commutator drafts are independent auxiliary candidates in this same lane. Audit their analytic claims and any reported finite calculation at its exact scope. Retain the genuinely marked slope, original full mean and inverse, both donor types and all signed charges. Freeze R272 finite data as controls. For new computations state exact inputs, tolerances and replay commands.
+
+Write only research/gpt-augmented-negative-receiver-273.md and necessary research/paley-273-augmented-negative-receiver-* replay sources and outputs. Existing sources are read-only. Save the report as you work. Include Verdict, precise scope, one ranked remaining test, and exact SHA-256 for all owned outputs in the final response. End jobs. No other assignment, ordered Jacobi, commit, push or external messages.

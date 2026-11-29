@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T22:34:02.995493Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-248.json#next_calls",
+  "coordinator_sha256": "47e80179e9b454c07432b3ee8b8519d019d60e945d2f94d44af4e1f4c3612907",
+  "call_ids": [
+    "frozen-pair-boundary-identity",
+    "prime-frozen-boundary-bound"
+  ],
+  "routes": {
+    "r249/frozen-pair-boundary-identity": {
+      "question": "Does the frozen undamped hard pencil admit a positive two-column update and an exact reciprocal positive-sector boundary formula for its regularized defect Gram?",
+      "scope": "Use the true hard t_* mask, centered K, real counting norms, and defensible positivity or complex resolvent identities on the two auxiliary directions. Never change the stationary state when moving the coefficient to the frozen undamped pencil. Prove the exact first-tail transfer and interpret any reciprocal identity quantitatively.",
+      "remaining": "Prove the actual uniform signed estimate or its frozen undamped two-column version, retaining the real density and signed mask constraints."
+    },
+    "r249/prime-frozen-boundary-bound": {
+      "question": "Can eligible-prime arithmetic control the genuine frozen undamped defect Gram at the natural regularization, for instance using its positive-sector boundary representation and actual complementary stationary factors?",
+      "scope": "Actual hard t_* mask, all eligible primes, exact endpoint γ=1−δ and the genuine two-column directions. Try a substantive upper bound or new signed saving. Distinguish exact kernels, quantitative near-kernels, arbitrary masks or density-one structured exceptions. No ordered pairing.",
+      "remaining": "Prove the actual uniform signed estimate or its frozen undamped two-column version, retaining the real density and signed mask constraints."
+    }
+  },
+  "candidate_ids_by_call": {
+    "frozen-pair-boundary-identity": [
+      "cand:frozen-undamped-defect-gram"
+    ],
+    "prime-frozen-boundary-bound": [
+      "cand:frozen-undamped-defect-gram"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:frozen-undamped-defect-gram",
+      "statement": "At the genuine hard t_* mask put P=I−jjᵀ, F=PDP on the centered space, L=K−F, q=P e0, v=P D j, V=[sqrt(1−D_0²)q,v], and γ=1−δ. Prove ||Vᵀ(2γ² I+δ L²)^−1 V||=o(T^(1/2)) through eligible primes. One call checks its exact connection and boundary formula, the other seeks the bound.",
+      "routes": [
+        "r249/frozen-pair-boundary-identity",
+        "r249/prime-frozen-boundary-bound"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both calls share cand:frozen-undamped-defect-gram at the genuine hard endpoint. The first checks the exact transfer and reciprocal boundary formula. The second attempts an arithmetic bound for the same actual response using the stationary factors or spectral data."
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "round": 228,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-227-acceptance.json",
+      "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+    },
+    "current": {
+      "path": "research/round-228-acceptance.json",
+      "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Actual damped factors and their translated cross overlap",
+      "effect": "reformulated",
+      "before": "R227 exact dual was tested in R228 on mass-one optimizers through independent shifts and permitted scale changes.",
+      "after": "R228 gives an optimizer-specific marked-height cap and exact paid-overlap inequality in the critical branch. The isolated-root branch and larger mass-one deficits remain open.",
+      "remaining": "Prove ||H u_*||²=o(√T) for the actual damped activation u_* through eligible primes, using the exact factorization if it yields new restrictions. This still suffices for the original credited tail through R227.",
+      "evidence": [
+        {
+          "path": "research/gpt-actual-dual-translation-228.md",
+          "sha256": "acf9ad337cad2571b79b7aeba05986443aa9cc4768dcde142c0c7d6fc576b46a"
+        },
+        {
+          "path": "research/gpt-independent-audit-228.md",
+          "sha256": "c6764e16faeb9d62306f30279cc32da9dc0d2d16c0cdd0131a9331020e2ad568"
+        },
+        {
+          "path": "research/round-228-acceptance.json",
+          "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original first credited tail",
+      "effect": "unchanged",
+      "before": "The first uniform credited tail and ordinary theta asymptotic were open.",
+      "after": "The first uniform credited tail and ordinary theta asymptotic are open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T and each fixed η>0, bound the actual credited unscaled squared tail by o(n^(7/6)) on all eligible primes. Nonzero-frequency Jacobi remains second.",
+      "evidence": [
+        {
+          "path": "research/round-228-acceptance.json",
+          "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The R228 exclusion depends on secondary peaks. The canonical pair is attained at its own mass budget, has exact zero bulk same-site products, and has a translated overlap equal to an activation autocorrelation. Test those additional identities once.",
+  "next_calls": [
+    {
+      "id": "canonical-factor-autocorrelation",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Verify the exact canonical dual at mass g_* and its cross-overlap autocorrelation identity. Try to turn the disjoint nonroot factors, pointwise translated bounds, or exact near-period rule into one quantitative restriction at ||H u_*||²≳√T, including when both roots are isolated.",
+      "why_now": "The actual factors satisfy equality and exact bulk disjointness. This yields a pointwise overlap floor and ceiling, and a near-maximal-height rule without the unspecified paid background from the mass-one optimizing pair.",
+      "scope": "Use eligible primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), r=1/(4T+1), δ=(1−r)/(1+r), and the exact zero-floor damped fixed point and its two factors. Keep counting norms and R227 transfer through D2. The Jacobi pairing estimate is outside this mission.",
+      "if_yes": "Audit the exact scope and record whether a condition on the actual energy follows or a specific branch is excluded.",
+      "if_no": "State the concrete surviving configuration or an exact countermodel to the proposed shortcut and preserve its domain hypotheses.",
+      "if_inconclusive": "Specify one exact new implication or the missing arithmetic input. Avoid redispatch of a generic Parseval reformulation.",
+      "inputs": [
+        {
+          "path": "research/gpt-actual-dual-translation-228.md",
+          "sha256": "acf9ad337cad2571b79b7aeba05986443aa9cc4768dcde142c0c7d6fc576b46a"
+        },
+        {
+          "path": "research/gpt-independent-audit-228.md",
+          "sha256": "c6764e16faeb9d62306f30279cc32da9dc0d2d16c0cdd0131a9331020e2ad568"
+        },
+        {
+          "path": "research/round-228-acceptance.json",
+          "sha256": "706c0499030a73fc4c390667a500ef105f4309b19389692e3e91e4f85ab14c6f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# R248 prime hard root gap role
+
+Use the checked same-stem mission. Own only research/gpt-prime-hard-root-gap-248.md and return its frozen SHA-256. Attempt the actual prime-uniform estimate in cand:hard-root-schur-gap. A separate call independently checks equivalence to endpoint energy.
+
+The positive base M_z has blocks [(1−δ)^2+z]I+2δ P_s(I−sD)P_s. S_z is the exact small matrix for the marked and constant defects. The needed gap is the scalar after allowing the mean-column adjustment, not merely its first diagonal. Work with the true mask chosen by stationarity. If testing the signed near-zero projector from R247, verify the same centered identities at a single hard width and give a precise prime saving or show where fixed column moment estimates lose the needed accuracy for actual adaptive weights. A stronger spectral exponent across all scales is a sufficient route only. The target remains the original fixed-threshold first tail, followed later by ordered nonzero-frequency pairing. Preserve existing results and finite evidence scope.

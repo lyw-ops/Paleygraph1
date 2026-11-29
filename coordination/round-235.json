@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "round": 235,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-234-acceptance.json",
+      "sha256": "7744acef2b387b715c5f0246c89bd881c7f81fb7e5650ebda83c6408d3e1a4bd"
+    },
+    "current": {
+      "path": "research/round-235-acceptance.json",
+      "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Averaged paired damping and true smoothed drift",
+      "effect": "reformulated",
+      "before": "R234 gave a weaker pointwise damping threshold together with the uniform root drift.",
+      "after": "R235 replaces that threshold by one true-width integral and removes exact switch jumps from the root/constant ridge representation.",
+      "remaining": "Prove the averaged damping budget o(T^−1/2) and the independent true smoothed signed drift o(T^−1/2), at their actual masks and widths. Test the paired signed ridge correction separately from the high-amplitude drift.",
+      "evidence": [
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-independent-audit-235.md",
+          "sha256": "93a80e2a6f4606fc6aa60b2fa985feaebb34e67c1fa0dfd0680ef588f305942b"
+        },
+        {
+          "path": "research/round-235-acceptance.json",
+          "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, every fixed η>0, prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-235-acceptance.json",
+          "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Two separate estimates remain. The exact paired ridge weights may constrain the sign of the root-rate correction in the damping identity. The smoothed drift instead tests a signed high-amplitude energy balance on the actual prime orbit.",
+  "next_calls": [
+    {
+      "id": "paired-ridge-signed-term",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "Can the two weighted ridge identities jointly control the root-rate part of the damping integral? Check whether the a0_s²-weighted pair has a nonnegative main term proportional to r(E_+−E_−)², with a remainder absorbable by the damping budget on sublinear energy branches.",
+      "why_now": "The R235 coefficients are explicit functions of the paired scalar energies and marked factors. The R234 fit controls the difference between scalar and Fourier sector energies. Pairing may remove a signed term from the interval test.",
+      "scope": "Actual zero-floor canonical widths over [t_*−1/16,t_*] with true masks, eligible primes and counting norms. Separate E=o(T) from E=O(T), and retain independent signed drift estimate. First credited tail only.",
+      "if_yes": "State the new paired residual, the precise absorption range and any proved upper bound on the damping budget.",
+      "if_no": "Give an exact sign obstruction or corrected scale for the pairing.",
+      "if_inconclusive": "Prove the exact pair identity and localize a single quantitatively unresolved correction.",
+      "inputs": [
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/round-235-acceptance.json",
+          "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+        }
+      ]
+    },
+    {
+      "id": "smoothed-high-sign-drift",
+      "priority": 2,
+      "change_id": "damped-positive-trial",
+      "question": "Can a prime-specific weighted sign or Jacobi moment estimate control the genuine positive-floor width drift at the critical scale after discarding a uniformly small low-amplitude piece? Prove one concrete nontrivial arithmetic estimate, or a precise limitation for the proposed moment test.",
+      "why_now": "The exact positive-floor weighted log derivative is the signed Fourier energy. On a critical family its large contribution must come from actual activations beyond any o(√T)/√n cutoff, so a signed tail estimate can target the difficult part without treating all bulk modes equally.",
+      "scope": "Eligible primes at the actual damped fixed point, logarithmic widths [t_*−1/8,t_*] and a genuine positive floor in the R233 transfer range. Retain actual signed amplitude weights. Fixed-degree or fixed-depth asymptotics must keep that scope. The ordered Jacobi pairing remains outside the first-tail route.",
+      "if_yes": "Quantify what the estimate proves about the prime-uniform root drift at scale o(T^−1/2).",
+      "if_no": "Show the precise accuracy or shape limitation without treating square control or finite diagnostics as a prime counterexample.",
+      "if_inconclusive": "Isolate a signed high-amplitude weighted Jacobi estimate that is strictly smaller than the full nonlinear drift problem.",
+      "inputs": [
+        {
+          "path": "research/gpt-positive-floor-root-drift-233.md",
+          "sha256": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+        },
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-moving-mask-damping-budget-235.md",
+          "sha256": "43269290ba91dfe4a3642804f5cfe0a3bcccd9e33f8e4d146a7be432c459840f"
+        },
+        {
+          "path": "research/round-235-acceptance.json",
+          "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+        }
+      ]
+    }
+  ]
+}

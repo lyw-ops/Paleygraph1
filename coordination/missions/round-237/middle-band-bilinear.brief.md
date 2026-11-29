@@ -1,0 +1,7 @@
+# R237 weighted two-sided Jacobi bound
+
+Read docs/WORKFLOW.md, the checked mission and the bound sources. Apply the prime R226 moment bound in counting norms to arbitrary f,g with their actual signs. A proposed consequence is ||Kg||_4≲n^(−1/4)(||g||_2+p^(−1/8)||g||_1). Hölder and transposition give the corresponding two-sided bound in terms of effective support R(v)=||v||_1²/||v||_2². Check all factors and extend to fixed higher even moments only if it clarifies the threshold or improves a regime.
+
+At each actual R236 width use the two-sided trimmed row z. For fixed ε_1>0 split z below and above amplitude (1+E)^(1/2) p^(−1/4+ε_1), E=||w||²; respect the chosen genuine floor and the actual w threshold. On the upper piece the amplitude alone implies effective support O(p^(1/2−2ε_1)), so the upper–upper signed quadratic should be o(E). Use the true lower piece and the signed width integral to quantify how much lower-middle energy any surviving drift must carry. For upper–lower terms identify the product-of-effective-supports condition and give a nontrivial regime where they too are negligible. Preserve the R236 termwise moment limitations, and do not infer uniform cancellation for arbitrary dense masked rows. The complete full ridge residual is separate.
+
+Write only research/gpt-middle-band-bilinear-237.md and optional matching evidence. No archive edits, coordination changes, further delegation, commits, pushes or ordered Jacobi pairing.

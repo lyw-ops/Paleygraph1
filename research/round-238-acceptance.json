@@ -1,0 +1,36 @@
+{
+  "round": 238,
+  "accepted_at_utc": "2026-11-28T21:02:02.328691+00:00",
+  "previous": "research/round-237-acceptance.json",
+  "previous_sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-237.json",
+    "sha256": "15465f4acee172de353336b6caa765a734ae7f46f8c0e106448276f31534b854"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-same-sign-amplitude-transfer-238.md": "0793337a18273dee3b7b9f8b219644bcb02439327988920b7195839a8a3506c7",
+    "research/gpt-independent-audit-238.md": "d4a392a94a2ea8a6a7abdd0f875e572bf84a510f0d365c08eb8c318054508097",
+    "coordination/round-238-inflight.json": "39b2315a83ba4ea3aa2b520badd0893a43eb99df22e00a2f0c3c65828cefa565",
+    "coordination/shared-obligations/round-238-after.json": "f927005e68a93721364671c0fafed0249f262ab93b8fdf77b46c6d1e6affd65e",
+    "research/gpt-middle-band-bilinear-237.md": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+  },
+  "proof_scope": [
+    "Through eligible primes on the R237 true positive-floor width interval and critical-or-larger branches, the same-sign lowest retained row d_s reproduces s f_s on the upper mask under K with counting error O(a√E), a=√ε+(1+E)^(-1/4)+p^(-ν/2). The opposite-sign restriction has the same small norm. The proof uses the exact two-factor compatibility and the R237 mask norm estimates.",
+    "The donor energy satisfies ||d_s||²≥||f_s||²−O(aE). Both near-saturation squared distances equal the donor excess up to O(aE), and mutual approximation follows after the stated ordered limit when the donor excess is o(E). On fixed energetic upper signs the distinct-center necessity and short relation deletion from R237 apply pointwise.",
+    "The lower self pairing equals the signed retained donor surplus B_s up to O(aE), and the opposite-sign lower pairing is small. The complete signed drift uses the bracket B_+−B_−+2(||f_+||²−||f_-||²) with the original weight and linear cutoff error O(εE+√E+1) in the unscaled quadratic."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The uniform signed energy balance, averaged damping, full ridge residual, and original first credited tail remain open.",
+    "A tail failure alone does not imply that either upper sign has positive relative energy. The ordered nonzero-frequency Jacobi pairing has not started."
+  ],
+  "main_ranked_closeout": [
+    "Use the prime third moment and the fourth-moment bound to test opposite-sign energy leakage from a same-sign upper subpiece with genuine transfer into the positive lower donor.",
+    "At a fixed fraction of the R236 upper cutoff and a fixed energy share, check whether this yields a quantitative donor surplus or forces additional upper-complement energy in any near-saturation configuration."
+  ]
+}

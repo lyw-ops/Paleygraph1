@@ -1,0 +1,7 @@
+# R236 genuine smoothed signed high-activation drift
+
+Read docs/WORKFLOW.md and the checked call with its bound inputs. The R226 fixed-degree/logarithmic-degree Jacobi column moments are in research/gpt-actual-opposite-leakage-226.md, SHA-256 77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073. Use no archived moment limit beyond its actual degree and normalization.
+
+For the true positive-floor stationary w at each width in [t_*−1/8,t_*], use R233 Ψ′=sech²(t)⟨u,w⟩/(4δ). The bulk difference between ⟨u,w⟩ and the signed sum of w_i² is O(√τ) by actual mass, and the root is O(1). At a cutoff |w_i|≤H/√n the absolute signed contribution is O(H), so H=ε√T leaves an O(ε√T) term. The remaining actual high-amplitude signed imbalance or its width integral must be o(√T) in the original energy scale; keep the order of limits. Seek a nontrivial prime-specific bound on this remaining weighted arithmetic quantity. One test is whether odd fixed or logarithmic Jacobi moments supply the precision at the moving threshold after expanding w=δKu in the actual nonnegative weights. Quantify exactly where joint trace errors or polynomial approximation fail, or prove a strict improvement in a rigorously stated regime. A control for general centered operators or squares is not a prime counterexample.
+
+Write only research/gpt-smoothed-high-sign-drift-236.md and optional matching evidence. No edits to earlier artifacts or coordination, delegation, commits, pushes or ordered Jacobi pairing.

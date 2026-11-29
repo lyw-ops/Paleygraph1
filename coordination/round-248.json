@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "round": 248,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-247-acceptance.json",
+      "sha256": "2a640f5b8331b2941baa2973621e56cd07c60838ddbf0f0c7814c7f82e0bbcf1"
+    },
+    "current": {
+      "path": "research/round-248-acceptance.json",
+      "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+    }
+  },
+  "changes": [
+    {
+      "id": "secant-rooted-response",
+      "route": "True hard endpoint marked and mean response",
+      "effect": "reformulated",
+      "before": "R247 located the necessary arithmetic in the low signed pencil and its genuine root column.",
+      "after": "R248 gives the exact positive two-defect formula, a marked scalar equivalent to endpoint energy, and an equivalent low spectral signed correlation.",
+      "remaining": "Prove the actual uniform signed estimate or its frozen undamped two-column version, retaining the real density and signed mask constraints.",
+      "evidence": [
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/round-248-acceptance.json",
+          "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+        }
+      ]
+    },
+    {
+      "id": "prime-root-column-relaxation",
+      "route": "Role of the genuine low spectral selection",
+      "effect": "new_obstruction",
+      "before": "A marked scalar plus one-column distribution and support might have isolated a smaller estimate.",
+      "after": "An actual-prime adaptive relaxation meets those scalar and support properties while failing the true low spectral gate.",
+      "remaining": "Use the joint actual low spectral constraints. Keep fixed-rank and density-one structured support results in their exact scope.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        },
+        {
+          "path": "research/rank-partitions.md",
+          "sha256": "b52c21c02ce1649ab05d95b06825ea9a044ac876e0072b34fdfda2030fcf9b42"
+        },
+        {
+          "path": "research/coset-progression-gap.md",
+          "sha256": "3fe9ac4506097217d86b8070bbe9c10caecbc5bd52f676a522cff272b0151bb1"
+        },
+        {
+          "path": "research/round-248-acceptance.json",
+          "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original fixed-threshold first credited tail",
+      "effect": "unchanged",
+      "before": "The original first credited tail and theta were open.",
+      "after": "The original first credited tail and theta remain open.",
+      "remaining": "Prove the original unscaled o(n^(7/6)) first credited tail for each fixed threshold on the eligible prime window with a=floor(√T), b=4T and floor 1/T.",
+      "evidence": [
+        {
+          "path": "research/round-248-acceptance.json",
+          "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "At the actual hard mask, moving the damping to a positive finite-rank update allows an equivalent arithmetic question on a frozen pair of involutions. Restoring the constant and marked defects as two auxiliary directions may give a sector-specific boundary relation rather than a generic signed low-vector bound.",
+  "next_calls": [
+    {
+      "id": "frozen-pair-boundary-identity",
+      "priority": 1,
+      "change_id": "secant-rooted-response",
+      "question": "Does the frozen undamped hard pencil admit a positive two-column update and an exact reciprocal positive-sector boundary formula for its regularized defect Gram?",
+      "why_now": "The actual degree-two defect is known and can be made into an exact involution by restoring the mean and one marked auxiliary coordinate. Both auxiliaries can be assigned the same Fourier sign to make their inverse block a scalar function of one positive sector compression.",
+      "scope": "Use the true hard t_* mask, centered K, real counting norms, and defensible positivity or complex resolvent identities on the two auxiliary directions. Never change the stationary state when moving the coefficient to the frozen undamped pencil. Prove the exact first-tail transfer and interpret any reciprocal identity quantitatively.",
+      "if_yes": "Give the exact comparison at the fixed regularization, the boundary reciprocity and a precise equivalent sector criterion for the original energy estimate.",
+      "if_no": "Identify the issue with the finite-rank positive update, the involution extension or the Schur-complex formula.",
+      "if_inconclusive": "Retain the strongest valid formula and label its exact scope.",
+      "inputs": [
+        {
+          "path": "research/round-248-acceptance.json",
+          "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-adaptive-paired-damping-234.md",
+          "sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+        }
+      ]
+    },
+    {
+      "id": "prime-frozen-boundary-bound",
+      "priority": 2,
+      "change_id": "secant-rooted-response",
+      "question": "Can eligible-prime arithmetic control the genuine frozen undamped defect Gram at the natural regularization, for instance using its positive-sector boundary representation and actual complementary stationary factors?",
+      "why_now": "The exact marked Schur gap and adaptive relaxation isolate the need for an estimate on actual spectral vectors. The undamped pencil has no rooted or mean atom at zero, and its two positive boundary responses may expose a more structured arithmetic target.",
+      "scope": "Actual hard t_* mask, all eligible primes, exact endpoint γ=1−δ and the genuine two-column directions. Try a substantive upper bound or new signed saving. Distinguish exact kernels, quantitative near-kernels, arbitrary masks or density-one structured exceptions. No ordered pairing.",
+      "if_yes": "Give the prime-uniform Gram bound or a sharp arithmetic estimate sufficient for it with exact power and uniformity.",
+      "if_no": "Give a proved obstruction to a concrete proposed shortcut with its exact scope, or identify an indispensable prime-dependent term.",
+      "if_inconclusive": "Give a rigorous new localization or comparison that retains the true low spectrum and the same first-tail target.",
+      "inputs": [
+        {
+          "path": "research/round-248-acceptance.json",
+          "sha256": "b9c5e084ea5cefeffd18b274b46e3bd7d5f5693ee229031464807241408da8a1"
+        },
+        {
+          "path": "research/gpt-hard-root-schur-reduction-248.md",
+          "sha256": "fc47de54e778c6ea6f9d3122549ab418adf3137c570da2cdfea23b5890fc27cf"
+        },
+        {
+          "path": "research/gpt-prime-hard-root-gap-248.md",
+          "sha256": "f26e9e21f464b8fb826ac96731e925e047dbb62c8a7cd155729b771dd4e43048"
+        },
+        {
+          "path": "research/gpt-secant-root-prime-estimate-247.md",
+          "sha256": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973"
+        },
+        {
+          "path": "research/gpt-actual-opposite-leakage-226.md",
+          "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+        },
+        {
+          "path": "research/rank-partitions.md",
+          "sha256": "b52c21c02ce1649ab05d95b06825ea9a044ac876e0072b34fdfda2030fcf9b42"
+        },
+        {
+          "path": "research/coset-progression-gap.md",
+          "sha256": "3fe9ac4506097217d86b8070bbe9c10caecbc5bd52f676a522cff272b0151bb1"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:frozen-undamped-defect-gram",
+      "statement": "At the genuine hard t_* mask put P=I−jjᵀ, F=PDP on the centered space, L=K−F, q=P e0, v=P D j, V=[sqrt(1−D_0²)q,v], and γ=1−δ. Prove ||Vᵀ(2γ² I+δ L²)^−1 V||=o(T^(1/2)) through eligible primes. One call checks its exact connection and boundary formula, the other seeks the bound.",
+      "calls": [
+        "frozen-pair-boundary-identity",
+        "prime-frozen-boundary-bound"
+      ]
+    }
+  ]
+}

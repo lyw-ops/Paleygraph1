@@ -1,0 +1,43 @@
+{
+  "round": 238,
+  "dispatch_status": "R238 same-sign amplitude research completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-237.json",
+    "sha256": "15465f4acee172de353336b6caa765a734ae7f46f8c0e106448276f31534b854"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-237-acceptance.json",
+    "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-238-before.json",
+    "sha256": "2c951f44feb7050e3c1ed1b098fc626679a89bb1322ddbbefde0cc99ee5f0f1b"
+  },
+  "lanes": [
+    {
+      "call_id": "same-sign-amplitude-transfer",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-238/same-sign-amplitude-transfer.md",
+        "sha256": "83b6dff71b2b7f1f6002f9fe3d4353679f906f903bd825ebdcad64c4043ec776"
+      },
+      "brief": {
+        "path": "coordination/missions/round-238/same-sign-amplitude-transfer.brief.md",
+        "sha256": "f0d3845fe2e68e6ac72c77ed6f2f0371bd5bc3035cb9f57941cf054e4d24a322"
+      },
+      "output": "research/gpt-same-sign-amplitude-transfer-238.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r238_same_sign_transfer",
+      "started_utc_epoch": 1795899300.7765481,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "0793337a18273dee3b7b9f8b219644bcb02439327988920b7195839a8a3506c7"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-238.md",
+    "sha256": "d4a392a94a2ea8a6a7abdd0f875e572bf84a510f0d365c08eb8c318054508097",
+    "recorded_utc_epoch": 1795899696.223735
+  }
+}

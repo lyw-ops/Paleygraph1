@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "round": 227,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-226-acceptance.json",
+      "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+    },
+    "current": {
+      "path": "research/round-227-acceptance.json",
+      "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Endpoint-free damped positive activation trial",
+      "effect": "reformulated",
+      "before": "R226 proposed an independent audit of the archived alternative within the first tail.",
+      "after": "R227 audited the damped comparison, positivity and exact mass-one dual, and the transfer through D2 with the actual floor and original window. The exact residual square improves the forbidden-sector estimate, but does not supply an all-prime bound.",
+      "remaining": "At p≡1 mod 4 prime, n=(p−1)/2, T=ceil(n^(1/3)), widths r=1/(4T+1), δ=(1−r)/(1+r), prove the actual paired positive mass-one dual maximum C=o(T^(1/4)), or another original-window first-tail estimate. The proposed overlap peak/RMS saving has no identified new input beyond archived Parseval; it is not established.",
+      "evidence": [
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/round-227-acceptance.json",
+          "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+        }
+      ]
+    },
+    {
+      "id": "direct-static-defect",
+      "route": "Actual fixed-offset cone competitor",
+      "effect": "unchanged",
+      "before": "Sparse projected translates fail on the larger endpoint sign, while dense variation alone is not an obstacle.",
+      "after": "Sparse projected translates fail on the larger endpoint sign, while dense variation alone is not an obstacle.",
+      "remaining": "At fixed 0<d<D, find an actual nonnegative even same-sector row w of mass √n, squared bulk energy O(T), and earlier q_d leakage ≤(D−d)/(2√T), or a different meaningful bound at the original first-tail scale. This would only exclude fast-vanishing defect.",
+      "evidence": [
+        {
+          "path": "research/round-227-acceptance.json",
+          "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail and ordered second estimate",
+      "effect": "unchanged",
+      "before": "Original credited fixed-threshold bound and both leading constants open; Jacobi pairing held.",
+      "after": "Original credited fixed-threshold bound and both leading constants open; Jacobi pairing held.",
+      "remaining": "For every fixed η>0, eligible primes with a=floor(√T), b=4T and floor 1/T, prove the actual credited squared tail o(n^(7/6)) in unscaled variables; keep the actual credit. Do not assign nonzero-frequency Jacobi pairing before this first estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/round-227-acceptance.json",
+          "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "A new test uses the attained maximizing pair from the R227 KKT equations. Individual deficit bounds and independently shifted root tests are additional constraints on this pair. The earlier hold bytes are preserved in coordination/drafts/round-227-hold-before-optimal-dual-review.json.",
+  "next_calls": [
+    {
+      "id": "actual-dual-translation",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "On the attained R227 mass-one dual maximizer, audit the complementary slackness and independently shifted, rescaled root inequalities. Can they force an arithmetic restriction stronger than the previously proposed peak/RMS test at the failing scale, or can a specific class still satisfy them?",
+      "why_now": "The former checkpoint treated arbitrary pairs and used a single centered overlap norm. Optimal pairs have two separately paid defects and retain optimality against both shifts and independent positive rescalings. This gives explicit additional conditions that can be proved or tested.",
+      "scope": "Eligible primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), r=1/(4T+1), δ=(1−r)/(1+r), every counted quantity in R227 normalization. Use actual dual attainment and keep the first-tail sufficiency precise. No nonzero-frequency Jacobi estimate.",
+      "if_yes": "Record the exact new restriction and whether it gives the original estimate or eliminates a named branch only.",
+      "if_no": "Identify the precise surviving class, and distinguish realizations on true optimal duals from a limited algebraic obstruction.",
+      "if_inconclusive": "Return one rigorously checked optimality consequence and isolate its remaining arithmetic implication.",
+      "inputs": [
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/round-227-acceptance.json",
+          "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+        }
+      ]
+    }
+  ]
+}

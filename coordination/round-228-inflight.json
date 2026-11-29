@@ -1,0 +1,51 @@
+{
+  "round": 228,
+  "dispatch_status": "optimal-pair research and independent mathematical review completed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-227.json",
+    "sha256": "e2ed7eb404f14653a21226e487db970baf549697cca65df9c42cce6978fa5fc3"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-227-acceptance.json",
+    "sha256": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-228-before.json",
+    "sha256": "71db0a7e22cb58a71350a3717434a33e874a968bd244e73f600559f0ccb83a80"
+  },
+  "lanes": [
+    {
+      "call_id": "actual-dual-translation",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-228/actual-dual-translation.md",
+        "sha256": "f348e113916e1d7f413c84b3bea8e707392d71ea68df19e8f0634136d9672e4e"
+      },
+      "brief": {
+        "path": "coordination/missions/round-228/actual-dual-translation.brief.md",
+        "sha256": "90a629687ba9e1f7736de7626829655e13b5aab323278f49f6b090cf849102b9"
+      },
+      "output": "research/gpt-actual-dual-translation-228.md",
+      "status": "complete with independent mathematical review",
+      "execution": "/root/r228_dual_translation",
+      "started_utc_epoch": 1795893574.678665,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "research_note": {
+        "path": "research/gpt-actual-dual-translation-228.md",
+        "sha256": "acf9ad337cad2571b79b7aeba05986443aa9cc4768dcde142c0c7d6fc576b46a"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r227_damped_audit",
+    "audit": {
+      "path": "research/gpt-independent-audit-228.md",
+      "sha256": "c6764e16faeb9d62306f30279cc32da9dc0d2d16c0cdd0131a9331020e2ad568"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-228-after.json",
+    "sha256": "ea8cb1e5591aff97b9792a525c627cc6a5edb3eff4e3da1b87cab84d71538d65"
+  }
+}

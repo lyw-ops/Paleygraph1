@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "round": 280,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a228b5-e1ea-7d21-8955-4438f1ff9af9 after independent R280 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-279-acceptance.json",
+      "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+    },
+    "current": {
+      "path": "research/round-280-acceptance.json",
+      "sha256": "3758729bae62bcbb10ba7412c2364d3a0d774958f0692d80952881daf8f940e1"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R279 (11) requires a signed bound on the original paired common-mask flux on the actual time set.",
+      "after": "R280 (C) moves the paired flux to the even bottom spectrum of the actual Paley compression at normalized error O_η(M^(−1/4)).",
+      "remaining": "Prove the zero iterated limsup along genuine qualifying primes first at each fixed M, then M→∞, for the positive part of −⟨D_E,Π_M z_E⟩−Σ_{i∈S}v_i(ρ_i−d_i*)+⟨u₀,y⟩ divided by (1−c_M)T^(1/4). Use the actual time set and sending band, Π_M given by the B_E spectral interval [0,M^(−1/2)] on the even subspace, and the physical cut adjoint z with paired factor m₀(j)−t_i. The sparse subfamily is paid by flatness. The remaining signed overlap is on the actual nonsparse sets.",
+      "evidence": [
+        {
+          "path": "research/round-279-acceptance.json",
+          "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+        },
+        {
+          "path": "research/gpt-signed-common-mask-payment-280.md",
+          "sha256": "b8b0f66bce959e3ab2b881b5ec5fd10c00542193a92ff288be51f5e8200681e6"
+        },
+        {
+          "path": "research/gpt-independent-audit-280.md",
+          "sha256": "d8e5b87d1a8330590a550225ec6ca1e65e1b6ee9da65075adc293721cbec759a"
+        }
+      ]
+    },
+    {
+      "id": "critical-signed-gate-prices",
+      "route": "actual time and height selectors",
+      "effect": "weakened",
+      "before": "R279 prices the original last height gate and localizes the time correction while retaining the full time set for the paired flux.",
+      "after": "The optional fixed sending-height band is justified on the actual time set. Sparse compressions are paid at the original hinge scale.",
+      "remaining": "Bound the signed overlap on the nonsparse compressions after the original matching and debit.",
+      "evidence": [
+        {
+          "path": "research/round-279-acceptance.json",
+          "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+        },
+        {
+          "path": "research/gpt-signed-common-mask-payment-280.md",
+          "sha256": "b8b0f66bce959e3ab2b881b5ec5fd10c00542193a92ff288be51f5e8200681e6"
+        },
+        {
+          "path": "research/gpt-independent-audit-280.md",
+          "sha256": "d8e5b87d1a8330590a550225ec6ca1e65e1b6ee9da65075adc293721cbec759a"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-gate-controls",
+      "route": "outward replay",
+      "effect": "evidence_only",
+      "before": "R279 supplies finite signed gate evidence and reports an empty exceptional time set in its cases.",
+      "after": "R280 encloses selected finite spectral ranks and paired overlaps and certifies separation of hinge and deep-donor thresholds on six prime orbits.",
+      "remaining": "The qualifying prime-limsup sign remains open.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-common-mask-payment-280.md",
+          "sha256": "b8b0f66bce959e3ab2b881b5ec5fd10c00542193a92ff288be51f5e8200681e6"
+        },
+        {
+          "path": "research/gpt-independent-audit-280.md",
+          "sha256": "d8e5b87d1a8330590a550225ec6ca1e65e1b6ee9da65075adc293721cbec759a"
+        },
+        {
+          "path": "research/paley-280-signed-common-mask-payment-interval.jsonl",
+          "sha256": "143d79767dcaa8c65c132e330588a7df11ce18a4528ca0ba230ff7921c593ff6"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "The growing-energy signed solve retains its original scope.",
+      "after": "The growing-energy signed solve retains its original scope.",
+      "remaining": "Carry out the original signed solve and ledger.",
+      "evidence": [
+        {
+          "path": "research/round-279-acceptance.json",
+          "sha256": "f08c57136ee73505f8f65cd6038c160af03c1f2e8e28bbe071206f48fda63fa7"
+        },
+        {
+          "path": "research/gpt-signed-common-mask-payment-280.md",
+          "sha256": "b8b0f66bce959e3ab2b881b5ec5fd10c00542193a92ff288be51f5e8200681e6"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R280 at the signed overlap in the even bottom modes against the original debit on the nonsparse actual time sets. cand:delayed-window-negative-tail.",
+  "next_calls": []
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "round": 221,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator, chat 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-220-acceptance.json",
+      "sha256": "fe48291c8c7115817be1f903f7f93de5cab78e48eedf477a721970c38f58de9a"
+    },
+    "current": {
+      "path": "research/round-221-acceptance.json",
+      "sha256": "42a0895da2333aa8bd3d034f8a4c1f4de01cdb11eafabc31a9352e6ef46f74be"
+    }
+  },
+  "changes": [
+    {
+      "id": "direct-static-defect",
+      "route": "Actual bounded signed defect",
+      "effect": "reformulated",
+      "before": "R220 had the weaker static sufficient criterion and an unreviewed signed-defect reformulation.",
+      "after": "R221 independently reviewed the exact fixed-mean equivalence, constrained contact and translated pairing, and excluded a generic support-only bound at the needed scale. Both signs and their exact endpoints are retained.",
+      "remaining": "For each fixed d>0 and both σ, F_{p,σ}(d)=√n min ||(v_bulk)_-||²→∞ as p≡1 mod 4 tends to infinity through primes. Here n=(p−1)/2, T=ceil(n^(1/3)), v is real and even in U_{−σ}, v_0=1, √n mean(v)=r_σ−d/√T, r_σ is the actual uncapped endpoint, and the norm counts coordinates. Equivalently S⁻: E_p(8T)=o(n^(1/6)); sufficient for, not asserted necessary for, the actual credited tail.",
+      "evidence": [
+        {
+          "path": "research/codex-static-signed-defect-221.md",
+          "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+        },
+        {
+          "path": "research/gpt-independent-audit-221.md",
+          "sha256": "27893119979778aa9ba8189ae6ec208f74a6d632354fb21d75609b4db6c81b95"
+        },
+        {
+          "path": "research/codex-static-contact-interaction-221.md",
+          "sha256": "91deb2f5198c25f73f2ac5283d909f76af822f5f4f5aa1626366b8c5a0394c9d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "First credited delayed-window negative tail",
+      "effect": "unchanged",
+      "before": "The first ordered uniform credited negative-tail estimate and both leading-constant upper halves are open; the second ordered estimate is held.",
+      "after": "The first ordered uniform credited negative-tail estimate and both leading-constant upper halves are open; the second ordered estimate is held.",
+      "remaining": "For every fixed η>0 and primes p≡1 mod 4, prove ∑_{i≠0}(x_i−C_i−η(b−a))_+²=o(n^(7/6)) with n=(p−1)/2, T=ceil(n^(1/3)), floor 1/T, a=floor(√T), b=4T and the actual credit C_i. Jacobi pairing remains behind this estimate.",
+      "evidence": [
+        {
+          "path": "research/codex-static-signed-defect-221.md",
+          "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Two deliberately complementary tests of the same first-ordered static criterion; no Jacobi assignment and no assumption that the later R221 roadmap drafts are accepted.",
+  "next_calls": [
+    {
+      "id": "rooted-prefix",
+      "priority": 1,
+      "change_id": "direct-static-defect",
+      "question": "Independently check the rooted inverse and reciprocal-prefix reduction on actual minimizing contacts. Can prime arithmetic bound the actual rooted inverse on a sufficient fraction of a common shrinking prefix, uniformly across support switches, or is there a rigorous obstruction to the proposed shortcut?",
+      "why_now": "With the normalized constant-data option, this would bypass the separate homogeneous mass estimate and covers vanishing defects. Reject arguments controlling just a frozen support or finitely many moments.",
+      "scope": "cand:static-signed-defect. Preserve both signs, actual endpoints, fixed positive offsets and the prime restriction. Include the branch where all inner defects tend to zero; finite diagnostics and square controls are not prime asymptotics. Do not work on nonzero-frequency Jacobi pairing.",
+      "if_yes": "Freeze the exact reduction and prime estimate, independently audit it and transfer only through the reviewed S⁻ implication.",
+      "if_no": "State exactly which shortcut fails; retire S⁻ only if an actual unbounded eligible prime subsequence with bounded F is established.",
+      "if_inconclusive": "Return at most one new rigorously justified refinement or a precise missing estimate, including its scale and quantifiers. Distinguish audit-only progress.",
+      "inputs": [
+        {
+          "path": "research/codex-static-signed-defect-221.md",
+          "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+        },
+        {
+          "path": "research/gpt-independent-audit-221.md",
+          "sha256": "27893119979778aa9ba8189ae6ec208f74a6d632354fb21d75609b4db6c81b95"
+        }
+      ]
+    },
+    {
+      "id": "mixed-contact",
+      "priority": 2,
+      "change_id": "direct-static-defect",
+      "question": "Audit the two-offset clipped mixed-contact integral and try to obtain its o(√T) bound (or a genuine prime obstruction) using the actual affine rows, one fixed receiver, and the exact opposite endpoint where useful.",
+      "why_now": "This offers a signed convolution route without tracking support intervals and does not rely on small root-gap approximations. Compare with the existing mask/exterior sample bounds rather than repeating a generic cancellation attempt.",
+      "scope": "cand:static-signed-defect. Preserve both signs, actual endpoints, fixed positive offsets and the prime restriction. Include the branch where all inner defects tend to zero; finite diagnostics and square controls are not prime asymptotics. Do not work on nonzero-frequency Jacobi pairing.",
+      "if_yes": "Check the weighted integral and its scale for both signs, audit separately, then transfer to S⁻.",
+      "if_no": "Separate a failed bound or relaxation from a real bounded-defect prime subsequence.",
+      "if_inconclusive": "Give the strongest justified scale or explicit obstruction and specify what genuinely new prime input would decide it.",
+      "inputs": [
+        {
+          "path": "research/codex-static-signed-defect-221.md",
+          "sha256": "7ca8968d4388baedfbdb1d65cfc02c09bad0fb6e45f6c930f0eb2ab6f0779a31"
+        },
+        {
+          "path": "research/gpt-independent-audit-221.md",
+          "sha256": "27893119979778aa9ba8189ae6ec208f74a6d632354fb21d75609b4db6c81b95"
+        },
+        {
+          "path": "research/codex-static-contact-interaction-221.md",
+          "sha256": "91deb2f5198c25f73f2ac5283d909f76af822f5f4f5aa1626366b8c5a0394c9d"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:static-signed-defect",
+      "statement": "For each fixed d>0 and both σ, F_{p,σ}(d)=√n min ||(v_bulk)_-||²→∞ as p≡1 mod 4 tends to infinity through primes. Here n=(p−1)/2, T=ceil(n^(1/3)), v is real and even in U_{−σ}, v_0=1, √n mean(v)=r_σ−d/√T, r_σ is the actual uncapped endpoint, and the norm counts coordinates. Equivalently S⁻: E_p(8T)=o(n^(1/6)); sufficient for, not asserted necessary for, the actual credited tail.",
+      "calls": [
+        "rooted-prefix",
+        "mixed-contact"
+      ]
+    }
+  ]
+}

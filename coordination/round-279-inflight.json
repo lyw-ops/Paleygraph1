@@ -1,0 +1,1622 @@
+{
+  "coordinator": {
+    "path": "coordination/round-278.json",
+    "sha256": "0a5952dcb5e70687511a5befd6c5acad2105e97bae667b1bce9163836e1d3ba6"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-278-acceptance.json",
+    "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-279-before.json",
+    "sha256": "2da9cd28dfaf5b5ce6619b2384a501323a56bf5243c971410817f9129cc67560"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-279-dependency-assessment.json",
+    "sha256": "3344c3fc84cb57a6903071b0a3fa04e8b059bb4ed887880bc65f87fb3dc4c761"
+  },
+  "preserved_hold": {
+    "path": "coordination/drafts/round-278-hold-before-signed-retention-rate-gap.json",
+    "sha256": "177bd138a7e03d234145e4d23068f551eaca604f0c3f59d4e18f376ed6c99989"
+  },
+  "unreviewed_coordinator_calculation": {
+    "path": "coordination/drafts/round-278-joint-field-centered-gram.md",
+    "sha256": "df1927e211f4f605a4c7770c12db3b58cf97cfa04d23f575a4144cc94360d9c5"
+  },
+  "supplements": [
+    {
+      "path": "coordination/drafts/round-278-joint-field-centered-gram.md",
+      "sha256": "df1927e211f4f605a4c7770c12db3b58cf97cfa04d23f575a4144cc94360d9c5"
+    },
+    {
+      "path": "coordination/checkpoints/round-278.md",
+      "sha256": "7f4081cf2d901a4f5944bc17c763c542e8930a76b8c5e26867c58d85cdc62bde"
+    },
+    {
+      "path": "coordination/round-278-inflight.json",
+      "sha256": "810884e3a9b682ccb21d2a96f622faec142c62a305a9a371134f6889a3ac88e3"
+    },
+    {
+      "path": "coordination/drafts/round-278-hold-before-signed-retention-rate-gap.json",
+      "sha256": "177bd138a7e03d234145e4d23068f551eaca604f0c3f59d4e18f376ed6c99989"
+    }
+  ],
+  "audit_boundary": "After the sole study is terminal, freeze the report and owned artifacts. First use a fresh isolate for zero-tool comparison with only the frozen study and R278 mathematical baseline. Verify the zero-tool receipt before resuming the same reviewer with exact-byte mathematical inputs. The optional bound Gram draft is audited only where relied on. Keep finite, conditional and uniform scopes. An observation timeout is not a reason to relaunch.",
+  "round": 279,
+  "coordinator_chat": "01a22867-b312-7a40-96fa-6a3b8ec352f3",
+  "closeout_coordinator_chat": "01a228b5-e1ea-7d21-8955-4438f1ff9af9",
+  "dispatch_status": "Research and independent two-stage audit terminal; coordinator replays and shared closeout verified",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi",
+  "lanes": [
+    {
+      "call_id": "signed-retention-rate-gap",
+      "provider": "Fresh GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning": "high",
+      "mission": {
+        "path": "coordination/missions/round-279/signed-retention-rate-gap.md",
+        "sha256": "fa1ecfec9c8d36c9e5d5bd941b269a409631e1fe212be2085a485b7930dbdd4f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-279/signed-retention-rate-gap.brief.md",
+        "sha256": "9e5e857d10eca8487e7b7efcf53ecd468c096a0cb3e944d5104e8e24af05a542"
+      },
+      "unreviewed_calculation": {
+        "path": "coordination/drafts/round-278-joint-field-centered-gram.md",
+        "sha256": "df1927e211f4f605a4c7770c12db3b58cf97cfa04d23f575a4144cc94360d9c5"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study.prompt.md",
+        "sha256": "d64092698fbeafa04625103689924cd9a0b7fe8fa20a5c6f9e09ac1eb5bc433c"
+      },
+      "output": "research/gpt-signed-retention-rate-gap-279.md",
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study.events.jsonl",
+      "stderr_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study.stderr",
+      "status": "frozen",
+      "requested_utc_epoch": 1795977777.8344982,
+      "pid": 84149,
+      "codex_thread_id": "01a2289e-1303-7313-866a-32da3abe7a8d",
+      "execution": "01a2289e-1303-7313-866a-32da3abe7a8d",
+      "thread_started_observed_utc_epoch": 1795977777.99648,
+      "launch_evidence": {
+        "cli_event": "thread.started",
+        "rollout_event": "task_started"
+      },
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/30/rollout-2026-11-30T02-42-57-01a2289e-1303-7313-866a-32da3abe7a8d.jsonl",
+      "actual_started_utc": "2026-11-29T18:42:59.298Z",
+      "started_utc_epoch": 1795977779.298,
+      "editorial_turn": {
+        "initial_completed_utc": "2026-11-29T18:55:31.519Z",
+        "original_report": {
+          "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study-pre-editorial.md",
+          "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+        },
+        "original_events": {
+          "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study.events.jsonl",
+          "sha256": "98ee599e16a58a0d44b5361b8d5c04a6de41f91a95123796638d10562f26be77"
+        },
+        "unchanged_artifacts": [
+          {
+            "path": "research/paley-279-signed-retention-rate-gap-check.py",
+            "sha256": "569e2997abc8a74f76818596956e99b320e801d3404cbfa04b00652031bd43ed"
+          },
+          {
+            "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+            "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+          }
+        ],
+        "prompt": {
+          "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/editorial.prompt.md",
+          "sha256": "8273b8df836d438497285f7fa4a49e6d83e01f3041148cb40f2c6b2bbfda7638"
+        },
+        "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/editorial.events.jsonl",
+        "requested_utc_epoch": 1795978594.632524,
+        "pid": 85540,
+        "unadopted_variant": {
+          "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study-aborted-editorial-variant.md",
+          "sha256": "ec836334e84071b2580086e5e2b84925bee9f75c073a4c82b6c2807bbb0c1a4d"
+        },
+        "status": "canceled; original remains authoritative",
+        "canceled": true,
+        "exit_code": 1
+      },
+      "known_document_defect": {
+        "report_sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9",
+        "scope": "Original equation (12) display block, lines 160–173, contains two literal U+0008 and escaped or missing LaTeX delimiters. Preserve the exact original file. Equation (11) is the primary readable comparison. Verify the full equation (12) reconstruction separately in the mathematical audit."
+      },
+      "exit_code": 0,
+      "actual_completed_utc": "2026-11-29T18:55:31.519Z",
+      "report": {
+        "path": "research/gpt-signed-retention-rate-gap-279.md",
+        "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+      },
+      "output_artifacts": [
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-check.py",
+          "sha256": "569e2997abc8a74f76818596956e99b320e801d3404cbfa04b00652031bd43ed"
+        },
+        {
+          "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+          "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+        }
+      ],
+      "final_report_digest_confirmed": true,
+      "final_events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/study.events.jsonl",
+        "sha256": "98ee599e16a58a0d44b5361b8d5c04a6de41f91a95123796638d10562f26be77"
+      }
+    }
+  ],
+  "independent_review": {
+    "provider": "Fresh GPT Codex CLI, gpt-6.2-astra high",
+    "blind_stage": {
+      "requested_utc_epoch": 1795978684.639869,
+      "pid": 85890,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/blind.prompt.md",
+        "sha256": "baaf7f7a0285eb9349a5b2af2fc0f735b313cfe347bdf5bfe07a56c1c74875ac"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/blind.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795978684.744031,
+      "started_utc": "2026-11-29T18:58:06.120Z",
+      "completed_utc": "2026-11-29T18:58:59.801Z",
+      "zero_tool_calls_verified": true,
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/11/30/rollout-2026-11-30T02-58-04-01a228ab-e912-7da0-b4d6-24f7aa82630e.jsonl",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/blind.events.jsonl",
+        "sha256": "e92d042eb2eb504a163331c38c9e6c1d703660b1c67371fb42d61e051f0f173e"
+      },
+      "frozen_prefix": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate/blind-assessment.md",
+        "sha256": "1e3425715976bcc6f606d0b5a4208f25a675eba324c2cd24992a228218748d85"
+      },
+      "archived_report": {
+        "path": "coordination/drafts/round-279-blind-assessment.md",
+        "sha256": "1e3425715976bcc6f606d0b5a4208f25a675eba324c2cd24992a228218748d85"
+      }
+    },
+    "codex_thread_id": "01a228ab-e912-7da0-b4d6-24f7aa82630e",
+    "math_inputs": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "07c91b846a2a24a83a3988441732b63ed50e3b515764714e31b7dfbf810bd464"
+      },
+      {
+        "path": "coordination/checkpoints/round-267.md",
+        "sha256": "f1c172f2d166ba34754dce6864c2b58a977a8af8bc062ba257a6a3abdc6e5bcc"
+      },
+      {
+        "path": "coordination/checkpoints/round-268.md",
+        "sha256": "f10c19db12c952fa4b94c140b4cdacffab3832de382002dd509322d64e901a7e"
+      },
+      {
+        "path": "coordination/checkpoints/round-269.md",
+        "sha256": "706b93e43747873140156ae3742a2d36945296c857f47c6b9e8ffadafccf37ba"
+      },
+      {
+        "path": "coordination/checkpoints/round-270.md",
+        "sha256": "82a3d1a0db65ff7f85e5ec6b1280821a598a308152c3b5412514612c59cf9b8c"
+      },
+      {
+        "path": "coordination/checkpoints/round-271.md",
+        "sha256": "2ab7a94ce59b6eb29b3691087485604d86e372d639d6fbb9f499cadbce21e772"
+      },
+      {
+        "path": "coordination/checkpoints/round-272.md",
+        "sha256": "7c0e35279d2a4bcaf2e7c0bea8c1b92d16e571b452dc57892440c2b18fa89689"
+      },
+      {
+        "path": "coordination/checkpoints/round-273.md",
+        "sha256": "a89161451ba41f97ab02e8ee098e549cce036e159589f96a53e8f9a3d69a0585"
+      },
+      {
+        "path": "coordination/checkpoints/round-274.md",
+        "sha256": "5cfdd099f6be547cc46fad803343354f8b781f7910d41c0b185b660ba1c58c22"
+      },
+      {
+        "path": "coordination/checkpoints/round-275.md",
+        "sha256": "4ea1b800cad2c9e7e8505a0866604a6f94bb841415f9f0a5daf14bb6ede64962"
+      },
+      {
+        "path": "coordination/checkpoints/round-276.md",
+        "sha256": "e53892e0a685c9a3db51631c85542f9fd653cd1a8de3426c14b50a62cb5c6a10"
+      },
+      {
+        "path": "coordination/checkpoints/round-277.md",
+        "sha256": "aff55c6b6197d86a477e5e3c41c38198298122c8d7176528d2cbe0903cbbee20"
+      },
+      {
+        "path": "coordination/checkpoints/round-278.md",
+        "sha256": "7f4081cf2d901a4f5944bc17c763c542e8930a76b8c5e26867c58d85cdc62bde"
+      },
+      {
+        "path": "coordination/drafts/round-267-hold-before-schur-positive-marked-band.json",
+        "sha256": "152fb30d7890d8bf7239f01b93640ba6b78f6f123d4c66216ff9b1bcc9c83837"
+      },
+      {
+        "path": "coordination/drafts/round-267-marked-root-observability.md",
+        "sha256": "64d0d79002ca18f71921e7dd4e2df97cf56a46360ac7ebf03e521f60aeae2c55"
+      },
+      {
+        "path": "coordination/drafts/round-267-walsh-smoothed-constant.md",
+        "sha256": "dbc02478b0d2e9c84ada6e858be8e55df4a096091a43168f71cc722def86951d"
+      },
+      {
+        "path": "coordination/drafts/round-268-blind-assessment.md",
+        "sha256": "f5efa3b66ff9941ce12458571225ebc7389bba2687ad9bfe295534ac1c415533"
+      },
+      {
+        "path": "coordination/drafts/round-268-centered-plus-marked-band.md",
+        "sha256": "e07cd194447c3e7a79a0fe0847a525a2be8ce75a04488e189cdca5a4136c4911"
+      },
+      {
+        "path": "coordination/drafts/round-268-closeout-assessment.json",
+        "sha256": "307f13cae3066d9268f9638fe1bd1d423e9db1f03ed43b9b5ea7b62a3c408fe8"
+      },
+      {
+        "path": "coordination/drafts/round-268-dependency-assessment.json",
+        "sha256": "a18a0e5323a311ac44c855bfd03a4ebb5d85f3ed2c8b893349b21f2d1ff35745"
+      },
+      {
+        "path": "coordination/drafts/round-268-hold-before-schur-two-velocity-tests.json",
+        "sha256": "2b0d1538d7c1ad96f9ff52d6f1bba4dcea462f482433efee421788bc735b6e6f"
+      },
+      {
+        "path": "coordination/drafts/round-268-positive-marked-band.md",
+        "sha256": "b3b71020af8ae6c642999ddb71c284655d5b97a39d1527a23598b8f591c3b174"
+      },
+      {
+        "path": "coordination/drafts/round-269-blind-assessment.md",
+        "sha256": "0b96c7ec157ee12fe21b5ffc08872aed633f56523ce93bc32c75511fd73efe6d"
+      },
+      {
+        "path": "coordination/drafts/round-269-closeout-assessment.json",
+        "sha256": "a242dbc7f91e51c3cb2a8f0d6a67c8857c76fdb17fd9608d4c47e0afbfbae8cd"
+      },
+      {
+        "path": "coordination/drafts/round-269-dependency-assessment.json",
+        "sha256": "da7ea214f4c068615be529acfc493a3f612ce1be29685ffc3ef4628b0718bcf8"
+      },
+      {
+        "path": "coordination/drafts/round-269-hold-before-schur-centered-constant-atoms.json",
+        "sha256": "e5b0087b604666487a3feeaf3843f9112e2b4fe6014ed6573a07d25101f22168"
+      },
+      {
+        "path": "coordination/drafts/round-269-terminal-receiver-identity.md",
+        "sha256": "71db246860fe717c71f90e308512fbe2eda7ef79b11bf878b8f472ff3f8cf915"
+      },
+      {
+        "path": "coordination/drafts/round-269-two-velocity-spectral-tests.md",
+        "sha256": "03da17fc74bddb48d2319db5ce4ece214e2c25d90b6be5d9755844a585c00e1c"
+      },
+      {
+        "path": "coordination/drafts/round-270-blind-assessment.md",
+        "sha256": "43d93b954cf16c29544d38ae23272b298cf9a0e18b60eccbdf243a9f7bfe2245"
+      },
+      {
+        "path": "coordination/drafts/round-270-centered-constant-atoms.md",
+        "sha256": "b17a3113b8fa77c5d2ba5f4874695b8beb228c1c2a74b607c3f8caffa1c34373"
+      },
+      {
+        "path": "coordination/drafts/round-270-centered-constant-atoms.py",
+        "sha256": "be419bed00d96ce35ee491c093f53a93e1d130b2d7eeb712618e652c324bfc63"
+      },
+      {
+        "path": "coordination/drafts/round-270-closeout-assessment.json",
+        "sha256": "37b730139a68ebe6fa223acd58f51d3a31079b8755b78e43c8af91f6c422da89"
+      },
+      {
+        "path": "coordination/drafts/round-270-dependency-assessment.json",
+        "sha256": "7c9bdfae12443d61ca4cf0e880cd065d395a714a2e20e6d9a536c0623a4a687f"
+      },
+      {
+        "path": "coordination/drafts/round-270-hold-before-schur-terminal-activation.json",
+        "sha256": "002d956d331f4adcd05aaf848e67c1e35c45d14f1c83b442f2931b6c63d920cf"
+      },
+      {
+        "path": "coordination/drafts/round-270-negative-velocity-row.md",
+        "sha256": "072d074d9686721820ebf9e511d0cd2c6b633f1078d8231f99395c8da0f913ec"
+      },
+      {
+        "path": "coordination/drafts/round-271-annulus-defect-columns.md",
+        "sha256": "ff10dc5334eb9749b225e067da1598f0c54f7d62df9d6eee91d725597ec68d1b"
+      },
+      {
+        "path": "coordination/drafts/round-271-annulus-linear-exception.md",
+        "sha256": "dd2e9a08f929f660bb556ed4f5f5ebbdf2d18d50d6965bc027a6ff302d340367"
+      },
+      {
+        "path": "coordination/drafts/round-271-blind-assessment.md",
+        "sha256": "eba57e3bb8e1c4228e2552369944d2ee5f098b732e3c72c87f3377108b8aa96e"
+      },
+      {
+        "path": "coordination/drafts/round-271-closeout-assessment.json",
+        "sha256": "a693a254cb40720fd9cf4afffae59f765b649e33c33de60ebc9cccb4fe78d7fd"
+      },
+      {
+        "path": "coordination/drafts/round-271-dependency-assessment.json",
+        "sha256": "064ba3cbe4e06c820ff6ed4b7bc7d556adb98709269aa610a6358ade6d2c1ac5"
+      },
+      {
+        "path": "coordination/drafts/round-271-hold-before-signed-annulus-defect-pairing.json",
+        "sha256": "b35b392400d57c678ff5dad5453787c82ad6a02545970074d9265f56481acce9"
+      },
+      {
+        "path": "coordination/drafts/round-271-terminal-mass-activation.md",
+        "sha256": "4c98db1c360a9d9ba899274fb6c4e1fde93b6c8a1dccd1ac026fa62a9c8cd31c"
+      },
+      {
+        "path": "coordination/drafts/round-271-terminal-mass-time-frequency.md",
+        "sha256": "6e5d97c216f19729ab40f3ab11cc81a4fb6635f356820cd1ced9972d25ef5bcd"
+      },
+      {
+        "path": "coordination/drafts/round-272-annulus-boundary-commutator.md",
+        "sha256": "9a1604ccdc3dcfee1249903bde6ad5a538f56444254f763175f2451b25223810"
+      },
+      {
+        "path": "coordination/drafts/round-272-annulus-cross-prices.md",
+        "sha256": "3561ae933811b5c1ef8c1d1ac62f4c854143be1712c09690e20f4d128f1d0c34"
+      },
+      {
+        "path": "coordination/drafts/round-272-blind-assessment.md",
+        "sha256": "fbcbd36390cc12311e8e126ac940b83fe61e34f4539860c4e6de259741097b27"
+      },
+      {
+        "path": "coordination/drafts/round-272-closeout-assessment.json",
+        "sha256": "0306fea142bb7cfcfc1d03d7edb844454f06b78c1886f952fd881e4b8616f255"
+      },
+      {
+        "path": "coordination/drafts/round-272-dependency-assessment.json",
+        "sha256": "95ed7243c9851f7598ea32d373ee2f1740792ef464a954a1309069c466d0d81d"
+      },
+      {
+        "path": "coordination/drafts/round-272-hold-before-augmented-negative-receiver.json",
+        "sha256": "b6b490bf36b81e6247d22c6d35455ddf88ec34defc87637c2e3f1f8d86713434"
+      },
+      {
+        "path": "coordination/drafts/round-272-low-pencil-negative-compression.md",
+        "sha256": "47b6d69b48c62859a00973c5e58a3aaa5a8331bb9f7330a776449b32c4b93230"
+      },
+      {
+        "path": "coordination/drafts/round-273-augmented-negative-receiver.md",
+        "sha256": "52eb37ef16aa0e0800d96827b324eb8a0443019da15bf655044d404d49a89e57"
+      },
+      {
+        "path": "coordination/drafts/round-273-blind-assessment.md",
+        "sha256": "f1f8d014f8645fcae3c584ae9639c8feaae7849e4bd0e43d182fd785cd35b544"
+      },
+      {
+        "path": "coordination/drafts/round-273-closeout-assessment.json",
+        "sha256": "752323767ecbe5d68533837766901281df634d038c3d275e8049c55e44b3d73e"
+      },
+      {
+        "path": "coordination/drafts/round-273-dependency-assessment.json",
+        "sha256": "dc7abe6d5aafc6f12a897e43bd4f3ce946f3a47842a002ac3d86948ec1cae37b"
+      },
+      {
+        "path": "coordination/drafts/round-273-hold-before-signed-real-mark-warm-ledger.json",
+        "sha256": "9a7f76ec0e01f94f2bbe72a25463a8b1755573f46a03428f607815366202abe7"
+      },
+      {
+        "path": "coordination/drafts/round-273-signed-real-mark.md",
+        "sha256": "b99bec644d7df5f9158af187890663b08bb64a4b531102427f421c9a6dd9c1d5"
+      },
+      {
+        "path": "coordination/drafts/round-273-warm-low-augmented-ledger.md",
+        "sha256": "740ab779eeb15ce23432630e9db27575a4c7b1140a9fbb0a4b752b1fea74f9d2"
+      },
+      {
+        "path": "coordination/drafts/round-274-base-mark-intermediate-band.md",
+        "sha256": "7f4bc83e8d62facf009391e2137702d4e4851267a75afc728df73b5993d577b4"
+      },
+      {
+        "path": "coordination/drafts/round-274-blind-assessment.md",
+        "sha256": "722ca050ec5372b71c21ec6dbcd249b0edbea2e85b960ab11029deebe4846df7"
+      },
+      {
+        "path": "coordination/drafts/round-274-closeout-assessment.json",
+        "sha256": "b3d77ca1217fd4943e99e0d762972e7d4bb71488d73da170de6c5af127422d7f"
+      },
+      {
+        "path": "coordination/drafts/round-274-dependency-assessment.json",
+        "sha256": "32fc2c0f516de827e71e6d5192bdacdbce81ec56e648ad3e73050cf13b8b41a0"
+      },
+      {
+        "path": "coordination/drafts/round-274-hold-before-signed-middle-height-pairing.json",
+        "sha256": "31a93337d07bd32a16dbacc7878f5224e8b28fa29a1acfc21781eb7acda2be5d"
+      },
+      {
+        "path": "coordination/drafts/round-275-blind-assessment.md",
+        "sha256": "3751cca0399e2dbeeddb5cc5266a8ec9758c7dedf4611b709ba06b99c86c13a7"
+      },
+      {
+        "path": "coordination/drafts/round-275-closeout-assessment.json",
+        "sha256": "2565d2d3a568d0a6aec76517d2a016f3f014ff1a8b87e595b3664118a2f634df"
+      },
+      {
+        "path": "coordination/drafts/round-275-dependency-assessment.json",
+        "sha256": "d2a63bca407528683c6a0e8a23af6503de329bf6ba6084a0c2a1453908bc4a66"
+      },
+      {
+        "path": "coordination/drafts/round-275-hold-before-signed-depth-band-comparison.json",
+        "sha256": "3804fa438d9d9b251918862a01f56c6b0a5d421b5e592585c30eaa8ba4e7898c"
+      },
+      {
+        "path": "coordination/drafts/round-275-matched-height-rectangles.md",
+        "sha256": "385cd5ade6f81d957fe30ca8d6685f42d7b187fc0e6fe35119cd2e4663327c5f"
+      },
+      {
+        "path": "coordination/drafts/round-276-blind-assessment.md",
+        "sha256": "8125e5c872fb29c04a1bfb42577f36c55b6a2b9e509c266be5cb235a3e0a6eaa"
+      },
+      {
+        "path": "coordination/drafts/round-276-closeout-assessment.json",
+        "sha256": "439e3e009a7d04720d964311dcf6a347c37cc3d2bfcb6c7fd1a369e0afc74c06"
+      },
+      {
+        "path": "coordination/drafts/round-276-dependency-assessment.json",
+        "sha256": "6554b1242679ee0cab7203af52af4114046bc794f636283654c160aaa49951da"
+      },
+      {
+        "path": "coordination/drafts/round-276-hold-before-signed-warm-transport.json",
+        "sha256": "dc787a318fc2dbc2e7402ef3cd308124f2da3a84f98417675256dd597266785c"
+      },
+      {
+        "path": "coordination/drafts/round-276-signed-endpoint-difference.md",
+        "sha256": "e115371ab8503a1a7ccd64dd51d6c77f7481afe8fdcde18195d17ac9c25e8d3c"
+      },
+      {
+        "path": "coordination/drafts/round-276-signed-endpoint-transport.md",
+        "sha256": "bb442e8583cf71989bc02215853ab6f3468c934bdee9f5f3dd35f0b1b648ddfc"
+      },
+      {
+        "path": "coordination/drafts/round-277-blind-assessment.md",
+        "sha256": "1a65f4e2149fe63274765913ced1894b2bfd29fd6d4b27b1cf202b43f1e63ab9"
+      },
+      {
+        "path": "coordination/drafts/round-277-closeout-assessment.json",
+        "sha256": "c3e63639fbb589cd5d71bb016e938494466bd8dacaa1c0283064eb9289f697e6"
+      },
+      {
+        "path": "coordination/drafts/round-277-compensated-warm-exterior-mean.md",
+        "sha256": "8768ab059da55dbb47aa7545decfbb32e2ce3a4b6a230a8605dd6cfb523b4ad7"
+      },
+      {
+        "path": "coordination/drafts/round-277-dependency-assessment.json",
+        "sha256": "bf93f973bbb98b662d732b585bdda1a3de79270c7c2d288464d5ad7df429cc71"
+      },
+      {
+        "path": "coordination/drafts/round-277-hold-before-signed-endpoint-shallow-hinge.json",
+        "sha256": "8f8849f26a0a04d46a61a0249ea201f847df1d046e1c0c95b4e014dc83acf565"
+      },
+      {
+        "path": "coordination/drafts/round-277-low-change-dual-resolvent.md",
+        "sha256": "a2d68179cfe7366a7441a2d6a3ce4a09a5170d6a57d6f0eff8c5056724215ce0"
+      },
+      {
+        "path": "coordination/drafts/round-278-blind-assessment.md",
+        "sha256": "347354b9d8fec1f9b288386d57d9cc97161d5bc3d0790cec9d50993cefbdd727"
+      },
+      {
+        "path": "coordination/drafts/round-278-closeout-assessment.json",
+        "sha256": "cbe3f651f9424d7d41e9563b9203b2b9e9267f2c5750c8d1fd7fcc7a20fe4ce6"
+      },
+      {
+        "path": "coordination/drafts/round-278-dependency-assessment.json",
+        "sha256": "a75ddc6b211a2ea796ab3ed4d5d39c2d9c6641a0c5923cf98b9fe588ee0ac98e"
+      },
+      {
+        "path": "coordination/drafts/round-278-hold-before-signed-retention-rate-gap.json",
+        "sha256": "177bd138a7e03d234145e4d23068f551eaca604f0c3f59d4e18f376ed6c99989"
+      },
+      {
+        "path": "coordination/drafts/round-278-joint-field-centered-gram.md",
+        "sha256": "df1927e211f4f605a4c7770c12db3b58cf97cfa04d23f575a4144cc94360d9c5"
+      },
+      {
+        "path": "coordination/drafts/round-279-dependency-assessment.json",
+        "sha256": "3344c3fc84cb57a6903071b0a3fa04e8b059bb4ed887880bc65f87fb3dc4c761"
+      },
+      {
+        "path": "coordination/missions/round-268/schur-positive-marked-band.brief.md",
+        "sha256": "85670b743c5d40802da33a1f125d50bec1d941f52c5a560a35f5a615eea14b1d"
+      },
+      {
+        "path": "coordination/missions/round-268/schur-positive-marked-band.md",
+        "sha256": "c0eddab796751bebb913e2882eacfb8df42c0eaa0aaf4babfc8bee8077b43cb7"
+      },
+      {
+        "path": "coordination/missions/round-269/schur-two-velocity-tests.brief.md",
+        "sha256": "7ca999518ef9ac55460246df9aee7d86ca1cefc6bf056b60d177bb4bd529781e"
+      },
+      {
+        "path": "coordination/missions/round-269/schur-two-velocity-tests.md",
+        "sha256": "229977d45c494e227ecf5914f31f940d187655e0bdc3f88dad82825a11df5860"
+      },
+      {
+        "path": "coordination/missions/round-270/schur-centered-constant-atoms.brief.md",
+        "sha256": "ca5e0025580dfd994b6598ad5cf0af598f4170bcc5146a2762605b5c5461a1db"
+      },
+      {
+        "path": "coordination/missions/round-270/schur-centered-constant-atoms.md",
+        "sha256": "92994b2b2284e847326da30f7b4d8e952705f8fcc73d04b697e18251cefc9d13"
+      },
+      {
+        "path": "coordination/missions/round-271/schur-terminal-activation.brief.md",
+        "sha256": "cda5581444c4a9e4c624e238fee0bee35196bd4faa33a283698f6b5de3df696e"
+      },
+      {
+        "path": "coordination/missions/round-271/schur-terminal-activation.md",
+        "sha256": "7d9ffe2433d43696c84a31d32f261bb05d64cd3548956e576aeeecdb74da955e"
+      },
+      {
+        "path": "coordination/missions/round-272/signed-annulus-defect-pairing.brief.md",
+        "sha256": "348b09d2e085a4577d42f86c04538aadf8f21ddbcfea8a53083795259d91b8bf"
+      },
+      {
+        "path": "coordination/missions/round-272/signed-annulus-defect-pairing.md",
+        "sha256": "8d4369f086a02f69b4ab28e866a5b0bf7b7ad2527d0c71c9cfee42e338886ac9"
+      },
+      {
+        "path": "coordination/missions/round-273/augmented-negative-receiver.brief.md",
+        "sha256": "f04ed32879b9ccdfdf9269ae91fbfe256a9b8d98e826d9b40839d86170a83088"
+      },
+      {
+        "path": "coordination/missions/round-273/augmented-negative-receiver.md",
+        "sha256": "8469872f0a12b38c7add9da1d4c9c5ba72809280dae9f33ccc3984d4b0e0fb53"
+      },
+      {
+        "path": "coordination/missions/round-274/signed-real-mark-warm-ledger.brief.md",
+        "sha256": "c819fcf94081c8babccb46bbf8e61cad63d11ff87e2503a1c41a579dd123f2f1"
+      },
+      {
+        "path": "coordination/missions/round-274/signed-real-mark-warm-ledger.md",
+        "sha256": "112e870a056576dca56209b9c97b569fea817353fa24fc0e9ee9cb3f3884bbf4"
+      },
+      {
+        "path": "coordination/missions/round-275/signed-middle-height-pairing.brief.md",
+        "sha256": "3f273c819f24246a849b998443ac3ca0e276577b2d5ddeefe5bb02a55a08b1f1"
+      },
+      {
+        "path": "coordination/missions/round-275/signed-middle-height-pairing.md",
+        "sha256": "f9009b3a8b79553c3369446f8a43613406a4ab9857d4c29756819ef037130d4b"
+      },
+      {
+        "path": "coordination/missions/round-276/signed-depth-band-comparison.brief.md",
+        "sha256": "878bff865cebf49711477da7056eeb88e9d80826998bcd5924181b849fe27cc9"
+      },
+      {
+        "path": "coordination/missions/round-276/signed-depth-band-comparison.md",
+        "sha256": "037be0f25b767a6561ad06605ebdd6da9cfa03481652291ee92e8f2b88162275"
+      },
+      {
+        "path": "coordination/missions/round-277/signed-warm-transport.brief.md",
+        "sha256": "bc0e6f71e75afa34f2d757356575749dfab6569c66f5057ce6a5e2b9a199796c"
+      },
+      {
+        "path": "coordination/missions/round-277/signed-warm-transport.md",
+        "sha256": "e248e1e0f2620e8d913afdf9e61c6bf1e061edfdcb4c76bf1c0adf3fb8c032a4"
+      },
+      {
+        "path": "coordination/missions/round-278/signed-endpoint-shallow-hinge.brief.md",
+        "sha256": "e84c9538c937874ca1fe2cd6ff56320ebb6db8e8d6df00cbcb8d3450b9b47487"
+      },
+      {
+        "path": "coordination/missions/round-278/signed-endpoint-shallow-hinge.md",
+        "sha256": "b28032a89ebe4f058a93d8608462cb96dbc17cce73bf82a390eccc9c985ac8df"
+      },
+      {
+        "path": "coordination/missions/round-279/signed-retention-rate-gap.brief.md",
+        "sha256": "9e5e857d10eca8487e7b7efcf53ecd468c096a0cb3e944d5104e8e24af05a542"
+      },
+      {
+        "path": "coordination/missions/round-279/signed-retention-rate-gap.md",
+        "sha256": "fa1ecfec9c8d36c9e5d5bd941b269a409631e1fe212be2085a485b7930dbdd4f"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-endpoint-change.md",
+        "sha256": "fc7fb818249ecf174c9280517bdd5c75b8e71c14099b7040e167aa23e91d0030"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-mixed-difference-spikes.md",
+        "sha256": "e32b4091254d50d4b45350446115fd53afcc4add6ef81f4a8e21c1e26300d5a3"
+      },
+      {
+        "path": "coordination/roadmaps/delayed-window-receiver-fourth-moment.md",
+        "sha256": "27a94573ed65ade6169dc305f246a2b264f5f41a994c1b6a055ceb9954854a7a"
+      },
+      {
+        "path": "coordination/round-226-inflight.json",
+        "sha256": "5295d16ac1c481185d24f9f9667b7287fe89c79f2f28a30cac3156c2e19803b9"
+      },
+      {
+        "path": "coordination/round-237-inflight.json",
+        "sha256": "c252a9c91fa7904c9c3661fc3fbd2f92a16f3293c885b41545ce32c821fcbc05"
+      },
+      {
+        "path": "coordination/round-267.json",
+        "sha256": "dbe3491bef8cb6154c8217b1f414c5232fb08d73423f47e2ba21c096f87165f4"
+      },
+      {
+        "path": "coordination/round-268-inflight.json",
+        "sha256": "f8b9747425e5f6105627a88a6ced0a4f21c6a7e8b63572ba43533b0c5f796c15"
+      },
+      {
+        "path": "coordination/round-268.json",
+        "sha256": "8c4fb6da9ca76e71622d4ba30a3e39ef30250257061b1d4040314aeda6eeb47a"
+      },
+      {
+        "path": "coordination/round-269-inflight.json",
+        "sha256": "30e6bd475e371800be369cc55da27f00ee426bbf688d3978b7b5eec7fcc4813f"
+      },
+      {
+        "path": "coordination/round-269.json",
+        "sha256": "39e33b18befe3b3ff92b8bd2ab11a895d3c0484ec9dc2ba68eb8bb2aec5fdb42"
+      },
+      {
+        "path": "coordination/round-270-inflight.json",
+        "sha256": "0ad987209e59bf4d56a67791172c9537b40f9f10da6ed44297a2016979e30209"
+      },
+      {
+        "path": "coordination/round-270.json",
+        "sha256": "a79431fac4f399f95b21d6940731219c64fc402b7fd9067d6055937c7e5c11ee"
+      },
+      {
+        "path": "coordination/round-271-inflight.json",
+        "sha256": "0cee8da1acaac5c04ab561f48943d0a77580d10f0bd1d3d8bd781e43c35b2079"
+      },
+      {
+        "path": "coordination/round-271.json",
+        "sha256": "f5a9a8210189b03f157bedd057d8071713dabd8b7764293629d959059cce1e9b"
+      },
+      {
+        "path": "coordination/round-272-inflight.json",
+        "sha256": "1a7838f2c7fa6c39230547b5913dc3f18a4029cfd7b17743db93ce7877de7d8c"
+      },
+      {
+        "path": "coordination/round-272.json",
+        "sha256": "736ceb080a2e0a6856d5b1a4d353055c05544fae0a6afa6e233534c2376e9271"
+      },
+      {
+        "path": "coordination/round-273-inflight.json",
+        "sha256": "15b4153907a3f4edf72ebc18af2f0ca0aaaafc8815ba1e6f14814c138bcdebe0"
+      },
+      {
+        "path": "coordination/round-273.json",
+        "sha256": "3a64682e6dacdb277082b5953815bf00f1585209c58ec2a39ecda79ffa591123"
+      },
+      {
+        "path": "coordination/round-274-inflight.json",
+        "sha256": "44811fb4902349c90a8baa1e308e8bf4f88eee7a87c72b83d455b54a2fb6aede"
+      },
+      {
+        "path": "coordination/round-274.json",
+        "sha256": "0a85fa2ec5b1b776a51882769cca659af6b1be55ed88d55d9f3866e8c69b3304"
+      },
+      {
+        "path": "coordination/round-275-inflight.json",
+        "sha256": "e96e0e294545f92e44de62fab0f79e4b2760c2308168702297f52fd7bca85660"
+      },
+      {
+        "path": "coordination/round-275.json",
+        "sha256": "ca1ca9a109cefcc153065a048ee9f0934f36a0f799b60121114423ece3de633c"
+      },
+      {
+        "path": "coordination/round-276-inflight.json",
+        "sha256": "28d9aaea8b25af9a9b1ffe7a7365d9dddd9915ec9ef1f345e7b93acf5ac7976c"
+      },
+      {
+        "path": "coordination/round-276.json",
+        "sha256": "88b76763be3ebb827e66b26a577c70bbc75eb4c12f15d90523f3e60a431e3cfa"
+      },
+      {
+        "path": "coordination/round-277-inflight.json",
+        "sha256": "d46f0444a25a532268fb3ce99b9c9989490524259d042095502afe6970d4106c"
+      },
+      {
+        "path": "coordination/round-277.json",
+        "sha256": "66685b1305211b6d12de6e0d6b6b57dc95043ce04ed6de774f9a70bba106a69c"
+      },
+      {
+        "path": "coordination/round-278-inflight.json",
+        "sha256": "810884e3a9b682ccb21d2a96f622faec142c62a305a9a371134f6889a3ac88e3"
+      },
+      {
+        "path": "coordination/round-278.json",
+        "sha256": "0a5952dcb5e70687511a5befd6c5acad2105e97bae667b1bce9163836e1d3ba6"
+      },
+      {
+        "path": "coordination/round-279-inflight.json",
+        "sha256": "033640eaa4dd2f9c8cdd6d199796e9067dcab364e035c038ccabed1fa13d68cc"
+      },
+      {
+        "path": "coordination/shared-obligations/round-226-after.json",
+        "sha256": "1836a290c03862109949004c977d2778a9cdf34293ef09690b0498ef7042b18b"
+      },
+      {
+        "path": "coordination/shared-obligations/round-237-after.json",
+        "sha256": "d91747a186284828e8895a3a2ec62039d75d4894beca16b937f867fd184683a7"
+      },
+      {
+        "path": "coordination/shared-obligations/round-268-after.json",
+        "sha256": "282c3bfb0f2a38e6b5b3ab8e909ba689b1ceb2d4202233a472d7baffe5cf4a91"
+      },
+      {
+        "path": "coordination/shared-obligations/round-268-before.json",
+        "sha256": "0e4b3d53122e0945f75210fd28a343a27c587d376ffc3a842f93d2996d9747a5"
+      },
+      {
+        "path": "coordination/shared-obligations/round-269-after.json",
+        "sha256": "533cf36a060646d956e3581979898f05b65cb159fe0c1ebc51d4f1a5fa9b1979"
+      },
+      {
+        "path": "coordination/shared-obligations/round-269-before.json",
+        "sha256": "41e01d92c6b558b48112113ed0b5bf6734093e0fba44b876d887f5a358ba595b"
+      },
+      {
+        "path": "coordination/shared-obligations/round-270-after.json",
+        "sha256": "6a2fc7c74648a80f57442d79602c99c81f68be25fd05d7562294b41735deaf81"
+      },
+      {
+        "path": "coordination/shared-obligations/round-270-before.json",
+        "sha256": "d84fd699d705a5299dce4609f14d41d4d01cd1fe88c82aad4c6e7b9ddb41429c"
+      },
+      {
+        "path": "coordination/shared-obligations/round-271-after.json",
+        "sha256": "6cf5392f2332e27f73b1d98a511780c7fb7868c505eb41344590fd76149eadd2"
+      },
+      {
+        "path": "coordination/shared-obligations/round-271-before.json",
+        "sha256": "57508fe077916b9902bd46b6b5274315de6ee5e594a4752b61f4c517d6761493"
+      },
+      {
+        "path": "coordination/shared-obligations/round-272-after.json",
+        "sha256": "a5bb71267a7fe26621d84103f5fbdf619ec198c3d73873782f7cfb1deae7904d"
+      },
+      {
+        "path": "coordination/shared-obligations/round-272-before.json",
+        "sha256": "96efdbaa6bf65cbacc2eb2b18c799cde5cf2342aaab296dcafba36ca78907f38"
+      },
+      {
+        "path": "coordination/shared-obligations/round-273-after.json",
+        "sha256": "abd24ba5bb028679e68cb563f8fe7f0305d2f544777db7ae0673cdff3b426e26"
+      },
+      {
+        "path": "coordination/shared-obligations/round-273-before.json",
+        "sha256": "0baf5a400d446ec42f0a236bc76484e668cf7bd07b41372c3040780b11ae0f21"
+      },
+      {
+        "path": "coordination/shared-obligations/round-274-after.json",
+        "sha256": "dcf818a8bc9dee142c57b31864124c4ac84ad0d3426518733be17ce3506c507d"
+      },
+      {
+        "path": "coordination/shared-obligations/round-274-before.json",
+        "sha256": "97a7f3e16cf9ce23aebb2d52e6992e03cb2eb04c25ed612a2173ba3b5e30c9d7"
+      },
+      {
+        "path": "coordination/shared-obligations/round-275-after.json",
+        "sha256": "6baf1cf8bda62c1023902a3786fab2ba303cf298d298542ec40fd0306cd811aa"
+      },
+      {
+        "path": "coordination/shared-obligations/round-275-before.json",
+        "sha256": "840e60a2610da6e3fd0e8f187d2894cf10f6133a2635630a19342450c9082688"
+      },
+      {
+        "path": "coordination/shared-obligations/round-276-after.json",
+        "sha256": "5fbe4a544f2b62f60c0077e4410200a1933897847964dea61b05e065e5a7bbfc"
+      },
+      {
+        "path": "coordination/shared-obligations/round-276-before.json",
+        "sha256": "c5d452053ad598c7cd80e3bdd7a687af80dfffc08577276c77a78b3a1b740dba"
+      },
+      {
+        "path": "coordination/shared-obligations/round-277-after.json",
+        "sha256": "b63d92a6403554e6bb1565204c891f7b270c52fa694c73df91f1118b51f947f1"
+      },
+      {
+        "path": "coordination/shared-obligations/round-277-before.json",
+        "sha256": "051e986edd269450dd9519c2239199147ef228380a4a613cf66c22ebf5f48e62"
+      },
+      {
+        "path": "coordination/shared-obligations/round-278-after.json",
+        "sha256": "2df27c44a177d37bdbdce3d50bc9cbe6c93ea90165aff322ff8a417fa830477c"
+      },
+      {
+        "path": "coordination/shared-obligations/round-278-before.json",
+        "sha256": "99934ad0df53120a5a4bc42675d3da45552ff392b4b23cde469fe6fd6bbf2c31"
+      },
+      {
+        "path": "coordination/shared-obligations/round-279-before.json",
+        "sha256": "2da9cd28dfaf5b5ce6619b2384a501323a56bf5243c971410817f9129cc67560"
+      },
+      {
+        "path": "docs/WORKFLOW.md",
+        "sha256": "8f3b91ee43ae1d07137dea9ea768d4af0ce7d7e57dd9c5c52ac19a0d35dcf102"
+      },
+      {
+        "path": "python/smoothing.py",
+        "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb"
+      },
+      {
+        "path": "python/theta.py",
+        "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+      },
+      {
+        "path": "research/codex-dense-projected-representation-226.md",
+        "sha256": "09d2f793ce96690d6359cffcad6c0dc4de648391278022f809d62853c44afa60"
+      },
+      {
+        "path": "research/gpt-actual-opposite-leakage-226.md",
+        "sha256": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073"
+      },
+      {
+        "path": "research/gpt-augmented-negative-receiver-273.md",
+        "sha256": "04359036595505bb5bcf729090f88ea7ef5d7b81723d00b970ca955e5261c8df"
+      },
+      {
+        "path": "research/gpt-independent-audit-226.md",
+        "sha256": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc"
+      },
+      {
+        "path": "research/gpt-independent-audit-237.md",
+        "sha256": "9b59c6faa218ec6826120d77f4edf77ca9ae50e7cb20b6090bb2d8bf077a401b"
+      },
+      {
+        "path": "research/gpt-independent-audit-266.md",
+        "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+      },
+      {
+        "path": "research/gpt-independent-audit-267.md",
+        "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+      },
+      {
+        "path": "research/gpt-independent-audit-268.md",
+        "sha256": "7bd6660826b7ddc95bae677c10a7fe348b87e5ccf892d9ba6a4067997d46c572"
+      },
+      {
+        "path": "research/gpt-independent-audit-269.md",
+        "sha256": "2226a48306317873f0bc0929218fa113c859376330ac4e35c339c99016e28b0e"
+      },
+      {
+        "path": "research/gpt-independent-audit-270.md",
+        "sha256": "df527c7c64a0253bbaac2f669e32f8f4df5b110a61d90b7a6e7570bc98da5842"
+      },
+      {
+        "path": "research/gpt-independent-audit-271.md",
+        "sha256": "714e704dc9d6d14bbe9b44b92e99ec744ab9c08fd2a65802bce30eb13ef1dc39"
+      },
+      {
+        "path": "research/gpt-independent-audit-272.md",
+        "sha256": "229cf038edc42509c6b46c1f08de94fb08523d150d2c8969db6ab6ce5b3fa3f1"
+      },
+      {
+        "path": "research/gpt-independent-audit-273.md",
+        "sha256": "dcc88f7deb1c2b6143adfcdb8c8359851049af2dd3b5d3d04b36035b27ae2c7e"
+      },
+      {
+        "path": "research/gpt-independent-audit-274.md",
+        "sha256": "0e7103b4efde23ba7bfcc9c3ca58da6f66c35d50ef783853dc9a0552ffb32bd3"
+      },
+      {
+        "path": "research/gpt-independent-audit-275.md",
+        "sha256": "24a20c4fec7e8188d4f3849a04d57f8f60a81c354ca007961356ac6c513e1373"
+      },
+      {
+        "path": "research/gpt-independent-audit-276.md",
+        "sha256": "ced15d18f4f012a7fdbe827060e9dfec7b886a34b55761afc4c01b30d342adae"
+      },
+      {
+        "path": "research/gpt-independent-audit-277.md",
+        "sha256": "a010cddbafa3efb981a561fc2d6613121861df8080a752866010688b48d47e11"
+      },
+      {
+        "path": "research/gpt-independent-audit-278.md",
+        "sha256": "838ecefac21cc9e174276170d0708651bc269fc0d6e252495560a08bdd1234e1"
+      },
+      {
+        "path": "research/gpt-middle-band-bilinear-237.md",
+        "sha256": "1c79a51b0f030e7eebb79b911792f05dd6e065ada755642d76630cf605d5f2cf"
+      },
+      {
+        "path": "research/gpt-paired-ridge-signed-term-236.md",
+        "sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+      },
+      {
+        "path": "research/gpt-schur-centered-constant-atoms-270.md",
+        "sha256": "98ae371f3af822ba1c9efd7a2be93ff36679a91f2caed138f3c27f61c435b988"
+      },
+      {
+        "path": "research/gpt-schur-positive-marked-band-268.md",
+        "sha256": "a7abc5edc02e3f9e25155beb59d8f78f0b450387696e6d3d2c13766836d06eb6"
+      },
+      {
+        "path": "research/gpt-schur-terminal-activation-271.md",
+        "sha256": "35da69eb49a53e4da9a6d040f08b95c8574f46f77e8bd6efb13523064eabccc3"
+      },
+      {
+        "path": "research/gpt-schur-two-velocity-tests-269.md",
+        "sha256": "a9764e4553c4306b080f474d99f1587660abd3414fedeaea9fc7901bd6e88370"
+      },
+      {
+        "path": "research/gpt-signed-annulus-defect-pairing-272.md",
+        "sha256": "83cbc03687a81f8bb8920d97ce306ff4a1d6c9e8272d04c69ec5c369ec9dddbd"
+      },
+      {
+        "path": "research/gpt-signed-depth-band-comparison-276.md",
+        "sha256": "db6e827342f38198c941b4aa00f9ea07743a48c91cc4e249b57804eedc507581"
+      },
+      {
+        "path": "research/gpt-signed-endpoint-shallow-hinge-278.md",
+        "sha256": "772e3bba4ded6845509c7131e289c5776f3e8954a12f7c9db764555ff09d8814"
+      },
+      {
+        "path": "research/gpt-signed-middle-height-pairing-275.md",
+        "sha256": "9744cb777a349238bf027660d89dc7ce3a5cd3aaf5433c5a9d0c559e725ebdab"
+      },
+      {
+        "path": "research/gpt-signed-real-mark-warm-ledger-274.md",
+        "sha256": "bc0e813be1467cd26accc7668c4cfd437202643b8326c7864cc02cc8a41ea432"
+      },
+      {
+        "path": "research/gpt-signed-retention-rate-gap-279.md",
+        "sha256": "746d8f034ac22361db2daa05568705dcaf5a6ccdf3fea62159217856568bc1b9"
+      },
+      {
+        "path": "research/gpt-signed-schur-annulus-267.md",
+        "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+      },
+      {
+        "path": "research/gpt-signed-warm-transport-277.md",
+        "sha256": "cff21e3736eb7c3a6bf6d318f9233c3e5b388bda729d2e0a0d5dbe925c10a86f"
+      },
+      {
+        "path": "research/gpt-smoothed-high-sign-drift-236.md",
+        "sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+      },
+      {
+        "path": "research/paley-260-cold-binary-marking-replay.py",
+        "sha256": "fa3c5ffb988423903ab22fda7b82cade53cf125d248e7418244c8b38abef792c"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-check.py",
+        "sha256": "99d5de78680fe09ff55b355283424272df7f403dc41a7e1740b57900111bec4e"
+      },
+      {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      {
+        "path": "research/paley-266-gram-resonant-weights-check.py",
+        "sha256": "6df38456b0c9bb84ab8115e626124662c12c8263ea3fcc4ec326bdf9007da343"
+      },
+      {
+        "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      },
+      {
+        "path": "research/paley-267-signed-schur-annulus-check.py",
+        "sha256": "a2c44681f094f96d3cebbeab1763efac196765a867f5e526fbdea2c9fefaf2b3"
+      },
+      {
+        "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      },
+      {
+        "path": "research/paley-268-schur-positive-marked-band-check.py",
+        "sha256": "1a3f74314398f25766cddd3143c13d0ae63e19c271b372d8bbaf5ecc5ed00516"
+      },
+      {
+        "path": "research/paley-268-schur-positive-marked-band-prime.jsonl",
+        "sha256": "3cd9a54cc8d7c8dddec951a4c0f28500a355c35da29be56235cac838b19b02fc"
+      },
+      {
+        "path": "research/paley-269-schur-two-velocity-tests-check.py",
+        "sha256": "e29b6e5dce00b7c149278ca96b57847b769fa921a4f0630e927c6a1a782c0171"
+      },
+      {
+        "path": "research/paley-269-schur-two-velocity-tests-prime.jsonl",
+        "sha256": "e723eb8a6164f8e6ad9f3ba429c65933bb04d280914c636302451329c2364a53"
+      },
+      {
+        "path": "research/paley-270-schur-centered-constant-atoms-check.py",
+        "sha256": "1c251eb7852ebf9abbd49948af7132ca2e9b827ebf14eff6523f2f2b8834c401"
+      },
+      {
+        "path": "research/paley-270-schur-centered-constant-atoms-prime.jsonl",
+        "sha256": "13ccd66770c107308739660fd7b016721893d747557fd2619eca6b8c1f97864b"
+      },
+      {
+        "path": "research/paley-271-schur-terminal-activation-check.py",
+        "sha256": "d7f6e8545171d9cd270fd322c3fe8ba95a0feb871db794e37d3f09efd6a9f320"
+      },
+      {
+        "path": "research/paley-271-schur-terminal-activation-prime.jsonl",
+        "sha256": "5d39eea54b685bede672835941d933bc1b97850b4cfbf926f8a6ba8ddb7e8a05"
+      },
+      {
+        "path": "research/paley-272-signed-annulus-defect-pairing-check.py",
+        "sha256": "d02d8df48de1092ab80e3727893d5f04bdbeffdfd1aab8c2849ba0ac6befd286"
+      },
+      {
+        "path": "research/paley-272-signed-annulus-defect-pairing-prime.jsonl",
+        "sha256": "eecf97c21356cacb401c2d015350aca36baa6725d3fbcb4359f5bb98d4adff6c"
+      },
+      {
+        "path": "research/paley-273-augmented-negative-receiver-check.py",
+        "sha256": "8359d94c087bbdf895eccfc9d699e7eb5b3b196931465bef6254dc2461a7b0f7"
+      },
+      {
+        "path": "research/paley-273-augmented-negative-receiver-prime.jsonl",
+        "sha256": "0c2c1484c74661ff1c50efeb8fe00a78fe867938698b4d17e89d1db50825c297"
+      },
+      {
+        "path": "research/paley-274-signed-real-mark-warm-ledger-check.py",
+        "sha256": "e80026ce49377e2d958ec3b9a15903e1f38b7ded11bcdadeb1906bdb13f61b6b"
+      },
+      {
+        "path": "research/paley-274-signed-real-mark-warm-ledger-interval.jsonl",
+        "sha256": "57975639b43c9fd21ebf32be9c85d60ea1697680b8ff0d25787a36f2aeb1e9d4"
+      },
+      {
+        "path": "research/paley-274-signed-real-mark-warm-ledger-prime.jsonl",
+        "sha256": "98ad2fdda2de00e77d173c9ac1dd2f544ef12ebaa73bcc1ffedd4b9be37ec53d"
+      },
+      {
+        "path": "research/paley-275-signed-middle-height-pairing-check.py",
+        "sha256": "ecd75933566814ccc64daa3d099401d9c6893699b7725239f1d8f9da0e631428"
+      },
+      {
+        "path": "research/paley-275-signed-middle-height-pairing-interval.jsonl",
+        "sha256": "9aff6760da9f1db5e453b7f04519b0bd8879b52a854bd2b3ba8adb739b97c34b"
+      },
+      {
+        "path": "research/paley-276-signed-depth-band-comparison-check.py",
+        "sha256": "f8948a92e68cd9914f49ae33bf7304c43435578aa1ab0415e0333ec1df0b20c3"
+      },
+      {
+        "path": "research/paley-276-signed-depth-band-comparison-interval.jsonl",
+        "sha256": "cf9878145d4f06f56e01969cfe826de673a4213a0cb5b6d22beb897b9ec1640f"
+      },
+      {
+        "path": "research/paley-277-signed-warm-transport-check.py",
+        "sha256": "25ab58c9374f96696a14806d7205bb413306d36b1094a9f95912064e1ffa9a89"
+      },
+      {
+        "path": "research/paley-277-signed-warm-transport-interval.jsonl",
+        "sha256": "db60983da41e0ede269c7ed7c76d6c662e4507789a71b8849236dea169196e6a"
+      },
+      {
+        "path": "research/paley-278-signed-endpoint-shallow-hinge-check.py",
+        "sha256": "add716076ed5f9cb3bfa3af54f34920c5b46532b3481ae8fd5d27f08588bf7e3"
+      },
+      {
+        "path": "research/paley-278-signed-endpoint-shallow-hinge-interval.jsonl",
+        "sha256": "00e028ebf35474e24a56fc050f540fb475389eb491ec96386498aab2748e262d"
+      },
+      {
+        "path": "research/paley-279-signed-retention-rate-gap-check.py",
+        "sha256": "569e2997abc8a74f76818596956e99b320e801d3404cbfa04b00652031bd43ed"
+      },
+      {
+        "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+        "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+      },
+      {
+        "path": "research/round-226-acceptance.json",
+        "sha256": "631fff1e566c38d3f5b3ac4497e63d3298375a9bf28161b81090410ddad24fe4"
+      },
+      {
+        "path": "research/round-237-acceptance.json",
+        "sha256": "67d055ce1e56e868e1fe3b500adbb3d6b9e8f0436801aa32c91c54f1bad3ecf3"
+      },
+      {
+        "path": "research/round-266-acceptance.json",
+        "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+      },
+      {
+        "path": "research/round-267-acceptance.json",
+        "sha256": "08185db41fbf475f91a6fe3964279e8c71c36984d09982e688488ed7922cd729"
+      },
+      {
+        "path": "research/round-268-acceptance.json",
+        "sha256": "741c3d865cd0e0050a3279978a7c78eb59057ffae21fc145b0dd1246df13d396"
+      },
+      {
+        "path": "research/round-269-acceptance.json",
+        "sha256": "b1a453d36c7fadcf2f505420102a237c9e825287abbbcd92962b87ca99900109"
+      },
+      {
+        "path": "research/round-270-acceptance.json",
+        "sha256": "07b30ff038d3f7a4290d7c3aea92ad78f870ba3bff04d0d2cd5560ef72104514"
+      },
+      {
+        "path": "research/round-271-acceptance.json",
+        "sha256": "d272f1b2e80bc5768fdb9c7d980a1d4a5f386877ec7b5a60aa6865a1a5078eba"
+      },
+      {
+        "path": "research/round-272-acceptance.json",
+        "sha256": "f509dff33d55eaa555c2c2d9fd20880a4a89f0034a882e2a01eb852c6172eaad"
+      },
+      {
+        "path": "research/round-273-acceptance.json",
+        "sha256": "3aee6219429a1620799be88d840ed8f074035f5fcae19d35219b97971212391c"
+      },
+      {
+        "path": "research/round-274-acceptance.json",
+        "sha256": "b1046cbaa52ed5c8c2ba49cdccab684eb0afdd8ca7ef9572fbc8a8aa016740e8"
+      },
+      {
+        "path": "research/round-275-acceptance.json",
+        "sha256": "5e29d2776ba7ca94535b392b7003296f03da1014f5caf159f71c83e47cc1f5dc"
+      },
+      {
+        "path": "research/round-276-acceptance.json",
+        "sha256": "adf2f0749c99e0367b021258f185a427307ab214308b3f21a1f025a2ecf299ee"
+      },
+      {
+        "path": "research/round-277-acceptance.json",
+        "sha256": "55b52907ef5aa2dc7338fe019961056bb0a0a958f2b098d5cd7f13fa197d19af"
+      },
+      {
+        "path": "research/round-278-acceptance.json",
+        "sha256": "35b9525edce3e5bd875294afcbf22715e7788742d6f89df4723b4b578e85b16b"
+      }
+    ],
+    "math_stage": {
+      "requested_utc_epoch": 1795978768.497406,
+      "pid": 86092,
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/math.prompt.md",
+        "sha256": "ea15809fb6abcb01c2b3846deac815af5eead8f0f6ce5f98f6544fb158778b6d"
+      },
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/math.events.jsonl",
+      "thread_started_observed_utc_epoch": 1795978768.822895,
+      "started_utc": "2026-11-29T18:59:30.029Z",
+      "completed_utc": "2026-11-29T19:07:27.138Z",
+      "events": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/math.events.jsonl",
+        "sha256": "bcc1ac6f3dca58a5ed7b682e02d5e451d35964177064840104a49e264d9da9c7"
+      },
+      "report": {
+        "path": "research/gpt-independent-audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "worker_report": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate/audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "worker_report_digest_confirmed": true,
+      "archive_transformation": "Only 0 Markdown link targets adjusted for the repository archive. Isolate-sibling receipt links, when present, resolve through the inflight manifest. The worker report is stored byte-for-byte in the isolate."
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-279-after.json",
+    "sha256": "d7ec3a3efdea575d159212b2388624254d3aa29a099426566700a3e542b6696c"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-279-closeout-assessment.json",
+    "sha256": "2fab7e94ff8932761097be3ad449e2084c9dd97b5fd667f272bbbb0e95f40366"
+  },
+  "coordinator_replays": [
+    {
+      "name": "inherited-265",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-265-smooth-mean-rank-correction-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-265.out",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      },
+      "frozen_reference": {
+        "path": "research/paley-265-smooth-mean-rank-correction-prime.jsonl",
+        "sha256": "6a615143daee6d4460ddc8f4f651d0da83a9880ad202bf1747cbb246fbed0746"
+      }
+    },
+    {
+      "name": "inherited-266",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-266-gram-resonant-weights-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-266.out",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      },
+      "frozen_reference": {
+        "path": "research/paley-266-gram-resonant-weights-prime.jsonl",
+        "sha256": "ea38cc38de165a1d12d85ca2fb11836dd8f71c88890adddf9adee179346ca6fc"
+      }
+    },
+    {
+      "name": "inherited-267",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-267-signed-schur-annulus-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-267.out",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      },
+      "frozen_reference": {
+        "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+        "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+      }
+    },
+    {
+      "name": "inherited-268",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-268-schur-positive-marked-band-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-268.out",
+        "sha256": "3cd9a54cc8d7c8dddec951a4c0f28500a355c35da29be56235cac838b19b02fc"
+      },
+      "frozen_reference": {
+        "path": "research/paley-268-schur-positive-marked-band-prime.jsonl",
+        "sha256": "3cd9a54cc8d7c8dddec951a4c0f28500a355c35da29be56235cac838b19b02fc"
+      }
+    },
+    {
+      "name": "inherited-269",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-269-schur-two-velocity-tests-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-269.out",
+        "sha256": "e723eb8a6164f8e6ad9f3ba429c65933bb04d280914c636302451329c2364a53"
+      },
+      "frozen_reference": {
+        "path": "research/paley-269-schur-two-velocity-tests-prime.jsonl",
+        "sha256": "e723eb8a6164f8e6ad9f3ba429c65933bb04d280914c636302451329c2364a53"
+      }
+    },
+    {
+      "name": "inherited-270",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-270-schur-centered-constant-atoms-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-270.out",
+        "sha256": "13ccd66770c107308739660fd7b016721893d747557fd2619eca6b8c1f97864b"
+      },
+      "frozen_reference": {
+        "path": "research/paley-270-schur-centered-constant-atoms-prime.jsonl",
+        "sha256": "13ccd66770c107308739660fd7b016721893d747557fd2619eca6b8c1f97864b"
+      }
+    },
+    {
+      "name": "inherited-271",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-271-schur-terminal-activation-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-271.out",
+        "sha256": "5d39eea54b685bede672835941d933bc1b97850b4cfbf926f8a6ba8ddb7e8a05"
+      },
+      "frozen_reference": {
+        "path": "research/paley-271-schur-terminal-activation-prime.jsonl",
+        "sha256": "5d39eea54b685bede672835941d933bc1b97850b4cfbf926f8a6ba8ddb7e8a05"
+      }
+    },
+    {
+      "name": "inherited-272",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-272-signed-annulus-defect-pairing-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-272.out",
+        "sha256": "eecf97c21356cacb401c2d015350aca36baa6725d3fbcb4359f5bb98d4adff6c"
+      },
+      "frozen_reference": {
+        "path": "research/paley-272-signed-annulus-defect-pairing-prime.jsonl",
+        "sha256": "eecf97c21356cacb401c2d015350aca36baa6725d3fbcb4359f5bb98d4adff6c"
+      }
+    },
+    {
+      "name": "inherited-273",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-273-augmented-negative-receiver-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-273.out",
+        "sha256": "0c2c1484c74661ff1c50efeb8fe00a78fe867938698b4d17e89d1db50825c297"
+      },
+      "frozen_reference": {
+        "path": "research/paley-273-augmented-negative-receiver-prime.jsonl",
+        "sha256": "0c2c1484c74661ff1c50efeb8fe00a78fe867938698b4d17e89d1db50825c297"
+      }
+    },
+    {
+      "name": "inherited-274-prime",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-274-signed-real-mark-warm-ledger-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-274-prime.out",
+        "sha256": "98ad2fdda2de00e77d173c9ac1dd2f544ef12ebaa73bcc1ffedd4b9be37ec53d"
+      },
+      "frozen_reference": {
+        "path": "research/paley-274-signed-real-mark-warm-ledger-prime.jsonl",
+        "sha256": "98ad2fdda2de00e77d173c9ac1dd2f544ef12ebaa73bcc1ffedd4b9be37ec53d"
+      }
+    },
+    {
+      "name": "inherited-274-interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-274-signed-real-mark-warm-ledger-check.py",
+          "--outward"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-274-interval.out",
+        "sha256": "57975639b43c9fd21ebf32be9c85d60ea1697680b8ff0d25787a36f2aeb1e9d4"
+      },
+      "frozen_reference": {
+        "path": "research/paley-274-signed-real-mark-warm-ledger-interval.jsonl",
+        "sha256": "57975639b43c9fd21ebf32be9c85d60ea1697680b8ff0d25787a36f2aeb1e9d4"
+      }
+    },
+    {
+      "name": "inherited-275-interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-275-signed-middle-height-pairing-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-275-interval.out",
+        "sha256": "9aff6760da9f1db5e453b7f04519b0bd8879b52a854bd2b3ba8adb739b97c34b"
+      },
+      "frozen_reference": {
+        "path": "research/paley-275-signed-middle-height-pairing-interval.jsonl",
+        "sha256": "9aff6760da9f1db5e453b7f04519b0bd8879b52a854bd2b3ba8adb739b97c34b"
+      }
+    },
+    {
+      "name": "inherited-276-interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-276-signed-depth-band-comparison-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-276-interval.out",
+        "sha256": "cf9878145d4f06f56e01969cfe826de673a4213a0cb5b6d22beb897b9ec1640f"
+      },
+      "frozen_reference": {
+        "path": "research/paley-276-signed-depth-band-comparison-interval.jsonl",
+        "sha256": "cf9878145d4f06f56e01969cfe826de673a4213a0cb5b6d22beb897b9ec1640f"
+      }
+    },
+    {
+      "name": "inherited-277-interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-277-signed-warm-transport-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-277-interval.out",
+        "sha256": "db60983da41e0ede269c7ed7c76d6c662e4507789a71b8849236dea169196e6a"
+      },
+      "frozen_reference": {
+        "path": "research/paley-277-signed-warm-transport-interval.jsonl",
+        "sha256": "db60983da41e0ede269c7ed7c76d6c662e4507789a71b8849236dea169196e6a"
+      }
+    },
+    {
+      "name": "inherited-278-interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-278-signed-endpoint-shallow-hinge-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-inherited-278-interval.out",
+        "sha256": "00e028ebf35474e24a56fc050f540fb475389eb491ec96386498aab2748e262d"
+      },
+      "frozen_reference": {
+        "path": "research/paley-278-signed-endpoint-shallow-hinge-interval.jsonl",
+        "sha256": "00e028ebf35474e24a56fc050f540fb475389eb491ec96386498aab2748e262d"
+      }
+    },
+    {
+      "name": "bound-draft-atoms",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "coordination/drafts/round-270-centered-constant-atoms.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-bound-draft-atoms.out",
+        "sha256": "2fe0f45cd07a71054bab370fe351d9005f35da15f9651d674079ae8379bc7912"
+      }
+    },
+    {
+      "name": "interval",
+      "commands": [
+        [
+          ".venv/bin/python",
+          "-B",
+          "research/paley-279-signed-retention-rate-gap-check.py"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-interval.out",
+        "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+      },
+      "frozen_reference": {
+        "path": "research/paley-279-signed-retention-rate-gap-interval.jsonl",
+        "sha256": "22d7b06e2423768e84d385b74bf7660b4d5631b23ff91479b1ff044cb625d4ad"
+      }
+    },
+    {
+      "name": "pandoc",
+      "commands": [
+        [
+          "pandoc",
+          "-f",
+          "markdown+tex_math_dollars+tex_math_single_backslash",
+          "-t",
+          "json",
+          "research/gpt-signed-retention-rate-gap-279.md"
+        ]
+      ],
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-study-pandoc.out",
+        "sha256": "cd4cd9aacf6983aa468119c444e1ccd41f0a747c1c7277231332a53cf1fac73a"
+      }
+    }
+  ],
+  "coordinator_audit_replays": [
+    {
+      "code": "independent-1",
+      "report": {
+        "path": "research/gpt-independent-audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate",
+      "python_sha256": "8877193eb9886281edf08e9549a9c73462102c077733ddfe7c7ef96defc11fa6",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-audit-package-independent-1.txt",
+        "sha256": "08c7e8bd3115f6e1203fb38d406f843e79f5b2f74bf37e8acada7f04c729aa3c"
+      }
+    },
+    {
+      "code": "independent-2",
+      "report": {
+        "path": "research/gpt-independent-audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate",
+      "python_sha256": "28e0047cdc58d1f1c73c4857e85f7f2a74f38de4bd88949f54b2be7256337c50",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-audit-package-independent-2.txt",
+        "sha256": "84f97cf7324d92d4a542cc97a777e246ab1640120d5b21142006eebfb62d2327"
+      }
+    },
+    {
+      "code": "independent-3",
+      "report": {
+        "path": "research/gpt-independent-audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate",
+      "python_sha256": "c52b7d04fe0bdb5a51e3cbf10dd8358d206c40fd507746d7ba08e1de464f86fa",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-audit-package-independent-3.txt",
+        "sha256": "a6d9f3b2cd2349ad9d61ed57663a00ecc029d52c3e928e312c3f08efac68522f"
+      }
+    },
+    {
+      "code": "independent-4",
+      "report": {
+        "path": "research/gpt-independent-audit-279.md",
+        "sha256": "58ebbc95524b1d1489f16fefedd90dfa9dae9ce59242ebaa1d3eee325b033160"
+      },
+      "command": [
+        "/Users/lyuyuwei/Paley/.venv/bin/python",
+        "-I",
+        "-B",
+        "-"
+      ],
+      "cwd": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/isolate",
+      "python_sha256": "1b5b4e5bb4a16e7df9377ca9468a591e5f3b9681f7a8dcec334df22c57a87be8",
+      "exit_code": 0,
+      "output": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r279.vi0y92qi/replay-audit-package-independent-4.txt",
+        "sha256": "6e7d2bc2e8d1fc110b7810b82be05f8da1454864e8c3270b57b774030b4eec7a"
+      }
+    }
+  ]
+}

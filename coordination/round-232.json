@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "round": 232,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-231-acceptance.json",
+      "sha256": "913229c0315eebde0e3da87e281eb94f34573e1621c225de587ad43a47b71b27"
+    },
+    "current": {
+      "path": "research/round-232-acceptance.json",
+      "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+    }
+  },
+  "changes": [
+    {
+      "id": "damped-positive-trial",
+      "route": "Moving-width signed root drift with a genuine positive floor",
+      "effect": "reformulated",
+      "before": "The explicit quartic positivity trial failed; the exact moving-width comparison was proposed.",
+      "after": "The exact zero-floor root drift detects persistent Fourier imbalance. The single fixed difference is sufficient under both old damping hypotheses. The abstract reflection control rules out deducing global monotonicity directly from the reflection identities.",
+      "remaining": "Prove uniform o(T^−1/2) actual marked-log drift across t_* and t_*−1/8 and both archived stationary damping bounds. Test whether the drift can be evaluated on a smoothed family at a floor wide enough to support a new prime estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-independent-audit-232.md",
+          "sha256": "d3c6348712949d3c52fabb92df0104b64221f2286b1c2c8418d86b06152efb6f"
+        },
+        {
+          "path": "research/codex-width-monotonicity-control-232.md",
+          "sha256": "e72e9077b7ac9d77cd86c5b966d6009291905ef3fba369969cc1b0b45dbab0a1"
+        },
+        {
+          "path": "research/round-232-acceptance.json",
+          "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "Original credited first tail",
+      "effect": "unchanged",
+      "before": "The first credited tail and theta were open.",
+      "after": "The first credited tail and theta remain open.",
+      "remaining": "At a=floor(√T), b=4T, floor 1/T, every fixed η>0, prove the actual credited unscaled squared tail o(n^(7/6)) through eligible primes.",
+      "evidence": [
+        {
+          "path": "research/round-232-acceptance.json",
+          "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "A same-width comparison of the canonical factors at different floors should control the scaled centered energy vector. A weighted bulk marked-log sum then gives an exact signed derivative at positive floor. Its integrated variation may transfer the actual zero-floor drift at a wider auxiliary floor.",
+  "next_calls": [
+    {
+      "id": "positive-floor-root-drift",
+      "priority": 1,
+      "change_id": "damped-positive-trial",
+      "question": "How wide a genuine positive bulk floor τ/n can preserve the zero-floor marked-log drift test through the critical logarithmic-width interval? Obtain a quantitative two-floor transport for the weighted total signed log, and check when the unweighted root log inherits it. Try one concrete route to a prime-uniform bound for the resulting smoothed statistic.",
+      "why_now": "The cross-floor symmetric pairing is expected to control the scaled state by |√τ_1−√τ_2| at each fixed width. The same-floor skew derivative at positive τ should include every bulk log with weight τ/n. The exact pair may transfer drift at τ=o(T^−1/2), wider than the lead orbit floor, without bounding either marked value individually.",
+      "scope": "Eligible primes, canonical damped fixed point at ω_0=1 and ω_i=τ/n, t_*=(log(4T+1))/2, same logarithmic-width difference 1/8. Keep E=||Hu_0||² and the two archived D bounds distinct. Identify which comparisons are universal and which use the critical energy scale or arithmetic. First credited tail only.",
+      "if_yes": "Derive the exact sufficient smoothed test, floor range and error terms; state whether a uniform root estimate is proved.",
+      "if_no": "Locate the exact bulk logarithmic term or parameter regime preventing drift transfer and quantify its scale.",
+      "if_inconclusive": "Prove the same-width comparison and one precise integrated transfer with an explicit remaining prime estimate.",
+      "inputs": [
+        {
+          "path": "research/gpt-moving-width-mass-growth-232.md",
+          "sha256": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf"
+        },
+        {
+          "path": "research/gpt-independent-audit-232.md",
+          "sha256": "d3c6348712949d3c52fabb92df0104b64221f2286b1c2c8418d86b06152efb6f"
+        },
+        {
+          "path": "research/gpt-damped-trial-audit-227.md",
+          "sha256": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        },
+        {
+          "path": "research/round-232-acceptance.json",
+          "sha256": "dcf77064fe50428c9b4f82e13b5d902ab15826fb0ecc92dad4f759bad237144d"
+        }
+      ]
+    }
+  ]
+}

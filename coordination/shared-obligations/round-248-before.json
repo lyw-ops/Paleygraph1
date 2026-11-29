@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-11-28T22:24:45.995953Z",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": "coordination/round-247.json#next_calls",
+  "coordinator_sha256": "d24ed36e8c3467ea475b8621e7b56b1e51edb5c885359c2902c8afb9454b6764",
+  "call_ids": [
+    "hard-root-schur-reduction",
+    "prime-hard-root-gap"
+  ],
+  "routes": {
+    "r248/hard-root-schur-reduction": {
+      "question": "Can the actual single-width rooted response at the hard endpoint be expressed exactly by a regularized two-by-two Schur scalar with a direct critical-scale first-tail implication?",
+      "scope": "Actual zero-floor t_*, eligible primes, full E=O(T), actual bulk signs with a consistent convention at zeros. Use real counting norms, z=(1−δ)^2, and the hard endpoint only. Verify constants, exact rank correction, stability at small inner entry, and equivalence to endpoint energy rather than to the credited tail in reverse.",
+      "remaining": "Seek a prime-uniform bound on the actual low rooted spectral mass or an equivalent estimate on the single inverse. Test an explicit signed-pencil correction using the true hard endpoint."
+    },
+    "r248/prime-hard-root-gap": {
+      "question": "Can eligible-prime arithmetic bound the actual regularized marked Schur gap below by a quantity asymptotically larger than T^(−1/2), or control the corresponding signed root-column pairing?",
+      "scope": "Use the actual hard t_* root and true sign mask. Test the common Schur candidate directly, with R247's signed low-band pairing and genuine Jacobi column moments as tools. Distinguish noncommuting operators, post-selection of actual weights, and any weaker hypotheses or nonprime controls. Do not begin ordered pairing.",
+      "remaining": "Seek a prime-uniform bound on the actual low rooted spectral mass or an equivalent estimate on the single inverse. Test an explicit signed-pencil correction using the true hard endpoint."
+    }
+  },
+  "candidate_ids_by_call": {
+    "hard-root-schur-reduction": [
+      "cand:hard-root-schur-gap"
+    ],
+    "prime-hard-root-gap": [
+      "cand:hard-root-schur-gap"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:hard-root-schur-gap",
+      "statement": "At the true hard t_* set q=P e0, D_0=w_0/u_0 and D_i=sgn w_i off root with D_i=±1 at zeros, F=PDP, A=K−δF, v=P D j, V=[sqrt(1−D_0²)q,v], z=(1−δ)^2, and M_z=(A²+zI)+δ²V Vᵀ on the centered space. With S_z=I_2−δ² Vᵀ M_z^−1 V, prove that the actual marked Schur scalar S_11−S_12²/S_22 divided by T^(−1/2) tends to infinity through eligible primes. One call checks transfer and one tests the bound.",
+      "routes": [
+        "r248/hard-root-schur-reduction",
+        "r248/prime-hard-root-gap"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Both calls share cand:hard-root-schur-gap. One verifies the finite-rank formula and critical transfer, the other seeks an arithmetic bound for the same marked remainder or a rigorous direct low-column estimate."
+}

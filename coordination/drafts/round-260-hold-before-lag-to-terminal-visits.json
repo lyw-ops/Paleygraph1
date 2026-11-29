@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "round": 260,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22680-041d-7670-ba54-142ab56c1843 after independent R260 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-259-acceptance.json",
+      "sha256": "c38b186e177c6d82bff7a3cb6624a0ccd0473becb3f392c3e9b1925eada3fa45"
+    },
+    "current": {
+      "path": "research/round-260-acceptance.json",
+      "sha256": "861de7a128cba8ef05da2659522c6e46937e9d02a74fc447f0ec3b425e6f47c1"
+    }
+  },
+  "changes": [
+    {
+      "id": "credited-terminal-tail",
+      "route": "First fully charged same-threshold negative tail",
+      "effect": "reformulated",
+      "before": "R259 retains the actual warm mixed opposite-saturation and transition-band exterior and both signed Abel terms after deleting the saturated same-sign rectangles.",
+      "after": "For the true cold affine update use the smooth root slope x_t(0)/sqrt(x_t(0)^2+4) and honest binary even slopes on the bulk, with either even tie choice at exact zero. The centered cold terminal adjoint for that fixed schedule is linear and contractive. Its loss retains increments, root loss and centered mean loss; the bulk loss vanishes. On the positive and negative bulk sets P_t,N_t, the minus terminal is 1_(P_t)v and the plus terminal is 1_(N_t)v. The two R255/R259 marked identities give exactly X_+=2Σ q_+⟨1_(P_t)k,L_t(1_(N_t)v)⟩ and X_−=−2Σ q_−⟨1_(N_t)k,L_t(1_(P_t)v)⟩. All same-phase entries cancel, including matching inversion pairs and fixed points. Eq. (5) keeps 2J_c with the old marked coefficient and current row, 2Q_c with the current input, and its signed endpoints, mean and root. The warm and cold ledgers are compared through the common H after their own corrections.",
+      "remaining": "Without a uniform payment, [−B^c−D−C_v−X_+−X_−−2J_c−2Q_c−F]_+=o(T^(1/4)) is the same-threshold original remaining test. The simpler one-rectangle tests require their respective subcritical time, column or trace price. Small E_b=o(√T) is direct by H≤√E_b. E_b≍√T and growing E_b/√T up to E_b≤8T remain open, along with the ordinary prime theta limit. Ordered Jacobi is downstream.",
+      "evidence": [
+        {
+          "path": "research/gpt-cold-binary-marking-260.md",
+          "sha256": "501080c809924b5ecf5349a904018f970643b349ca34d8d89312940947922fca"
+        },
+        {
+          "path": "research/gpt-independent-audit-260.md",
+          "sha256": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b"
+        },
+        {
+          "path": "research/round-259-acceptance.json",
+          "sha256": "c38b186e177c6d82bff7a3cb6624a0ccd0473becb3f392c3e9b1925eada3fa45"
+        }
+      ]
+    },
+    {
+      "id": "moving-marked-terminal-abel",
+      "route": "Payments from the actual cold positive-visit history",
+      "effect": "weakened",
+      "before": "R259 pays the actual warm moving Abel increment on a terminal suffix and gives sufficient variation and trace tests across the window.",
+      "after": "Let V be the time set of assigned positive terminal visits, m=|V| and k_V its number of consecutive runs. With honest slopes, restore the whole marked contribution on V first and pay it by fixed-terminal loss at O(√m). The simultaneous payment of both visiting rectangles and temporal terms leaves Σ_(I\\V) Y_t, Y_t=2q_+⟨1_(P_t)k,L_t v⟩, with error O(G²+√m+min((Σ_V q_+²)^(1/2),G²(1+√k_V))). The hole sum uses the common fixed-terminal increment loss; the run alternative uses the common observation budget. In particular m=o(√T/G²), or m=o(√T) and k_V=o(√T/G⁴), suffices at both unresolved energy scales. On V^c the terminal lies wholly in N_t. The remaining rectangle and the original debit stay jointly unpaid, even when V is empty. For the fixed honest linear map, split all charges by terminal columns U=S∩⋃_I P_t. The exact contribution of U to H is ||1_Ug||²/H if H>0. Uniform K flatness and the forward mean estimate give ||x_b||_∞=O(G). It follows that |U|=o(√T/G²) suffices to delete the whole charged contribution, regardless of duration. All donor sites stay in the test for the remaining terminal. Polarized loss likewise shows why complementary masks are not orthogonal after the actual centered propagation; centering alone does not bound the signed loss terms.",
+      "remaining": "Prove a uniform prime rate for a stated payment, or retain all signed terms. Even when those payments apply, the first opposite-phase rectangle must be controlled with the actual prefix and debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-cold-binary-marking-260.md",
+          "sha256": "501080c809924b5ecf5349a904018f970643b349ca34d8d89312940947922fca"
+        },
+        {
+          "path": "research/gpt-independent-audit-260.md",
+          "sha256": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b"
+        },
+        {
+          "path": "research/gpt-independent-audit-259.md",
+          "sha256": "7ef358c362917a121f1b4a847a0b295a44f4b114cc1b06b486b4c3e0449201c3"
+        }
+      ]
+    },
+    {
+      "id": "positive-terminal-trace-price",
+      "route": "Cold positive-terminal and static-negative defect payments",
+      "effect": "weakened",
+      "before": "R259's trace price controls the warm moving half-increment relative to a static profile. The cold R260 study instead omits fully restored observations at visits under a time-count or run condition.",
+      "after": "The optional post-dispatch payment was separately reviewed after the blind stage. With Pcal the matrix of rows (1_(P_t)v)^T for one fixed assigned cold schedule, the fixed-terminal marked-observation and increment operators give |X_−|=O(G||Pcal||_*+T/√n+T/n). The combined moving half-increment minus its static-plus value is O(G||Pcal||_*), and the static value is O(G²). Thus |H+B^c+D+C_v+F+X_+|=O(1+G²+G||Pcal||_*). Under ||Pcal||_*=o(T^(1/4)/G) this pays the entire second rectangle and the combined temporal correction, keeping X_+ on all times. This is an actual terminal-weighted trace price, with no proved uniform bound and no individual payment of both Abel components. For an arbitrary time set B containing all assigned positive-terminal times, the supplement pays restored rows and the static hole increments at O(1+G²+√|B|+(Σ_B q_+²)^(1/2)), retaining the plus rectangle only on I\\B. If B is an initial interval of length L containing all visits, the cost is O(1+G²+√L), subcritical for L=o(√T). The affine defect stays in the debit, including on omitted times. For the static-negative receiver, F=−Λ+error, Λ=Σ_I⟨e_t,u_(t+1)(v)⟩ in that deformed map, and |error|≤(2+√2)(Σ_I||e_t||²)^(1/2). Even at a subcritical squared defect sum the signed Λ remains charged with C_v and the surviving first rectangle.",
+      "remaining": "Prove a prime-uniform subcritical trace or time support bound if using that criterion. The first rectangle and the complete debit remain to be controlled. In the deformed case the corresponding affine defect or signed Λ is still part of the test.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-260.md",
+          "sha256": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b"
+        },
+        {
+          "path": "coordination/drafts/round-260-positive-visit-payment.md",
+          "sha256": "8e3f6db8606402443933de5860f28561ef05c887460a100d11edf737dfdc87d4"
+        },
+        {
+          "path": "research/gpt-independent-audit-259.md",
+          "sha256": "7ef358c362917a121f1b4a847a0b295a44f4b114cc1b06b486b4c3e0449201c3"
+        }
+      ]
+    },
+    {
+      "id": "cold-deformation-and-suffix",
+      "route": "Controlled slope and terminal changes",
+      "effect": "reformulated",
+      "before": "The warm mixed comparison keeps its true soft exterior and affords the R259 paid terminal slice only at its stated length and hypotheses.",
+      "after": "If the assigned binary slope is changed on S, the primal x_t stays genuine and e_t=|x_t| times the wrong-sign indicator supplies the extra affine source K e_t. The exact signed pairing F=Σ_I⟨e_t,L_tv⟩ stays on the same side as X_++X_−. If modifications are confined to receiver heights ≤R in absolute value, the price is O(T R √|S|); R=T^(1/4)/(G T √|S|) for nonempty S is subcritical, with G=log(2+T). The squared-mismatch block minimum and both switch costs require their stated actual schedule hypotheses. Adjacent strict flips incur the cold lag deficit 4|x_t(i)x_(t−1)(i)|. It controls jump products, not excursions passing through small heights. On an intact honest receiver with H≥cT^(1/4), the inherited cold late speed gives a subcritical temporal contribution on the last floor(T^(3/8)/G) charged times. With a separately normalized restricted hinge, discard receiver sites that are nonnegative at some time in a terminal slice of length L=o(√T). Their hinge norm is O(L T^(−1/4)); the retained terminal is strictly negative on the slice and its debit includes every original warm contribution on each retained site. Independently, any L=o(√T) time set can be paid for its whole restored row totals by O(√L) with fixed-terminal loss. The two terminal constructions and the whole-row payment have their distinct scopes. The threshold-aware hinge cut is independently verified at the same displacement price.",
+      "remaining": "An amplitude, block or suffix estimate does not pay the early and middle signed remainder. Check any deformation's actual F and remaining signed transport against all charges.",
+      "evidence": [
+        {
+          "path": "research/gpt-cold-binary-marking-260.md",
+          "sha256": "501080c809924b5ecf5349a904018f970643b349ca34d8d89312940947922fca"
+        },
+        {
+          "path": "research/gpt-independent-audit-260.md",
+          "sha256": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b"
+        },
+        {
+          "path": "coordination/roadmaps/delayed-window-terminal-occupation.md",
+          "sha256": "d171724cf5df060165bdd69b5abae79e6cb0f2a3e731381747c8f87f214aaaf7"
+        }
+      ]
+    },
+    {
+      "id": "cold-binary-universal-shortcuts",
+      "route": "Test of exact sign, orthogonality and debit domination",
+      "effect": "new_obstruction",
+      "before": "The mission tests whether genuine prime cold complementary masks and visit sparsity permit one-sided or exact simplifications.",
+      "after": "For η=1/200, exact-input outward intervals certify genuine positive-to-negative switches on the actual receiver at p=5077,6257,6673,10069. The actual propagated complementary pairing, second rectangle, the signed combination X_−+2J_c+2Q_c and the all-negative deformation defect furnish finite counterexamples to corresponding universal exact cancellation or one-sided-sign shortcuts in the cases recorded. At p=137 the exact receiver has no visit or switch, yet the signed main expression −B^c−D−C_v−X_+−2Q_c is strictly positive. This is a finite obstruction to exact nonpositive domination, with endpoints and other finite corrections tracked. The binary64 census through 12000 at η=.005 and .0001 has 707 eligible primes and 704 nonempty receivers at each threshold, and 13 and 23 with a positive visit or strict switch respectively. The observed duration and ranks are finite, and interval zero exclusions apply only to certified examples.",
+      "remaining": "A subcritical asymptotic signed bound on the actual charged expression remains open, including when V is empty.",
+      "evidence": [
+        {
+          "path": "research/gpt-cold-binary-marking-260.md",
+          "sha256": "501080c809924b5ecf5349a904018f970643b349ca34d8d89312940947922fca"
+        },
+        {
+          "path": "research/gpt-independent-audit-260.md",
+          "sha256": "fc56d9831e4001b1056a26b2065a80348f6299b24af7c780b4b8b87144dbd47b"
+        },
+        {
+          "path": "research/paley-260-cold-binary-marking-balls.jsonl",
+          "sha256": "ada40405a764296165f48833ee7ea6cb887165796ccf8f00f5369b1a420b5ed3"
+        }
+      ]
+    },
+    {
+      "id": "hard-mixed-response",
+      "route": "Stationary signed spectral window backup",
+      "effect": "unchanged",
+      "before": "The R250/R252 stationary tests suffice in their audited energy and spectral scopes.",
+      "after": "The audited stationary backup keeps its original statement.",
+      "remaining": "Prove its actual prime bound or the first charged tail before ordered Jacobi.",
+      "evidence": [
+        {
+          "path": "research/round-259-acceptance.json",
+          "sha256": "c38b186e177c6d82bff7a3cb6624a0ccd0473becb3f392c3e9b1925eada3fa45"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The verified binary transport and conditional payments leave cand:delayed-window-negative-tail open. Even in the exact empty-visit case an estimate of the actual surviving first rectangle with the full original signed prefix, threshold and warm occupation is still needed at scale o(T^(1/4)) at critical and growing cold energy.",
+  "next_calls": []
+}

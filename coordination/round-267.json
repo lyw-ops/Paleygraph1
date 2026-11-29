@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "round": 267,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22733-2191-7132-865b-3db344d6f283 retaining R267 and recording the authorized R268 proposal",
+  "sources": {
+    "baseline": {
+      "path": "research/round-266-acceptance.json",
+      "sha256": "d2930009ff1e85fc38a294d142b05c7711fd2fea8c166d6b8abaee8db659003a"
+    },
+    "current": {
+      "path": "research/round-267-acceptance.json",
+      "sha256": "08185db41fbf475f91a6fe3964279e8c71c36984d09982e688488ed7922cd729"
+    }
+  },
+  "changes": [
+    {
+      "id": "cold-schur-spectrum-price",
+      "route": "delayed-window-negative-tail",
+      "effect": "weakened",
+      "before": "R266 leaves the full signed correction through at most two discarded active directions.",
+      "after": "Use the genuine five columns, Gram projection D_g and correction projector J of R266. The actual exterior coefficients are x_E=JD_g Uᵀh′ and z_E=JD_g Uᵀv on E=ran(JD_g), with h′=h−(1−c_M)j, h=PM_bj, c_M=jᵀM_bj, α=jᵀv and M₀′ the signed binary h′ baseline. On D′=ran Γ⊖E of dimension at most two, D_eff=A_D−W_cᵀA_E^−1 W_c, H_D=Im D_eff=I+W_cᵀ(I+B_EE²)^−1W_c, K_D=H_D^−1/2 Re D_eff H_D^−1/2 and J_D=H_D^−1/2 W_cᵀA_E^−1. Then J_D J_D*=I−H_D^−1 and the Schur term is J_Dᵀ(K_D+iI)^−1J_D with bilinear transpose. For the actual weights t_κ=(J_Dx_E)ᵀΠ_κ(J_Dz_E), its signed score is mμΣ_κ(Re t_κ−κ Im t_κ)/(1+κ²). The combined omission of Re t_κ at |κ|>√b_* and the phase term at |κ|≤b_*^−1 or |κ|>b_* costs O(mμ/b_*)=O(T^(1/4)/G). This applies at both inherited choices (ρ,ρ₀,γ,b_*)=(T^−2 G^−2,T^−3 G^−4,T^(3/2)G²,T^(3/4)G) and (T^(−5/2)G^−2,T^(−7/2)G^−4,T^(3/2)G⁴,T^(7/8)G). The O(n^−1/2) marked summand of h′ on either exterior spectral test costs O(mμ/√n). The internal linear marked couplings remain. The original smooth weights, Gram exterior price, full B inverse-tail price and fixed-cut quadratic price remain in force.",
+      "remaining": "Control the retained terms jointly at the original signed debit.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-schur-annulus-267.md",
+          "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+        },
+        {
+          "path": "research/gpt-independent-audit-267.md",
+          "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+        }
+      ]
+    },
+    {
+      "id": "cold-centered-marked-pivot",
+      "route": "delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "The supplemental unreviewed calculation required s_c bounded away from zero and a condition on |r|.",
+      "after": "For the same physical mean at critical energy, set e=e₀, q=Pe, L_c=P(Q−D)P, R_c=(L_cQL_c−iρI)^−1 on j⊥, a_m=L_cQq, r=qᵀR_cq, w_a=qᵀR_ca_m, r_a=a_mᵀR_ca_m, ℓ=1−M_b(0), k₀=−1/n and A_m=1+ℓw_a. The verified two-by-two pivot has rows (A_m,ℓr) and (ℓ(r_a−k₀),A_m), and solves for qᵀRw and qᵀQLRw from (qᵀR_cw,a_mᵀR_cw). Let r_N=j_NᵀR₀j_N and r_B=j_BᵀR₀j_B on the actual binary negative and positive coordinate blocks, α_ρ=1−4r_N, s_c=|α_ρ|, D_*=r_Bα_ρ+r_N. The exact identity for r_a−k₀ is −iρ conj(r)−ρ²Re(r)/2+|ω|²/(2D_*)+i conj(α_ρ)ω²/(2ρ|D_*|²), with ω the bound marked overlap and |ω|²≤Re α_ρ≤s_c. The n^−1/2 cross terms cancel and the remaining n^−1 term cancels eᵀQe−k₀. For s_c≥c T^−1/6 with fixed c>0, the error relative to −iρ conj(r) is O(ρ/s_c²). The actual marked row resolvent norm squared is O(s_c^−2+[−Re r]_+), using Im(r_a)/ρ. The pivot determinant is bounded below by a constant times |A_m|²+ρ|r|² and μ=O(1). A conditional estimate on this centered row controls the same whole physical mean as the recentered formula, including its explicit constant internally. With s_c≥c T^−1/6 at critical energy and X=√ρ|r|, ψ(X)=X/(1+X²), the true multiplied mean obeys |M|≪G^−1[s_c^−3/2+s_c^−1/2 ψ(X)√([−Re r]_+)]. For the centered binary spectral measure ν_q at q, retain the signed real moment R_mid=∫_{L_-<|λ|<L_+} λ/(λ²+ρ²) dν_q with L_-=s_c T^(−5/2)G^−2 and L_+=T^−1/2/(s_c G). The zero pole contributes zero to that real moment, and the near-zero and outer spectral bands each cost O(T^(1/4)/√G) in the mean bound. All bands remain in the actual inverse and in X. Thus ψ(X)²[−R_mid]_+=o(s_c√T G²) suffices under the stated s_c premise to pay the mean. No small boundary overlap or separate bound on Im r is needed. These are conditional prime criteria, and the qualifying joint comparison still requires [A_c+Y_s−Z−E_v]_+=o(T^(1/4)) even after paying the mean.",
+      "remaining": "Prove the s_c and signed middle-moment premises on qualifying primes or instead bound the true joint expression.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-schur-annulus-267.md",
+          "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+        },
+        {
+          "path": "research/gpt-independent-audit-267.md",
+          "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+        }
+      ]
+    },
+    {
+      "id": "cold-schur-finite-mechanism",
+      "route": "delayed-window-negative-tail",
+      "effect": "evidence_only",
+      "before": "R266 verifies finite reversals under real matrix compression.",
+      "after": "At p=53 and 181 with generator 2, η=119/1000, strictly negative cold visits on the true support and the critical cut prescription, the active Schur complement has one mode with κ about 0.03163580 and 0.00859419. The Re t_κ contribution is positive and stays in the retained spectrum. The full Schur scores are about 1.69042239 and 1.23054994 against finite slack 1.17373808 and 1.13686389 with all signed remainders and activity. This explains the finite R266 compression reversals. The outward checks compare the same physical mean, marked pivot, both forms of the cancellation and genuine Schur score. They do not give any asymptotic prime sign or uniform payment. The independent outward replay rebuilds both true zero-start orbits, their two activity streams and the finite Schur slack. Each central binomial window contains every index at these T.",
+      "remaining": "Control the actual retained real numerator at growing primes.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-schur-annulus-267.md",
+          "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+        },
+        {
+          "path": "research/gpt-independent-audit-267.md",
+          "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+        },
+        {
+          "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+          "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+        }
+      ]
+    },
+    {
+      "id": "credited-terminal-tail",
+      "route": "delayed-window-negative-tail",
+      "effect": "unchanged",
+      "before": "Both energy branches remain open under the genuine signed ledger.",
+      "after": "Let S_ret be the genuine restricted signed Schur sum with the audited sector cut. The remaining critical test is S_ret ≤ Z+E_v−A_c−mμ(1−c_M)α−M₀′+mμ Im(x_Eᵀ A_E^−1 z_E)−Y_s+o(T^(1/4)). Preserve the true central spectrum and explicit recentering. Restore matching unpaid activity. Both E_b≍√T and √T≪E_b≤8T remain open, with the larger branch using its inherited radii and activity. Small energy follows from H≤√E_b. The ordinary prime Lovász theta limit remains open.",
+      "remaining": "On genuine primes with fixed η, critical energy, honest empty visits and the matching smooth activity payment, test the retained real-numerator term mμ Σ_{|κ|≤√b_*} Re t_κ/(1+κ²) jointly against the true central annulus and the slack in the full signed comparison. Keep the surviving phase term for b_*^−1<|κ|≤b_*, compressed diagonal, explicit constant, binary baseline, whole Z and signed E_v. A uniform bound at decision scale would settle this first-tail subclass. A positive normalized limsup of the full excess would violate it there. The centered marked spectral criterion is a sufficient route to bound the same whole mean. Hold without dispatch.",
+      "evidence": [
+        {
+          "path": "research/gpt-signed-schur-annulus-267.md",
+          "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+        },
+        {
+          "path": "research/gpt-independent-audit-267.md",
+          "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the retained real Schur numerator jointly with the genuine central annulus and the full signed debit.",
+  "next_calls": [
+    {
+      "id": "schur-positive-marked-band",
+      "priority": 1,
+      "change_id": "credited-terminal-tail",
+      "question": "For cand:delayed-window-negative-tail, can actual Paley arithmetic or orbit structure price a new part of the genuine retained near-zero real Schur spectrum jointly with the true central annulus?",
+      "why_now": "R267 pays specified outer Schur sectors and gives a conditional signed marked spectral moment. A positive-band formulation of the same mean may let an actual negative-mask compression pay a term or isolate a precise obstruction.",
+      "scope": "Fix η>0 through genuine primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), l=a+1, b=4T, s=3T, d=b−a, m=d−1 and I={l,…,b−1}. Maintain two actual zero-start orbits with unit mark, cold bulk floor zero and warm 1/(nT), true hinge and outgoing δ_b=x_(b+1)−x_b, full signed Z and E_v, and every unpaid activity on its matching receiver. First test E_b≍√T, honest empty visits, norm or matching smooth scalar payment. Keep original τ, ρ, ρ₀, Gram and normalized inverse cuts, actual central binomial sum, explicit recentered constant and surviving phase numerator. Keep the larger-energy obligation at its own radii. Assess the positive marked band and bound dependencies in this same study.",
+      "if_yes": "Give the precise genuine input, price, assumptions and remaining signed joint estimate at the original debit.",
+      "if_no": "Identify the concrete deletion that fails or the missing prime mechanism, separating exact identities, finite/model evidence, and asymptotic prime estimates.",
+      "if_inconclusive": "Record the strongest verified conditional criterion, the remaining joint test, and a ranked future test without dispatch.",
+      "inputs": [
+        {
+          "path": "research/round-267-acceptance.json",
+          "sha256": "08185db41fbf475f91a6fe3964279e8c71c36984d09982e688488ed7922cd729"
+        },
+        {
+          "path": "research/gpt-signed-schur-annulus-267.md",
+          "sha256": "262b0c313904b184351e84c349d6a7d6eff1944ec3b33750624b4e61a9453be0"
+        },
+        {
+          "path": "research/gpt-independent-audit-267.md",
+          "sha256": "8a7bd209a8d6568b6b33e2961f021aca77f481ee109fa63048de9a4e8a46273d"
+        },
+        {
+          "path": "research/paley-267-signed-schur-annulus-check.py",
+          "sha256": "a2c44681f094f96d3cebbeab1763efac196765a867f5e526fbdea2c9fefaf2b3"
+        },
+        {
+          "path": "research/paley-267-signed-schur-annulus-prime.jsonl",
+          "sha256": "ec4dbe519b416d7d9575082675077cf60673b06c042ee6d99e43e16412d2323b"
+        },
+        {
+          "path": "research/gpt-independent-audit-266.md",
+          "sha256": "da57826eebfa571f09824fc589e98b9520baa75205f6901094ee4218d077454b"
+        }
+      ]
+    }
+  ]
+}

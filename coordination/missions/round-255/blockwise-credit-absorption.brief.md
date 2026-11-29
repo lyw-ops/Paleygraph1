@@ -1,0 +1,5 @@
+# R255 research role
+
+Use the checked same-stem mission and the frozen pre-dispatch calculation coordination/drafts/round-255-blockwise-credit-absorption.md. Own only research/gpt-blockwise-credit-absorption-255.md and optional research/paley-255-blockwise-credit-absorption-*.py. Freeze final files and report their paths, SHA-256 and replay commands. The coordinator owns dispatch, assessment and audit files.
+
+Independently rederive the credit-weighted coordinate inequality, the averaged residue offset for the actual adjoint and the summed absolute sector-replacement error. Then attempt a prime-specific bound or diagnostic obstruction for the joint retained block expression. Test the same actual terminal witness, full original credit accounting and signed prefix. Distinguish the sufficiency of the block envelope from the equivalent original signed condition. Consider whether the extra sign choice can change the coupled estimate once the actual inside terms are paid. Include Walsh or a genuine arithmetic comparison at its correct scope. Leave every fixed threshold and the other original D2 conditions intact.

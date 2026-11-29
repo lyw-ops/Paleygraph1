@@ -1,0 +1,5 @@
+# R254 research role
+
+Read the checked same-stem mission and the coordinator calculation coordination/drafts/round-254-positive-floor-adjoint-transfer.md. Check the argument independently. Own only research/gpt-positive-floor-adjoint-credit-254.md and optional research/paley-254-positive-floor-adjoint-credit-*.py. Freeze the final files and return their paths and SHA-256. The coordinator owns dispatch, acceptance, and audits.
+
+First rederive the marked Abel identity and the receiver low-activation cutoff with counting units and the original D2 receiver. Then test the precise signed exterior estimate in the mission and identify what the genuine warm factor and its backward row add to the Paley character pairing. Quantify cancellation against the inside term if an isolated bound is too strong. Use the opposite representation or the true finite-field multiplier only where justified. The prefix is a signed term involving the actual start debit. Keep every fixed threshold and actual credit. Tests on finite samples, zero receivers, and square or Walsh controls have their stated scope.

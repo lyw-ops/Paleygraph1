@@ -1,0 +1,9 @@
+# R264 sole study and frozen supplemental input
+
+- coordination/drafts/round-264-real-pencil-binomial-cut.md (SHA-256 f3d8d3a16fd6d3d87e7a6f02046dbad97fafee86efc8847ab9ec17bfc3730e00)
+
+Independently verify the two-sided cut for the actual nonnormal A^T on the real centered space with S=PM_bP and Λ=(K−S)K(K−S), including the normalized T, m, τ and both endpoint Hilbert-space projections. Keep the power between the two projections. Check the finite-rank comparison with terminal binary sign blocks and its limits for actual weighted pairings. Preserve the R263 full signed debit, genuine E_v and all unpriced activity. Start with the exported honest empty-visit, genuinely paid-activity and critical-energy case. Explain exactly any broader all-visit or higher-energy implication. Genuine root slope, terminal ties, both floors and both starts are part of the original test.
+
+Select one primary discriminator within the export. Prefer genuine prime input that controls a part of the signed pairing or removes a hypothesis, or prove or exhibit a counterexample to a precise and consequential shortcut. The cut or a restatement of the same comparison is not a prime saving. Keep finite evidence and Walsh or other comparator scopes separate from a uniform prime assertion. The separate R263 positive-resolvent draft is pending and outside the bound source package. If relying on any corresponding claim, rederive it and label it separately for independent auditing. Rank one non-dispatched next test.
+
+You own only research/gpt-real-pencil-binomial-cut-264.md and research/paley-264-real-pencil-binomial-cut-* for code and replay data. Persist your report as you work. Verify UTF-8 and math delimiters, include a Verdict and exact replay commands, and give SHA-256 values for the complete report and all owned final artifacts. Finish all jobs. Preserve other work. Do not launch any other worker, contact anyone, commit, push, or start the Jacobi phase.

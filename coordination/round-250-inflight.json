@@ -1,0 +1,61 @@
+{
+  "round": 250,
+  "dispatch_status": "R250 two lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-249.json",
+    "sha256": "ff914168fa617e3fa84b5ef8d5dfb3f4826c4cd1a57d3b1c9a52b027f0eb6280"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-249-acceptance.json",
+    "sha256": "249d9e87ddb4f6ecab8dbe239f39becb0bd5a222b43813df31ab3f73a6430f10"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-250-before.json",
+    "sha256": "7bd19f2f1c8b06219116c6dd02b0a8e0fb0a09305c69dd5b4398d292e865794b"
+  },
+  "lanes": [
+    {
+      "call_id": "mixed-boundary-deficit",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-250/mixed-boundary-deficit.md",
+        "sha256": "efa75ae98f2db935481b82ca348d46d47ac42e97cc0988f2fcc82cceace23e0e"
+      },
+      "brief": {
+        "path": "coordination/missions/round-250/mixed-boundary-deficit.brief.md",
+        "sha256": "f2c6a184e3586546991d7192bcaf20fa7030c70aedc7e802759b8a766491e1be"
+      },
+      "output": "research/gpt-mixed-boundary-deficit-250.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r250_mixed_deficit",
+      "started_utc_epoch": 1795905860.013142,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "f15c7bc80ae0c8d8eac56c8f6fea9e58042fc9a51608bbe6e3e7b45499fc651f"
+    },
+    {
+      "call_id": "prime-mixed-boundary-saturation",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-250/prime-mixed-boundary-saturation.md",
+        "sha256": "fce06f05e09661ada130a514ec29ba4a7a1b1b1f16d22310268056ab36f18906"
+      },
+      "brief": {
+        "path": "coordination/missions/round-250/prime-mixed-boundary-saturation.brief.md",
+        "sha256": "278335b8a6229acf5c90fbea3145719138d14c3a0ce51b200b18ca38c32e20b0"
+      },
+      "output": "research/gpt-prime-mixed-boundary-saturation-250.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r250_prime_mixed",
+      "started_utc_epoch": 1795905860.013142,
+      "timestamp_scope": "first coordinator observation after both returned launches",
+      "result_sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-250.md",
+    "sha256": "18221a3257065401cd6f9cc8df63141d75daa9de95aa19c0694f971daedd7d00",
+    "recorded_utc_epoch": 1795906341.457654
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "round": 223,
+  "dispatch_status": "both lanes complete; independent scoped review passed; original estimate remains open",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-222.json",
+    "sha256": "4f8e1c1eebd28dedf5289906ad85d1a0034a5abe733caefa02d5ecccf069247e"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-222-acceptance.json",
+    "sha256": "1fcc32e74c310efc96be7b98fa538e9715867939892749ed4c68d318bbc083fa"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-223-before.json",
+    "sha256": "a29aca8f8e97f12c5e18c23dac8b1166c4b569f7e929cba96ecd140bbfa6b1e8"
+  },
+  "lanes": [
+    {
+      "call_id": "energy-cap-fast-vanishing",
+      "candidate_id": "cand:static-signed-defect",
+      "mission": {
+        "path": "coordination/missions/round-223/energy-cap-fast-vanishing.md",
+        "sha256": "d06df1b89c76f71374ed442f52a12957ec7393be264de01d9bccd1ee43973438"
+      },
+      "brief": {
+        "path": "coordination/missions/round-223/energy-cap-fast-vanishing.brief.md",
+        "sha256": "b98bcb47b67f500de6f1282bc5b2461eb58b3bdd2d84aaa0705aa256aa1f0ad7"
+      },
+      "provider": "Codex GPT",
+      "output": "research/gpt-fast-vanishing-energy-223.md",
+      "status": "research complete; core deductions passed isolated mathematical review",
+      "execution": "/root/r223_energy_cap",
+      "started_utc_epoch": 1795890885.723736,
+      "timestamp_scope": "first coordinator record after both returned launches; exact tool times were not exposed",
+      "research_note": {
+        "path": "research/gpt-fast-vanishing-energy-223.md",
+        "sha256": "c3c0a9416cd822f255ad2e39fdf66b7b189ea0f62a2c04dd8310ea8a326cc987"
+      }
+    },
+    {
+      "call_id": "actual-low-donor-cancellation",
+      "candidate_id": "cand:static-signed-defect",
+      "mission": {
+        "path": "coordination/missions/round-223/actual-low-donor-cancellation.md",
+        "sha256": "1e08264cc8a6ed4e0bc574b480576080ea679197c8723ebb05d2a1803f6914e9"
+      },
+      "brief": {
+        "path": "coordination/missions/round-223/actual-low-donor-cancellation.brief.md",
+        "sha256": "1862b5017f3808740727a944efe658cca37b7441ec7c91939b3d07fa10358926"
+      },
+      "provider": "Codex GPT",
+      "output": "research/gpt-actual-low-donors-223.md",
+      "status": "research complete; core deductions passed isolated mathematical review",
+      "execution": "/root/r223_low_donors",
+      "started_utc_epoch": 1795890885.723736,
+      "timestamp_scope": "first coordinator record after both returned launches; exact tool times were not exposed",
+      "research_note": {
+        "path": "research/gpt-actual-low-donors-223.md",
+        "sha256": "5f07feebdf712abce08924ae9d4824c08109eb30ee1cf7a322b851e9b3483dc4"
+      }
+    }
+  ],
+  "independent_review": {
+    "reviewer_task": "/root/r222_independent_review",
+    "scope": "R223 two frozen reports; no author context. Core mathematical deductions only; no numerical replay needed.",
+    "audit": {
+      "path": "research/gpt-independent-audit-223.md",
+      "sha256": "fe2643c9f41adf91d896d0c1bf1e1940f336c23e533732c12d038c8792d8dbe4"
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-223-after.json",
+    "sha256": "4b3e9c6efcf04ceadfca1846cef050ca90aa70112625bb4b8756ef98650dca94"
+  }
+}

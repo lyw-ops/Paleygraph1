@@ -1,0 +1,47 @@
+{
+  "round": 247,
+  "accepted_at_utc": "2026-11-28T22:23:44.569064+00:00",
+  "previous": "research/round-246-acceptance.json",
+  "previous_sha256": "791894bcd157ef5ad45a06f03fb971359087f88dff4875b24e373815bb07a3f2",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-246.json",
+    "sha256": "5ded88d3998a63341b7dd50123d34bfff418f4bc97704084f2427aaca16fd1d3"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following separate independent read-only reviews. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-finite-secant-root-reduction-247.md": "9fee9888551fb1fc5871c098c4872be357b3dceabcf0684ac4cb214f4a5c487d",
+    "research/gpt-secant-root-prime-estimate-247.md": "4027401858569585203d08053a3354607c7dea2afea723dc40864f5b6bf2f973",
+    "research/gpt-independent-audit-247.md": "41b6d388376232e5a48547537f7401500f14b70ef2cd1c4b0eb58e5d985a07b1",
+    "coordination/round-247-inflight.json": "5bd36d64f01edce905650d6165c3002e63a88c7d19cffaa53f2f7834bcfe68bb",
+    "coordination/shared-obligations/round-247-after.json": "4a2bcdbef378b2b73a198384a95aa81f7f71c4610d98c288f833468420deff5c",
+    "research/gpt-balanced-scalar-residual-246.md": "eb5478e4e09306fcaad5bdb17c778fd227442455540be4adef2776c322345d06",
+    "research/gpt-two-width-scalar-prime-bound-246.md": "96ce6f000b008ac1fae958e3557573499498243da0fcf56933eedd743ba3d5b5",
+    "research/gpt-moving-width-mass-growth-232.md": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf",
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39",
+    "research/gpt-adaptive-paired-damping-234.md": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67",
+    "research/gpt-paired-ridge-signed-term-236.md": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4",
+    "research/gpt-smoothed-high-sign-drift-236.md": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59",
+    "research/gpt-actual-opposite-leakage-226.md": "77f74aaea50a9a0d576be60cc8fe196d1684e29b9e0f6d5a77cb7b2216d4c073",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+  },
+  "proof_scope": [
+    "For actual widths s<t in I and fixed positive stationary floor, the exact secant D=(w_t+w_s)/(u_t+u_s) gives the positive metric ||Δw||_W²=||Δw||²+8 L/r_*, comparable to h times the normalized scalar increment. The two stationary rows share a common coordinatewise forcing with squared dual-defect budget 4ω_i+2ℓ_i. On h≤1/256 the bulk part is absorbed with the stated constants and remaining floor error.",
+    "At τ=o(T^(−3/2)), including τ=T^(−2), the actual normalized scalar o(T^(−1/2)) increment is equivalent to the weighted rooted double inverse condition on a fixed sufficiently fine partition. Separately the counting squared norm of a single actual secant root inverse is o(√T) on a fixed short edge exactly when the actual zero-floor endpoint energy is o(√T), for τ=o(T^(−1/2)). Both conditions suffice for the original first credited tail.",
+    "For the actual centered symmetric secant pencil A=K−δ_s P D P, the positive anticommutator controls W and the rooted form. The LKL energy identity and signed dyadic separation give the weighted bound (3) for arbitrary centered inputs including actual truncated roots.",
+    "The squared weighted double inverse can discard rooted input at |A|≥r_*^(1/4−ε). A remaining low rooted spectral-mass bound O(u^(5/2+η)) would suffice. The counting single inverse can discard |A|≥r_*^(1/2−ε), and its direct sufficient near-zero mass exponent is 3/2+η. The unconditional general centered bound is only O(u).",
+    "The exact low-projector pairing (6) gives the signed actual Paley root-column criterion and effective-support bound (7), with the single inverse support scale of order √n at the gap. The weighted signed cancellation and stronger rooted-mass estimates are unproved.",
+    "Both reviewed reports use analytical arguments without numerical evidence. The original R220 orbit, every fixed η, a=floor(√T), b=4T, and floor 1/T remain unchanged."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The actual Paley signed low-probe bound and prime-uniform single or double root estimates remain open. The exact secant transfer is not their proof.",
+    "The actual first credited tail o(n^(7/6)) in unscaled counting units, the subsequent ordered nonzero-frequency Jacobi pairing and ordinary theta limit remain open. Ordered pairing has not begun."
+  ],
+  "main_ranked_closeout": [
+    "Test the endpoint hard signed pencil and its exact two-dimensional defect correction to squared positive sector compressions. Extract the marked Schur scalar at a spectral regularization of the natural gap and establish its relation to the original tail.",
+    "Seek the prime-uniform marked Schur lower bound or a substantive signed root-column gain for its true hard low eigenspace. Use the actual hard stationarity and the true physical sign masks."
+  ]
+}

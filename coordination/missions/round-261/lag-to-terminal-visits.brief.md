@@ -1,0 +1,13 @@
+# R261 sole study role and frozen candidate inputs
+
+- coordination/drafts/round-261-lag-to-terminal-visits.md (SHA-256 ae35bedc3b9f9c4991580c4560ab92c58a29fbdbc2e2d2487130128960b5e220)
+- coordination/drafts/round-260-small-positive-receiver.md (SHA-256 319b7bf1945643670a9acc7d81f3576607c7e2246f59db296c243cea9a0982d9)
+- coordination/drafts/round-260-positive-visit-cover.md (SHA-256 d83717b96e646833ae815e5983593660df3c4102cabc594934fd4dbf7645d56d)
+
+The three drafts are unreviewed candidate mathematics. The R261 lag-to-terminal file supplies the primary test. The two R260 drafts are optional refinements, to be used only after independently checking all constants, assumptions, exact operator or character-sum input, branch conditions and dependencies. Identify what you actually used. Use one focused mathematical investigation.
+
+Independently check the complete lag loss and its time endpoints, including x_(b+1) if needed. Test the actual terminal-negative restriction and omitted charge on the same map. Check weights g_i+θ, weak and strong visit budgets, exact-zero masks, and what a proposed comparison costs after summing blocks or selecting lags. Seek a new prime-specific signed bound or a precise quantitative obstruction. A crude O(j) lag budget and a finite sparse history do not settle either energy branch. Keep the signed first opposite-phase transport and the complete prefix, threshold and warm occupation as the principal test, even after all positive visits are paid or on an empty-visit receiver. Check any proposed link between the forward lag loss and that actual backward signed pairing. Cite the verified p=137 exact-domination obstruction at its finite scope. If using comparison models, state the actual class and why it tests the proposed mechanism without claiming it supplies a prime counterexample.
+
+Use genuine prime diagnostics or rigorous enclosures if they decide a concrete inequality or reveal a specific obstruction. Preserve and state the time, site and energy scaling. Separate rigorous proof, conditional bounds, model obstructions and finite inputs. Rank one resulting mathematical discriminator and state how its outcomes would change the plan. Do not start it.
+
+You own only research/gpt-lag-to-terminal-visits-261.md and research/paley-261-lag-to-terminal-visits-* for code and reproducible data. Persist the report as you work, verify its Markdown and math delimiters, and end it with a Verdict and precise commands. Return exact final SHA-256 values for the report and all owned artifacts. Finish all jobs. Leave existing sources intact and do not start another research session, Jacobi, commit, push, or contact anyone externally.

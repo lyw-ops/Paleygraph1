@@ -1,0 +1,61 @@
+{
+  "round": 236,
+  "dispatch_status": "R236 both research lanes completed and separately reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-235.json",
+    "sha256": "39545d3a4e7d23162ffee99accd6b416f0aecc55a792edba9a1afd7e952030e5"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-235-acceptance.json",
+    "sha256": "fed6380d6d7883d9726a65ced1d6b70b0b10b069b40797b371ed342ad20c62c6"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-236-before.json",
+    "sha256": "931d8f485f5fc1141beb2cdf9868f5f95c4d0671c65892af888b8485096f7e17"
+  },
+  "lanes": [
+    {
+      "call_id": "paired-ridge-signed-term",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-236/paired-ridge-signed-term.md",
+        "sha256": "4c872b11264680c197cc52c58b377e669f458ae077271773744f923059605241"
+      },
+      "brief": {
+        "path": "coordination/missions/round-236/paired-ridge-signed-term.brief.md",
+        "sha256": "a62c113f746956c74f203ffd29f8104a869142e68007f77a83ddb48a5b7211c7"
+      },
+      "output": "research/gpt-paired-ridge-signed-term-236.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r236_paired_ridge",
+      "started_utc_epoch": 1795897961.443223,
+      "timestamp_scope": "first saved coordinator observation after returned launches",
+      "result_sha256": "6f74333426ac03a0e81450a359d276ddf75caeb508cb536f007d3f6698ade6c4"
+    },
+    {
+      "call_id": "smoothed-high-sign-drift",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-236/smoothed-high-sign-drift.md",
+        "sha256": "f66cbe1007d9a971759949e03db3d0f2bffad106c99cc5f63961085c9941ce1b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-236/smoothed-high-sign-drift.brief.md",
+        "sha256": "959396dcf0bdcb1271f2653875fc3e7ece1fd3152819ca4cbd409364e4f3146d"
+      },
+      "output": "research/gpt-smoothed-high-sign-drift-236.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r236_high_drift",
+      "started_utc_epoch": 1795897961.4432251,
+      "timestamp_scope": "first saved coordinator observation after returned launches",
+      "result_sha256": "10a784f21398fce58a5f384ffba369b8ddc72cddb805f1745386fceec9944b59"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-236.md",
+    "sha256": "7074271b7f9306859550e03fd5f00266babd486551965e93c8b5eafa72dc2ba6",
+    "recorded_utc_epoch": 1795898640.2272608
+  }
+}

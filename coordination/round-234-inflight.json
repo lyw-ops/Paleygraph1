@@ -1,0 +1,43 @@
+{
+  "round": 234,
+  "dispatch_status": "R234 adaptive paired damping research completed and reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-233.json",
+    "sha256": "3b792001513cc72f0932e9418c5b31519287fc441d31ba20c60bf298be4c8f73"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-233-acceptance.json",
+    "sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-234-before.json",
+    "sha256": "7d6e71114e4b0ade0ce682002330e2b75eeb0d715855fd84a66b4bfd0892c192"
+  },
+  "lanes": [
+    {
+      "call_id": "adaptive-paired-damping",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-234/adaptive-paired-damping.md",
+        "sha256": "74346b7a5a67ac37d6a55044d15567e30166b0427a77e1e4dcdcc27bbc3aaea4"
+      },
+      "brief": {
+        "path": "coordination/missions/round-234/adaptive-paired-damping.brief.md",
+        "sha256": "d15be335d51d952f2f831aa777b4bb19fd7da98a169a9dfe440bd899fb0c2ac9"
+      },
+      "output": "research/gpt-adaptive-paired-damping-234.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r234_adaptive_damping",
+      "started_utc_epoch": 1795896864.008034,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-234.md",
+    "sha256": "4072e4c72491f694944529eda7753fe1fa5f7894ceafb802a0dca2bc500b2c16",
+    "recorded_utc_epoch": 1795897382.577588
+  }
+}

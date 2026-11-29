@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "round": 223,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 (agent assessment)",
+  "sources": {
+    "baseline": {
+      "path": "research/round-222-acceptance.json",
+      "sha256": "1fcc32e74c310efc96be7b98fa538e9715867939892749ed4c68d318bbc083fa"
+    },
+    "current": {
+      "path": "research/round-223-acceptance.json",
+      "sha256": "d0c2e4e246ad44140ec08a0b02c8acfb4c3e3c35468e8e13caacd80e2a31eec3"
+    }
+  },
+  "changes": [
+    {
+      "id": "direct-static-defect",
+      "route": "Fast-vanishing obstruction in actual contact bands",
+      "effect": "reformulated",
+      "before": "R222 identified E_d=O(T) as the weaker cap controlling the fast-vanishing regime.",
+      "after": "R223 showed any E_d/T→∞ subsequence forces a deterministic signed four-cycle contribution ≥1−o(1) on even bands of size o(n^(2/3)), after allowed deletions. Random masks at that size have vanishing expectation but cannot replace actual bands.",
+      "remaining": "At eligible primes p≡1 mod 4, n=(p−1)/2, T=ceil(n^(1/3)), actual uncapped endpoints and real even counting rows, the static sufficient criterion still requires E_{p,σ}(d)=o(n^(1/6)) for every fixed d>0 and both signs. R224 only targets the distinct weaker scale E_d=O_d(T). For the actual even band A retained by the R223 truncation when E_d/T→∞, prove a strict upper bound below 1 for the admissible signed four-cycle sum, or a sufficient upper bound on the unnormalized Frobenius mass of off-diagonal entries of (K_A)^2. The diagonal contribution is O(|A|³/n²)=o(1) and already harmless. Any sparse relation deletion must preserve the R223 degree and congruence hypotheses.",
+      "evidence": [
+        {
+          "path": "research/gpt-fast-vanishing-energy-223.md",
+          "sha256": "c3c0a9416cd822f255ad2e39fdf66b7b189ea0f62a2c04dd8310ea8a326cc987"
+        },
+        {
+          "path": "research/gpt-independent-audit-223.md",
+          "sha256": "fe2643c9f41adf91d896d0c1bf1e1940f336c23e533732c12d038c8792d8dbe4"
+        }
+      ]
+    },
+    {
+      "id": "low-early-donors",
+      "route": "High-mask actual earlier positive bulk",
+      "effect": "weakened",
+      "before": "R222 required an earlier-row signed low-donor cancellation on a high one-sign mask.",
+      "after": "R223 proved opposite and same-sign bulk half-values in RMS, and quantified the compulsory early defect drop.",
+      "remaining": "A fixed downward deviation on a positive fraction of the genuine receivers at one earlier offset is sufficient to exclude this high-mask regime. No new assignment without a plausible arithmetic input; this is not the whole static criterion.",
+      "evidence": [
+        {
+          "path": "research/gpt-actual-low-donors-223.md",
+          "sha256": "5f07feebdf712abce08924ae9d4824c08109eb30ee1cf7a322b851e9b3483dc4"
+        },
+        {
+          "path": "research/gpt-independent-audit-223.md",
+          "sha256": "fe2643c9f41adf91d896d0c1bf1e1940f336c23e533732c12d038c8792d8dbe4"
+        }
+      ]
+    },
+    {
+      "id": "prime-theta",
+      "route": "First credited tail and second ordered estimate",
+      "effect": "unchanged",
+      "before": "First window estimate open; nonzero-frequency Jacobi pairing waits.",
+      "after": "First window estimate open; nonzero-frequency Jacobi pairing waits.",
+      "remaining": "At every fixed η>0, eligible primes, a=floor(√T), b=4T, floor 1/T, prove the unscaled squared credited tail o(n^(7/6)), retaining the actual credit. Only then advance to the second estimate.",
+      "evidence": [
+        {
+          "path": "research/round-223-acceptance.json",
+          "sha256": "d0c2e4e246ad44140ec08a0b02c8acfb4c3e3c35468e8e13caacd80e2a31eec3"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The genuine masked two-step transfer is a specific new arithmetic test. Keep the donor branch on record rather than issuing a duplicate with no new input.",
+  "next_calls": [
+    {
+      "id": "masked-two-step",
+      "priority": 1,
+      "change_id": "direct-static-defect",
+      "question": "On the actual R223 contact band, analyze the normalized two-step transfer (K_A²)_{ij}=∑_{k∈A}K_{ik}K_{kj} at distinct i,j. Does the signed four-cycle admit a strict upper bound below 1? Try to separate a genuinely restricted arithmetic estimate (such as the contribution of off-diagonal pairs above a multiple of √|A|/n) from anything false for general even sets.",
+      "why_now": "The diagonal and short affine relations have already been paid. Since |A|³/n²=o(1), an off-diagonal pointwise O(√|A|/n) estimate would suffice but may be unrealistically strong. Bound the exceptional energy or provide a precise obstruction; do not repeat the random comparison.",
+      "scope": "cand:static-signed-defect. Use the genuine even band, eligible prime kernel, exact endpoint, fixed positive offset and original counting norms. Preserve both signs and do not assert that E=O(T) proves S⁻. No pairing on the second ordered Jacobi estimate.",
+      "if_yes": "Audit and pass the bound through the R223 necessary four-cycle condition, excluding only E_d/T→∞.",
+      "if_no": "Distinguish arbitrary mask counterexamples from actual contact bands. Only an eligible unbounded-prime counterexample for the genuine band refutes the specific test.",
+      "if_inconclusive": "Return the strongest justified off-diagonal split or obstruction and one precise input for the exceptional-pair mass.",
+      "inputs": [
+        {
+          "path": "research/gpt-fast-vanishing-energy-223.md",
+          "sha256": "c3c0a9416cd822f255ad2e39fdf66b7b189ea0f62a2c04dd8310ea8a326cc987"
+        },
+        {
+          "path": "research/gpt-independent-audit-223.md",
+          "sha256": "fe2643c9f41adf91d896d0c1bf1e1940f336c23e533732c12d038c8792d8dbe4"
+        }
+      ]
+    }
+  ]
+}

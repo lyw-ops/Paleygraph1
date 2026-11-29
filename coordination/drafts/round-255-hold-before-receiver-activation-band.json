@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "round": 255,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a225d7-d8a5-7f21-9d1d-12a05a30acd4, scoped agent assessment after independent audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-254-acceptance.json",
+      "sha256": "73da93452c5090f37178931f378613f7729c41749c95fe05541ef649b629bb5c"
+    },
+    "current": {
+      "path": "research/round-255-acceptance.json",
+      "sha256": "417cc2d1860fb83596302ccfd8a34a9e16a48421be495fea1c1dd8851cac52db"
+    }
+  },
+  "changes": [
+    {
+      "id": "credited-terminal-tail",
+      "route": "First delayed-window negative tail with actual positive credit",
+      "effect": "unchanged",
+      "before": "R254 gives the coupled single-sign warm adjoint with the full credit, signed prefix and every fixed threshold on the original D2 time window and floors.",
+      "after": "R255 permits arbitrary signs on observation-selected blocks of length at most L=ceil(T^(1/3)) with subcritical summed error. The fully charged form gives the same D2 requirement.",
+      "remaining": "cand:delayed-window-negative-tail remains open for every fixed η>0 as p≡1 (mod 4) runs over primes. With n=(p−1)/2, T=ceil(n^(1/3)), a=floor(√T), b=4T, d=b−a and positive floor 1/T, R220 D2 requires Σ_{i≠0}(x_i−C_i−ηd)_+²=o(n^(7/6)), where x_i=(-y_b^0(i))_+, y_t^0=√n z_t^0 is the true zero-floor trajectory, and C_i=|y_a^0(i)|+Σ_{a<t<b}√n A_{+,t}^{1/T}(i) is the original credit. This is equivalent to the o(√n) tail in the original scaled spectrum.",
+      "evidence": [
+        {
+          "path": "research/gpt-blockwise-credit-absorption-255.md",
+          "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+        },
+        {
+          "path": "research/gpt-independent-audit-255.md",
+          "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+        },
+        {
+          "path": "research/gpt-isolated-audit-220.md",
+          "sha256": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58"
+        }
+      ]
+    },
+    {
+      "id": "blockwise-credit-absorption",
+      "route": "Inside terms paired with their genuine half-credit",
+      "effect": "reformulated",
+      "before": "R254 pays for low activations in the signed inside alone; the larger inside and genuine credit stay coupled.",
+      "after": "R255 pays for each covered inside term together with its half-charge using the shared observation budget. At M=T^(1/5) the ordinary and tight optimized retained tests are D2 plus U_*=o(T^(1/4)) for the minimum adaptive discarded charge. The constant-sign excess is the stated difference of absolute values. Optimized joint residual remains critical on the genuine Walsh control.",
+      "remaining": "The signed remaining test on primes requires the actual prefix, threshold, all unspent credit and both masks in the selected sector. The retained criterion also needs subcritical discarded charge. The fully charged equivalent test carries no U_* hypothesis.",
+      "evidence": [
+        {
+          "path": "research/gpt-blockwise-credit-absorption-255.md",
+          "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+        },
+        {
+          "path": "research/gpt-independent-audit-255.md",
+          "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+        },
+        {
+          "path": "coordination/drafts/round-255-blockwise-credit-absorption.md",
+          "sha256": "912ab3d6d222794a092ac4e50279ae292d4620213ef9282a752e1fd685533c40"
+        }
+      ]
+    },
+    {
+      "id": "charged-prime-fourier",
+      "route": "Additive frequency deletion for the retained signed prime test",
+      "effect": "weakened",
+      "before": "R254 pays for selected details of the exterior signed pairing and leaves the genuine coupled prime problem.",
+      "after": "R255 pays for any floor(T^(5/4)/log(2+T)) additive modes per block of the combined actual row and retained charge using the stated norm and mass. A charge-weighted translate of a pattern of floor(√p/log(2+p)) modes is a separate subcritical deletion of its signed sum. The physical identity charge is retained.",
+      "remaining": "A lower bound for the signed complementary pairs with actual B and retained credit remains open. Generic completion of affine samples in the unlaunched follow-up leaves the original zero translate.",
+      "evidence": [
+        {
+          "path": "research/gpt-blockwise-credit-absorption-255.md",
+          "sha256": "133aea06f95b188a08d2538f01669d91b1ff71bdde3e517ae1c897216b6493ff"
+        },
+        {
+          "path": "research/gpt-independent-audit-255.md",
+          "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+        },
+        {
+          "path": "research/gpt-delayed-window-tail-prime-input-218.md",
+          "sha256": "8fd3dc4f07133500faa46fe5d5d647ee0ebef6131ab8cd169f98a597b94d833f"
+        }
+      ]
+    },
+    {
+      "id": "high-weight-plus-cutoff",
+      "route": "Truncated receiver and larger plus inside cutoff",
+      "effect": "weakened",
+      "before": "R254 has an absolute weak-activation cutoff at T^(1/8)/√(nT) for either representation. The scoped post-dispatch calculation tries a plus payment using the actual assigned half-charge.",
+      "after": "For fixed δ>0 truncating v at T^(−1−δ) keeps H‖v′‖² with a relative O_η(T^(−2δ)) loss. A qualifying plus site controlled throughout its block at activation T^(−7/4−2δ) can drop the signed pair together with its real half-charge at total cost O(T^(1/4−δ)log²(2+T)). The activation threshold is larger on those sites when δ<1/16.",
+      "remaining": "The retained masks, adjoint for the chosen terminal, remaining credit and original coupled prime bound are still required. This payment gives no bound on discarded charge.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-255.md",
+          "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+        },
+        {
+          "path": "coordination/drafts/round-255-high-weight-plus-cutoff-supplement.md",
+          "sha256": "acf4646a1ff41ea45e8bf7ea64ca6a94473c83ff19ca0b3341abf1037ea82909"
+        },
+        {
+          "path": "research/gpt-independent-audit-254.md",
+          "sha256": "a40f1eabe72c9efb471b667cd88c4f447ca935074c91a00c908d022eec322c83"
+        }
+      ]
+    },
+    {
+      "id": "hard-mixed-response",
+      "route": "Actual zero-floor endpoint and signed spectral window",
+      "effect": "unchanged",
+      "before": "R250 actual two-sided window, equivalent to R252 fixed-bias measurement, supplies a sufficient endpoint energy condition.",
+      "after": "The stationary criterion keeps its original strength after R255.",
+      "remaining": "cand:signed-mixed-boundary-saturation remains open. For p≡1 (mod 4) prime, n=(p−1)/2, T=ceil(n^(1/3)), r=(4T+1)^−1, fixed 0<θ<1/2 and β>0, the actual R250 pairing |⟨KDj,D Π(A²+γ²I)^−1 PDj⟩| must be o(r^(−1/2)), with Π=1_{γ+r^(3/2+β)<|A|≤r^(1/2−θ)}. Equivalently E=o(√T). This suffices for the first tail. Ordered Jacobi pairing follows only after that first estimate.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-mixed-boundary-saturation-250.md",
+          "sha256": "76264127ef853c053b3e0d2e2e7d383e2ac555ecb173c523e895dbbb6f277bf5"
+        },
+        {
+          "path": "research/gpt-uniform-mean-forcing-transfer-252.md",
+          "sha256": "b807d2de900b13cf130829ac8f841e3e6c9c778a6c6d82030e1239c7796c62c0"
+        },
+        {
+          "path": "research/gpt-independent-audit-255.md",
+          "sha256": "ef3d19bc5e28d55cfb8aa427ab5d8f5f6b137f61babfe815e7f11ce6b2804e98"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independent audit found no distinct quantitative mechanism for the surviving prime pairs or discarded charge. The separate affine-sampling proposal has a reported finite covariance check, but the completion leaves the original zero translate with coefficient one. Hold until a specific estimate can address that contribution or another genuine Paley bound. Keep the R250/R252 sufficient backup and the later Jacobi phase pending.",
+  "next_calls": []
+}

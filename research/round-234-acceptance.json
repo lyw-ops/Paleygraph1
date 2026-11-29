@@ -1,0 +1,39 @@
+{
+  "round": 234,
+  "accepted_at_utc": "2026-11-28T20:23:24.395189+00:00",
+  "previous": "research/round-233-acceptance.json",
+  "previous_sha256": "eedc1b344d13b8ffd203810b051411b2815c387dee34661bf8db223cc34c4ba5",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-233.json",
+    "sha256": "3b792001513cc72f0932e9418c5b31519287fc441d31ba20c60bf298be4c8f73"
+  },
+  "goal_status": "active",
+  "target_status": "open",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "acceptance_authority": "Scoped mathematical agent assessment by Codex coordinator 01a22356-233f-7d12-91e2-3072692d62b3 following independent read-only mathematical review. No human acceptance or formal certification is recorded.",
+  "proof_and_code_sha256": {
+    "research/gpt-adaptive-paired-damping-234.md": "5dd9c438d30148ab1ea90aac1bf05158df0db3a013d27f3210bb6f0a2f289c67",
+    "research/gpt-independent-audit-234.md": "4072e4c72491f694944529eda7753fe1fa5f7894ceafb802a0dca2bc500b2c16",
+    "coordination/round-234-inflight.json": "844967b31374541ac923adef2d2e6810ae723544489db3dd9321c65f11370800",
+    "coordination/shared-obligations/round-234-after.json": "5447f15e0cf95f33aaf17b9b9d4cd04b3dcdc3c7a9bc5f547760f6484ba187c0",
+    "coordination/roadmaps/delayed-window-stationary-root.md": "144140bcb4e7f4926558c37b16369332e022d9fe6e586504e7556e04726a33b6",
+    "coordination/roadmaps/delayed-window-paired-root-observation.md": "befc5ea6af6b89414c701613f59694f9b51194749fa72d884d6385e86dc4423b",
+    "coordination/roadmaps/delayed-window-root-band.md": "dfbe553d18b713bc43781d7dd3a0a4064f3f01c57549060f031116d885f44d30",
+    "coordination/roadmaps/delayed-window-intermediate-root.md": "ef6fe4c992178c711098fe230b3f8ec62288b50620f4f739155ea09e298cb33a",
+    "research/gpt-moving-width-mass-growth-232.md": "3e08f033cb1fcc205210900e2010822e38ed2e6bd42e1386928b9b0dcd1cd5cf",
+    "research/gpt-positive-floor-root-drift-233.md": "c0aac94298f8c4e963b0c12f414853eea21b6d911b9415216d837a40ad237b39"
+  },
+  "proof_scope": [
+    "For the two actual masks at t_* and E=||w||² throughout E=O(T), the paired constant fit gives ||P_s w||≤√((ρ/α)x_s)+c_s√D_s with x_++x_-=E, while κ Z_s≥x_(−s)/c_s²−1/4. The rank-one denominator is bounded below by g², canceled by the fit numerator.",
+    "With B=min_s ||P_s w||², D_max=max_s D_s and D_prod=D_+D_−, orthogonality of the actual rooted observation vectors at the original width gives B≲1+D_max+min{(h^(−2)D_max)^(1/3),(h^(−4)D_prod)^(1/5)}. The stronger height-weighted and energy-sensitive inequalities hold on the stated large-B branch. The adaptive-width proof remains a separate weaker constant version.",
+    "The coordinate and Fourier signed energies agree up to O(1). For either R233 positive-floor drift L_τ at logarithmic separation 1/8, the unconditional deterministic cap is E≲B+T|L_τ|+Tτ.",
+    "Either D_max=o(T^−1/2), or D_max=o(√T) with D_prod=o(T^−3/2), together with the specified R233 drift estimate, suffices for the original first credited tail. The positive floor is τ=o(T^−1/2), or τ=ε/√T with the stated ordered double limit. No preliminary E=O(√T) hypothesis is used. No finite numerical evidence is used in R234."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Neither the prime-uniform damping test nor the prime-uniform root drift is proved. The actual first credited tail and ordinary theta remain open. Ordered nonzero-frequency Jacobi pairing has not started."
+  ],
+  "main_ranked_closeout": [
+    "Study the paired rooted observation across actual logarithmic widths. Keep the root and constant ridge fits together so changes of a bulk sign at zero can cancel exactly.",
+    "Check whether an interval damping budget can replace the pointwise bound in the drift test. Quantify the separate unresolved derivative or arithmetic contribution."
+  ]
+}

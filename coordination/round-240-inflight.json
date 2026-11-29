@@ -1,0 +1,43 @@
+{
+  "round": 240,
+  "dispatch_status": "R240 bottom-scale compensation completed and independently reviewed",
+  "coordinator_chat": "01a22356-233f-7d12-91e2-3072692d62b3",
+  "coordinator": {
+    "path": "coordination/round-239.json",
+    "sha256": "ea05b934265973ad66f7c4c6ab1d0093f04ec1901b226338003921d5c069181c"
+  },
+  "accepted_checkpoint": {
+    "path": "research/round-239-acceptance.json",
+    "sha256": "c718f3fd7937758070982493c64b934b4dadb9c58289ca29ed79b49c90c7c7d3"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-240-before.json",
+    "sha256": "be5e361a00b5238a2a5f04ce1ee68516ee9c42a44afbea9416867bcdf7f28b89"
+  },
+  "lanes": [
+    {
+      "call_id": "bottom-scale-top-compensation",
+      "provider": "Codex GPT",
+      "mission": {
+        "path": "coordination/missions/round-240/bottom-scale-top-compensation.md",
+        "sha256": "e755a3994b674f25f5d60cf011ba659d6098f5959476132574f6b06698d8cb5d"
+      },
+      "brief": {
+        "path": "coordination/missions/round-240/bottom-scale-top-compensation.brief.md",
+        "sha256": "88cef392162be6a02151d14ef34714e96f3417ccf5f83fffa299745270226a2e"
+      },
+      "output": "research/gpt-bottom-scale-top-compensation-240.md",
+      "status": "completed and independently reviewed",
+      "execution": "/root/r240_bottom_scale_compensation",
+      "started_utc_epoch": 1795900219.0541399,
+      "timestamp_scope": "first coordinator observation after returned launch",
+      "result_sha256": "e9cddcff257e86ed051e3393abcecd8e15f9942b4fd56db3bc425822a5e8187e"
+    }
+  ],
+  "independent_review": {
+    "execution": "/root/r227_damped_audit",
+    "path": "research/gpt-independent-audit-240.md",
+    "sha256": "817522c3821defff117efb4fd768838cb7dff556346cf47de3931f8d84eb9fd5",
+    "recorded_utc_epoch": 1795900516.5132759
+  }
+}

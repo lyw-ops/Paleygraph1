@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "round": 261,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a22680-041d-7670-ba54-142ab56c1843 after independent R261 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-260-acceptance.json",
+      "sha256": "861de7a128cba8ef05da2659522c6e46937e9d02a74fc447f0ec3b425e6f47c1"
+    },
+    "current": {
+      "path": "research/round-261-acceptance.json",
+      "sha256": "9d69b73c9265df5928a5beef0ce882eb2a4ce40af89c71f200606d147732aff5"
+    }
+  },
+  "changes": [
+    {
+      "id": "credited-terminal-tail",
+      "route": "First fully charged same-threshold negative tail",
+      "effect": "unchanged",
+      "before": "R260 leaves the first cold opposite-phase rectangle against the complete debit, even without visits.",
+      "after": "A prime-uniform visit payment and the actual first rectangle with full signed prefix, threshold and warm occupation remain open for E_b≍√T and √T≪E_b≤8T. Without a payment retain all original signed Abel and affine terms. Small E_b=o(√T) is direct by H≤√E_b. The ordinary prime theta limit remains open.",
+      "remaining": "Rank the outgoing prime velocity on honest empty visits as the next discriminator. On subsequences with |Σ_I⟨δ_t−δ_b,v⟩|=o(T^(1/4)), test −(d−1)⟨δ_b,v⟩≤D+C_v+⟨x_(a+1)+|x_a|,v⟩+o(T^(1/4)). A proof handles that subcase; decision-scale positive violations on infinitely many primes under the same hypotheses would violate the corresponding first tail. When the projected drift error is of decision scale, retain the original signed transport. This discriminator is recorded without a dispatch.",
+      "evidence": [
+        {
+          "path": "research/gpt-lag-to-terminal-visits-261.md",
+          "sha256": "56aab51a918faa3aadaf30d902528ba1c4724352eaf2dc2611251a0d9fd475da"
+        },
+        {
+          "path": "research/gpt-independent-audit-261.md",
+          "sha256": "0843d79da693726e22dd38c3ec3926db239d2709eabb00033a74d0c6b5b47950"
+        },
+        {
+          "path": "research/round-260-acceptance.json",
+          "sha256": "861de7a128cba8ef05da2659522c6e46937e9d02a74fc447f0ec3b425e6f47c1"
+        }
+      ]
+    },
+    {
+      "id": "cold-terminal-lag-payment",
+      "route": "True lag drops and cumulative column deformation",
+      "effect": "weakened",
+      "before": "R260 bounds the square-priced error to a static-negative deformation but leaves the propagated affine charge signed.",
+      "after": "For 1≤L=o(√T), use J_L=[b−L,b] and retain S_L where (x_s(i))_−≥(g_i+θ)/2 for every s in J_L. The discarded hinge norm is O(LT^(−1/4)). Its exact charged contribution on the same map is its squared hinge norm divided by H. For each block [m,M]⊂I and positive lag j with [m+j,M+j]⊂J_L, the weighted visits Σ_{t,i∈S_L}(g_i+θ)(x_t(i))_+ are bounded by E_j(m)−E_j(M+1), E_j(t)=||x_(t+j)−x_t||². Full midpoint loss includes consecutive lag increments, bulk sign gaps, smooth root loss and centered mean. The outgoing update at b+1 is required when M+j=b. Use per-block minima then sum; distinct lags do not share a telescope. Assign minus at exact cold zeros to identify the strict visits with the positive test. The coarse E_j(m)≤2j does not imply a subcritical window price. Write W_L=Σ_{t∈I,i∈S_L}(g_i+θ)(x_t(i))_+ and V_i=Σ_I(x_t(i))_+. Remove columns V_i>r(g_i+θ), whose total hinge square is ≤W_L/r, and on the retained R propagate w=1_Rv in one map with static negative slopes on R. The two omitted charges are exact on that same map and both original trajectories remain genuine. The backward increments give Σ_i max_t |(L_tw)_i|²≤1+2√d and Σ_R V_i²≤rW_L. Thus the whole affine source pairing costs O(T^(1/4)√(rW_L)), including the propagated signed component. For r=T^(−1/4), W_L=o(T^(1/4)), or the same bound for an admissible total lag-drop price, suffices for subcritical omission and affine payment. It leaves the deformed first rectangle with every retained charge at both unresolved energy scales.",
+      "remaining": "Establish a subcritical actually selected prime lag cost or direct weighted visits. The first rectangle stays open even if the affine payment applies.",
+      "evidence": [
+        {
+          "path": "research/gpt-lag-to-terminal-visits-261.md",
+          "sha256": "56aab51a918faa3aadaf30d902528ba1c4724352eaf2dc2611251a0d9fd475da"
+        },
+        {
+          "path": "research/gpt-independent-audit-261.md",
+          "sha256": "0843d79da693726e22dd38c3ec3926db239d2709eabb00033a74d0c6b5b47950"
+        },
+        {
+          "path": "coordination/drafts/round-261-lag-to-terminal-visits.md",
+          "sha256": "ae35bedc3b9f9c4991580c4560ab92c58a29fbdbc2e2d2487130128960b5e220"
+        }
+      ]
+    },
+    {
+      "id": "cold-lag-replacement-obstruction",
+      "route": "Tangent-error and signed first-rectangle comparison",
+      "effect": "new_obstruction",
+      "before": "R260 gives finite scope limits for exact domination and leaves the prime first rectangle open.",
+      "after": "The genuine tangent-error comparison is a signed adjoint pairing with (φ_s−φ_t−M_t(x_s−x_t))/2. Its fixed-lag sum is an endpoint flux. Resetting s entails a signed reset term. In particular s=b for every t leaves Σ_I⟨δ_b,u_(t+1)(w)⟩ with δ_b=x_(b+1)−x_b, together with the initial endpoint. A Cauchy bound uses inverse early height and exceptional exact-zero terms. The actual first rectangle has donors 2q_+1_(P_t)k and terminal 1_(N_t)w. Those donors may have zero bulk tangent error. Thus the lag identity provides no replacement for the signed first rectangle and debit. In the audited five-cell Walsh reflection at critical cold energy with the stated admissible threshold, receiver visits and bulk sign dissipation vanish and the summed complete drops for s=b are bounded, yet the positively clipped charged residual has a nonzero T^(1/4)-normalized limit. This is a quantitative obstruction in that flat-reflection class. Outward exact-input prime checks at η=1/200, L=2, p=137,5077,8669 are separate. At 5077 the best complete drop on the visiting row is over 780 times the best receiver-restricted sign loss and over 16500 times W_L. The empty-visit p=137 exact domination failure is finite. The two numerical study replays matched byte for byte, Pandoc parsed the frozen report, and all three independently authored programs replayed.",
+      "remaining": "A genuine prime signed mechanism or the ranked outgoing-velocity estimate in its exact regime.",
+      "evidence": [
+        {
+          "path": "research/gpt-lag-to-terminal-visits-261.md",
+          "sha256": "56aab51a918faa3aadaf30d902528ba1c4724352eaf2dc2611251a0d9fd475da"
+        },
+        {
+          "path": "research/gpt-independent-audit-261.md",
+          "sha256": "0843d79da693726e22dd38c3ec3926db239d2709eabb00033a74d0c6b5b47950"
+        },
+        {
+          "path": "research/paley-261-lag-to-terminal-visits-balls.jsonl",
+          "sha256": "416a39a42deafdaa2d279c38d331608afe0efb952fbeda72fbbb23e1ad0ead8b"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independently reviewed lag price is conditional and the first rectangle remains unpaid on primes. The critical five-cell reflection blocks a reflection-uniform implication. Keep cand:delayed-window-negative-tail open and record the outgoing-velocity discriminator for its stated subcase.",
+  "next_calls": []
+}

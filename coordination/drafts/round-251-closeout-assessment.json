@@ -1,0 +1,18 @@
+{
+  "reviewed_by": "Codex coordinator 01a218f7-707a-7da2-a9e3-f7cf5d261c75 following isolated blind and mathematical audit 01a22592-c632-7480-9f9c-398c32d85409",
+  "comparison": "The blind dependency review recovered exactly the common normalized fixed-bias comparison and found no result dependency that would require delaying a lane. The detailed independent review consulted the pre-dispatch comparison only after the original blind answer was frozen. The complementary controls were independently reviewed at their respective scopes.",
+  "groups": [
+    {
+      "id": "cand:fixed-bias-antisymmetric-root",
+      "routes": [
+        "r251/fixed-bias-root-identity",
+        "r251/prime-biased-root-column"
+      ],
+      "classification": "recognized",
+      "math_evidence": "Both reports reduce the two actual hard rows at the same fixed damping and root-product compensation to the same positively proportional bulk profile. Both obtain the identical normalized-zero root column and the raw antisymmetric statistic w(0)^2/4. The exact lane additionally audits crossed signs and means, and the arithmetic lane constructs a control retaining the genuine prime root column.",
+      "prior_evidence": "The pre-dispatch snapshot binds the candidate to both calls and explicitly recognizes that the arithmetic and exact lanes must agree in bias and scale. It pre-dates the recorded requests and confirmed starts.",
+      "dispatch_effect": "same",
+      "effect_reason": "The shared projective factorization can be audited once. Neither complementary comparison or control requires the other report in order to be derived."
+    }
+  ]
+}

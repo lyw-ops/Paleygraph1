@@ -1,0 +1,5 @@
+# R248 hard root Schur comparison role
+
+Use the checked same-stem mission. Own only research/gpt-hard-root-schur-reduction-248.md and return its frozen SHA-256. Preserve prior work and the original orbit. Verify cand:hard-root-schur-gap independently.
+
+Here P=I−jjᵀ and all squared-pencil calculations act on its range. Writing q=P e0, ε=1−D_0² and v=P D j gives I−(PDP)²=ε q qᵀ+v vᵀ on that space. Hence the positive base M_z=(1−δ)^2 I+2δ(I−(K F+F K)/2)+zI is block diagonal on the true P_± sectors, and A²+zI=M_z−δ² V Vᵀ with V=[sqrt(ε)q,v]. Check positive definiteness and the exact two-by-two Woodbury formula S_z^−1=I_2+δ²Vᵀ(A²+zI)^−1 V. The hard canonical relation is A w=(4δ/u_0)q. At z=(1−δ)^2, the resolvent squared quadratic is comparable to the unregularized one by the natural singular gap. Extract the numerical scale and any advantage from the sector-resolved root and mean contributions. Possible further exact simplification may use fᵀA^−1 q=(u_0/(4δ))(2g−4/(u_0 sqrt(n))) for f=P D j. Keep this analysis distinct from proving the prime bound, which is a separate call. Do not use ordered Jacobi pairing.
