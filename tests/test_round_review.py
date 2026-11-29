@@ -168,6 +168,54 @@ class RoundReviewTest(unittest.TestCase):
         self.assertEqual(json.loads((self.root / closed['path']).read_text())['groups'][0]['id'], candidate)
         self.assertIn('Recognized: 1', log().stdout)
 
+    def test_report_counts_an_explicit_hash_bound_repeat_once(self):
+        directory = self.root / 'coordination' / 'shared-obligations'
+        directory.mkdir()
+        candidate = 'cand:shared-fixture'
+        group = {
+            'id': candidate, 'routes': ['fixture-a', 'fixture-b'],
+            'classification': 'recognized', 'dispatch_effect': 'same',
+            'math_evidence': 'Same task.', 'prior_evidence': 'Known at launch.',
+            'effect_reason': 'The two approaches are complementary.',
+        }
+
+        def write_closeout(round_number, hour):
+            before = directory / f'round-{round_number}-before.json'
+            before.write_text(json.dumps({
+                'captured_at_utc': f'2026-11-29T{hour}:00:00Z',
+                'comparison_status': 'assessed',
+            }))
+            after = directory / f'round-{round_number}-after.json'
+            after.write_text(json.dumps({
+                'reviewed_by': 'Fixture', 'dispatch': 'fixture-inflight.json',
+                'launched_at_utc': f'2026-11-29T{hour}:01:00Z',
+                'before_sha256': self.sha(before), 'groups': [group],
+            }))
+            return after
+
+        def report():
+            return subprocess.run([sys.executable, '-B', str(self.root / 'scripts' / 'shared_obligations.py')],
+                                  cwd=self.root, capture_output=True, text=True)
+
+        first, repeat = write_closeout(3, '00'), write_closeout(4, '01')
+        original = {p: p.read_bytes() for p in (first, repeat)}
+        self.assertIn('already counted', report().stderr)
+        correction = {
+            'id': candidate, 'reason': 'The same estimate recurred.',
+            'first': {'file': first.name, 'sha256': self.sha(first)},
+            'repeat': {'file': repeat.name, 'sha256': self.sha(repeat)},
+        }
+        corrections = directory / 'counting-corrections.json'
+        corrections.write_text(json.dumps({'repeated_groups': [correction]}))
+        result = report()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('Reviewed batches: 2', result.stdout)
+        self.assertIn('Recognized: 1; missed: 0; unknown: 0', result.stdout)
+        self.assertEqual({p: p.read_bytes() for p in (first, repeat)}, original)
+        correction['repeat']['sha256'] = '0' * 64
+        corrections.write_text(json.dumps({'repeated_groups': [correction]}))
+        self.assertIn('correction closeout hash mismatch', report().stderr)
+
     def test_missing_rationale_and_outcome_decisions_block_export(self):
         original = self.ready()
         for field in ['why_now', 'scope', 'if_yes', 'if_no', 'if_inconclusive']:

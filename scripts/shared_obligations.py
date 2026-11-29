@@ -179,9 +179,48 @@ def closeout(batch, assessment):
     return save_once(after, record)
 
 
+def counting_corrections(directory):
+    """Recognize explicitly recorded repeats without rewriting bound closeouts."""
+    path = directory / 'counting-corrections.json'
+    if not path.exists():
+        return set()
+
+    def bound_closeout(entry):
+        name = nonempty(entry, 'file')
+        if not re.fullmatch(r'round-[1-9]\d*(?:-b[1-9]\d*)?-after\.json', name):
+            raise ValueError(f'invalid closeout filename {name}')
+        content = (directory / name).read_bytes()
+        if hashlib.sha256(content).hexdigest() != nonempty(entry, 'sha256'):
+            raise ValueError(f'{name}: correction closeout hash mismatch')
+        return name, json.loads(content)
+
+    omitted, retained = set(), set()
+    try:
+        for correction in read_object(path)['repeated_groups']:
+            identifier = nonempty(correction, 'id')
+            nonempty(correction, 'reason')
+            first, first_data = bound_closeout(correction['first'])
+            repeat, repeat_data = bound_closeout(correction['repeat'])
+            if utc(first_data['launched_at_utc']) >= utc(repeat_data['launched_at_utc']):
+                raise ValueError(f'{identifier}: first closeout must precede the repeat')
+            for data in (first_data, repeat_data):
+                if sum(group['id'] == identifier for group in data['groups']) != 1:
+                    raise ValueError(f'{identifier}: must occur once in both bound closeouts')
+            if (repeat, identifier) in omitted:
+                raise ValueError(f'{repeat}: duplicate correction for {identifier}')
+            omitted.add((repeat, identifier))
+            retained.add((first, identifier))
+        if omitted & retained:
+            raise ValueError('a first occurrence cannot itself be omitted')
+    except (KeyError, OSError, TypeError, ValueError) as error:
+        raise ValueError(f'{path.name}: {error}') from error
+    return omitted
+
+
 def summarize(directory):
     counts = Counter()
     seen = set()
+    omitted = counting_corrections(directory)
     after_files = sorted(directory.glob('round-*-after.json'))
     before_only = set(directory.glob('round-*-before.json'))
     for path in after_files:
@@ -204,8 +243,12 @@ def summarize(directory):
                     raise ValueError('pre-dispatch snapshot must precede the first launch')
                 has_comparison = before.get('comparison_status') != 'unassessed'
                 known_shared = before.get('known_shared', [])
-            validate_groups(data['groups'], has_comparison, seen, known_shared)
-            for group in data['groups']:
+            groups = data['groups']
+            if any((path.name, group['id']) in omitted for group in groups):
+                validate_groups(groups, has_comparison, set(), known_shared)
+                groups = [group for group in groups if (path.name, group['id']) not in omitted]
+            validate_groups(groups, has_comparison, seen, known_shared)
+            for group in groups:
                 status = group['classification']
                 counts[status] += 1
                 if status == 'missed':

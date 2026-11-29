@@ -85,3 +85,5 @@ This checks the before hash against the actual manifest and compares the two tim
 ## Read the counts
 
 Run `python3 scripts/shared_obligations.py` from the repository root. The report gives the number of reviewed batches and calculates `missed / (recognized + missed)`. It reports unknown groups separately, with the number of confirmed misses that would have changed dispatch. A batch with an empty `groups` list still counts as reviewed. An empty denominator gives no rate. Before-only files indicate that a snapshot lacks a closeout; actual launches remain documented in dispatch records.
+
+For an already bound closeout that inadvertently counted a repeat, record the correction in `counting-corrections.json` rather than changing the original bytes. Each entry in `repeated_groups` identifies the candidate, a reason, and the hash-bound earlier and repeated closeout filenames. The report still validates both closeouts and counts both reviewed batches, but counts the candidate only at the first occurrence. New closeouts should reference the earlier group in their comparison text rather than add the group again.
