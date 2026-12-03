@@ -1,5 +1,7 @@
 # Paley graph 1-localization
 
+[Paley research site](https://lyw-ops.github.io/Paleygraph1/) · [MyST source](site/)
+
 Let $p\equiv1\pmod4$ be prime and let $H_p$ be the graph induced by the nonzero squares in the Paley graph on $\mathbb F_p$. Write $n=(p-1)/2$, $\vartheta_+=\vartheta(\overline{H_p})$ and $\vartheta_-=\vartheta(H_p)$ for the two ordinary Lovász theta values. The conjecture is $\vartheta_+/\sqrt n\to1$ through these primes. **It remains open.** [Randomstrasse 101, Conjecture 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/)
 
 Magsino, Mixon and Parshall reduced theta for this circulant localization to a linear program and observed the proposed scale numerically. This repository records an AI-assisted search for a uniform proof, along with the arguments, countermodels, computation scripts and saved evidence. Vertex transitivity gives the standard product identity $\vartheta_+\vartheta_-=n$, so the conjecture requires upper bounds $(1+o(1))\sqrt n$ on **both** values. [Prior LP work](https://arxiv.org/abs/1907.05971) · [Fourier formulation](research/fourier.md)

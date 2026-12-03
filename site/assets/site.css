@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+
+html {
+  --paley-ink: #29343a;
+  --paley-rule: #d6ccc1;
+}
+
+html.dark,
+.dark {
+  --paley-ink: #edf0ed;
+  --paley-rule: #52504a;
+}
+
+body {
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+main {
+  min-width: 0;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+main h1,
+main h2 {
+  color: var(--paley-ink);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+main h1 {
+  font-size: clamp(2.55rem, 6vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+main h2 {
+  border-top: 1px solid var(--paley-rule);
+  padding-top: 0.7em;
+  font-size: clamp(1.9rem, 4vw, 2.55rem);
+  line-height: 1.13;
+}
+
+main p a,
+main li a,
+main td a {
+  text-underline-offset: 0.18em;
+}
+
+main figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--paley-rule);
+  border-radius: 0.25rem;
+}
+
+main figure figcaption {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+main .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem;
+}
+
+@media (max-width: 42rem) {
+  main {
+    font-size: 1rem;
+  }
+}
