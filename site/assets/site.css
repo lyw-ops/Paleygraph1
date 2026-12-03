@@ -149,29 +149,46 @@ main .paley-proof-roadmap p {
   margin: 0;
 }
 
-main .paley-proof-roadmap > :not(:first-child) .roadmap-node::before,
-main .paley-proof-roadmap > :not(:first-child) .roadmap-node::after {
+main .roadmap-chain > :not(:first-child) .roadmap-node::before,
+main .roadmap-chain > :not(:first-child) .roadmap-node::after {
   content: "";
   position: absolute;
   left: 50%;
   pointer-events: none;
 }
 
-main .paley-proof-roadmap > :not(:first-child) .roadmap-node::before {
+main .roadmap-chain > :not(:first-child) .roadmap-node::before {
   bottom: 100%;
   height: 1.35rem;
   border-left: 1px solid var(--roadmap-connector);
 }
 
-main .paley-proof-roadmap > :not(:first-child) .roadmap-node::after {
+main .roadmap-chain > :not(:first-child) .roadmap-node::after {
   top: -0.4rem;
   border-top: 0.36rem solid var(--roadmap-connector);
   border-inline: 0.25rem solid transparent;
   transform: translateX(-45%);
 }
 
-main .paley-proof-roadmap > :not(:first-child) .roadmap-later::before {
-  border-left-style: dashed;
+main .roadmap-branches {
+  max-inline-size: none;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+main .roadmap-lane {
+  display: grid;
+  align-content: start;
+  gap: 0.65rem;
+  padding: 0.85rem 0.75rem;
+  border-top: 2px solid var(--paley-rule);
+}
+
+main .roadmap-conclusion {
+  grid-column: 1 / -1;
+  padding: 0.75rem;
+  border-block: 1px solid var(--paley-rule);
+  text-align: center;
 }
 
 main .katex-display {

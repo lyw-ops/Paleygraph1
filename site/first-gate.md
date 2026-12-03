@@ -3,12 +3,23 @@ title: The first gate
 description: The credited negative tail and the signed comparison that remains open on the qualifying prime class.
 ---
 
+(current-obstacle)=
+## Current obstacle
+
+:::{admonition} R287 equation (7) is open
+R287 controlled some height levels and replaced others by signed class means. The remaining test compares two signed crossings and the class term with one full receiver price.
+
+**Scope.** Prime trajectories with critical terminal energy and a sizable hinge, under the inherited transfer hypotheses. Take the prime limsup at each fixed sufficiently large $M$, then let $M\to\infty$. The normalized positive excess must tend to zero in that order.
+
+[Exact estimate](#r287-equation-7) · [Proof and audit of the reduction](#r287-reduction-proof) · [Worked example at $p=181$](#r287-example-181)
+:::
+
 ## Proof roadmap
 
-Read downward in the order of the search. Select a node to see its proof and review or the exact estimate still needed. Dashed connections mark the obligations after R287 equation (7).
+Follow the route to the current estimate below. Select any node for its proof, review, or precise statement.
 
 ::::{grid} 1
-:class: paley-proof-roadmap
+:class: paley-proof-roadmap roadmap-chain
 
 :::{card} Conjecture 26
 :class: roadmap-node
@@ -55,33 +66,64 @@ Two signed crossings and a signed class mean remain.
 :header: Open
 :link: ./first-gate.md#r287-equation-7
 
-The excess over the full price must be $o(N_T)$.
+The normalized excess must vanish on the qualifying class, with the prime limit taken before the $M$-limit.
 :::
 
+::::
+
+### How the two upper bounds fit together
+
+Equation (7) addresses the critical-energy comparison. The minus-side argument needs the full credited tail and the Jacobi estimate together. The plus-side upper bound is the other input to the product identity.
+
+:::::{grid} 1
+:class: paley-proof-roadmap roadmap-branches
+
+::::{grid-item}
+:class: roadmap-lane
+
+**Minus side**
+
 :::{card} Complete the all-prime tail
-:class: roadmap-node roadmap-later
+:class: roadmap-node
 :header: Open
 :link: ./first-gate.md#all-prime-tail
 
-Growing terminal energy and the full transfer.
+Cover the growing-energy branch and the full transfer.
 :::
 
 :::{card} Ordered Jacobi estimate
-:class: roadmap-node roadmap-later
+:class: roadmap-node
 :header: Open
 :link: ./first-gate.md#ordered-jacobi-estimate
 
-Lower bound on the cold marked average for the $\vartheta_-$ bound.
+Bound the cold marked average from below.
 :::
 
+**Both estimates give** $\limsup \vartheta_-/\sqrt n\le 1$.
+::::
+
+::::{grid-item}
+:class: roadmap-lane
+
+**Plus side**
+
 :::{card} Leading upper bound for the plus side
-:class: roadmap-node roadmap-later
+:class: roadmap-node
 :header: Open
 :link: ./first-gate.md#theta-plus-upper-bound
 
-The other upper bound required by the product identity.
+Show $\limsup \vartheta_+/\sqrt n\le 1$.
 :::
+
+The minus upper bound supplies the plus **lower** bound through the product identity.
 ::::
+
+::::{grid-item}
+:class: roadmap-conclusion
+
+**Both upper bounds imply [Conjecture 26](./problem-26.md#the-conjecture)** since $\vartheta_+\vartheta_-=n$.
+::::
+:::::
 
 (what-the-first-gate-asks)=
 ## What the first gate asks
@@ -133,6 +175,37 @@ The gain in R287 is the two-sided error estimate for reducing the expression. It
 ### R287 proof and review
 
 Equation (6) compares the original signed score with the two retained crossings plus the class mean. The error is bounded in absolute value by $O(N_T/G)$, so the same error controls the change in positive excess above the full price. The open bound on that excess is equation (7). [Proof of equation (6)](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#exactly-which-part-of-the-original-high-levels-remains) · [Independent R287 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-287-acceptance.json)
+
+(r287-example-181)=
+### Worked example at $p=181$
+
+Use the archived **main timing and original level cut** at $M=2$. The values below are in counting units, rounded from the interval archive.
+
+| Height set | What the reduction does |
+| --- | --- |
+| Paid levels $\mathcal L$ | The integrated height width is $0.94515453$. The forward and reverse crossings are $0.00703249$ and $0.00263806$. Their signed difference goes into the error $E_{287}$. |
+| Class-reduced levels $\mathcal C$ | The width is $0.07550199$. The reduced score keeps the signed class mean $-0.00127093$. The difference from the original contribution goes into $E_{287}$. |
+| Retained levels $\mathcal R$ | Both crossings remain. Their values are $U_{\mathcal R}\approx0.11570471$ and $V_{\mathcal R}\approx0.10721957$. |
+
+First subtract the retained reverse crossing and add the signed class term
+$$
+\begin{aligned}
+Z_{287} &\approx 0.11570471-0.10721957\\
+        &\phantom{\approx{}}-0.00127093\\
+        &=0.00721421.
+\end{aligned}
+$$
+Then check the transfer by adding $E_{287}\approx0.00506630$. This recovers the original net $U_{\mathcal Y}-V_{\mathcal Y}\approx0.12370827-0.11142776=0.01228051$ to the displayed precision. In the reduced comparison, $Z_{287}$ is below the full price $P_M^*\approx0.28945531$, so the positive excess is zero **for this finite row**. The qualifying-prime limit in equation (7) remains open.
+
+[Worked row in the proof report](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#finite-evidence-and-replay) · [Independent interval replay](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md#dispatch-and-independent-finite-evidence) · [Saved interval rows](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/paley-287-signed-high-component-crossings-interval.jsonl)
+
+To replay the saved rows, run this from the archived checkout with its [Python environment](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/README.md#reproduce-the-computations) installed.
+
+~~~sh
+set -o pipefail
+.venv/bin/python -B research/paley-287-signed-high-component-crossings-check.py \
+  | cmp - research/paley-287-signed-high-component-crossings-interval.jsonl
+~~~
 
 (what-crossing-the-gate-would-establish)=
 ## What crossing the gate would establish

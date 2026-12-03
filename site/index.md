@@ -3,7 +3,7 @@ title: The Paley localization problem
 description: Problem 26, the approaches explored so far, and the estimate still missing.
 ---
 
-**Open problem**
+**Open problem** · [Current estimate, R287 equation (7)](./first-gate.md#r287-equation-7)
 
 How large is the Lovász theta of a single neighborhood in a prime-order Paley graph? Randomstrasse101 Conjecture 26 asks whether
 $$
