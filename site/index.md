@@ -3,29 +3,60 @@ title: The Paley localization problem
 description: Problem 26, the approaches explored so far, and the estimate still missing.
 ---
 
-**Open problem** · [Current estimate, R287 equation (7)](./first-gate.md#r287-equation-7)
+:::::{div}
+:class: paley-home
 
-How large is the Lovász theta of a single neighborhood in a prime-order Paley graph? Randomstrasse101 Conjecture 26 asks whether
-$$
-\vartheta(\overline{H_p})\sim \sqrt{p/2}
-\qquad (p\to\infty,\ p\equiv 1\!\!\pmod 4).
-$$
-Here $H_p$ is the subgraph induced by the neighbors of $0$ in the Paley graph over $\mathbb F_p$. The explicit conjecture is due to Afonso S. Bandeira, following the numerical work of Mark Magsino, Dustin Mixon and Hans Parshall. [Problem 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Linear programming formulation](https://arxiv.org/abs/1907.05971)
+::::{div}
+:class: paley-home-lead
+
+**Randomstrasse101 · Conjecture 26**
+
+Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does $\vartheta(\overline{H_p})\sim\sqrt{p/2}$ as $p\to\infty$ through primes $p\equiv1\pmod4$? Here $\vartheta$ denotes the Lovász theta function.
+
+:::{div}
+:class: paley-actions
+
+[Read Problem 26](./problem-26.md#the-conjecture) [Follow the proof roadmap](./first-gate.md#proof-roadmap)
+:::
+::::
+
+::::{div}
+:class: paley-home-current
+
+(where-the-search-stands)=
+## Where the search stands
+
+The conjecture is open. R287 proved a reduction on the qualifying class. The remaining bound compares two signed crossings and a class mean with the full receiver price.
+
+[Read the open estimate · R287 equation (7)](./first-gate.md#r287-equation-7)
+::::
 
 :::{figure} assets/paley-13.png
 :alt: The six neighbors of zero in Paley(13) form the cycle 1, 4, 3, 12, 9, 10, 1. Dotted lines connect those vertices to zero in the original graph.
 :width: 620px
 
-The neighborhood of $0$ at $p=13$. The outer cycle is $H_{13}$. The dotted spokes are edges of the original Paley graph. This example has $\vartheta(\overline{H_{13}})=2$ and $\vartheta(H_{13})=3$.
+The six neighbors of $0$ in $G_{13}$ form the outer cycle $H_{13}$. The theta values are $\vartheta(H_{13})=3$ and $\vartheta(\overline{H_{13}})=2$. [Work through the example](./problem-26.md#start-with-six-vertices)
 :::
 
-## Where the search stands
+:::::
 
-The archive records an AI-assisted search through direct Fourier certificates, smoothing and iteration, static primal–dual bounds, and signed estimates on a delayed time window. The current route has reduced its first unresolved estimate to a comparison of two signed crossings and a residue-class contribution against one full price. The reductions remove identifiable contributions. A bound on the entire remaining expression, uniform along the relevant prime families, is still missing.
+## Research record
 
-- [Problem 26](./problem-26.md) gives the exact conjecture, the six-vertex example, and the Fourier linear program.
-- [Routes explored](./routes.md) traces the approaches and the examples that set their limits.
-- [The first gate](./first-gate.md) explains the delayed-window tail, states the signed bound, and records the further estimates the proof plan needs.
-- [Progress and evidence](./progress.md) dates the reported advances and links their sources and replay instructions.
+::::{grid} 1
+:class: paley-reading-links
 
-This research site follows the chapter structure of [The KLS theorem and its methods](https://human-ai-mathematics.github.io/kls-conjecture-search/). Mathematical claims carry a status and a link to their source when public. The snapshot is dated **3 December 2026**.
+:::{card} Routes explored
+:link: ./routes.md
+
+See what the Fourier, smoothing, static pair, and signed trajectory approaches establish and where each stops.
+:::
+
+:::{card} Progress and evidence
+:link: ./progress.md
+
+Find the public milestones, recent working results, and reproducible computations.
+:::
+
+::::
+
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **3 December 2026**. [Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)

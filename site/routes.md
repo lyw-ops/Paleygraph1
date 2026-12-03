@@ -3,7 +3,11 @@ title: Routes explored
 description: What each approach establishes and which estimates or examples bound its scope.
 ---
 
-The same ordinary-theta linear program underlies these approaches. The differences are in what they try to control: a candidate Fourier row, a smoothed trajectory, a pair of near-optimal rows, or a signed comparison on the actual orbit. The links point to the arguments and their recorded scope.
+All of these approaches start from the same ordinary-theta linear program. The active route controls a signed comparison on the actual orbit. Earlier approaches look for a direct Fourier certificate, a smoothed trajectory, or a pair of near-optimal rows. [The two Fourier linear programs](./problem-26.md#two-complementary-linear-programs)
+
+## Delayed-window signed comparison
+
+**Current route · first gate open.** Keep the true cold and warm trajectories, the two signed endpoint contributions, and the credit in the terminal inequality. One can remove some terms at a controlled cost and combine others by residue class. This produces a smaller test of the joint score, with its signs and its original shared price. The necessary arithmetic control on the surviving score is still missing. [R287 equation (7)](./first-gate.md#r287-equation-7) · [Dated progress](./progress.md)
 
 ## Direct Fourier certificates
 
@@ -31,7 +35,3 @@ $$
 \min_{u,v}\left(\|u-v\|_2^2+\lambda(1-\sqrt{u_0v_0})\right).
 $$
 The audited bound is $\|z^0_{4T}\|_2^2\le4\mathcal E_p(8T)$ at $T=\lceil n^{1/3}\rceil$. Thus $\mathcal E_p(8T)=o(n^{1/6})$ would give the first tail. R221 identifies an equivalent signed-defect criterion for that static estimate. The project has finite LP data and certified instances of loss at a fixed coefficient cap. The prime-uniform static estimate remains open. [R220 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md) · [R221 checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-221.md)
-
-## Delayed-window signed comparison
-
-**Current route; first gate open.** Keep the true cold and warm trajectories, the two signed endpoint contributions, and the credit in the terminal inequality. One can remove some terms at a controlled cost and combine others by residue class. This produces a smaller test of the joint score, with its signs and its original shared price. The necessary arithmetic control on the surviving score is still missing. [First gate and quantifiers](./first-gate.md) · [Dated progress](./progress.md)

@@ -6,17 +6,49 @@ description: The credited negative tail and the signed comparison that remains o
 (current-obstacle)=
 ## Current obstacle
 
-:::{admonition} R287 equation (7) is open
-R287 controlled some height levels and replaced others by signed class means. The remaining test compares two signed crossings and the class term with one full receiver price.
+::::{div}
+:class: paley-gate-opening
 
-**Scope.** Prime trajectories with critical terminal energy and a sizable hinge, under the inherited transfer hypotheses. Take the prime limsup at each fixed sufficiently large $M$, then let $M\to\infty$. The normalized positive excess must tend to zero in that order.
+The remaining signed score must stay below the full receiver price, up to an asymptotically negligible excess. The score combines two crossings and a signed class mean.
 
-[Exact estimate](#r287-equation-7) · [Proof and audit of the reduction](#r287-reduction-proof) · [Worked example at $p=181$](#r287-example-181)
+:::{div}
+:class: paley-actions
+
+[Exact estimate](#r287-equation-7) [Proof roadmap](#proof-roadmap) [Worked example at $p=181$](#r287-example-181)
+:::
+::::
+
+(where-the-current-route-stops)=
+## The signed estimate
+
+(r287-equation-7)=
+### R287 equation (7) · Open
+
+Take the prime limsup first at each sufficiently large fixed $M$, then let $M\to\infty$. Under the original comparison and transfer hypotheses, the open estimate is
+
+:::{math}
+:enumerated: false
+
+\limsup_{M\to\infty}\;
+\limsup_{\substack{p\to\infty\\p\ \mathrm{qualifying}}}
+\frac{[Z_{287}-P_M^*]_+}{N_T}=0.
 :::
 
+The score is $Z_{287}=U_{\mathcal R}-V_{\mathcal R}+\int_{\mathcal C} b_{d(y)}(y)\,dy$. The first two terms are the crossings on retained heights. The integral is the signed class term on the heights where the reduction applies. $P_M^*$ is the full receiver price.
+
+**Qualifying primes.** Write $N_T=T^{1/4}$ and $G=\log(2+T)$. The cold terminal energy is $\|x_b\|_2^2\asymp\sqrt T$ with fixed comparison constants. The original off-mark terminal hinge has norm $H\ge\varepsilon N_T$ for fixed $\varepsilon>0$. These conditions apply to actual trajectories. The existence of a cofinal qualifying prime family is also open.
+
+The gain in R287 is the two-sided error estimate for reducing the expression. It leaves the sign of its remainder undetermined. Subsequent scoped work trims more of the warm contribution. Crowded late cells, persistent minority mass, and the remaining corrections on exceptional primes still enter the comparison against the shared price. [R287 checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-287.md) · [R287 independent audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Later rounds](./progress.md)
+
+(r287-reduction-proof)=
+### R287 proof and review
+
+R287 bounds one set of heights at a total absolute cost $O(N_T/G)$, replaces a second set with signed class means, and retains both crossings on the remaining heights. Equation (6) bounds the total error in absolute value by $O(N_T/G)$. The same error controls the change in positive excess above the full price. [Proof of equation (6)](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#exactly-which-part-of-the-original-high-levels-remains) · [Independent R287 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-287-acceptance.json)
+
+(proof-roadmap)=
 ## Proof roadmap
 
-Follow the route to the current estimate below. Select any node for its proof, review, or precise statement.
+Follow the route from Conjecture 26 to equation (7). Select any step for its proof, review, or precise statement.
 
 ::::{grid} 1
 :class: paley-proof-roadmap roadmap-chain
@@ -71,7 +103,8 @@ The normalized excess must vanish on the qualifying class, with the prime limit 
 
 ::::
 
-### How the two upper bounds fit together
+(how-the-two-upper-bounds-fit-together)=
+### How the upper bounds combine
 
 Equation (7) addresses the critical-energy comparison. The minus-side argument needs the full credited tail and the Jacobi estimate together. The plus-side upper bound is the other input to the product identity.
 
@@ -148,36 +181,36 @@ through primes $p\equiv1\pmod4$. The credited endpoint form is equivalent by a t
 
 On the off-mark coordinates, the negative of the projected field, $-R_+$, equals the credited cold terminal deficit divided by the window length, up to a norm error below the first-tail scale. The positive-part map is 1-Lipschitz, so keeping the credit transfers the asymptotic estimate in both directions. [R218 proof, Proposition D2](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-delayed-window-tail-prime-input-218.md#original-window-and-endpoint-reduction-mathematical-proof) · [Independent rederivation in R219](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-219.md#a-independent-rederivation-of-r218-d2) · [R220 equivalence and scope](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
 
-(where-the-current-route-stops)=
-## Where the current route stops
+(what-crossing-the-gate-would-establish)=
+## What crossing the gate would establish
 
-On the critical class considered in R287, write $N_T=T^{1/4}$ and $G=\log(2+T)$. The cold terminal energy has $\|x_b\|_2^2\asymp\sqrt T$ with fixed comparison constants. The original off-mark terminal hinge has norm $H\ge\varepsilon N_T$ for fixed $\varepsilon>0$. These are conditions on actual trajectories. They define the prime families tested by the comparison.
+(all-prime-tail)=
+### Complete the all-prime tail
 
-At each height the argument divides the original contributions into three parts. One part is bounded at total absolute cost $O(N_T/G)$. A second part can be replaced by its signed residue-class mean, with its error included in the same bound. The rest retains both original crossings. The joint expression then compares their net contribution and the signed class term with one full receiver price $P_M^*$.
+To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le 8T$ still needs its own shifted signed comparison. [Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)
 
-(r287-equation-7)=
-### R287 equation (7) · Open
+(ordered-jacobi-estimate)=
+### Ordered Jacobi estimate
 
-Under the original comparison hypotheses and the inherited transfer conditions, the remaining test on the qualifying class is
+The proposed estimate on the same delayed window is
 $$
-\limsup_{M\to\infty}\;
-\limsup_{\substack{p\to\infty\\p\ \mathrm{qualifying}}}
-\frac{\left[
- U_{\mathcal R}-V_{\mathcal R}
- +\displaystyle\int_{\mathcal C} b_{d(y)}(y)\,dy-P_M^*
-\right]_+}{N_T}=0.
+\frac{1}{\sqrt n}\sum_{i\ne0}L_+(i)\,\overline A_-(i)
+\ \ge\ g-\frac{h}{\sqrt n}-o(1).
 $$
-In this formula $U_{\mathcal R}-V_{\mathcal R}$ is the net of the two signed crossings on the remaining heights, and $b_{d(y)}(y)$ is the signed class mean on the heights where the class reduction applies. Take the prime limsup first at each sufficiently large fixed $M$, then send $M$ to infinity. Both crossings, the signed class term, and the entire price enter the same estimate. The existence of a cofinal qualifying prime family is also open.
+Here $L_+$ is the basic positive-side Jacobi spectrum with $h=L_+(0)$, $\overline A_-$ is the window average of $(\phi_w(y_t)-y_t)/2$, and $g$ is the window average of $\sum_i\phi_w(y_t)(i)/(2\sqrt n)$. The pairing would give $\liminf\rho_b\ge1$ for the cold marked average. The full credited tail gives $\limsup (\vartheta_-/\sqrt n)\rho_b\le1$. Together they yield the upper bound for $\vartheta_-$ at leading constant one. [Exact pairing and its implication](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/roadmaps/delayed-window-negative-spectrum.md#统一零频下界) · [R219 ordered estimates](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-219.md#what-resists) · [R220 product bound](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
 
-The gain in R287 is the two-sided error estimate for reducing the expression. It leaves the sign of its remainder undetermined. Subsequent scoped work trims more of the warm contribution. Crowded late cells, persistent minority mass, and the remaining corrections on exceptional primes still enter the comparison against the shared price. [R287 checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-287.md) · [R287 independent audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Later rounds](./progress.md)
+(theta-plus-upper-bound)=
+### Plus-side upper bound
 
-(r287-reduction-proof)=
-### R287 proof and review
-
-Equation (6) compares the original signed score with the two retained crossings plus the class mean. The error is bounded in absolute value by $O(N_T/G)$, so the same error controls the change in positive excess above the full price. The open bound on that excess is equation (7). [Proof of equation (6)](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#exactly-which-part-of-the-original-high-levels-remains) · [Independent R287 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-287-acceptance.json)
+The minus upper bound and $\vartheta_+\vartheta_-=n$ give the plus **lower** bound. The remaining plus-side estimate is
+$$
+\limsup_{\substack{p\to\infty\\p\equiv1\pmod4\ \mathrm{prime}}}
+\frac{\vartheta_+(p)}{\sqrt n}\le1.
+$$
+This is the upper bound for ordinary theta of the complement, with the original support and Fourier positivity constraints. [Ordinary Fourier LP](./problem-26.md#two-complementary-linear-programs) · [What the delayed tail and mark imply](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
 
 (r287-example-181)=
-### Worked example at $p=181$
+## Worked example at $p=181$
 
 Use the archived **main timing and original level cut** at $M=2$. The values below are in counting units, rounded from the interval archive.
 
@@ -206,31 +239,3 @@ set -o pipefail
 .venv/bin/python -B research/paley-287-signed-high-component-crossings-check.py \
   | cmp - research/paley-287-signed-high-component-crossings-interval.jsonl
 ~~~
-
-(what-crossing-the-gate-would-establish)=
-## What crossing the gate would establish
-
-(all-prime-tail)=
-### Complete the all-prime tail
-
-To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le 8T$ still needs its own shifted signed comparison. [Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)
-
-(ordered-jacobi-estimate)=
-### Ordered Jacobi estimate
-
-The proposed estimate on the same delayed window is
-$$
-\frac{1}{\sqrt n}\sum_{i\ne0}L_+(i)\,\overline A_-(i)
-\ \ge\ g-\frac{h}{\sqrt n}-o(1).
-$$
-Here $L_+$ is the basic positive-side Jacobi spectrum with $h=L_+(0)$, $\overline A_-$ is the window average of $(\phi_w(y_t)-y_t)/2$, and $g$ is the window average of $\sum_i\phi_w(y_t)(i)/(2\sqrt n)$. The pairing would give $\liminf\rho_b\ge1$ for the cold marked average. The full credited tail gives $\limsup (\vartheta_-/\sqrt n)\rho_b\le1$. Together they yield the upper bound for $\vartheta_-$ at leading constant one. [Exact pairing and its implication](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/roadmaps/delayed-window-negative-spectrum.md#统一零频下界) · [R219 ordered estimates](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-219.md#what-resists) · [R220 product bound](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
-
-(theta-plus-upper-bound)=
-### Leading upper bound for the plus side
-
-The minus upper bound and $\vartheta_+\vartheta_-=n$ give the plus **lower** bound. The remaining plus-side estimate is
-$$
-\limsup_{\substack{p\to\infty\\p\equiv1\pmod4\ \mathrm{prime}}}
-\frac{\vartheta_+(p)}{\sqrt n}\le1.
-$$
-This is the upper bound for ordinary theta of the complement, with the original support and Fourier positivity constraints. [Ordinary Fourier LP](./problem-26.md#two-complementary-linear-programs) · [What the delayed tail and mark imply](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)

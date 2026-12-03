@@ -1,14 +1,29 @@
 @import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap");
 
 html {
-  --paley-ink: #29343a;
-  --paley-rule: #d6ccc1;
+  --paley-ink: #172b2a;
+  --paley-muted: #4a5b59;
+  --paley-rule: #cbd6ce;
+  --paley-accent: #1c6156;
+  --paley-action-bg: #1c6156;
+  --paley-action-ink: #fff;
+  --paley-paper: #f5f1e8;
+  --paley-open-bg: #fbf4e9;
+  --paley-open-ink: #713d16;
+  --paley-open-rule: #b58556;
 }
 
-html.dark,
 .dark {
-  --paley-ink: #edf0ed;
-  --paley-rule: #52504a;
+  --paley-ink: #edf5ef;
+  --paley-muted: #bacbc5;
+  --paley-rule: #455953;
+  --paley-accent: #a1d8c8;
+  --paley-action-bg: #a1d8c8;
+  --paley-action-ink: #183a31;
+  --paley-paper: #252f2b;
+  --paley-open-bg: #30261c;
+  --paley-open-ink: #f3cea4;
+  --paley-open-rule: #a87e53;
 }
 
 body {
@@ -17,7 +32,7 @@ body {
 
 main {
   min-width: 0;
-  font-size: 1.0625rem;
+  font-size: 1rem;
   line-height: 1.65;
 }
 
@@ -42,10 +57,19 @@ main h2 {
   line-height: 1.13;
 }
 
-main p a,
-main li a,
-main td a {
+main h3 {
+  color: var(--paley-ink);
+  line-height: 1.3;
+}
+
+main :is(p, li, td) a {
+  color: var(--paley-accent);
   text-underline-offset: 0.18em;
+}
+
+main a:focus-visible {
+  outline: 2px solid var(--paley-accent);
+  outline-offset: 3px;
 }
 
 main figure img {
@@ -60,20 +84,166 @@ main figure figcaption {
   line-height: 1.45;
 }
 
+main article:has(> .paley-home) > div:has(.myst-outline-section) {
+  display: none;
+}
+
+main .paley-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.4rem;
+}
+
+main .paley-home > *,
+main .roadmap-lane {
+  min-width: 0;
+}
+
+main .paley-home-lead > p {
+  margin: 0 0 1rem;
+  max-width: 57ch;
+  font-size: clamp(1.0625rem, 2.5vw, 1.25rem);
+  line-height: 1.45;
+}
+
+main .paley-home-lead > p:first-child {
+  color: var(--paley-accent);
+  font-size: 0.875rem;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+main .paley-home-current {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--paley-open-rule);
+  border-inline-start-width: 3px;
+  border-radius: 0.35rem;
+  background: var(--paley-open-bg);
+}
+
+main .paley-home-current h2 {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+  color: var(--paley-open-ink);
+  font-size: clamp(1.65rem, 4vw, 2.15rem);
+}
+
+main .paley-home-current > p {
+  margin: 0 0 0.5rem;
+}
+
+main .paley-home-current > p:last-child {
+  margin: 0;
+}
+
+main .paley-home-current > p:last-child a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--paley-open-ink);
+  font-weight: 700;
+}
+
+main .paley-home figure {
+  margin: 0;
+  padding: 0.85rem;
+  border: 1px solid var(--paley-rule);
+  border-radius: 0.4rem;
+  background: var(--paley-paper);
+}
+
+main .paley-home figure img {
+  display: block;
+  border: 0;
+  background: #f5f1e8;
+}
+
+main .paley-home figure figcaption {
+  margin: 0.6rem 0 0;
+  color: var(--paley-muted);
+}
+
+main .paley-actions p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+main .paley-actions p a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--paley-accent);
+  border-radius: 0.3rem;
+  color: var(--paley-accent);
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+main .paley-actions p > :first-child a {
+  background: var(--paley-action-bg);
+  color: var(--paley-action-ink);
+}
+
+main .paley-actions p a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+main .paley-reading-links {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.75rem;
+}
+
+main .paley-reading-links .myst-card {
+  display: block;
+  height: 100%;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-block-start: 2px solid var(--paley-accent);
+  color: var(--paley-ink);
+  text-decoration: none;
+}
+
+main .paley-reading-links .myst-card-title {
+  padding: 0;
+  color: var(--paley-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+main .paley-reading-links p {
+  margin: 0.35rem 0 0;
+}
+
+main .paley-gate-opening {
+  padding: 0.85rem 1rem;
+  border-inline-start: 3px solid var(--paley-open-rule);
+  background: var(--paley-open-bg);
+}
+
+main .paley-gate-opening > p:first-child {
+  margin: 0 0 0.7rem;
+}
+
 main .paley-proof-roadmap {
-  --roadmap-connector: #756a5d;
-  max-inline-size: 25rem;
-  margin-inline: auto;
-  row-gap: 1.4rem;
+  row-gap: 0.55rem;
 }
 
 main .paley-proof-roadmap .roadmap-node {
-  --node-bg: #fff5e6;
-  --node-ink: #51330f;
-  --node-border: #ae804d;
+  --node-bg: var(--paley-open-bg);
+  --node-ink: var(--paley-open-ink);
+  --node-border: var(--paley-open-rule);
   position: relative;
   display: block;
-  padding: 0.72rem 1rem;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.8rem;
   border: 1px solid var(--node-border);
   border-radius: 0.3rem;
   background: var(--node-bg);
@@ -84,9 +254,9 @@ main .paley-proof-roadmap .roadmap-node {
 }
 
 main .paley-proof-roadmap .roadmap-proved {
-  --node-bg: #e8f3eb;
-  --node-ink: #1c422d;
-  --node-border: #57906b;
+  --node-bg: #edf6f0;
+  --node-ink: #245144;
+  --node-border: #679985;
 }
 
 main .paley-proof-roadmap .roadmap-current {
@@ -94,16 +264,6 @@ main .paley-proof-roadmap .roadmap-current {
   --node-ink: #63241a;
   --node-border: #ae4836;
   border-width: 2px;
-}
-
-.dark main .paley-proof-roadmap {
-  --roadmap-connector: #c4b5a4;
-}
-
-.dark main .paley-proof-roadmap .roadmap-node {
-  --node-bg: #342717;
-  --node-ink: #f7e4c7;
-  --node-border: #b18952;
 }
 
 .dark main .paley-proof-roadmap .roadmap-proved {
@@ -134,7 +294,7 @@ main .paley-proof-roadmap .myst-card-title {
 
 main .paley-proof-roadmap .myst-card-header {
   font-weight: 600;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -149,29 +309,24 @@ main .paley-proof-roadmap p {
   margin: 0;
 }
 
-main .roadmap-chain > :not(:first-child) .roadmap-node::before,
-main .roadmap-chain > :not(:first-child) .roadmap-node::after {
-  content: "";
+main .roadmap-chain {
+  margin-inline-start: 0.35rem;
+  padding-inline-start: 0.9rem;
+  border-inline-start: 1px solid var(--paley-rule);
+}
+
+main .roadmap-chain .roadmap-node::before {
   position: absolute;
-  left: 50%;
-  pointer-events: none;
-}
-
-main .roadmap-chain > :not(:first-child) .roadmap-node::before {
-  bottom: 100%;
-  height: 1.35rem;
-  border-left: 1px solid var(--roadmap-connector);
-}
-
-main .roadmap-chain > :not(:first-child) .roadmap-node::after {
-  top: -0.4rem;
-  border-top: 0.36rem solid var(--roadmap-connector);
-  border-inline: 0.25rem solid transparent;
-  transform: translateX(-45%);
+  inset-block-start: 1rem;
+  inset-inline-end: calc(100% + 0.6rem);
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--node-border);
+  content: "";
 }
 
 main .roadmap-branches {
-  max-inline-size: none;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: 1rem;
 }
@@ -191,14 +346,83 @@ main .roadmap-conclusion {
   text-align: center;
 }
 
+main .paley-milestones ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+main .paley-milestones li {
+  padding: 0.75rem 0;
+  border-block-end: 1px solid var(--paley-rule);
+}
+
+main .paley-milestones li strong:first-child {
+  color: var(--paley-accent);
+}
+
 main .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
   padding-block: 0.25rem;
 }
 
-@media (max-width: 42rem) {
+@media (max-width: 63.999rem) {
+  main article:has(> .paley-gate-opening) > div:has(.myst-outline-section) {
+    display: none;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  main :is(h2, h3) {
+    padding-inline-end: 1.25rem;
+  }
+}
+
+@media (min-width: 48rem) {
   main {
-    font-size: 1rem;
+    font-size: 1.0625rem;
+  }
+
+  main .roadmap-chain .roadmap-node {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 0.65rem;
+  }
+
+  main .roadmap-chain .myst-card-header {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  main .roadmap-chain .myst-card-title {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  main .roadmap-chain .roadmap-node > p {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 64rem) {
+  main article:has(> .paley-home) > :is(.myst-fm-block, .paley-home, .paley-reading-links) {
+    grid-column: body-start / page-inset-end;
+    max-width: 66rem;
+  }
+
+  main article:has(> .paley-home) h1 {
+    font-size: clamp(3.4rem, 5.6vw, 4.75rem);
+  }
+
+  main .paley-home {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    column-gap: clamp(1.35rem, 3vw, 2.8rem);
+  }
+
+  main .paley-home figure {
+    grid-column: 2;
+    grid-row: 1 / span 2;
   }
 }
