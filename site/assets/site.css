@@ -135,6 +135,9 @@ main .paley-home-current > p {
 }
 
 main .paley-home-current > p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.9rem;
   margin: 0;
 }
 

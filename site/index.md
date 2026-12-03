@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-The conjecture is open. R287 proved a reduction on the qualifying class. The remaining bound compares two signed crossings and a class mean with the full receiver price.
+The conjecture is open. R295 is the latest round with recorded independent agent review. It controls more of the warm-orbit contribution to the critical-energy estimate. R296 is a draft that sharpens a receiver-mass bound.
 
-[Read the open estimate · R287 equation (7)](./first-gate.md#r287-equation-7)
+[See the latest results](./progress.md#recent-results) [Read the open estimate](./first-gate.md#r287-equation-7)
 ::::
 
 :::{figure} assets/paley-13.png
@@ -59,4 +59,4 @@ Find the public milestones, recent working results, and reproducible computation
 
 ::::
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **3 December 2026**. [Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **4 December 2026**. [Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)

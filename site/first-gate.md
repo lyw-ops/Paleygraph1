@@ -38,7 +38,7 @@ The score is $Z_{287}=U_{\mathcal R}-V_{\mathcal R}+\int_{\mathcal C} b_{d(y)}(y
 
 **Qualifying primes.** Write $N_T=T^{1/4}$ and $G=\log(2+T)$. The cold terminal energy is $\|x_b\|_2^2\asymp\sqrt T$ with fixed comparison constants. The original off-mark terminal hinge has norm $H\ge\varepsilon N_T$ for fixed $\varepsilon>0$. These conditions apply to actual trajectories. The existence of a cofinal qualifying prime family is also open.
 
-The gain in R287 is the two-sided error estimate for reducing the expression. It leaves the sign of its remainder undetermined. Subsequent scoped work trims more of the warm contribution. Crowded late cells, persistent minority mass, and the remaining corrections on exceptional primes still enter the comparison against the shared price. [R287 checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-287.md) · [R287 independent audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Later rounds](./progress.md)
+R295 controls additional recently sign-changing warm contributions. The signed work in crowded late regions, the persistent minority mass, and the corrections on exceptional primes still enter the comparison against the shared price. The R296 draft sharpens a receiver-mass bound within this same critical-energy branch. [R295 reviewed result](./progress.md#r295-scoped-review) · [R296 draft](./progress.md#r296-receiver-mass)
 
 (r287-reduction-proof)=
 ### R287 proof and review
