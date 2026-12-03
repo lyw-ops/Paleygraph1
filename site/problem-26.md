@@ -12,6 +12,7 @@ $$
 $$
 Its theta is $3$. An independent triple gives the lower bound and a partition into three adjacent pairs gives the upper bound. The product identity for vertex-transitive graphs then gives theta $2$ on the complement. At this prime the two numbers bracket $\sqrt6$. The conjecture asks whether the two ratios to $\sqrt{(p-1)/2}$ both approach $1$ as the prime grows.
 
+(the-conjecture)=
 ## The conjecture
 
 For a prime $p\equiv1\pmod4$, the Paley graph $G_p$ has vertex set $\mathbb F_p$. Distinct vertices $a,b$ are adjacent when $a-b$ is a square. Write $Q=\mathbb F_p^{\times 2}$ for the nonzero squares, $H_p=G_p[Q]$, $n=(p-1)/2$, and
@@ -30,6 +31,7 @@ The original statement uses the equivalent normalization $\sqrt{p/2}$. [Randomst
 
 The convention here is $\vartheta(G)\geq\alpha(G)$, with positive semidefinite matrices of trace $1$ constrained to vanish on edges of $G$. All values on this site use ordinary theta. Translate a maximum clique to contain $0$. Its other vertices form a clique in $H_p$, so $\omega(G_p)\leq 1+\vartheta_+(p)$. The conjecture would recover the leading $\sqrt{p/2}$ in the Hanson–Petridis clique bound through this relaxation and determine its leading constant. [Hanson–Petridis](https://doi.org/10.1112/plms.12322)
 
+(two-complementary-linear-programs)=
 ## Two complementary linear programs
 
 Multiplication by an element of $Q$ acts transitively on $H_p$. Averaging a theta matrix over this action gives a circulant matrix of the form $X_{a,b}=f(b/a)/n$. Let $\chi$ be the quadratic character with $\chi(0)=0$, and set
@@ -46,3 +48,5 @@ $$
 where $f$ is real and inversion-even. The zero frequency is denoted by $0$. The support fixes the required zero entries. Fourier positivity is exactly positive semidefiniteness. [Magsino–Mixon–Parshall, Proposition 2](https://arxiv.org/html/1907.05971#S3) · [Fourier conventions and witness calculations](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/fourier.md)
 
 Lovász's vertex-transitive identity gives $\vartheta_+\vartheta_-=n$. An upper bound $(1+o(1))\sqrt n$ on **each** side therefore gives the corresponding lower bounds. This is why the search tracks both Fourier cones and why a proof plan for one upper half still needs an argument for the other.
+
+**Proof and verification.** [Published Fourier LP proof, Proposition 2](https://arxiv.org/html/1907.05971#S3) · [Lovász's product theorem](https://doi.org/10.1109/TIT.1979.1055985) · [Lean-checked finite Fourier extraction on both sides](https://jig.so/p/7?s=20) · [Lean-checked Paley product identity](https://jig.so/p/7?s=11)

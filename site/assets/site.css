@@ -60,9 +60,118 @@ main figure figcaption {
   line-height: 1.45;
 }
 
-main figure.paley-proof-roadmap > div {
-  display: flex;
-  justify-content: center;
+main .paley-proof-roadmap {
+  --roadmap-connector: #756a5d;
+  max-inline-size: 25rem;
+  margin-inline: auto;
+  row-gap: 1.4rem;
+}
+
+main .paley-proof-roadmap .roadmap-node {
+  --node-bg: #fff5e6;
+  --node-ink: #51330f;
+  --node-border: #ae804d;
+  position: relative;
+  display: block;
+  padding: 0.72rem 1rem;
+  border: 1px solid var(--node-border);
+  border-radius: 0.3rem;
+  background: var(--node-bg);
+  color: var(--node-ink);
+  font-weight: 400;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+main .paley-proof-roadmap .roadmap-proved {
+  --node-bg: #e8f3eb;
+  --node-ink: #1c422d;
+  --node-border: #57906b;
+}
+
+main .paley-proof-roadmap .roadmap-current {
+  --node-bg: #fbe8e1;
+  --node-ink: #63241a;
+  --node-border: #ae4836;
+  border-width: 2px;
+}
+
+.dark main .paley-proof-roadmap {
+  --roadmap-connector: #c4b5a4;
+}
+
+.dark main .paley-proof-roadmap .roadmap-node {
+  --node-bg: #342717;
+  --node-ink: #f7e4c7;
+  --node-border: #b18952;
+}
+
+.dark main .paley-proof-roadmap .roadmap-proved {
+  --node-bg: #20362a;
+  --node-ink: #d6efdd;
+  --node-border: #76a787;
+}
+
+.dark main .paley-proof-roadmap .roadmap-current {
+  --node-bg: #442822;
+  --node-ink: #ffddd3;
+  --node-border: #e38b75;
+}
+
+main .paley-proof-roadmap .roadmap-node:hover,
+main .paley-proof-roadmap .roadmap-node:focus-visible {
+  outline: 2px solid var(--node-ink);
+  outline-offset: 2px;
+}
+
+main .paley-proof-roadmap .myst-card-header,
+main .paley-proof-roadmap .myst-card-body,
+main .paley-proof-roadmap .myst-card-title {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+main .paley-proof-roadmap .myst-card-header {
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+main .paley-proof-roadmap .myst-card-title {
+  margin-block: 0.15rem;
+  text-decoration: underline;
+  text-underline-offset: 0.17em;
+}
+
+main .paley-proof-roadmap p {
+  margin: 0;
+}
+
+main .paley-proof-roadmap > :not(:first-child) .roadmap-node::before,
+main .paley-proof-roadmap > :not(:first-child) .roadmap-node::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  pointer-events: none;
+}
+
+main .paley-proof-roadmap > :not(:first-child) .roadmap-node::before {
+  bottom: 100%;
+  height: 1.35rem;
+  border-left: 1px solid var(--roadmap-connector);
+}
+
+main .paley-proof-roadmap > :not(:first-child) .roadmap-node::after {
+  top: -0.4rem;
+  border-top: 0.36rem solid var(--roadmap-connector);
+  border-inline: 0.25rem solid transparent;
+  transform: translateX(-45%);
+}
+
+main .paley-proof-roadmap > :not(:first-child) .roadmap-later::before {
+  border-left-style: dashed;
 }
 
 main .katex-display {
