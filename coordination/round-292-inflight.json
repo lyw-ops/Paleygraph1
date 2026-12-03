@@ -1,0 +1,201 @@
+{
+  "round": 292,
+  "candidate_id": "cand:delayed-window-negative-tail",
+  "coordinator_chat": "01a236d9-b8db-74c3-aed6-2fcf85b42519",
+  "coordinator": {
+    "path": "coordination/round-291.json",
+    "sha256": "ee68ba222ea138fc7809f3ff653f47254ea90a3c12112eed821c28a5b5af85d0"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-291.md",
+    "sha256": "be6be6c2e1951a71827bbce8d225369f9c6cf7fcffd80369473c762e693dcc0f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-292-before.json",
+    "sha256": "6270ed01af5fc9abb98372efbcb04b516a3a693c9ba5c145b5c3b990d310ea8d"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-292-dependency-assessment.json",
+    "sha256": "88bd585ed72d56e8fd419091365330ee61487fee6874f17f6588310079e521b6"
+  },
+  "dispatch_status": "one study and two-stage audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc",
+  "calls": {
+    "joint-pooled-window-credit": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-292/joint-pooled-window-credit.md",
+        "sha256": "505a25519963156469d0e18c37c34948daadfdbc774b0a4bc9b01f8d3f712d3e"
+      },
+      "brief": {
+        "path": "coordination/missions/round-292/joint-pooled-window-credit.brief.md",
+        "sha256": "15e36c9e17c36190d40cb70bb15b20fbde6d660eee8a37119f7ec4abf517bbbc"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/joint-pooled-window-credit.prompt.md",
+        "sha256": "e1dda52e0af7fac6f538341411af28198384de5fa822d5dbf618c841c0fcb801"
+      },
+      "report": "research/gpt-joint-pooled-window-credit-292.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796220804.613617,
+      "pid": 22312,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/joint-pooled-window-credit.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/joint-pooled-window-credit.exit",
+      "session_id": "01a2371a-5e56-75d0-a579-d34839061fa9",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-13-24-01a2371a-5e56-75d0-a579-d34839061fa9.jsonl",
+      "started_utc_epoch": 1796220806.309,
+      "started_utc": "2026-12-02T14:13:26.309Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 41.9,
+          "Codex weekly": 10.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-02T14:25:36.980Z",
+      "report_sha256": "9891e33340168d633f4468160e941d6b72660fcc1dd8d7d63d8d84a579ce4340",
+      "coordinator_replay": {
+        "checker": {
+          "path": "research/paley-292-joint-pooled-window-credit-verify.py",
+          "sha256": "053161f7ceb2b3ff6093e82d9acef6ed6bdfc88c9dd1883d616bc1f5f8b4b7f2"
+        },
+        "stdout_local": {
+          "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/coordinator-replay.out",
+          "sha256": "811d542fb4c50561b47b11103e6b251848106f4061af48373c97d66cf880600b"
+        },
+        "exit_code": 0,
+        "scope": "1024-bit Arb p=181 illustrative lag windows, prescribed bank with no shallow support and enlarged finite bank with one heavy class; checks physical sector and transport identities and signs. Markdown parses."
+      }
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a2371a-5e56-75d0-a579-d34839061fa9",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796220806.309,
+      "requested_utc_epoch": 1796220804.613617,
+      "call_id": "joint-pooled-window-credit"
+    }
+  ],
+  "audit_prepared": {
+    "study-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/study-driver.py",
+      "sha256": "870ce76ad87e1901ed3d187fb92308c082c8d64ff1b94edd393e2e47c3af5bb7"
+    },
+    "prepare-audit.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/prepare-audit.py",
+      "sha256": "55e620047862c029b1b6d1269bf71db7b6c490019f2938ed4a46cc90ea56f9fe"
+    },
+    "audit-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-driver.py",
+      "sha256": "4d4d78516437b4ae123143a87ec6467f09ff51784e1221b42a6396424ae228f1"
+    },
+    "accept.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/accept.py",
+      "sha256": "8cadd48a56262cffd2ec575e58847d08c3df334078222d9dc38cff427a820aa6"
+    }
+  },
+  "provider_selection": "One fresh GPT Astra high session. Claude quota sample remained stale after MacOps refresh.",
+  "reviewed_artifacts": [
+    {
+      "path": "research/paley-292-joint-pooled-window-credit-verify.py",
+      "sha256": "053161f7ceb2b3ff6093e82d9acef6ed6bdfc88c9dd1883d616bc1f5f8b4b7f2"
+    },
+    {
+      "path": "coordination/drafts/round-292-audit-forward-arb.py",
+      "sha256": "480112ea5f6e57b4a952b5c4c86d6ac4733a590d1403681fa54143a726fcd961"
+    }
+  ],
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-frozen.json",
+      "sha256": "e891eaae2ec8a4b438d2cca1a9b09cdfb6a79e1502b6d943c4edb4fa2a48d017",
+      "count": 492,
+      "archived_list": {
+        "path": "coordination/drafts/round-292-audit-frozen-inputs.json",
+        "sha256": "e891eaae2ec8a4b438d2cca1a9b09cdfb6a79e1502b6d943c4edb4fa2a48d017"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 24296,
+      "requested_utc_epoch": 1796221582.497257,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-blind.prompt",
+        "sha256": "8a018a76c11c192ef3b4075e107f4bcc4f6cf0545967d661e7ea83d56b3f2333"
+      },
+      "session_id": "01a23726-3ceb-7ab0-9c46-924eca101837",
+      "exit_code": 0,
+      "events_sha256": "6c92df2790d844f9273da54222a1d1cde9fcd306c98ad9e7a8e36b7c9e38b4cd",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-26-22-01a23726-3ceb-7ab0-9c46-924eca101837.jsonl",
+      "turn_id": "01a23726-443b-7431-bd9d-fba0f781ac44",
+      "started_utc": "2026-12-02T14:26:24.452Z",
+      "completed_utc": "2026-12-02T14:26:38.145Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-292-blind-assessment.md",
+        "sha256": "079fd87c86ad83063be055bdf646ef9626fb235faba4b5607d0c2228ab50bee5"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 24483,
+      "requested_utc_epoch": 1796221607.270025,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/audit-math.prompt",
+        "sha256": "be37192ce8b2098462e30a8c6bb13d48aff40fe91340533f2056a7b51f825493"
+      },
+      "session_id": "01a23726-3ceb-7ab0-9c46-924eca101837",
+      "started_utc": "2026-12-02T14:26:49.311Z",
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "events_sha256": "8a528facd73fb3b65c5ab33aed0ff513f899effa1ac654b14c0d7949dbced973",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-26-22-01a23726-3ceb-7ab0-9c46-924eca101837.jsonl",
+      "turn_id": "01a23726-a555-7200-b973-ff7ac24512e2",
+      "completed_utc": "2026-12-02T14:31:49.179Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-292.md",
+        "sha256": "01e652f47820e359d5ea50f30938c083526c644b8e20236365ba9f1ea27ed505"
+      }
+    },
+    "coordinator_diagnostic_replay": {
+      "checker": {
+        "path": "coordination/drafts/round-292-audit-forward-arb.py",
+        "sha256": "480112ea5f6e57b4a952b5c4c86d6ac4733a590d1403681fa54143a726fcd961"
+      },
+      "stdout_local": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r292.zEjiRvfc/coordinator-independent-forward.out",
+        "sha256": "5c566d6d3be07d46b0cdea8b46a4cdbc25da2716349736ced79fb4b8f3447ac0"
+      },
+      "exit_code": 0,
+      "byte_identical_to_audit_output": true,
+      "scope": "Independent forward 1024-bit Arb transport with both endpoints and single marked source at s=1 in the enlarged finite bank."
+    }
+  },
+  "closeout_coordinator_chat": "01a236d9-b8db-74c3-aed6-2fcf85b42519",
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-292-after.json",
+    "sha256": "45f5f9161a1408a7c32331ee7aac48df505b5db669b1f176561f081918c0a516"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-292-closeout-assessment.json",
+    "sha256": "b9b8b3711e7bf45b4ddbc1b48326a69e76321343b53be2bd5a6c8e4eafde488f"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "round": 293,
+  "candidate_id": "cand:delayed-window-negative-tail",
+  "coordinator_chat": "01a236d9-b8db-74c3-aed6-2fcf85b42519",
+  "coordinator": {
+    "path": "coordination/round-292.json",
+    "sha256": "7bd3c80fa9451f4a29480176af641a650b9c3ecb651c108a0872255e04cb7d86"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-292.md",
+    "sha256": "abc9e7fd167c0fdeecdc36d709c559e2692ec23e2ab8ff856e6028596c7d0421"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-293-before.json",
+    "sha256": "a0e5dfdb5b2083370aa410cc041fa3392bf3ff28721e5bd320da2c53ad2e935c"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-293-dependency-assessment.json",
+    "sha256": "4918811251ffc0518b9e4148b3f7143c6af97aacea0ba984eba6c6e88aacb09b"
+  },
+  "dispatch_status": "one study and two-stage audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M",
+  "calls": {
+    "signed-cross-order-chord-transfer": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-293/signed-cross-order-chord-transfer.md",
+        "sha256": "932ffbd772deae12f2bf78c17f380a860115d89dbb1c9f9ebb7770702dacdb6c"
+      },
+      "brief": {
+        "path": "coordination/missions/round-293/signed-cross-order-chord-transfer.brief.md",
+        "sha256": "e3b485fd29618aa5b5bcdfb30a21683ce10c0de393f2db9bbe8be6912cb9bc50"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/signed-cross-order-chord-transfer.prompt.md",
+        "sha256": "270bd095d746ae617653b5b2d07e09f5a04c23296a335decc4027f339b49f692"
+      },
+      "report": "research/gpt-signed-cross-order-chord-transfer-293.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796222120.973114,
+      "pid": 25819,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/signed-cross-order-chord-transfer.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/signed-cross-order-chord-transfer.exit",
+      "session_id": "01a2372e-7458-73e0-811f-d1758add9823",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-35-21-01a2372e-7458-73e0-811f-d1758add9823.jsonl",
+      "started_utc_epoch": 1796222122.778,
+      "started_utc": "2026-12-02T14:35:22.778Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 48.9,
+          "Codex weekly": 12.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-02T14:51:27.014Z",
+      "report_sha256": "441f349e14d67c62a4037325db9bfcf1c12ccac681023db736adcf364562f98e"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a2372e-7458-73e0-811f-d1758add9823",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796222122.778,
+      "requested_utc_epoch": 1796222120.973114,
+      "call_id": "signed-cross-order-chord-transfer"
+    }
+  ],
+  "audit_prepared": {
+    "study-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/study-driver.py",
+      "sha256": "48b5471cd9d7e1f438e874e55fb78b289e4175c32e7e682262f6a611bfd0d355"
+    },
+    "prepare-audit.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/prepare-audit.py",
+      "sha256": "60903c8a6c1f415a0cc5a5ad6987a7481ffca27e0733ffd50c30b84043b61cab"
+    },
+    "audit-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-driver.py",
+      "sha256": "a74ee189bf5fcfb7e38ddd6d4cf1c87e42948286a431dc757fb0b994440fed92"
+    },
+    "accept.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/accept.py",
+      "sha256": "eb0349b2ba76aecfd8b074132c0505a0bb848e418d96381c79204ed866dd986c"
+    }
+  },
+  "closeout_coordinator_chat": "01a23735-0e5b-73f0-abd0-89573ce14674",
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-frozen.json",
+      "sha256": "55bd47f9b0929d0ba3830a1c08088c5ff141104d1c628e53f99cf63d3a3437f6",
+      "count": 508,
+      "archived_list": {
+        "path": "coordination/drafts/round-293-audit-frozen-inputs.json",
+        "sha256": "55bd47f9b0929d0ba3830a1c08088c5ff141104d1c628e53f99cf63d3a3437f6"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 29377,
+      "requested_utc_epoch": 1796223598.4017081,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-blind.prompt",
+        "sha256": "61e948add8688c3c06548671750c837c37ab150cc4e98a2fe516022148387a5c"
+      },
+      "session_id": "01a23744-ff90-7971-82f6-fd8850c5d715",
+      "exit_code": 0,
+      "events_sha256": "b097afeb45ad8add2a6f41efa9f3f59085bb5256a806723e99b219820753ec54",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-59-58-01a23744-ff90-7971-82f6-fd8850c5d715.jsonl",
+      "turn_id": "01a23745-0628-7432-8b68-7f1e5ab64a33",
+      "started_utc": "2026-12-02T15:00:00.177Z",
+      "completed_utc": "2026-12-02T15:00:15.318Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-293-blind-assessment.md",
+        "sha256": "e737aace69b84f724c3ce709b759d8b24807e49657f80cdd13aa09e0dfd02e20"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 29653,
+      "requested_utc_epoch": 1796223632.500618,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r293.WVTEQ78M/audit-math.prompt",
+        "sha256": "46704bbad1dc4cc83903c77644c8f12e12eff159e931ed9e432e88642e1eacfc"
+      },
+      "session_id": "01a23744-ff90-7971-82f6-fd8850c5d715",
+      "started_utc": "2026-12-02T15:00:34.256Z",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T22-59-58-01a23744-ff90-7971-82f6-fd8850c5d715.jsonl",
+      "exit_code": 0,
+      "events_sha256": "32d5fcf18913ae3107094033f27d93ce3ff698d32accfbf24221276c571a0bc8",
+      "turn_id": "01a23745-8b4a-75b0-a466-10712a2cf8ea",
+      "completed_utc": "2026-12-02T15:05:20.330Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-293.md",
+        "sha256": "f5e9c5d3ddce888c3aa09b75172dac2367287c9aa540fbf9ef9b7aacc498c1c3"
+      }
+    }
+  },
+  "post_dispatch_drafts_pending_review": [
+    {
+      "path": "coordination/drafts/round-293-common-time-window-and-comparator-check.py",
+      "sha256": "319c560fe86469f1fa84c736f03e7e868650cb99f68ca6fb95dfe5adf4a4aa99"
+    },
+    {
+      "path": "coordination/drafts/round-293-common-time-window-and-comparator.md",
+      "sha256": "1a40a08bd96e1be4b933f47aa229276dd5a35cf23802f6154aaa06da0a2d898f"
+    },
+    {
+      "path": "coordination/drafts/round-293-dyadic-time-moments-check.py",
+      "sha256": "5b8e13b8d8319602434dcba00497b25066532c3a39e147d458ec8d2a80601ef9"
+    },
+    {
+      "path": "coordination/drafts/round-293-dyadic-time-moments.md",
+      "sha256": "f73b3584ec91030a4eaedf64dc8c9f8f2af6d013988127447e79ec6467989d49"
+    },
+    {
+      "path": "coordination/drafts/round-293-minimal-slope-closure-check.py",
+      "sha256": "30859f56c536d4f7c37cea27a6b61f229c6fe15a0d93caa9308f6a7e1500ee60"
+    },
+    {
+      "path": "coordination/drafts/round-293-minimal-slope-closure.md",
+      "sha256": "3150231deb60eb8548ac1221f9da09e16ac1ef44c185b5d6eb8776fc1e2b4177"
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-293-after.json",
+    "sha256": "611ac94dc29ef04ec72765d2adcd8cc0a40dd0b56627cbda711d00294f76e190"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-293-closeout-assessment.json",
+    "sha256": "35646579bedcc874b38f47250f26b9bea60041b14d31a9879a425b2c9d8bd355"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "research/paley-293-signed-cross-order-chord-transfer-check.py",
+      "sha256": "0a5ef3e14ee0fc405d10bcae85abe7c870c0ca3ee51af3d55ffcac9aa8f04454"
+    },
+    {
+      "path": "coordination/drafts/round-293-audit-forward-moments.py",
+      "sha256": "2fc2a73751945435a15ccb4f48f47ca02a87b892c6c460e17b6254f87e1570b2"
+    },
+    {
+      "path": "coordination/drafts/round-292-audit-forward-arb.py",
+      "sha256": "480112ea5f6e57b4a952b5c4c86d6ac4733a590d1403681fa54143a726fcd961"
+    }
+  ],
+  "verified_replays": {
+    "study": "Exact 407818 quotient-order triples and rational affine identities. 1024-bit Arb, including R292 forward replay, three projection controls, and static Lucas geometry. The report also parsed with pandoc.",
+    "independent": "Archive of mathematical audit command item_28 reran byte-for-byte with the audited CLI output. The independent audit additionally reproduced eight R287 crossing and seven R291 bank records byte for byte."
+  }
+}

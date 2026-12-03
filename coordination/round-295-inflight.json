@@ -1,0 +1,219 @@
+{
+  "round": 295,
+  "candidate_id": "cand:delayed-window-negative-tail",
+  "coordinator_chat": "01a23735-0e5b-73f0-abd0-89573ce14674",
+  "coordinator": {
+    "path": "coordination/round-294.json",
+    "sha256": "47d309c44c8f5e7baae2a0b23fccb0d26b5a5459155fa563f6cde7986e331e18"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-294.md",
+    "sha256": "254bb1cecb2ee2987fcd8a1513f573d69592e33f6937930a55976a0bb1395823"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-295-before.json",
+    "sha256": "fe2d97fdba421842f32c22096f71f18fa123efe3f3311d7ff2cc091fab32c560"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-295-dependency-assessment.json",
+    "sha256": "1af66c56611943d5a300ae86b5acc7efde6c2deb2ff6d7b9db1a2f5c3823ca9d"
+  },
+  "dispatch_status": "one study and two-stage audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o",
+  "calls": {
+    "signed-recent-warm-increments": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-295/signed-recent-warm-increments.md",
+        "sha256": "bbeea1bb29fa630cf5cce5b53c39754ce92d63d31b284f5764abe0f95f5679fc"
+      },
+      "brief": {
+        "path": "coordination/missions/round-295/signed-recent-warm-increments.brief.md",
+        "sha256": "35008d78e6d510d3f07be273aece52ac4a5d0e674625d9a05cd7623cba919530"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/signed-recent-warm-increments.prompt.md",
+        "sha256": "8647b0c243d29da77215f4fa054da900955ec2a892edbfca65aa2df6e1cc499b"
+      },
+      "report": "research/gpt-signed-recent-warm-increments-295.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796225693.673656,
+      "pid": 35278,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/signed-recent-warm-increments.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/signed-recent-warm-increments.exit",
+      "session_id": "01a23764-f83c-7df1-8d38-994f39218651",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/02/rollout-2026-12-02T23-34-53-01a23764-f83c-7df1-8d38-994f39218651.jsonl",
+      "started_utc_epoch": 1796225695.427,
+      "started_utc": "2026-12-02T15:34:55.427Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 32.4,
+          "Codex weekly": 18.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-02T15:45:01.037Z",
+      "report_sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a23764-f83c-7df1-8d38-994f39218651",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796225695.427,
+      "requested_utc_epoch": 1796225693.673656,
+      "call_id": "signed-recent-warm-increments"
+    }
+  ],
+  "audit_prepared": {
+    "study-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/study-driver.py",
+      "sha256": "905225abb2590225f06f952b5c5344fa85a18b00d723daeee4784c2692e2a8b2"
+    },
+    "prepare-audit.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/prepare-audit.py",
+      "sha256": "86a7d0b8e632f394439c661ebc141bad676905899693d80e3cae6f89d05acf02"
+    },
+    "audit-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-driver.py",
+      "sha256": "f02e3448380eb1fb55d17b215d5cd4a90146689d7b5435b61e48f6ae64e632ef"
+    },
+    "accept.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/accept.py",
+      "sha256": "311e774ae08a79c27075a87cdf685d3f7e62cbee5f41ddcc876472aa5bad9717"
+    }
+  },
+  "closeout_coordinator_chat": "01a23801-5b4c-7510-9556-8f59aa0a1075",
+  "optional_unreviewed_inputs": [
+    {
+      "path": "coordination/drafts/round-295-residual-bank-empty-density-one.md",
+      "sha256": "0463a1398c7a8d98ad5ee2a4cf17c12c28e8937d41a0dd15d9653d9845770b57"
+    },
+    {
+      "path": "coordination/drafts/round-295-sender-uniform-endpoint-occupation-check.py",
+      "sha256": "d4dae1abe12879b31dd4c65f79ab0f0ad63b464d1c25082f67bd98e9351cf30a"
+    },
+    {
+      "path": "coordination/drafts/round-295-sender-uniform-endpoint-occupation.md",
+      "sha256": "2dec12bf8b90b56da1f2e06b365274837edaed315656d23cda9396e6879506a0"
+    },
+    {
+      "path": "coordination/drafts/round-295-warm-debit-two-sided-cold-depth-check.py",
+      "sha256": "31799b56041dfb9ea65f24525345ee277e56d9acf7a8a1743c15ce2f2835f379"
+    },
+    {
+      "path": "coordination/drafts/round-295-warm-debit-two-sided-cold-depth.md",
+      "sha256": "812c54eb825b70e7f5b75bfa2d68eb8767b13cf9e7f056e313803949eed0fd2f"
+    }
+  ],
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-frozen.json",
+      "sha256": "df43ee717d328db37b0132f672cb3602addf65b5ca6639af429cd357ac9fb8f4",
+      "count": 549,
+      "archived_list": {
+        "path": "coordination/drafts/round-295-audit-frozen-inputs.json",
+        "sha256": "df43ee717d328db37b0132f672cb3602addf65b5ca6639af429cd357ac9fb8f4"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 54255,
+      "requested_utc_epoch": 1796235981.936095,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-blind.prompt",
+        "sha256": "79f1e8ebc6eac99dd280409cc5da48cbd9adf41c498696855bd754b89de3222b"
+      },
+      "session_id": "01a23801-f4c4-78f2-8d99-d41a42f14a08",
+      "exit_code": 0,
+      "events_sha256": "c0b65e634863086c9301ac42e723cac9f5b5e45405574de1473e8d51334a0bf8",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/03/rollout-2026-12-03T02-26-22-01a23801-f4c4-78f2-8d99-d41a42f14a08.jsonl",
+      "turn_id": "01a23801-fba5-75f0-99f6-cc2984faef7b",
+      "started_utc": "2026-12-02T18:26:23.790Z",
+      "completed_utc": "2026-12-02T18:26:41.215Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-295-blind-assessment.md",
+        "sha256": "d03e08cb710180062fe02e8bacb5385b11fc13a0e3c31844c9099079b338a55c"
+      }
+    },
+    "before_math_revision": {
+      "original_list": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-frozen-before-math.json",
+        "sha256": "86754aee331157213e791bc268e44fd2210091a6d54aee6242050d7d6c4b48ef"
+      },
+      "reason": "Two optional sender files changed after blind, before math. Original hashes retained. Named current copies supplied for math. Blind did not receive either optional file."
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 54678,
+      "requested_utc_epoch": 1796236027.025364,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r295.uexeh46o/audit-math.prompt",
+        "sha256": "e7a7afaab2a7a67d61f4458923708ce153f5f3d275c3cc5e8d0ca1f04eed649b"
+      },
+      "session_id": "01a23801-f4c4-78f2-8d99-d41a42f14a08",
+      "exit_code": 0,
+      "events_sha256": "299b99471dd16ca511f5f443e3eee97df0f4ff1e610b99c2a38e7c0e458e9bc0",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/03/rollout-2026-12-03T02-26-22-01a23801-f4c4-78f2-8d99-d41a42f14a08.jsonl",
+      "turn_id": "01a23802-ac0e-7473-89f2-c50ab6f9a62e",
+      "started_utc": "2026-12-02T18:27:08.952Z",
+      "completed_utc": "2026-12-02T18:33:29.734Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-295.md",
+        "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+      }
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-295-after.json",
+    "sha256": "48a01ea5cdaa3a034d54d0a5b29009ada17cf5867a6c5b5d6418669385e8fb70"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-295-closeout-assessment.json",
+    "sha256": "a71da7be3124fc1cc8bc00affdfcd6d9261c575abb828589a3bc9d6025bdba9d"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "research/paley-295-signed-recent-warm-increments-check.py",
+      "sha256": "5386c248b31f14c4c7b568d4bede730fed639ea3f05b0776db0113b1e472bab3"
+    },
+    {
+      "path": "coordination/drafts/round-295-residual-bank-empty-density-one.md",
+      "sha256": "0463a1398c7a8d98ad5ee2a4cf17c12c28e8937d41a0dd15d9653d9845770b57"
+    },
+    {
+      "path": "coordination/drafts/round-295-math-inputs/round-295-sender-uniform-endpoint-occupation-check.py",
+      "sha256": "0bf3201f41e4a64f6bf81b2c30acbc08096fffbc6250a1fd78133c440b3beb0e"
+    },
+    {
+      "path": "coordination/drafts/round-295-math-inputs/round-295-sender-uniform-endpoint-occupation.md",
+      "sha256": "15479d87452e9b99fd3bf3ae0c6400233378d03977def0a0e081e2b04f34f4be"
+    },
+    {
+      "path": "coordination/drafts/round-295-warm-debit-two-sided-cold-depth-check.py",
+      "sha256": "31799b56041dfb9ea65f24525345ee277e56d9acf7a8a1743c15ce2f2835f379"
+    },
+    {
+      "path": "coordination/drafts/round-295-warm-debit-two-sided-cold-depth.md",
+      "sha256": "812c54eb825b70e7f5b75bfa2d68eb8767b13cf9e7f056e313803949eed0fd2f"
+    }
+  ]
+}

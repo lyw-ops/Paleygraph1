@@ -1,0 +1,5 @@
+# Paley R290 independent investigator · signed-mark-interior-payment
+
+Execute the exported coordination/missions/round-290/signed-mark-interior-payment.md in this checkout. Read AGENTS.md, docs/WORKFLOW.md and coordination/checkpoints/round-289.md (SHA-256 bdc46ed6081c9695d1f02923539533781b5c9a6e0ccc6000d828e50a9ba20e4a), then the bound sources. The independent R289 audit controls scope. Keep the original prime-first, signed score and one full price.
+
+Own only research/gpt-signed-mark-interior-payment-290.md and optional verification artifacts named research/paley-290-signed-mark-interior-payment-*. Save incremental work in the report, finish with ## Verdict, and label exact, interval, floating and model results separately. No finite control implies a qualifying cofinal family. Supply replay instructions and at most one ranked next estimate. Do not edit sources, launch agents, make Git changes or send messages. Do not read any unfinished sibling output. If the task repeats an old inequality or is obstructed, identify the exact reason and retire that mechanism rather than substitute a norm-only or unqualified result. Avoid dense large LPs or unbounded scans.

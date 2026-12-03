@@ -1,0 +1,7 @@
+# Paley R295 independent investigator · signed-recent-warm-increments
+
+Execute the exported mission in this checkout. Read AGENTS.md, docs/WORKFLOW.md and coordination/checkpoints/round-294.md with SHA-256 254bb1cecb2ee2987fcd8a1513f573d69592e33f6937930a55976a0bb1395823, then the bound sources. The independent R294 audit controls scope. Use the actual R294 order of deletions and centered quotient adjoints before testing removing the remaining recent sites.
+
+Give the explicit signed estimate needed after reversing the physical recent-height telescopes, then prove a subscale bound for all remaining recent sites or an explicitly defined portion, or produce a precise obstruction. Spend no part of the original warm debit on an unsigned shortcut. Preserve the persistent-sign contribution and original full pooled credit. If the signed rearrangement only yields the previous cap, state exactly where. A finite obstruction must be scoped to the tested real or model bank. The pending clamped/directed readout drafts belong to a different mechanism.
+
+Own only research/gpt-signed-recent-warm-increments-295.md and optional research/paley-295-signed-recent-warm-increments-*.py or replay artifacts with the same prefix. Save the report incrementally and end with ## Verdict. Provide bounded replay commands and one ranked next test. Distinguish analytic, exact, interval, float and model evidence. Preserve sources and other drafts, use no outside channels or Git changes, and start no additional agents.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 287,
   "record_status": "ready",
-  "prepared_by": "Codex coordinator 01a2294c-d1bd-7cf1-b3fa-4912dec48af3 after independent R287 blind and mathematical audit",
+  "prepared_by": "Codex coordinator 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5 under direct user appointment after R287",
   "sources": {
     "baseline": {
       "path": "research/round-286-acceptance.json",
@@ -103,7 +103,60 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "Hold after R287 at the user’s request. Research dispatch is paused. Rank one remains the joint signed payment (7).",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "Resume the original first signed payment. Use independent high-level and quotient-price investigations under a single common price and keep the R287 acceptance unchanged.",
+  "next_calls": [
+    {
+      "id": "nonperiodic-signed-payment",
+      "priority": 1,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "Is the signed contribution of the R288 auxiliary remaining levels controlled by the full original P_M* up to o(N_T), leaving S_Lambda explicit and unspent? Seek a genuine-prime orbit estimate, or a precise provable narrowing/obstruction.",
+      "why_now": "The common quotient projection removes all tested class means on the auxiliary height. It isolates the part of (7) for which neither class averaging nor repeated time gates supply a sign.",
+      "scope": "Exact R287 genuine prime critical decision class including H>=epsilon N_T, fixed eta and energy constants, genuine cold and warm starts, original lag, frozen mask, actual taper and full receiver price. Prime limsup first at each sufficiently large fixed M. For the R288 auxiliary reformulation, use its uniform gate and exact spatial/frequency compensation and retain the signed debit. Investigate only the complement of the quotient bank. Preserve the signed endpoint term as a symbol and do not claim that it is negligible or duplicate the companion call. Any change to gates or pairing needs an exact whole-score transfer. Use the original R287 test as reference if an auxiliary premise fails.",
+      "if_yes": "Combine the result with the independently investigated signed endpoint term and pay the original price once.",
+      "if_no": "Record the exact failed proposal and its applicable scope. A model obstruction is not a genuine-prime counterexample.",
+      "if_inconclusive": "Identify the smallest missing inequality or a test that distinguishes it without just repeating the normalized R287 score.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    },
+    {
+      "id": "quotient-endpoint-price",
+      "priority": 2,
+      "change_id": "critical-signed-joint-comparison",
+      "question": "Can the whole R288 exact-order endpoint price S_Lambda be bounded above by o(N_T) on the genuine decision family, including the orders near sqrt(T)? Seek a proof using the real endpoint distributions, signed within-class covariance or new genuine-prime arithmetic.",
+      "why_now": "R288 budgets periodic means and low within-class variance. Only the signed contribution from the high divisor band can still be of decision size.",
+      "scope": "Exact R287 genuine prime critical decision class including H>=epsilon N_T, fixed eta and energy constants, genuine cold and warm starts, original lag, frozen mask, actual taper and full receiver price. Prime limsup first at each sufficiently large fixed M. For the R288 auxiliary reformulation, use its uniform gate and exact spatial/frequency compensation and retain the signed debit. Derive a signed upper bound or a rigorously narrower criterion for this price alone without relying on the complementary-height worker or spending P_M*. Check the relevant transfer and identify any boundary or scale error. Do not infer asymptotics from the archived rows.",
+      "if_yes": "Remove the entire endpoint debit in the iterated upper test while still paying the complementary heights.",
+      "if_no": "Retain the signed debit, identify what genuinely prime input the model lacks, or record an actual qualifying counterexample if proved.",
+      "if_inconclusive": "Record a precise remaining arithmetic or orbit estimate, and whether it impacts the upper sign or only an absolute bound.",
+      "inputs": [
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:delayed-window-negative-tail",
+      "statement": "Prove limsup_{M→∞} limsup_{p qualifying} [U_ℛ−V_ℛ+∫_𝒞 b_{d(y)}(y)dy−P_M*]_+/N_T=0 in R287 (7), taking the qualifying-prime limsup first at each sufficiently large fixed M. Keep both original crossings, the signed quotient term and the entire price.",
+      "calls": [
+        "nonperiodic-signed-payment",
+        "quotient-endpoint-price"
+      ]
+    }
+  ]
 }

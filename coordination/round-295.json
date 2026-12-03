@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "round": 295,
+  "record_status": "ready",
+  "prepared_by": "Registered Codex coordinator 01a23801-5b4c-7510-9556-8f59aa0a1075 after independent two-stage agent audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-294-acceptance.json",
+      "sha256": "12dbdc71315445c6d2f78af05fb8e497c27ae10c0c5b04cede5dd4515b882eee"
+    },
+    "current": {
+      "path": "research/round-295-acceptance.json",
+      "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-recent-warm-class-work",
+      "route": "recent warm sites",
+      "effect": "weakened",
+      "before": "R294 retained excess recent sites beyond its class caps.",
+      "after": "After R294 cuts, all remaining recent sites are paid for ℓ≤s<D*, on the terminal strip and on the low-adjoint-energy cells and long passages specified in R295 (6)–(9a); the additional count increases by order T/h² before rounding. Absolute removed work is O_M(N/G), including growing k.",
+      "remaining": "R295 (10) on crowded late low-loss cells; persistent minority masses still share the original pooled comparison.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-295.md",
+          "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+        },
+        {
+          "path": "research/gpt-signed-recent-warm-increments-295.md",
+          "sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+        },
+        {
+          "path": "research/round-295-acceptance.json",
+          "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+        }
+      ]
+    },
+    {
+      "id": "two-sided-warm-debit",
+      "route": "warm debit localization",
+      "effect": "weakened",
+      "before": "V entered through original signed debit and pooled credit.",
+      "after": "With the original receiver and all row prices, 0≤V−V_near≪ε N T^(−1/240) (implicit constant depends on ε). The scalar substitution pays this error once.",
+      "remaining": "The retained debit and original pooled sign still require joint control.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-295.md",
+          "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+        },
+        {
+          "path": "research/gpt-signed-recent-warm-increments-295.md",
+          "sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+        },
+        {
+          "path": "research/round-295-acceptance.json",
+          "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+        }
+      ]
+    },
+    {
+      "id": "divisor-gap-bank",
+      "route": "ambient divisor gap",
+      "effect": "reformulated",
+      "before": "The residual bank could be active on qualifying primes.",
+      "after": "The absence of divisors in (√T/(d(n)G⁴),√T] kills the residual bank and bounds the full projected mask. The ambient density estimate uses Ford as quoted in the draft; his paper was outside the packet.",
+      "remaining": "Qualification can concentrate on the exceptional primes. Their full projected correction survives even if only the residual bank is empty.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-295.md",
+          "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+        },
+        {
+          "path": "research/gpt-signed-recent-warm-increments-295.md",
+          "sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+        },
+        {
+          "path": "research/round-295-acceptance.json",
+          "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+        }
+      ]
+    },
+    {
+      "id": "physical-sender-receiver",
+      "route": "physical sender and receiver mass",
+      "effect": "reformulated",
+      "before": "R283 gave a weighted row comparison for Z. The physical sender deletion, complementary sign and price restoration needed joint checking.",
+      "after": "The common sender deletion costs O_M(T^(7/40)); t≈−v in the iterated limit. The closed subthreshold rows for Y=−K(a_keep U) have squared mass with prime limsup Oη(1/(δεM)) for fixed δ∈(0,1), also on exceptional primes.",
+      "remaining": "cand:delayed-window-negative-tail: R287 (7) remains open. Test for an independent uniformly positive squared mass on these same physical rows. A class-specific exclusion leaves the joint correction on its complement.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-295.md",
+          "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+        },
+        {
+          "path": "research/gpt-signed-recent-warm-increments-295.md",
+          "sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+        },
+        {
+          "path": "research/round-295-acceptance.json",
+          "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Test the squared receiver mass of the actual common sender on the genuine qualifying class. The direct payment and warm-bank restrictions remain conditional where the audit identifies an unpaid term.",
+  "next_calls": [
+    {
+      "id": "physical-sender-squared-receiver-mass",
+      "priority": 1,
+      "change_id": "physical-sender-receiver",
+      "inputs": [
+        {
+          "path": "research/gpt-independent-audit-295.md",
+          "sha256": "2ad4df373d7b84d13670f50f1ac390f27db0a65d0b2f3784268f6e833b6573fa"
+        },
+        {
+          "path": "research/gpt-signed-recent-warm-increments-295.md",
+          "sha256": "d369db83334aad812eb5065418cddeaca1b98e27516e1ac2ecccfa9acb1b0d5f"
+        },
+        {
+          "path": "research/round-295-acceptance.json",
+          "sha256": "14e433d6959c66259e0e538d455c6e16223d3d7641a55d548e6ab9646f1659e4"
+        },
+        {
+          "path": "coordination/drafts/round-295-residual-bank-empty-density-one.md",
+          "sha256": "0463a1398c7a8d98ad5ee2a4cf17c12c28e8937d41a0dd15d9653d9845770b57"
+        },
+        {
+          "path": "coordination/drafts/round-295-math-inputs/round-295-sender-uniform-endpoint-occupation.md",
+          "sha256": "15479d87452e9b99fd3bf3ae0c6400233378d03977def0a0e081e2b04f34f4be"
+        },
+        {
+          "path": "coordination/drafts/round-295-warm-debit-two-sided-cold-depth.md",
+          "sha256": "812c54eb825b70e7f5b75bfa2d68eb8767b13cf9e7f056e313803949eed0fd2f"
+        }
+      ],
+      "question": "For fixed δ in (0,1), test on genuine qualifying primes whether the physical field Y=−K(a_keep U) necessarily leaves a positive fraction of squared receiver mass on rows Y_i≤π_i+(1−δ)g_i. Seek a lower bound independent of the qualification estimate, or a precise obstruction to that mechanism. Identify the first estimate using the actual common sender, rather than restating the weighted upper bound.",
+      "why_now": "Matching a positive lower bound to the qualifying upper bound would decide an exclusion on exactly the class they both cover. The previous warm deletions leave an uncontrolled crowded region and the pooled signed work.",
+      "scope": "Use the original qualifying p≡1 modulo 4, n=(p−1)/2, T=ceil(n^(1/3)), N=T^(1/4), H≥εN, true physical endpoints, original masks, both signed windows and receiver rows. Keep the complement orientation t≈−v wherever proved and Y=−K(a_keep U); aPΛU carries the full mask. Retain the Gram, sector and masked projection corrections on exceptional primes, original price once and all original signs, coefficient and slack rows. First take qualifying primes at sufficiently large fixed M, then M→∞. State all external or conditional premises and handle an empty subfamily separately.",
+      "if_yes": "Exclude qualification only on the prime class actually covered by a fixed positive lower bound uniform at large M. Continue the full signed comparison on its complement. Report what this changes for the first gate.",
+      "if_no": "If genuine cofinal concentration can be established in the required iterated limit, retire uniform exclusion on that class and reassess the joint exceptional-prime score. A model example refutes only its claimed auxiliary inequality.",
+      "if_inconclusive": "Identify the first missing independent Paley estimate or a precisely paid subclass. If the argument merely rephrases qualification, retain all corrections and rank the residual warm class contrast as a fallback."
+    }
+  ]
+}

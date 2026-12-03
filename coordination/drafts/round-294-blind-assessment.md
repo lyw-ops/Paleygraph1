@@ -1,0 +1,7 @@
+**Preliminary classification: R294 reports a new subscale bound for part of the signed bank. It leaves the R293 verdict on R287 (7) unchanged.**
+
+- **New estimate.** R293 bounded the error from replacing each block’s time weights by their constant and linear moments. R294 instead reports that the first \(\lfloor N^2/(kG^2)\rfloor\) transitions can be discarded at the original scale, even when a class contains both signs. At later times, (5) reportedly pays for selected recent sign changes and the largest remaining entries of each sign in each class. It also covers all positive mass on the hinge during the original occupation interval. These claims reduce the remainder that still needs payment.
+- **Exact re-expression and inherited coupling.** Reading the bank on the warm orbit at \(m\), while keeping the hinge at \(x_b\), preserves the original pooled marked comparison in (2). The coupling to credit by source time was already present in R292 and retained by R293. Equation (8) identifies the surviving minority masses to compare with that same credit. It supplies no upper bound of those masses by the credit.
+- **Obstruction.** The finite enlarged-bank example limits an argument based on simultaneous receiver visits. It neither pays the physical remainder nor disproves the desired joint bound.
+
+The packet omits the displays and derivations of (5) and (8), so the subscale estimate can be classified as new relative to the supplied baseline, but its proof cannot be independently verified here.

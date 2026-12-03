@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "round": 287,
+  "record_status": "ready",
+  "prepared_by": "Codex coordinator 01a2294c-d1bd-7cf1-b3fa-4912dec48af3 after independent R287 blind and mathematical audit",
+  "sources": {
+    "baseline": {
+      "path": "research/round-286-acceptance.json",
+      "sha256": "3d0f063c7dd6fa2f135bd9857d145aa634a70def51e1ac92e15d37e17673cad4"
+    },
+    "current": {
+      "path": "research/round-287-acceptance.json",
+      "sha256": "448c256f7f07abc87bfae373afd07f7e853f79fce7219f45a128b6f51a8c18d6"
+    }
+  },
+  "changes": [
+    {
+      "id": "critical-signed-joint-comparison",
+      "route": "critical first tail",
+      "effect": "reformulated",
+      "before": "R286 (17) compares both crossings on 𝒴 to the full price.",
+      "after": "Within the original strict 𝒴, (6) pays the signed net on ℒ and the within-class error on 𝒞, at total signed cost |E_287|≪N_T/G. The signed class mean b_{d(y)} survives on 𝒞 and both original crossings survive on ℛ. The level threshold is t_y=N_T/[G²(y+1/n)]. Retain signed E_few and E_287, each with its factor two in the donor-slack transfer.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p qualifying} [U_ℛ−V_ℛ+∫_𝒞 b_{d(y)}(y)dy−P_M*]_+/N_T=0 in R287 (7), taking the qualifying-prime limsup first at each sufficiently large fixed M. Keep both original crossings, the signed quotient term and the entire price.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    },
+    {
+      "id": "critical-residue-class-price",
+      "route": "prime quotient comparison",
+      "effect": "weakened",
+      "before": "R286 measures components in the original selected order.",
+      "after": "For d|n with 2≤d≤max(2,⌊√T⌋), (1)–(4) give exact signed counting class means b_d via the genuine Legendre quotient modes. Auxiliary unit orders bound within-class remainders. The original R286 unit, full windows, original bins, zero-height partners and relative-gated F_i define the actual two crossing signs. Surviving levels must pass the occupied-side, off-quotient negative energy and within-class variation tests.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p qualifying} [U_ℛ−V_ℛ+∫_𝒞 b_{d(y)}(y)dy−P_M*]_+/N_T=0 in R287 (7), taking the qualifying-prime limsup first at each sufficiently large fixed M. Keep both original crossings, the signed quotient term and the entire price.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    },
+    {
+      "id": "critical-finite-forcing-controls",
+      "route": "finite replay",
+      "effect": "evidence_only",
+      "before": "R286 checks the paired score and level discard in finite layouts.",
+      "after": "R287 adds eight rows for class means, paid levels and exact signed transfer.",
+      "remaining": "Prove limsup_{M→∞} limsup_{p qualifying} [U_ℛ−V_ℛ+∫_𝒞 b_{d(y)}(y)dy−P_M*]_+/N_T=0 in R287 (7), taking the qualifying-prime limsup first at each sufficiently large fixed M. Keep both original crossings, the signed quotient term and the entire price.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    },
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "growing energy",
+      "effect": "unchanged",
+      "before": "Growing energy and ordered Jacobi remain open.",
+      "after": "Growing energy and ordered Jacobi remain open.",
+      "remaining": "Complete both at their original stages.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-286.md",
+          "sha256": "83316353720542984864eef289181248f8b60f0443774d92ce3483a742f5849e"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-287.md",
+          "sha256": "fbd605f8d8313d3035e05f731f327525ff483efcc0db9590fd7f7c2be2c7cd99"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Hold after R287 at the user’s request. Research dispatch is paused. Rank one remains the joint signed payment (7).",
+  "next_calls": []
+}
