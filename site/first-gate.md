@@ -22,7 +22,7 @@ The remaining signed score must stay below the full receiver price, up to an asy
 ## The signed estimate
 
 (r287-equation-7)=
-### R287 equation (7) · Open
+### R287 equation (7) {span .paley-status .status-current}`Open`
 
 Take the prime limsup first at each sufficiently large fixed $M$, then let $M\to\infty$. Under the original comparison and transfer hypotheses, the open estimate is
 
@@ -38,12 +38,12 @@ The score is $Z_{287}=U_{\mathcal R}-V_{\mathcal R}+\int_{\mathcal C} b_{d(y)}(y
 
 **Qualifying primes.** Write $N_T=T^{1/4}$ and $G=\log(2+T)$. The cold terminal energy is $\|x_b\|_2^2\asymp\sqrt T$ with fixed comparison constants. The original off-mark terminal hinge has norm $H\ge\varepsilon N_T$ for fixed $\varepsilon>0$. These conditions apply to actual trajectories. The existence of a cofinal qualifying prime family is also open.
 
-R295 controls additional recently sign-changing warm contributions. The signed work in crowded late regions, the persistent minority mass, and the corrections on exceptional primes still enter the comparison against the shared price. The R296 draft sharpens a receiver-mass bound within this same critical-energy branch. [R295 reviewed result](./progress.md#r295-scoped-review) · [R296 draft](./progress.md#r296-receiver-mass)
+R295 controls additional recently sign-changing warm contributions. The signed work in crowded late regions, the persistent minority mass, and the corrections on exceptional primes still enter the comparison against the shared price. The R296 draft sharpens a receiver-mass bound within this same critical-energy branch. {span .paley-sources}`[R295 reviewed result](./progress.md#r295-scoped-review) · [R296 draft](./progress.md#r296-receiver-mass)`
 
 (r287-reduction-proof)=
 ### R287 proof and review
 
-R287 bounds one set of heights at a total absolute cost $O(N_T/G)$, replaces a second set with signed class means, and retains both crossings on the remaining heights. Equation (6) bounds the total error in absolute value by $O(N_T/G)$. The same error controls the change in positive excess above the full price. [Proof of equation (6)](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#exactly-which-part-of-the-original-high-levels-remains) · [Independent R287 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-287-acceptance.json)
+R287 bounds one set of heights at a total absolute cost $O(N_T/G)$, replaces a second set with signed class means, and retains both crossings on the remaining heights. Equation (6) bounds the total error in absolute value by $O(N_T/G)$. The same error controls the change in positive excess above the full price. {span .paley-sources}`[Proof of equation (6)](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#exactly-which-part-of-the-original-high-levels-remains) · [Independent R287 audit](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-287-acceptance.json)`
 
 (proof-roadmap)=
 ## Proof roadmap
@@ -174,12 +174,12 @@ $$
 \sum_i(-R_+(i)-\eta)_+^2=o(\sqrt n)
 \quad\text{for every fixed }\eta>0,
 $$
-through primes $p\equiv1\pmod4$. The credited endpoint form is equivalent by a transfer with an error smaller than the target norm scale. [R220 independent audit, sections A and E](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
+through primes $p\equiv1\pmod4$. The credited endpoint form is equivalent by a transfer with an error smaller than the target norm scale. {span .paley-sources}`[R220 independent audit, sections A and E](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
 
 (credited-endpoint-proof)=
 ### Credited endpoint equivalence
 
-On the off-mark coordinates, the negative of the projected field, $-R_+$, equals the credited cold terminal deficit divided by the window length, up to a norm error below the first-tail scale. The positive-part map is 1-Lipschitz, so keeping the credit transfers the asymptotic estimate in both directions. [R218 proof, Proposition D2](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-delayed-window-tail-prime-input-218.md#original-window-and-endpoint-reduction-mathematical-proof) · [Independent rederivation in R219](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-219.md#a-independent-rederivation-of-r218-d2) · [R220 equivalence and scope](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
+On the off-mark coordinates, the negative of the projected field, $-R_+$, equals the credited cold terminal deficit divided by the window length, up to a norm error below the first-tail scale. The positive-part map is 1-Lipschitz, so keeping the credit transfers the asymptotic estimate in both directions. {span .paley-sources}`[R218 proof, Proposition D2](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-delayed-window-tail-prime-input-218.md#original-window-and-endpoint-reduction-mathematical-proof) · [Independent rederivation in R219](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-219.md#a-independent-rederivation-of-r218-d2) · [R220 equivalence and scope](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
 
 (what-crossing-the-gate-would-establish)=
 ## What crossing the gate would establish
@@ -187,7 +187,7 @@ On the off-mark coordinates, the negative of the projected field, $-R_+$, equals
 (all-prime-tail)=
 ### Complete the all-prime tail
 
-To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le 8T$ still needs its own shifted signed comparison. [Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)
+To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le 8T$ still needs its own shifted signed comparison. {span .paley-sources}`[Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)`
 
 (ordered-jacobi-estimate)=
 ### Ordered Jacobi estimate
@@ -197,7 +197,7 @@ $$
 \frac{1}{\sqrt n}\sum_{i\ne0}L_+(i)\,\overline A_-(i)
 \ \ge\ g-\frac{h}{\sqrt n}-o(1).
 $$
-Here $L_+$ is the basic positive-side Jacobi spectrum with $h=L_+(0)$, $\overline A_-$ is the window average of $(\phi_w(y_t)-y_t)/2$, and $g$ is the window average of $\sum_i\phi_w(y_t)(i)/(2\sqrt n)$. The pairing would give $\liminf\rho_b\ge1$ for the cold marked average. The full credited tail gives $\limsup (\vartheta_-/\sqrt n)\rho_b\le1$. Together they yield the upper bound for $\vartheta_-$ at leading constant one. [Exact pairing and its implication](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/roadmaps/delayed-window-negative-spectrum.md#统一零频下界) · [R219 ordered estimates](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-219.md#what-resists) · [R220 product bound](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
+Here $L_+$ is the basic positive-side Jacobi spectrum with $h=L_+(0)$, $\overline A_-$ is the window average of $(\phi_w(y_t)-y_t)/2$, and $g$ is the window average of $\sum_i\phi_w(y_t)(i)/(2\sqrt n)$. The pairing would give $\liminf\rho_b\ge1$ for the cold marked average. The full credited tail gives $\limsup (\vartheta_-/\sqrt n)\rho_b\le1$. Together they yield the upper bound for $\vartheta_-$ at leading constant one. {span .paley-sources}`[Exact pairing and its implication](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/roadmaps/delayed-window-negative-spectrum.md#统一零频下界) · [R219 ordered estimates](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-219.md#what-resists) · [R220 product bound](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
 
 (theta-plus-upper-bound)=
 ### Plus-side upper bound
@@ -207,18 +207,20 @@ $$
 \limsup_{\substack{p\to\infty\\p\equiv1\pmod4\ \mathrm{prime}}}
 \frac{\vartheta_+(p)}{\sqrt n}\le1.
 $$
-This is the upper bound for ordinary theta of the complement, with the original support and Fourier positivity constraints. [Ordinary Fourier LP](./problem-26.md#two-complementary-linear-programs) · [What the delayed tail and mark imply](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
+This is the upper bound for ordinary theta of the complement, with the original support and Fourier positivity constraints. {span .paley-sources}`[Ordinary Fourier LP](./problem-26.md#two-complementary-linear-programs) · [What the delayed tail and mark imply](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
 
 (r287-example-181)=
 ## Worked example at $p=181$
 
 Use the archived **main timing and original level cut** at $M=2$. The values below are in counting units, rounded from the interval archive.
 
-| Height set | What the reduction does |
-| --- | --- |
-| Paid levels $\mathcal L$ | The integrated height width is $0.94515453$. The forward and reverse crossings are $0.00703249$ and $0.00263806$. Their signed difference goes into the error $E_{287}$. |
-| Class-reduced levels $\mathcal C$ | The width is $0.07550199$. The reduced score keeps the signed class mean $-0.00127093$. The difference from the original contribution goes into $E_{287}$. |
-| Retained levels $\mathcal R$ | Both crossings remain. Their values are $U_{\mathcal R}\approx0.11570471$ and $V_{\mathcal R}\approx0.10721957$. |
+| Height set | Width | Forward | Reverse | What the reduction does |
+| --- | ---: | ---: | ---: | --- |
+| Paid levels $\mathcal L$ | 0.94515453 | 0.00703249 | 0.00263806 | The signed difference of the crossings goes into the error $E_{287}$. |
+| Class-reduced levels $\mathcal C$ | 0.07550199 | — | — | The reduced score keeps the signed class mean $-0.00127093$. The difference from the original contribution goes into $E_{287}$. |
+| Retained levels $\mathcal R$ | — | 0.11570471 | 0.10721957 | Both crossings remain as $U_{\mathcal R}$ and $V_{\mathcal R}$. |
+
+Width is the integrated height width. Forward and reverse are the two crossings. A dash marks a value this page does not quote.
 
 First subtract the retained reverse crossing and add the signed class term
 $$
@@ -230,7 +232,7 @@ Z_{287} &\approx 0.11570471-0.10721957\\
 $$
 Then check the transfer by adding $E_{287}\approx0.00506630$. This recovers the original net $U_{\mathcal Y}-V_{\mathcal Y}\approx0.12370827-0.11142776=0.01228051$ to the displayed precision. In the reduced comparison, $Z_{287}$ is below the full price $P_M^*\approx0.28945531$, so the positive excess is zero **for this finite row**. The qualifying-prime limit in equation (7) remains open.
 
-[Worked row in the proof report](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#finite-evidence-and-replay) · [Independent interval replay](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md#dispatch-and-independent-finite-evidence) · [Saved interval rows](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/paley-287-signed-high-component-crossings-interval.jsonl)
+{span .paley-sources}`[Worked row in the proof report](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#finite-evidence-and-replay) · [Independent interval replay](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-independent-audit-287.md#dispatch-and-independent-finite-evidence) · [Saved interval rows](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/paley-287-signed-high-component-crossings-interval.jsonl)`
 
 To replay the saved rows, run this from the archived checkout with its [Python environment](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/README.md#reproduce-the-computations) installed.
 

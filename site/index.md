@@ -31,7 +31,7 @@ The conjecture is open. R295 is the latest round with recorded independent agent
 [See the latest results](./progress.md#recent-results) [Read the open estimate](./first-gate.md#r287-equation-7)
 ::::
 
-:::{figure} assets/paley-13.png
+:::{figure} assets/paley-13.svg
 :alt: The six neighbors of zero in Paley(13) form the cycle 1, 4, 3, 12, 9, 10, 1. Dotted lines connect those vertices to zero in the original graph.
 :width: 620px
 
@@ -59,4 +59,8 @@ Find the public milestones, recent working results, and reproducible computation
 
 ::::
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **4 December 2026**. [Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)
+:::{div}
+:class: paley-colophon
+
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **4 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+:::

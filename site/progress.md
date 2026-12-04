@@ -3,20 +3,20 @@ title: Progress and evidence
 description: A dated snapshot of the accepted reductions, draft results, and reproducible finite evidence.
 ---
 
-**Research snapshot · 4 December 2026.** The archive includes scoped independent agent reviews through R295 and the R296 investigator draft. The [first gate](./first-gate.md#what-the-first-gate-asks) and the ordinary theta conjecture remain open.
+{span .paley-status}`Research snapshot · 4 December 2026` The archive includes scoped independent agent reviews through R295 and the R296 investigator draft. The [first gate](./first-gate.md#what-the-first-gate-asks) and the ordinary theta conjecture remain open.
 
 (recent-results)=
 ## Most recent work
 
 (r295-scoped-review)=
-### R295 · Scoped independent agent review
+### R295 {span .paley-status}`Scoped independent agent review`
 
-A time-translate dissipation estimate and the actual adjoint loss control additional recently sign-changing sites in specified regions of the warm orbit. The total contribution removed is bounded in absolute value by $O_M(N_T/G)$, where $N_T=T^{1/4}$ and $G=\log(2+T)$. The remaining crowded, low-loss regions and the persistent minority mass still enter the signed comparison with the original pooled credit. The common sender also gives an $O(M^{-1})$ upper bound on the squared receiver mass below threshold, including on exceptional primes. [Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/round-295-acceptance.json) · [Independent audit](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/gpt-independent-audit-295.md)
+A time-translate dissipation estimate and the actual adjoint loss control additional recently sign-changing sites in specified regions of the warm orbit. The total contribution removed is bounded in absolute value by $O_M(N_T/G)$, where $N_T=T^{1/4}$ and $G=\log(2+T)$. The remaining crowded, low-loss regions and the persistent minority mass still enter the signed comparison with the original pooled credit. The common sender also gives an $O(M^{-1})$ upper bound on the squared receiver mass below threshold, including on exceptional primes. {span .paley-sources}`[Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/round-295-acceptance.json) · [Independent audit](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/gpt-independent-audit-295.md)`
 
 (r296-receiver-mass)=
-### R296 · Draft awaiting independent review
+### R296 {span .paley-status}`Draft awaiting independent review`
 
-The draft sharpens the receiver-mass upper bound to $O(M^{-2})$ with the threshold and hinge constants fixed. Take the limsup over qualifying primes at each fixed $M$, then let $M$ grow. An independent positive lower bound would rule out arbitrarily large qualifying primes on the class it covers. The translated-pair criterion reduces that lower bound to a positive margin involving overlap incident to deep receiver rows and the energy of the translated sender sum. That margin and the signed comparison on the remaining primes are open. [Investigator report](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/gpt-physical-sender-squared-receiver-mass-296.md)
+The draft sharpens the receiver-mass upper bound to $O(M^{-2})$ with the threshold and hinge constants fixed. Take the limsup over qualifying primes at each fixed $M$, then let $M$ grow. An independent positive lower bound would rule out arbitrarily large qualifying primes on the class it covers. The translated-pair criterion reduces that lower bound to a positive margin involving overlap incident to deep receiver rows and the energy of the translated sender sum. That margin and the signed comparison on the remaining primes are open. {span .paley-sources}`[Investigator report](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/gpt-physical-sender-squared-receiver-mass-296.md)`
 
 The [exact and interval replay](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/paley-296-physical-sender-squared-receiver-mass-check.py) covers rational donor models and three small Paley primes. A separate [floating-point replay](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/paley-296-physical-sender-squared-receiver-mass-orbit.py) at $p=1{,}032{,}193$ checks the receiver statistic with an empty early lag block.
 
@@ -39,4 +39,4 @@ The [exact and interval replay](https://github.com/lyw-ops/Paleygraph1/blob/0434
 - **Finite evidence** includes exact checks, outward interval certificates, and floating-point diagnostics. The source record states which kind was used and which inputs were checked. The R220 census through $p=25{,}000$ is floating point. Specific cap-loss examples and the [R287 example at $p=181$](./first-gate.md#r287-example-181) use outward intervals.
 - **Obstruction** concerns its specified construction or family. The exact square-order comparison explains where prime-order input is required.
 
-[Public research index](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/README.md) · [R220 census and methods](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-optimal-pair-spread-census-220.md) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/docs/REPLAY.md)
+{span .paley-sources}`[Public research index](https://github.com/lyw-ops/Paleygraph1/blob/0434c17fab3ff28926884e17745dd32cd503615f/research/README.md) · [R220 census and methods](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-optimal-pair-spread-census-220.md) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/docs/REPLAY.md)`
