@@ -16,7 +16,7 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{div}
 :class: paley-actions
 
-[Read Problem 26](./problem-26.md#the-conjecture) [Follow the proof roadmap](./first-gate.md#proof-roadmap)
+[Read Problem 26](./problem-26.md) [Follow the proof roadmap](./first-gate.md#proof-roadmap)
 :::
 ::::
 
