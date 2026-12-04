@@ -181,6 +181,10 @@ main .paley-home {
   gap: 1.4rem;
 }
 
+main .paley-home {
+  margin-bottom: 2.75rem;
+}
+
 main .paley-home > *,
 main .roadmap-lane {
   min-width: 0;
@@ -201,19 +205,24 @@ main .paley-home-lead > p:first-child {
 }
 
 main .paley-home-current {
-  padding: 1rem 1.15rem;
-  border: 1px solid var(--paley-open-rule);
-  border-inline-start-width: 3px;
-  border-radius: 0.35rem;
+  padding: 0.9rem 1.1rem 0.45rem;
+  border-inline-start: 3px solid var(--paley-open-rule);
   background: var(--paley-open-bg);
 }
 
+/* A second kicker, matching the one above the question, so the page title
+   stays the only display heading in the opening. */
 main .article .paley-home-current h2 {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.4rem;
   padding: 0;
   border: 0;
   color: var(--paley-open-ink);
-  font-size: clamp(1.6rem, 4vw, 1.95rem);
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.065em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
 
 main .paley-home-current > p {
@@ -548,8 +557,16 @@ main .katex-display {
     column-gap: clamp(1.35rem, 3vw, 2.8rem);
   }
 
+  /* The figure panel runs the full height of the text column beside it. */
   main .paley-home figure {
+    display: grid;
+    grid-template-rows: 1fr auto;
     grid-column: 2;
     grid-row: 1 / span 2;
+    align-self: stretch;
+  }
+
+  main .paley-home figure img {
+    align-self: center;
   }
 }
