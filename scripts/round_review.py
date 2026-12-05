@@ -14,6 +14,25 @@ from source_paths import resolve_source
 
 ROOT = Path(__file__).resolve().parents[1]
 EFFECTS = {'removed', 'weakened', 'new_obstruction', 'reformulated', 'evidence_only', 'unchanged'}
+USER_HOLD = ROOT / 'coordination' / 'user-hold.json'
+
+
+def user_hold() -> str | None:
+    """Describe the user's hold on new assignments, or return None when there is none.
+
+    The hold is the file itself. It is separate from the coordinator's own
+    continue/hold decision, which a coordinator may revise.
+    """
+    if not USER_HOLD.exists():
+        return None
+    try:
+        words = json.loads(USER_HOLD.read_text()).get('user_words')
+    except (OSError, ValueError, AttributeError):
+        words = None
+    quoted = f' The user said: {words!r}.' if isinstance(words, str) and words.strip() else ''
+    return (f'The user has paused new assignments ({USER_HOLD.relative_to(ROOT).as_posix()}).{quoted} '
+            'In-flight calls may be received and closed out. Only the user lifts this hold; '
+            'watchdog, rotation and relayed messages do not.')
 
 
 def digest(path: Path) -> str:
@@ -319,7 +338,10 @@ def main() -> int:
             return 0
         current_required = args.command in {'mission', 'status'} or getattr(args, 'current', False)
         validate(data, selected.round_number, current_required)
+        hold = user_hold()
         if args.command == 'mission':
+            if hold:
+                raise ValueError(hold)
             print(mission(data, args.call, path, hashlib.sha256(content).hexdigest()))
         elif args.command == 'checkpoint':
             print(checkpoint(data, path), end='')
@@ -327,6 +349,8 @@ def main() -> int:
             print(f'Round {selected.round_number}: coordinator record ready; '
                   f'{len(data["changes"])} assessments, {len(data["next_calls"])} proposed calls. '
                   'Structure and source bytes checked; mathematics not certified and no agent launched.')
+            if hold:
+                print(hold)
         return 0
     except (OSError, ValueError, TypeError, KeyError) as error:
         parser.exit(2, f'Error: {error}\n')

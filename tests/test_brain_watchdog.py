@@ -33,6 +33,15 @@ class DispatchGateTest(unittest.TestCase):
         self.session["pct"] = 50
         self.assertFalse(self.check("codex"))
 
+    def test_user_hold_blocks_dispatch_whatever_the_quota(self):
+        state = {"tool": "codex", "currentRootSessionId": "brain"}
+        result = evaluate("codex", "brain", state, self.config, self.sessions, self.summary, self.now,
+                          user_hold=True)
+        self.assertFalse(result["allow"])
+        self.assertTrue(any("user hold" in reason for reason in result["limits_reached"]))
+        self.assertTrue(evaluate("codex", "brain", state, self.config, self.sessions, self.summary, self.now,
+                                 user_hold=False)["allow"])
+
     def test_missing_stale_and_wrong_chat(self):
         with self.assertRaises(ValueError):
             self.check("claude", "worker")

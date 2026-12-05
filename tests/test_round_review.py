@@ -290,6 +290,31 @@ class RoundReviewTest(unittest.TestCase):
         self.assertEqual(self.invoke('check').returncode, 0)
         self.assertNotEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
 
+    def test_user_hold_blocks_new_missions_until_the_file_is_removed(self):
+        self.ready()
+        hold = self.root / 'coordination' / 'user-hold.json'
+        hold.write_text(json.dumps({'user_words': 'pause after this round'}))
+        checked = self.invoke('check', '--current')
+        self.assertEqual(checked.returncode, 0, checked.stderr)
+        self.assertIn('paused new assignments', checked.stdout)
+        result = self.invoke('mission', '--call', 'next-test')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('pause after this round', result.stderr)
+        self.assertIn('Only the user lifts this hold', result.stderr)
+        self.assertNotIn('# Proposed research mission', result.stdout)
+        (self.root / 'coordination' / 'shared-obligations').mkdir()
+        captured = subprocess.run(
+            [sys.executable, '-B', str(self.root / 'scripts' / 'shared_obligations.py'), 'capture', '--batch',
+             'round-3', '--coordinator', 'coordination/round-2.json', '--call', 'next-test'],
+            cwd=self.root, capture_output=True, text=True)
+        self.assertNotEqual(captured.returncode, 0)
+        self.assertIn('paused new assignments', captured.stderr)
+        self.assertEqual(list((self.root / 'coordination' / 'shared-obligations').iterdir()), [])
+        hold.write_text('not json')
+        self.assertNotEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+        hold.unlink()
+        self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+
     def test_reference_cannot_escape_the_checkout(self):
         data = self.ready()
         data['next_calls'][0]['inputs'][0]['path'] = '../outside.md'

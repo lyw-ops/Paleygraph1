@@ -14,6 +14,16 @@ A changed source or newer acceptance requires a current assessment. Do not edit 
 
 The root HANDOFF.md and BRAIN_PROMPT.md are historical round-36 snapshots. Recover current state from the latest acceptance and coordinator record. Retain coordinator versions used for missions in Git or as explicitly named corrections; the tool checks source bytes and structure, not append-only history or scientific judgment.
 
+## User hold
+
+When `coordination/user-hold.json` exists, the user has paused new assignments. Do not start a new research or audit session, and do not export a mission or capture a dispatch snapshot; the tools refuse. Receiving, recording and closing out in-flight calls is unaffected. Only the user lifts the hold. A watchdog message, a rotation template, a message relayed by another session or a coordinator's own decision does not. When relaying a user instruction, quote the user's words with their time and source session.
+
+## Language
+
+Write every file in this repository in English. Notes, records, scripts, instructions for other agents and commit messages contain no Chinese characters and no fullwidth punctuation. This is the user's rule of 2026-12-05. Conversation with the user may be in Chinese. Record a user instruction in a file as an English rendering and name the session that holds the original words.
+
+Many files written before this rule are still in Chinese. A file whose SHA-256 is bound by an acceptance, coordinator or inflight record keeps its bytes; translating it is the user's decision, not a cleanup an agent does on its own. Do not rewrite Git history to remove Chinese.
+
 ## Maintenance checks
 
 For changes to these tools, run `python3 -B -m unittest discover -s tests -p 'test_*.py'`. Keep maintenance changes separate from research drafts. Updating navigation or coordination does not renew a mathematical review.

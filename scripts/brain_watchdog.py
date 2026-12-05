@@ -25,7 +25,10 @@ def percent(value, label):
     return value
 
 
-def evaluate(provider, session_id, state, config, sessions, summary, now, rotation_signal=None):
+USER_HOLD = Path(__file__).resolve().parents[1] / "coordination" / "user-hold.json"
+
+
+def evaluate(provider, session_id, state, config, sessions, summary, now, rotation_signal=None, user_hold=False):
     if state["tool"] != "codex" or session_id != state["currentRootSessionId"]:
         raise ValueError("this chat is not the registered Paley coordinator")
     fresh(sessions["updatedAt"], 10, now, "sessions")
@@ -54,6 +57,9 @@ def evaluate(provider, session_id, state, config, sessions, summary, now, rotati
         reached.append("coordinator handoff recorded")
     if state.get("pendingRotation") or rotation_signal == session_id:
         reached.append("automatic coordinator rotation")
+    if user_hold:
+        # The user's pause on new assignments. Only the user lifts it.
+        reached.append("user hold on new assignments (coordination/user-hold.json)")
     return {"allow": not reached, "used_percent": readings, "limits_reached": reached}
 
 
@@ -71,9 +77,11 @@ def main():
         result = evaluate(args.provider, os.environ.get("CODEX_THREAD_ID"),
                           read(Path(project["stateFile"])), config,
                           read(home / "state/sessions.json"), read(home / "state/summary.json"),
-                          datetime.now(timezone.utc), latched_root)
+                          datetime.now(timezone.utc), latched_root, USER_HOLD.exists())
     except (OSError, KeyError, TypeError, ValueError, AttributeError, StopIteration) as error:
         result = {"allow": False, "reason": f"unavailable telemetry or registration: {error}"}
+        if USER_HOLD.exists():
+            result["limits_reached"] = ["user hold on new assignments (coordination/user-hold.json)"]
     print(json.dumps(result), flush=True)
     if not result["allow"]:
         return 2

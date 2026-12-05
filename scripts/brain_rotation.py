@@ -43,7 +43,7 @@ def reserve(state, due, now):
         return {"action": "idle"}
     ticket = str(uuid4())
     pending = {"from": state["currentRootSessionId"], "ticket": ticket,
-               "title": f"Paley 主脑 {state.get('generation', 1) + 1} · {ticket[:8]}",
+               "title": f"Paley coordinator {state.get('generation', 1) + 1} · {ticket[:8]}",
                "reservedAt": now.isoformat()}
     state["pendingRotation"] = pending
     return {"action": "create", **pending}
