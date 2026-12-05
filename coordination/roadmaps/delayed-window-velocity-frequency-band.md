@@ -27,7 +27,7 @@ These bounds also apply with \(m=1\).
 
 ## A high-mode bound using the late part of the velocity
 
-The [uniform velocity bound](delayed-window-terminal-occupation.md#末端速度) gives \(\|v_t\|^2\ll(t+1)^{-1/2}\). Firm nonexpansiveness gives \(\sum_{t=u}^{b-2}\|v_{t+1}-v_t\|^2\le\|v_u\|^2\). For \(L\ge1\), cut at \(u=\max(a,\lceil T/L^2\rceil)\). The discarded early array has squared norm \(O(\sqrt T/L)\), using the speed bound if \(u>a\). Pad the remaining array by zeros for \(a\le t<u\). Its squared first differences sum to \(O((u+1)^{-1/2})\), including a possible jump of size \(\|v_u\|^2\) at the cut. By (1), with \(s_r\gg r/d\), its cosine power above \(L\sqrt T\) is bounded by \(O(T/(L^2\sqrt{u+1}))=O(\sqrt T/L)\). Adding back the early array by the triangle inequality proves
+The [uniform velocity bound](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6) gives \(\|v_t\|^2\ll(t+1)^{-1/2}\). Firm nonexpansiveness gives \(\sum_{t=u}^{b-2}\|v_{t+1}-v_t\|^2\le\|v_u\|^2\). For \(L\ge1\), cut at \(u=\max(a,\lceil T/L^2\rceil)\). The discarded early array has squared norm \(O(\sqrt T/L)\), using the speed bound if \(u>a\). Pad the remaining array by zeros for \(a\le t<u\). Its squared first differences sum to \(O((u+1)^{-1/2})\), including a possible jump of size \(\|v_u\|^2\) at the cut. By (1), with \(s_r\gg r/d\), its cosine power above \(L\sqrt T\) is bounded by \(O(T/(L^2\sqrt{u+1}))=O(\sqrt T/L)\). Adding back the early array by the triangle inequality proves
 \[
 \boxed{\qquad \sum_{r>L\sqrt T}\|\widetilde v_r\|_m^2\ll\sqrt T/L .\qquad}
 \tag{3}

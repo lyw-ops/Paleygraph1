@@ -1,17 +1,17 @@
-# R305 · 并行状态与回收
+# R305 · Parallel status and collection
 
-R304 仍为最近限定验收。本页记录 R305 两条已实启的独立路线及其回收范围。两版本下一步计划各自具名保存，两份派前快照各自绑定实际会话。 [R304 验收](../../research/round-304-acceptance.json)
+R304 is still the most recent limited acceptance. This page records the two independent R305 routes that have actually been started and the scope of what is collected from them. The two versions of the next-step plan are each saved under their own names, and the two pre-dispatch snapshots are each bound to the actual session. [R304 acceptance](../../research/round-304-acceptance.json)
 
-## 平方阶有限见证和列尾
+## Square-order finite witness and column tail
 
-Astra high 会话 01a2437a-890f-7b42-9ee3-eca83bab72cf 从北京时间 07:53:55 实启，已正常终态并归档原件。限定独审支持真平方两侧、原零起点、任意整数 \(2\le h\le4T\) 的 \((1+M_h)^4(1+E_h)\gtrsim h^2/r\)。故原 \(b=4T\) 给 \(M_b\gtrsim T^{1/10}\)，R303 原对数宽给 \(M_h,\|v\|^2\gtrsim L^{2/5}\)。协调端复放候选附带程序与独立检查器后，完成甲的共享 closeout。正均值分离、方差下界或平方 \(S_b/b\) 的上界仍需新输入才会给原终端临界下界。 [甲回执](../round-305-inflight.json) · [独审](../../research/gpt-review-square-prefix-energy-305.md)
+The Astra high session 01a2437a-890f-7b42-9ee3-eca83bab72cf was actually started at 07:53:55 Beijing time; it has reached a normal terminal state and the originals are archived. The limited independent review supports, for genuine squares on both sides, the original zero start and any integer \(2\le h\le4T\), the bound \((1+M_h)^4(1+E_h)\gtrsim h^2/r\). Hence the original \(b=4T\) gives \(M_b\gtrsim T^{1/10}\), and the original logarithmic width of R303 gives \(M_h,\|v\|^2\gtrsim L^{2/5}\). After the coordinator side replayed the program attached to the candidate and the independent checker, it completed call A's shared closeout. Positive mean separation, a variance lower bound or an upper bound on the square \(S_b/b\) still need new input before they would give the original terminal critical lower bound. [Call A receipt](../round-305-inflight.json) · [Independent review](../../research/gpt-review-square-prefix-energy-305.md)
 
-## 真素数实际支撑的左奇异源
+## Left-singular source of the actual support for genuine primes
 
-Astra high 会话 01a2437c-af37-7c32-8837-12c0c16c3fa1 从北京时间 07:56:15 实启。任务是核原 R303 VI 的实际掩码和支撑、所选 \(p=149,1009,10193\) 的有界诊断，以及统一 \({\cal W}_p(u)=O(u^2)\) 是否能通过逐尺度支付。收到真终态后，协调端复放原产物，再开独立审查以核有限证据与是否重叠。派后中心化标记等价单独留作待审，为同一未证谱质量，当前无第三条任务。 [乙回执](../round-305-b2-inflight.json) · [乙任务](../drafts/round-305-b2-prime-selected-source-diagnostic.md) · [派后旁稿](../drafts/round-305-b2-centered-mark-after-dispatch.md)
+The Astra high session 01a2437c-af37-7c32-8837-12c0c16c3fa1 was actually started at 07:56:15 Beijing time. The task is to check the actual mask and support of the original R303 VI, the bounded diagnostics for the selected \(p=149,1009,10193\), and whether the uniform \({\cal W}_p(u)=O(u^2)\) can be paid scale by scale. After the true terminal state is received, the coordinator side replays the original outputs and then opens an independent review to check the finite evidence and whether there is overlap. The post-dispatch centered-mark equivalence is kept separately as awaiting review; it is the same unproved spectral mass, and there is currently no third task. [Call B receipt](../round-305-b2-inflight.json) · [Call B task](../drafts/round-305-b2-prime-selected-source-diagnostic.md) · [Post-dispatch side draft](../drafts/round-305-b2-centered-mark-after-dispatch.md)
 
-原 R287 (7)、真素数 R303 受限响应上界、R298 有限终端上界及普通 Lovász theta 极限均开放。甲的平方下界无需乙的输入，乙的真素数机制同样无需甲的结果。两条不共用一个未支付的估计。
+The original R287 (7), the genuine-prime R303 restricted-response upper bound, the R298 finite terminal upper bound and the ordinary Lovász theta limit are all open. Call A's square lower bound does not need call B's input, and likewise call B's genuine-prime mechanism does not need call A's result. The two routes do not share an unpaid estimate.
 
-### 终态更新
+### Terminal-state update
 
-甲的原有限复放和独立复放均退出 0，共享 closeout 已落盘。乙的原诊断已正常终态并归档。报告在六个真实选中逆上给共同有限区间上界 0.934，较细谱段读数仍为浮点。下一项精确障碍是 \([2/(h-1),4/(h-1))\) 左奇异带中实际标记源的 \(O(h^{-2})\) 质量；有限对照无统一渐近推出。协调复放已启动，随后进入独立审查。 [甲共享收尾](../shared-obligations/round-305-after.json) · [乙原报告](../../research/gpt-prime-selected-source-diagnostic-305.md) · [乙回执](../round-305-b2-inflight.json)
+Call A's original finite replay and the independent replay both exited 0, and the shared closeout has been written to disk. Call B's original diagnostic has reached a normal terminal state and is archived. The report gives a common finite interval upper bound of 0.934 on the six true selected inverses; the readings on the finer spectral segments are still floating point. The next exact obstruction is, in the left-singular band \([2/(h-1),4/(h-1))\), the \(O(h^{-2})\) mass of the actual mark source; no uniform asymptotic statement follows from the finite comparison. The coordinator replay has been started, and independent review follows. [Call A shared close-out](../shared-obligations/round-305-after.json) · [Call B original report](../../research/gpt-prime-selected-source-diagnostic-305.md) · [Call B receipt](../round-305-b2-inflight.json)

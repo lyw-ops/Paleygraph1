@@ -1,86 +1,86 @@
-# 第一关路线复核（R296 在途期间）
+# First-gate route review (while R296 is in flight)
 
-Claude Fable 5.2 会话应用户要求于 2026-12-04 起草。这是一份 agent 评估，依据是已归档的验收、协调记录、检查点和 R296 草稿。我没有重推任何证明，也没有运行新的计算。它不是验收，不是协调记录，也不改变 R295 的状态或 R296 的在途派工。
+Drafted by a Claude Fable 5.2 session at the user's request on 2026-12-04. This is an agent assessment, based on the archived acceptances, coordinator records, checkpoints and the R296 draft. I did not re-derive any proof and did not run any new computation. It is not an acceptance, it is not a coordinator record, and it does not change the status of R295 or the in-flight dispatch of R296.
 
-## 结论
+## Conclusions
 
-1. 第一关 `cand:delayed-window-negative-tail` 仍然开放，按现有路线没有接近关闭的迹象。
-2. R221 以来试过的每一条路线都停在同一个缺口：一个在素数上一致成立、在临界尺度上有常数因子节省的估计。各路线的差别在表述，缺的输入相同。
-3. R287 (7) 之后九轮支付的全部是次尺度项。带符号主项没有被任何一轮减少一个固定比例。
-4. 建议不立即放弃当前路线，给它一条明确的停止规则，并在下一次研究派工前先做两项便宜的判别检验（下文检验 A、B）。
-5. 增长能量分支从 R270 起一直标为未变。它是第一关的必要部分，也是检验"是否存在可用机制"最直接的地方。建议把它排到临界类之前。
+1. The first gate `cand:delayed-window-negative-tail` is still open, and on the existing route there is no sign that it is close to being closed.
+2. Every route tried since R221 has stopped at the same gap: an estimate that holds uniformly over primes and has a constant-factor saving at the critical scale. The routes differ in formulation; the missing input is the same.
+3. What the nine rounds after R287 (7) paid was entirely subscale terms. No round reduced the signed main term by a fixed proportion.
+4. The recommendation is not to abandon the current route immediately, to give it an explicit stopping rule, and to run two cheap discriminating tests (Tests A and B below) before the next research dispatch.
+5. The growing-energy branch has been marked unchanged ever since R270. It is a necessary part of the first gate, and it is also the most direct place to test "whether a usable mechanism exists". The recommendation is to rank it ahead of the critical class.
 
-## 记录里已经确定的事
+## What the record has already settled
 
-**第一关的形状。** R218–R220 把负谱尾化为冷轨道终端铰链：对每个固定 η，需要 `H=o(N_T)`，`N_T=T^{1/4}`。因为 `H≤√E_b`，冷终端能量 `E_b=‖x_b‖²=o(√T)` 直接给出结论。剩下两个分支：临界 `E_b≍√T` 和增长 `√T≪E_b≤8T`。[R256 检查点](../checkpoints/round-256.md) · [R260 检查点](../checkpoints/round-260.md)
+**The shape of the first gate.** R218–R220 reduce the negative spectral tail to the cold-orbit terminal hinge: for each fixed η, one needs `H=o(N_T)`, `N_T=T^{1/4}`. Because `H≤√E_b`, the cold terminal energy `E_b=‖x_b‖²=o(√T)` gives the conclusion directly. Two branches remain: the critical one `E_b≍√T` and the growing one `√T≪E_b≤8T`. [R256 checkpoint](../checkpoints/round-256.md) · [R260 checkpoint](../checkpoints/round-260.md)
 
-**数值。** 浮点轨道在 10³ 到 10⁷ 五档、每档四个素数上，`4T` 处总能量的档均值为 5.187、5.570、5.620、5.653、5.65467。10⁷ 档 `T=171`，`√T≈13.1`。从 `4T` 到 `16T` 均值只变 0.000045。这是有限浮点证据，不给出一致界。[R219 轨道报告](../../research/gpt-zero-floor-mass-trajectory-219.md)
+**Numerics.** For the floating-point orbits on five rungs from 10³ to 10⁷, with four primes on each rung, the rung means of the total energy at `4T` are 5.187, 5.570, 5.620, 5.653, 5.65467. On the 10⁷ rung `T=171`, `√T≈13.1`. From `4T` to `16T` the mean changes by only 0.000045. This is finite floating-point evidence and does not give a uniform bound. [R219 trajectory report](../../research/gpt-zero-floor-mass-trajectory-219.md)
 
-**已知的一致界。** 常数对给出 `𝓔_p(8T)≤8T`，所以能量是 `O(T)`。我在检查点里没有找到任何低于 `O(T)` 的、对所有素数成立的能量界。[R220 审计](../../research/gpt-isolated-audit-220.md)
+**Known uniform bounds.** The constant pair gives `𝓔_p(8T)≤8T`, so the energy is `O(T)`. In the checkpoints I did not find any energy bound below `O(T)` that holds for all primes. [R220 audit](../../research/gpt-isolated-audit-220.md)
 
-**各路线的终点。**
+**Where each route ends.**
 
-| 轮次 | 路线 | 停在哪里 |
+| Rounds | Route | Where it stops |
 | --- | --- | --- |
-| R221–R226 | 静态带符号亏损 | 需要 `n^{-1/6}` 处的严格节省；平方阶的锥行使扇区与高度检验饱和 |
-| R227–R231 | 阻尼对偶与试探构造 | 需要 `C=o(T^{1/4})`；平移平均与四次密度试探在所需尺度失败 |
-| R232–R249 | 驻定宽度、岭残量、Schur 间隙 | 各判据等价于或强于端点能量小，素数一致界未证 |
-| R250–R252 | 真实谱窗与标量 `R_1` | 与 `E=o(√T)` 等价；Walsh 相干反射在同一宽度取到 `R_1≍T^{-1/2}` |
-| R253–R287 | 完整信用的 D2 伴随，临界类 | 化到 R287 (7)：两个带符号穿越、带符号商均值，对一次完整价格 |
-| R288–R295 | (7) 内各项的局部支付 | 移除量的绝对值为 `O(N_T/G)` 或 `O_M(N_T/G)`；合并符号、拥挤晚期格、持久少数质量、例外素数修正仍在 |
+| R221–R226 | Static signed deficit | Needs a strict saving at `n^{-1/6}`; the cone rows at square order saturate the sector and height tests |
+| R227–R231 | Damped dual and trial constructions | Needs `C=o(T^{1/4})`; the translation-average and quartic-density trials fail at the required scale |
+| R232–R249 | Stationary width, ridge residual, Schur gap | Each criterion is equivalent to or stronger than smallness of the endpoint energy; the bound uniform over primes is not proved |
+| R250–R252 | True spectral window and the scalar `R_1` | Equivalent to `E=o(√T)`; the Walsh coherent reflection attains `R_1≍T^{-1/2}` at the same width |
+| R253–R287 | Full-credit D2 adjoint, critical class | Reduced to R287 (7): two signed crossings and the signed quotient mean, against one full price |
+| R288–R295 | Local payments of the individual terms inside (7) | The absolute value of the amount removed is `O(N_T/G)` or `O_M(N_T/G)`; the pooled sign, the crowded late cells, the persistent minority masses and the exceptional-prime corrections are still there |
 
-来源：各轮检查点 [R221](../checkpoints/round-221.md)、[R231](../checkpoints/round-231.md)、[R249](../checkpoints/round-249.md)、[R252](../checkpoints/round-252.md)、[R287](../checkpoints/round-287.md)、[R295](../checkpoints/round-295.md)。
+Sources: the checkpoints of the individual rounds [R221](../checkpoints/round-221.md), [R231](../checkpoints/round-231.md), [R249](../checkpoints/round-249.md), [R252](../checkpoints/round-252.md), [R287](../checkpoints/round-287.md), [R295](../checkpoints/round-295.md).
 
-**模型对照。** Walsh 反射模型的静态最小值满足 `𝓔(8T)≍T`。R286 审计过的反射模型里，与 (7) 对应的归一化超额趋于 `4·2^{-1/4}(√2−1−η)>0`。该模型没有循环的 Legendre 正序和第一矩形前提，所以它不反驳素数命题，但说明 (7) 的证明必须从这两类输入里取得常数量级的增益。[R287 审计](../../research/gpt-independent-audit-287.md)
+**Model comparison.** The static minimum of the Walsh reflection model satisfies `𝓔(8T)≍T`. In the reflection model audited in R286, the normalized excess corresponding to (7) tends to `4·2^{-1/4}(√2−1−η)>0`. That model does not have the cyclic Legendre-positive ordering or the first-rectangle premises, so it does not refute the statement for primes, but it shows that a proof of (7) must obtain a gain of constant order from these two kinds of input. [R287 audit](../../research/gpt-independent-audit-287.md)
 
-**R296 草稿。** 上界加强为 `limsup b_δ ≪ (δεM)^{-2}`。它是合资格素数的必要性质。排除合资格需要独立的正下界；草稿的 (5)(6) 表明平移对检验在真实轨道上要求深行上的重叠，而这一点没有来源。草稿自己的结论是一般下界问题仍开放。[R296 草稿](../../research/gpt-physical-sender-squared-receiver-mass-296.md)
+**The R296 draft.** The upper bound is strengthened to `limsup b_δ ≪ (δεM)^{-2}`. It is a necessary property of qualifying primes. Excluding qualification needs an independent positive lower bound; (5)(6) of the draft show that on the genuine orbit the translate-pair test requires overlap on the deep rows, and there is no source for this. The draft's own conclusion is that the general lower-bound problem is still open. [R296 draft](../../research/gpt-physical-sender-squared-receiver-mass-296.md)
 
-**协调记录的统计。** R218 以来 78 份协调记录共 263 条变化：未变 90，改写 78，削弱 64，仅证据 28，新障碍 22，移除 1。78 份现存版本的决定都是继续。
+**Statistics of the coordinator records.** The 78 coordinator records since R218 contain 263 changes in total: unchanged 90, reformulated 78, weakened 64, evidence only 28, new obstruction 22, removed 1. In all 78 existing versions the decision is to continue.
 
-## 我的判断
+## My judgment
 
-以下是解读，不是记录里的结论。
+What follows is interpretation, not a conclusion in the record.
 
-**当前路线在临界尺度上做反证，却只拿到对数级节省。** 反证需要在主阶上出现矛盾。R288–R295 的支付都带因子 `1/G`，`G=log(2+T)`。这类支付可以无限做下去而不触及主项。
+**The current route argues by contradiction at the critical scale, yet obtains only logarithmic savings.** An argument by contradiction needs the contradiction to appear at leading order. The payments of R288–R295 all carry the factor `1/G`, `G=log(2+T)`. Payments of this kind can be continued indefinitely without touching the main term.
 
-**假想类没有可依靠的结构。** 数值上能量是平台而 `√T` 在增长，合资格类在采样范围内看起来是空的。于是该类上可用的只有它的定义，R296 的上界正是这种情形：它重述了合资格条件。有限算例也因此无法给这条路线指方向，目前唯一的完整算例是 `p=181`。
+**The hypothetical class has no structure to rely on.** Numerically the energy is a plateau while `√T` is growing, and the qualifying class looks empty in the sampled range. So the only thing available on that class is its definition, and the R296 upper bound is exactly this situation: it restates the qualification condition. For the same reason finite worked examples cannot point this route in a direction; at present the only complete worked example is `p=181`.
 
-**(7) 关上也不等于第一关。** 还要有增长能量分支、继承的活动与第一矩形前提，以及例外素数上的 Gram、扇区和投影修正。
+**Closing (7) is still not the same as the first gate.** One also needs the growing-energy branch, the inherited activity and first-rectangle premises, and the Gram, sector and projection corrections on the exceptional primes.
 
-**算术输入偏弱。** 近期用到的素数专属输入是长度 `⌊√log₂p⌋` 的 Legendre 正游程、`n` 的因子类和因子间隙密度。R218 已记录 Burgess 与仿射块等分布在每个大素数上都成立，不能区分成败。作为背景：`ϑ_+` 的上界会经由这个松弛恢复 Hanson–Petridis 团界的首项，而那个界的已知证明用的是 Stepanov 多项式方法。这提示整个计划所需的算术强度，但它说的是第三关，不是第一关。[问题页](../../site/problem-26.md)
+**The arithmetic input is on the weak side.** The prime-specific inputs used recently are the Legendre-positive runs of length `⌊√log₂p⌋`, the divisor classes of `n`, and the divisor-gap density. R218 already records that Burgess and affine-block equidistribution hold at every large prime and cannot distinguish success from failure. As background: an upper bound for `ϑ_+` would, through this relaxation, recover the leading term of the Hanson–Petridis clique bound, and the known proof of that bound uses the Stepanov polynomial method. This indicates the arithmetic strength the whole program needs, but it is about the third gate, not the first gate. [Problem page](../../site/problem-26.md)
 
-**核验负债在累积。** R295 冻结输入 549 项，全部是 agent 审核。链条越长，最终需要的独立复核越重。
+**Verification debt is accumulating.** R295 has 549 frozen inputs, all of them reviewed by agents. The longer the chain, the heavier the independent review that will eventually be needed.
 
-## 建议的判别检验
+## Recommended discriminating tests
 
-每项都写明结果会决定什么。A、B 是协调层面的工作，不需要新的研究派工。
+Each item states what its result would decide. A and B are work at the coordination level and do not need a new research dispatch.
 
-**A. 判别输入清点。** 对 R257–R295 已验收的每个估计，标注它属于哪一类：在 Walsh 反射模型里也成立；在平方阶反侧也成立；只在素数循环结构下成立。再对当前开放的带符号比较列出它还允许使用的第三类输入。
-- 若第三类输入至今只贡献 `O(1/G)` 或 `o(1)` 的相对节省：这条路线没有已识别的机制能产生常数因子增益。暂停 (7) 的后续派工。
-- 若某一步已给出主阶上的固定比例：把它写成显式的不等式，作为 (7) 的下一个任务书核心。
+**A. Discriminating-input ledger.** For each accepted estimate of R257–R295, mark which class it belongs to: it also holds in the Walsh reflection model; it also holds on the reverse side at square order; it holds only under the cyclic structure of primes. Then, for the signed comparison that is currently open, list the inputs of the third class that it is still allowed to use.
+- If the inputs of the third class have so far contributed only a relative saving of `O(1/G)` or `o(1)`: this route has no identified mechanism that can produce a constant-factor gain. Pause further dispatches on (7).
+- If some step has already given a fixed proportion at leading order: write it as an explicit inequality and make it the core of the next mission brief for (7).
 
-检验 A 已于 2026-12-04 完成，结果为否定，见[判别输入清点](round-296-discriminating-input-ledger.md)。
+Test A was completed on 2026-12-04 and the result is negative; see the [discriminating-input ledger](round-296-discriminating-input-ledger.md).
 
-**B. 能量的任何幂次节省。** 问题：能否对所有素数证明 `E_b≤T^{1−c}`，`c>0` 固定，或者对增长能量分支的铰链给出同样形状的界。
-- 若成立：说明存在素数专属机制，并直接缩小增长分支。接着检验它能否迭代到 `√T`。
-- 若在真实素数上找到障碍：第一关的延迟窗口表述本身需要重新评估。
-- 若未定：记录第一个缺失的估计。它很可能与 (7) 缺的是同一个，这样两条线可以合并。
+**B. Any power saving in the energy.** Question: can one prove `E_b≤T^{1−c}` for all primes, with `c>0` fixed, or give a bound of the same shape for the hinge of the growing-energy branch.
+- If it holds: this shows that a prime-specific mechanism exists, and it directly shrinks the growing branch. Then test whether it can be iterated down to `√T`.
+- If an obstruction is found at genuine primes: the delayed-window formulation of the first gate itself needs to be reassessed.
+- If undecided: record the first missing estimate. It is very likely the same one that (7) is missing, in which case the two lines can be merged.
 
-**C. 当前路线的停止规则。** R296 正常收尾。此后"进展"只指：在整个合资格类上，以独立于合资格条件的估计支付带符号主项的一个固定正比例。次尺度支付和改写不算。若 R296 收尾加随后两轮没有这样的结果，将 (7) 标为保留，转向 B。
+**C. A stopping rule for the current route.** R296 closes out normally. After that, "progress" means only: on the whole qualifying class, paying a fixed positive proportion of the signed main term by an estimate that is independent of the qualification condition. Subscale payments and reformulations do not count. If the R296 closeout plus the following two rounds have no such result, mark (7) as shelved and turn to B.
 
-**D. 早期时间的分离观测。** R219 记录平方阶反侧和 Walsh 族在 30 到 37 步内离开素数带，而素数能量在约 64 步内已到平台。用现有脚本找出素数与对照最早分离的观测量和时间。固定深度的结果需要新的论证才能推到增长深度，所以这只用来定位算术输入起作用的位置。
+**D. Observing the separation at early times.** R219 records that the reverse side at square order and the Walsh family leave the prime band within 30 to 37 steps, while the prime energy has already reached its plateau within about 64 steps. Use the existing scripts to find the observable and the time at which the primes and the controls first separate. A result at fixed depth needs a new argument before it can be pushed to growing depth, so this is used only to locate where the arithmetic input acts.
 
-## 路线排序
+## Route ranking
 
-1. **B，增长能量分支的幂次节省。** 必要，且是机制检验。
-2. **A，判别输入清点。** 便宜，决定 (7) 是否值得继续。
-3. **R287 (7) 当前路线。** 完成 R296 收尾；R295 (10) 的残余暖类对比作为后备；受 C 约束。
-4. **静态判据 `𝓔_p(8T)=o(n^{1/6})`。** 保留。对数多个带符号投影平移的叠加（R226）、平移平均（R230）、四次密度（R231）和固定迹下的体部修正（R249）都已在各自范围内被排除。平均场拟设的能量 5.6488 与数值接近，属启发式。只有出现真正的非线性构造时才重开。
-5. **有序 Jacobi 与 `ϑ_+` 上界。** 用户在 2026-11-27 的指示是先做第一条估计。这两项在逻辑上不依赖第一关的证明。是否并行查看由用户决定；我的看法是对 `ϑ_+` 做一次可行性评估，有助于判断整个计划的算术门槛。
+1. **B, a power saving for the growing-energy branch.** Necessary, and it is a test of mechanism.
+2. **A, the discriminating-input ledger.** Cheap; it decides whether (7) is worth continuing.
+3. **The current R287 (7) route.** Complete the R296 closeout; the residual warm class contrast of R295 (10) serves as a fallback; subject to C.
+4. **The static criterion `𝓔_p(8T)=o(n^{1/6})`.** Shelved. The superposition of logarithmically many signed projected translates (R226), translation averaging (R230), quartic densities (R231) and the bulk correction at fixed trace (R249) have each been excluded within their own scope. The energy 5.6488 of the mean-field ansatz is close to the numerics and is heuristic. Reopen only when a genuinely nonlinear construction appears.
+5. **Ordered Jacobi and the upper bound for `ϑ_+`.** The user's instruction of 2026-11-27 is to do the first estimate first. Logically these two items do not depend on the proof of the first gate. Whether to look at them in parallel is for the user to decide; my view is that one feasibility assessment of `ϑ_+` would help in judging the arithmetic threshold of the whole program.
 
-## 本稿的范围
+## Scope of this note
 
-- 依据的文件：`README.md`、`docs/WORKFLOW.md`、`site/first-gate.md`、`site/progress.md`、R287 与 R295 验收、`coordination/round-295.json`、R219–R257 及 R260、R265、R270、R275、R280、R283、R286、R287、R295 检查点、R296 草稿的结论部分。
-- 统计数字来自对 `coordination/round-*.json` 中 `changes[].effect` 和 `decision` 的计数。
-- 我没有逐行核对 R257–R295 的证明，也没有复放任何档案。"我在检查点里没有找到"不等于不存在。
-- 如采纳，路线决定应在 R296 收尾时写入 `coordination/round-296.json`，并走 `scripts/round_review.py` 的既有流程。
+- Files relied on: `README.md`, `docs/WORKFLOW.md`, `site/first-gate.md`, `site/progress.md`, the R287 and R295 acceptances, `coordination/round-295.json`, the checkpoints of R219–R257 and of R260, R265, R270, R275, R280, R283, R286, R287, R295, and the conclusions part of the R296 draft.
+- The statistics come from counting `changes[].effect` and `decision` in `coordination/round-*.json`.
+- I did not check the proofs of R257–R295 line by line, and I did not replay any archive. "I did not find it in the checkpoints" does not mean that it does not exist.
+- If adopted, the route decision should be written into `coordination/round-296.json` at the R296 closeout and go through the existing process of `scripts/round_review.py`.

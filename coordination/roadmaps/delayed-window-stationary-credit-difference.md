@@ -27,7 +27,7 @@ Then the exact identity is
 \]
 All restrictions in (2) and (3) are on the output. In particular the marked entry is included in \(C-DU\) before applying \(K\). To obtain (3), expand \(Y_0=P_-R+P_+Y_0+JY_0\) using (1). Subtract \(C\) to get \(R/2-C=-(C+DU)/2\) and subtract the positive part of the starting state to recover \(-|z_a|\).
 
-The endpoint replacements in \(e\) cost at most \(\|v_{b-1}\|+2\sqrt\tau\) off the mark. Also \(P_+Y_0=P_+(v_{b-1}-v_a)-\beta cP_+ w\). The [original speed estimate](delayed-window-terminal-occupation.md#末端速度) bounds \(\|v_a\|=O(T^{-1/8})\), and \(\|v_{b-1}\|\le\|v_a\|\). Thus \(\|e\|_{\rm bulk}=O(T^{-1/8}+c\sqrt M)\).
+The endpoint replacements in \(e\) cost at most \(\|v_{b-1}\|+2\sqrt\tau\) off the mark. Also \(P_+Y_0=P_+(v_{b-1}-v_a)-\beta cP_+ w\). The [original speed estimate](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6) bounds \(\|v_a\|=O(T^{-1/8})\), and \(\|v_{b-1}\|\le\|v_a\|\). Thus \(\|e\|_{\rm bulk}=O(T^{-1/8}+c\sqrt M)\).
 
 The constant term admits a signed bound. Let \(\tau_*=(1-1/n)\tau\). Summation of the ordinary energy identity \(\|z_{t+1}\|^2+\|v_t\|^2=\|z_t\|^2+2(1+\tau_*-g_t^2)\) over charged times gives
 \[

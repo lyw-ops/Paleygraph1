@@ -15,7 +15,7 @@ Indeed \(v_{t+1}=(v_t+K\Delta\phi_t)/2\), \(K^2=I-J\), and \(\|\Delta\phi_t\|\le
 \sum_{t=a}^{b-3}\|\Delta^2 A_{\pm,t}\|^2\ll\|v_a\|^2.
 \tag{2}
 \]
-For the original \(a\), the [terminal speed estimate](delayed-window-terminal-occupation.md#末端速度) gives \(\|v_a\|^2=O(T^{-1/4})\). The [backward average bound](delayed-window-zero-floor-curvature.md#the-early-energy-controls-the-whole-velocity-charge) gives \(\sum_{a\le t<b}\|v_t\|^2=O(\sqrt T)\), independently of any improvement at the earlier horizon.
+For the original \(a\), the [terminal speed estimate](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6) gives \(\|v_a\|^2=O(T^{-1/4})\). The [backward average bound](delayed-window-zero-floor-curvature.md#the-early-energy-controls-the-whole-velocity-charge) gives \(\sum_{a\le t<b}\|v_t\|^2=O(\sqrt T)\), independently of any improvement at the earlier horizon.
 
 ## Temporal estimates paid for by the positive credit
 

@@ -1,34 +1,34 @@
-# R217 之后的完整 PSD 与直接 Fourier 复核
+# Full PSD and direct Fourier reassessment after R217
 
-2026-11-26，Codex 主脑的路线评估。基线是 R217 验收。这里新增一个有限证书试验；原 θ 猜想、R217 验收范围和现有 `hold` 决定仍按各自记录。 [R217 验收](../../research/round-217-acceptance.json) · [R217 协调记录](../round-217.json)
+2026-11-26, route assessment by the Codex coordinator. The baseline is the R217 acceptance. This note adds one finite-certificate experiment; the original θ conjecture, the scope of the R217 acceptance and the existing `hold` decision remain as stated in their own records. [R217 acceptance](../../research/round-217-acceptance.json) · [R217 coordinator record](../round-217.json)
 
-## 两条路线分别能得到什么
+## What each of the two routes can deliver
 
-设 $Q=(\mathbb F_p^\times)^2$，$n=(p-1)/2$，$H$ 是 $Q$ 上的 Paley 局部图。写 $\theta_+=\vartheta(\overline H)$、$\theta_-=\vartheta(H)$。普通 Fourier LP 允许实偶位置行 $f$ 在支撑内取负，只要求其谱非负。取 $f(1)=1$，$w=\widehat f/n$ 为概率，$\theta_+=n\max w(0)$。完整码度补全的对偶经平方倍乘平均后也在同一个正侧可行锥上优化，主要目标项却是非零频率的双端谱亏损 $\sum w_k(1-X_k^2)$。提高这个亏损下界与控制根原子是两个目标。 [Magsino–Mixon–Parshall，命题 2](https://arxiv.org/html/1907.05971) · [R202 全对偶公式](../../research/native-claude-audit-202.md#consequence-for-subsequent-work)
+Let $Q=(\mathbb F_p^\times)^2$, $n=(p-1)/2$, and let $H$ be the Paley local graph on $Q$. Write $\theta_+=\vartheta(\overline H)$, $\theta_-=\vartheta(H)$. The ordinary Fourier LP allows a real even position row $f$ to take negative values inside its support and requires only that its spectrum be nonnegative. Take $f(1)=1$; then $w=\widehat f/n$ is a probability and $\theta_+=n\max w(0)$. The dual of the full codegree completion, after averaging over multiplication by squares, also optimizes over the same positive-side feasible cone, but its main objective term is the two-ended spectral deficit $\sum w_k(1-X_k^2)$ at the nonzero frequencies. Raising the lower bound on this deficit and controlling the root atom are two different goals. [Magsino–Mixon–Parshall, Proposition 2](https://arxiv.org/html/1907.05971) · [R202 full dual formula](../../research/native-claude-audit-202.md#consequence-for-subsequent-work)
 
-**完整 PSD 补全适合中间上界。** 对固定边码度处方，已验证的推论是 $\theta_+\le2+\sqrt{p/2+4c}$；其中 $c$ 是相应实对称补全的谱上界。公开条目的普通数学论证给出合格素数上 $c>p/192$（$p\ge1024$）。因此这一个公式所产生的上界除以 $\sqrt n$ 后，最优也有至少 $\sqrt{25/24}$ 的渐近下限。这个计算限制公式右端，原 $\theta_+$ 的值仍开放。$\limsup c_{\rm free}(p)/p<1/8$ 依然能提供固定比例改进；若未来能从同时的非边零约束推出新分离证书，可按这个里程碑重开。R202 已给出双端色散等价式，R207 也已检验过增加稠密平方码度列。 [Jig #7 陈述 6](https://jig.so/p/7?s=6) · [陈述 18 的线性障碍](https://jig.so/p/7?s=18) · [R207 综合](../checkpoints/round-207.md)
+**The full PSD completion is suited to an intermediate upper bound.** For a fixed edge-codegree prescription, the verified corollary is $\theta_+\le2+\sqrt{p/2+4c}$, where $c$ is a spectral upper bound of the corresponding real symmetric completion. The ordinary mathematical argument of the public entry gives $c>p/192$ on eligible primes ($p\ge1024$). Hence the upper bound produced by this one formula, after division by $\sqrt n$, has an asymptotic floor of at least $\sqrt{25/24}$ even at its optimum. This computation limits the right-hand side of the formula; the value of the original $\theta_+$ remains open. $\limsup c_{\rm free}(p)/p<1/8$ can still provide a fixed-ratio improvement; if in the future a new separation certificate can be derived from the simultaneous non-edge zero constraints, the route can be reopened at this milestone. R202 has already given the two-ended dispersion equivalence, and R207 has already tested adding dense square codegree columns. [Jig #7 statement 6](https://jig.so/p/7?s=6) · [The linear obstruction of statement 18](https://jig.so/p/7?s=18) · [R207 synthesis](../checkpoints/round-207.md)
 
-**直接 Fourier 优先围绕原单侧界。** $\theta_+\theta_-=n$。若能构造正侧可行行 $\widehat f\ge0$、$f(1)=1$，满足 $\widehat f(0)\ge(1-o(1))\sqrt n$，就直接证明 $\theta_-\le(1+o(1))\sqrt n$。这个单侧目标也与平方阶相容。下面先检验一个精确可计算的构造限制，用结果决定是否把它放到下一轮。 [普通 Fourier 约定](../../research/fourier.md) · [平方阶对照](../../research/square-order-control.md)
+**Direct Fourier centers first on the original one-sided bound.** $\theta_+\theta_-=n$. If one can construct a positive-side feasible row with $\widehat f\ge0$, $f(1)=1$, satisfying $\widehat f(0)\ge(1-o(1))\sqrt n$, this directly proves $\theta_-\le(1+o(1))\sqrt n$. This one-sided target is also compatible with square order. Below we first test an exactly computable restriction on the construction and use the result to decide whether to put it into the next round. [Ordinary Fourier conventions](../../research/fourier.md) · [Square-order control](../../research/square-order-control.md)
 
-## 三角形换根的有限证书试验
+## Finite-certificate experiment for triangle rerooting
 
-正侧允许集合 $D_+=\{t\in Q:1-t\in Q\}$ 在 $t\mapsto t^{-1}$ 和 $t\mapsto1-t$ 下封闭，因为 $-1\in Q$。两变换生成六元素三角形换根作用，短轨道也纳入。先将每个轨道内的行系数设为同一个自由实数，再允许同一轨道按 $\chi(1+t)$ 分组，每组一个实系数。后者仍保持 $f(t)=f(t^{-1})$。两个限制都保持对角、允许支撑和完整谱非负约束。仓库 R189 在截距与相关计数里使用过同一个作用；这里只查到它在不同对象上的使用，未把这次试验当作外部文献首次提出。 [R189 的既有作用](../../research/native-claude-ordinary-prime-intercept-fibre-t0-189.md)
+The positive-side allowed set $D_+=\{t\in Q:1-t\in Q\}$ is closed under $t\mapsto t^{-1}$ and $t\mapsto1-t$, because $-1\in Q$. The two maps generate a six-element triangle rerooting action; short orbits are included as well. First set the row coefficients within each orbit to one common free real number; then allow each orbit to be split into groups by $\chi(1+t)$, with one real coefficient per group. The latter still preserves $f(t)=f(t^{-1})$. Both restrictions keep the diagonal, the allowed support and the full spectral nonnegativity constraints. In the repository, R189 used the same action in the intercept and correlation counts; here we only found its use on different objects, and this experiment is not treated as a first proposal relative to the external literature. [The existing action in R189](../../research/native-claude-ordinary-prime-intercept-fibre-t0-189.md)
 
-设分组 $O$ 的系数为 $z_O$，$B_{kO}=\sum_{t\in O}\operatorname{Re}\eta_k(t)$。非平凡频率给出 $-Bz\le\mathbf 1$，目标为 $1+\sum_O |O|z_O$。由 $f(1)=1$ 与谱非负得 $|z_O|\le1$。所以任意非负频率权重 $y$ 都给出可精确重放的上界
+Let the coefficient of group $O$ be $z_O$, and $B_{kO}=\sum_{t\in O}\operatorname{Re}\eta_k(t)$. The nontrivial frequencies give $-Bz\le\mathbf 1$, and the objective is $1+\sum_O |O|z_O$. From $f(1)=1$ and spectral nonnegativity one gets $|z_O|\le1$. So any nonnegative frequency weight $y$ gives an exactly replayable upper bound
 
 $$1+\sum_k y_k+\sum_O\big|\,|O|+(B^{\mathsf T}y)_O\,\big|.$$
 
-HiGHS 只提出候选。检查员将 $y$ 与构造行取成有理数，以 `theta.py` 的有理余弦区间向外包住所有残差。下证书通过补对角修复微小负谱，再重新归一化。无需假定浮点最优或浮点可行。 [检查程序](triangle-rerooting-fourier-check.py)
+HiGHS only proposes candidates. The checker takes $y$ and the constructed row as rational numbers and encloses all residuals outward using the rational cosine intervals of `theta.py`. The lower certificate repairs the tiny negative spectrum by adding to the diagonal and then renormalizes. No floating-point optimality or floating-point feasibility needs to be assumed. [Checker program](triangle-rerooting-fourier-check.py)
 
-还有一个直接的谱损失下界。若无约束可行行的值为 $V$，轨道平均后最小谱值为 $-d$，则补对角并归一后的值是 $(V+d)/(1+d)$。给定硬不变家族的上界 $R>1$，当 $V>R$ 时必有 $d\ge(V-R)/(R-1)$。换根平均保持原行的值，因而纯平均无法消去这种负谱。
+There is also a direct lower bound on the spectral loss. If the unconstrained feasible row has value $V$ and after orbit averaging the minimum spectral value is $-d$, then the value after adding to the diagonal and normalizing is $(V+d)/(1+d)$. Given an upper bound $R>1$ for the hard invariant family, when $V>R$ one must have $d\ge(V-R)/(R-1)$. Rerooting averaging preserves the value of the original row, so pure averaging cannot remove this negative spectrum.
 
-**平方阶区别。** 若 $q=r^2$，精确最优行 $\mathbf 1_{\mathbb F_r^\times}$ 已经在硬不变家族里。小域中非零且不等于 $1$ 的元素及其补点同时留在小域，六个换根变换保持这一支撑。它是子群指示，故 Fourier 谱非负。平方阶恰好能通过这项限制。 [平方阶最优行](../../research/square-order-control.md)
+**The square-order distinction.** If $q=r^2$, the exact optimal row $\mathbf 1_{\mathbb F_r^\times}$ is already in the hard invariant family. The elements of the small field that are nonzero and not equal to $1$, together with their complementary points, stay in the small field, and the six rerooting maps preserve this support. It is the indicator of a subgroup, so its Fourier spectrum is nonnegative. Square order passes this restriction exactly. [Square-order optimal row](../../research/square-order-control.md)
 
-### 区间结果
+### Interval results
 
-前三个数值列都除以 $\sqrt n$。最后一列是对该无约束构造行作轨道平均时的负谱幅度下界，未除以 $\sqrt n$。
+The first three numerical columns are all divided by $\sqrt n$. The last column is a lower bound on the magnitude of the negative spectrum when that unconstrained constructed row is orbit-averaged; it is not divided by $\sqrt n$.
 
-| $p$ | 硬换根限制最优区间 | 按 $\chi(1+t)$ 放宽后最优区间 | 无约束可行值下界 | 平均负谱幅度下界 |
+| $p$ | Optimum interval under the hard rerooting restriction | Optimum interval after relaxing by $\chi(1+t)$ | Lower bound on the unconstrained feasible value | Lower bound on the negative-spectrum magnitude after averaging |
 |---:|---:|---:|---:|---:|
 | 101 | [0.793554, 0.793555] | [0.815059, 0.815060] | 0.889576 | 0.147242 |
 | 401 | [0.831094, 0.831095] | [0.879442, 0.879443] | 0.984764 | 0.202095 |
@@ -36,8 +36,8 @@ HiGHS 只提出候选。检查员将 $y$ 与构造行取成有理数，以 `thet
 | 4001 | [0.831496, 0.831497] | [0.892747, 0.892748] | 0.997803 | 0.205536 |
 | 9413 | [0.826529, 0.826531] | [0.888205, 0.888206] | 1.000430 | 0.214175 |
 
-从仓库根目录运行 `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B coordination/roadmaps/triangle-rerooting-fourier-check.py`。本次退出码为零，检查员 SHA-256 `adfa6abf4a08979612af106dcb6c4b2f25eb7fa2f7a2c3dc2835a9284eb75216`，stdout SHA-256 `2605a79f9daabbcfcb18582a0b4b3d2a782e059e1192099c16093326862d2ab4`。这些是五个有限素数的向外区间，无独立 agent 审阅，也未检验沿素数的统一损失。
+From the repository root, run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B coordination/roadmaps/triangle-rerooting-fourier-check.py`. The exit code of this run was zero; checker SHA-256 `adfa6abf4a08979612af106dcb6c4b2f25eb7fa2f7a2c3dc2835a9284eb75216`, stdout SHA-256 `2605a79f9daabbcfcb18582a0b4b3d2a782e059e1192099c16093326862d2ab4`. These are outward intervals at five finite primes, with no review by an independent agent, and the uniform loss along the primes has not been tested.
 
-## 决定
+## Decision
 
-**R218 继续暂缓。** 两种限制都在已检验的所有素数上造成严格损失，连按原有对点字符放宽也没有恢复无约束可行值。平方阶的精确通过说明，仅测试平方阶不能筛掉这一损失。当前证据不足以派工尝试证明这两种构造之一达到主常数；若以后真有统一的非对称构造或保留支撑与标记的正性修复，再按直接 Fourier 单侧界评估。完整补全继续作为单独的中间里程碑。
+**R218 remains on hold.** Both restrictions cause a strict loss at every prime tested, and even relaxing by the existing antipodal-point character did not recover the unconstrained feasible value. The exact pass at square order shows that testing square order alone cannot screen out this loss. The current evidence is not enough to dispatch an attempt to prove that either of these two constructions attains the main constant; if later there really is a uniform asymmetric construction, or a positivity repair that preserves the support and the marks, it will then be assessed against the direct Fourier one-sided bound. The full completion continues as a separate intermediate milestone.

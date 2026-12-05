@@ -1,191 +1,191 @@
-# R305 派后候选 · 固定宽度的共同罚项弦差
+# R305 post-dispatch candidate · fixed-width common-penalty chord difference
 
-登记自会话 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5 的派后消息。下列论证、计算和区间均为来稿报告，未由第 46 代协调端复放，未入 R305 冻结输入、两线独审或限定验收，无新派工。
+Registered from a post-dispatch message of session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5. The arguments, computations and intervals below are all as reported by the submission; they have not been replayed by the generation-46 coordinator side, have not entered the R305 frozen inputs, the two-line independent review or the limited acceptance, and there is no new dispatch.
 
-## 与现有路线的关系
+## Relation to the existing routes
 
-早期公式 (1)–(3) 已在 \(r=\eta\) 给出 \(B_\sigma(1)\) 的根一正象限二次规划、KKT 互补和倒数配对。阻尼固定点及 (8)–(9) 也已给出，并允许任意两条独立的根一非负试验行，通过两次 Parseval 计算夹住正则化目标值。第 9 轮 (1)–(8) 已把固定宽的最优行写成均值平方与两扇区总能量之和，并沿原倒数罚项路径 \(r,r^{-1}\) 追踪有符号弦差及总能量。[《Reciprocal quadratic regularization》](../../research/quadratic-theta.md) · [《The reciprocal quadratic path》](../../research/parallel-quadratic-limit-9.md)
+The early formulas (1)–(3) already give, at \(r=\eta\), the root-one positive-orthant quadratic program for \(B_\sigma(1)\), the KKT complementarity and the reciprocal pairing. The damped fixed point and (8)–(9) are also already given, and they allow any two independent root-one nonnegative trial rows to bracket the regularized objective value through two Parseval computations. Round 9 (1)–(8) already writes the fixed-width optimal row as the sum of the squared mean and the total energy of the two sectors, and tracks the signed chord difference and the total energy along the original reciprocal penalty path \(r,r^{-1}\). [Reciprocal quadratic regularization](../../research/quadratic-theta.md) · [The reciprocal quadratic path](../../research/parallel-quadratic-limit-9.md)
 
-R227 已审原 \(b=4T\) 宽的阻尼能量等价。R232 已审沿原宽度变动的质量变分。R219 已审无阻尼固定点对应的 theta 最优对。[R227](../../research/round-227-acceptance.json) · [R232](../../research/round-232-acceptance.json) · [R219](../../research/gpt-isolated-audit-219.md)
+R227 has reviewed the damped energy equivalence at the original width \(b=4T\). R232 has reviewed the mass variation as the original width varies. R219 has reviewed the theta-optimal pair corresponding to the undamped fixed point. [R227](../../research/round-227-acceptance.json) · [R232](../../research/round-232-acceptance.json) · [R219](../../research/gpt-isolated-audit-219.md)
 
-本次新增候选限于固定 R303 的 \(\eta=1/h\)，用同一 \(\alpha\) 缩放两个非恒定罚项。拟用 \(F_\sigma(1)-F_\sigma(1/2)\) 或 \(F_+(2)F_-(2)-1\) 直接测量两扇区总能量。待推进的是同一个 R303 \(M_h=o(L^2)\) 义务。具体缺口是在真素数上构造满足两倍罚项乘积预算 \(1+o(L^2/h)\) 的可行行。
+The candidate newly added this time is restricted to fixing the R303 value \(\eta=1/h\) and scaling the two non-constant penalty terms by the same \(\alpha\). It proposes to use \(F_\sigma(1)-F_\sigma(1/2)\) or \(F_+(2)F_-(2)-1\) to measure the total energy of the two sectors directly. What remains to be advanced is the same R303 obligation \(M_h=o(L^2)\). The specific gap is to construct, on true primes, feasible rows that meet the doubled-penalty product budget \(1+o(L^2/h)\).
 
-## 候选等价
+## Candidate equivalence
 
-在真零起点、单位软标、零体底板及计数范数下，固定 \(h=\lceil T^{3/4}L\rceil\)、\(L=\tfrac12\log(2+T)\)、\(\rho=1-1/h\)、\(\kappa=2/\rho-1\)。取无掩码真正非线性阻尼点 \(V=K\Phi(V)/\kappa\)，拟由 [R303 §2](../../research/gpt-review-abel-sign-cone-303.md#2-projected-fixed-point-and-exterior-normal--proved) 取全中心空间、法向零，得 \(\|V\|^2\asymp M_h\)。设 \(J=jj^*\)、\(P_\pm=(I-J\pm K)/2\)、\(D_\sigma=\eta P_\sigma+\eta^{-1}P_{-\sigma}\)，定义
+Under the true zero start, the unit soft mark, the zero bulk floor and the counting norm, fix \(h=\lceil T^{3/4}L\rceil\), \(L=\tfrac12\log(2+T)\), \(\rho=1-1/h\), \(\kappa=2/\rho-1\). Take the unmasked, genuinely nonlinear damped point \(V=K\Phi(V)/\kappa\); it is proposed to obtain \(\|V\|^2\asymp M_h\) from [R303 §2](../../research/gpt-review-abel-sign-cone-303.md#2-projected-fixed-point-and-exterior-normal--proved), taken with the full center space and zero normal. Let \(J=jj^*\), \(P_\pm=(I-J\pm K)/2\), \(D_\sigma=\eta P_\sigma+\eta^{-1}P_{-\sigma}\), and define
 \[
  B_\sigma(\alpha)=J+\alpha D_\sigma,\qquad
  F_\sigma(\alpha)=\min_{u\ge0,\ u_0=1}\langle u,B_\sigma(\alpha)u\rangle .
 \]
-沿用既有固定宽的 KKT 表示。\(U^\pm=(\Phi(V)\pm V)/2\) 非负、非根互补、根乘积 1，且 \(U^-=B_+(1)U^+\)。按根归一后 \(u_1=U^+/U_0^+\) 是正象限严格凸最小点，\(F_+(1)=(B_+(1)u_1)_0\asymp1\)；两边类同。能量候选为 \((1-\eta)^2\|u_1\|_{D_+}^2/(\eta F_+(1))\)。比较两个罚项系数上的最优性，拟得
+Continue to use the existing fixed-width KKT representation. \(U^\pm=(\Phi(V)\pm V)/2\) are nonnegative, complementary off the root, with root product 1, and \(U^-=B_+(1)U^+\). After normalization by the root, \(u_1=U^+/U_0^+\) is the strictly convex minimizer on the positive orthant, and \(F_+(1)=(B_+(1)u_1)_0\asymp1\); the two sides are analogous. The energy candidate is \((1-\eta)^2\|u_1\|_{D_+}^2/(\eta F_+(1))\). Comparing optimality at the two penalty coefficients, it is proposed to obtain
 \[
  \tfrac12\|u_1\|_{D_\sigma}^2
  \le F_\sigma(1)-F_\sigma(1/2)
  \le 2\|u_1\|_{D_\sigma}^2 .
 \]
-对正定 \(B\)，非负且根一的 \(u,v\) 满足 \(\langle u,v\rangle\ge1\)。来稿用 KKT 给 \(v=Bu/c(B)\) 取等，其中 \(c(B)=\min_{u\ge0,u_0=1}u^\top Bu\)，故 \(c(B)c(B^{-1})=1\)。因 \(B_\sigma(\alpha)^{-1}=B_{-\sigma}(1/\alpha)\)，得到候选 \(F_+(2)F_-(2)-1\asymp M_h/h\)。拟议任务是构造两条无需互为 \(B\) 像、无需实际 Abel 掩码或 VI 支撑的非负根一可行行，使各自 \(B_\pm(2)\) 目标的乘积至多 \(1+o(L^2/h)\)。等价、常数的宽度一致性和任何真素数可行构造仍待独审。
+For positive definite \(B\), nonnegative root-one \(u,v\) satisfy \(\langle u,v\rangle\ge1\). The submission uses KKT to get equality for \(v=Bu/c(B)\), where \(c(B)=\min_{u\ge0,u_0=1}u^\top Bu\), hence \(c(B)c(B^{-1})=1\). Since \(B_\sigma(\alpha)^{-1}=B_{-\sigma}(1/\alpha)\), this gives the candidate \(F_+(2)F_-(2)-1\asymp M_h/h\). The proposed task is to construct two nonnegative root-one feasible rows, which need not be \(B\)-images of each other and need not have the actual Abel mask or VI support, such that the product of their respective \(B_\pm(2)\) objectives is at most \(1+o(L^2/h)\). The equivalence, the uniformity of the constants in the width, and any feasible construction on true primes still await independent review.
 
-## 有限报告与判别边界
+## Finite report and the discrimination boundary
 
-四对同宽的 \(h[F_\sigma(1)-F_\sigma(1/2)]/L^2\)（每格正侧／反侧）：
+\(h[F_\sigma(1)-F_\sigma(1/2)]/L^2\) for four same-width pairs (each cell: positive side / opposite side):
 
-| 真素数 / 真平方 | 真素数 | 真平方 |
+| True prime / true square | True prime | True square |
 |---|---:|---:|
 | \(1009/31^2\) | 1.42236 / 1.36689 | 1.37134 / 1.47231 |
 | \(10193/103^2\) | 1.22511 / 1.24335 | 1.25906 / 1.29409 |
 | \(100049/317^2\) | .99336 / 1.00350 | 1.06767 / 1.05768 |
 | \(1032193/1009^2\) | .77386 / .77027 | .86234 / .83920 |
 
-来稿称 16 格 binary64 固定点的残差除收缩裕量小于 \(3.5\cdot10^{-11}\)，并比对互补、根归一、真实 \(M_h\) 与 secant。对最小同宽对另报告 160 位向外结果：\(1009\) 两侧 \(1.4223593848451\pm7.46\cdot10^{-14}\)、\(1.3668914160603\pm5.13\cdot10^{-14}\)；\(31^2\) 两侧 \(1.3713422478150\pm4.27\cdot10^{-14}\)、\(1.4723147791503\pm2.66\cdot10^{-14}\)。这是投稿方对试点残差和精确根式的区间报告，不是已回收的证书。此有限排序不支持统一按单侧读数的简单阈值分离，也不判断渐近真伪。值得后续区分的是是否有独立可构造的双正行或有效常数机制，而非增加同类读数。
+The submission states that for the 16 cells the binary64 fixed-point residual divided by the contraction margin is less than \(3.5\cdot10^{-11}\), and that it cross-checked complementarity, root normalization, the actual \(M_h\) and the secant. For the smallest same-width pair it additionally reports 160-bit outward results: for \(1009\) the two sides are \(1.4223593848451\pm7.46\cdot10^{-14}\), \(1.3668914160603\pm5.13\cdot10^{-14}\); for \(31^2\) the two sides are \(1.3713422478150\pm4.27\cdot10^{-14}\), \(1.4723147791503\pm2.66\cdot10^{-14}\). This is the submitter's interval report on the trial-point residuals and the exact radical expressions, not a certificate that has been collected. This finite ordering does not support a simple threshold separation applied uniformly to the one-sided readings, nor does it decide asymptotic truth or falsity. What is worth distinguishing in follow-up work is whether there is an independently constructible pair of positive rows or an effective-constant mechanism, rather than adding more readings of the same kind.
 
-## 稀疏投影列的构造限制（待审）
+## Construction limits for sparse projected columns (pending review)
 
-同一会话来稿给出以下限制。沿合格真素数或真平方域令 \(q\to\infty\)，保留 R303 宽度 \(h\)、\(n=(q-1)/2\) 及计数范数。对任一侧 \(\sigma\)，令 \(P=I-J\)，考虑 \(u\ge0\)、\(u_0=1\)、\(\langle u,B_\sigma(2)u\rangle=O(1)\) 的行，且
+A submission from the same session gives the following limits. Let \(q\to\infty\) along qualifying true-prime or true-square fields, keeping the R303 width \(h\), \(n=(q-1)/2\) and the counting norm. For either side \(\sigma\), let \(P=I-J\), and consider rows with \(u\ge0\), \(u_0=1\), \(\langle u,B_\sigma(2)u\rangle=O(1)\), and
 \[
  u=a j+(P+\sigma K)g+e,\qquad e\perp j,\qquad \|e\|_2=O(h^{-1/2}).
 \]
-\(g\) 可取任意实系数，\(e\) 允许有号且可有全支撑。来稿先用四次倾斜得到 \(|\operatorname{supp}g|\le(\log q)/6\) 时的单行下界 \(32/25-o(1)\)。后续把支撑范围扩到 \(|\operatorname{supp}g|\le(\log_2 q)/4\)，同时给出 \(a\ge\sqrt2-o(1)\) 和单行目标下界 \(2-o(1)\)。单根列配常数达到极限 \(2\)。两侧都用这一类时，最佳乘积趋于 \(4\)。
+\(g\) may take arbitrary real coefficients, and \(e\) is allowed to be signed and may have full support. The submission first uses a degree-four tilt to obtain the single-row lower bound \(32/25-o(1)\) when \(|\operatorname{supp}g|\le(\log q)/6\). It later extends the support range to \(|\operatorname{supp}g|\le(\log_2 q)/4\), and at the same time gives \(a\ge\sqrt2-o(1)\) and the single-row objective lower bound \(2-o(1)\). The single root column paired with a constant attains the limit \(2\). When both sides use this class, the best product tends to \(4\).
 
-加强版先在全部中心用一次倾斜，取得 \(\|g\|_1=O(1)\)。在上述支撑范围内，倾斜均值 \(G\gtrsim q^{-1/4}\)，由 \(W^2\le W\) 控制的修正误差 \(\|e\|_2/\sqrt G\lesssim L^{-1/2}\) 趋零。再只在根中心取任意固定次数 \(k\) 的倾斜，其他中心的独立角主项为零，矩误差按 \(\|g\|_1\) 计。来稿据此得到 \(\liminf a\ge\sqrt2\,k/(k+1)\)。单独使用根倾斜还给出不限支撑的版本。在相同修正预算下，\(\|g\|_1=o(\sqrt n)\) 即推出 \(\liminf a\ge\sqrt2\)。因此目标均值 \(a\le 1+o(1)\) 要求系数总变差至少为 \(\sqrt n\) 量级。
+The strengthened version first uses a degree-one tilt at all centers, obtaining \(\|g\|_1=O(1)\). Within the above support range, the tilted mean satisfies \(G\gtrsim q^{-1/4}\), and the correction error \(\|e\|_2/\sqrt G\lesssim L^{-1/2}\), controlled through \(W^2\le W\), tends to zero. Then a tilt of arbitrary fixed degree \(k\) is taken at the root center only; the independent-angle main terms at the other centers are zero, and the moment error is counted in terms of \(\|g\|_1\). From this the submission obtains \(\liminf a\ge\sqrt2\,k/(k+1)\). Using the root tilt alone also gives a version with no restriction on the support. Under the same correction budget, \(\|g\|_1=o(\sqrt n)\) already implies \(\liminf a\ge\sqrt2\). Hence the target mean \(a\le 1+o(1)\) requires the total variation of the coefficients to be at least of order \(\sqrt n\).
 
-R199 的定量联合角矩与 R226 的有号角倾斜是既有工具。R226 的 \(\sqrt n\) 变差结论针对实际接触源和额外的快分支条件。此处来稿针对纯 Paley 投影列及真实对数宽允许的任意有号小修正，两类域均适用。乘积缺口只约束这些构造。[R199 定量角矩](../../research/native-claude-audit-199.md#a-growth-rate-from-theorem-96-auditors-addition-c1) · [R226 加权角估计](../../research/gpt-actual-opposite-leakage-226.md#a-weighted-corner-estimate-for-the-actual-columns)
+The quantitative joint angle moments of R199 and the signed corner tilt of R226 are existing tools. The \(\sqrt n\) variation conclusion of R226 concerns the actual contact sources and an additional fast-branch condition. Here the submission concerns pure Paley projected columns and any signed small correction allowed by the actual logarithmic width, and it applies to both kinds of field. The product gap constrains only these constructions. [R199 quantitative angle moments](../../research/native-claude-audit-199.md#a-growth-rate-from-theorem-96-auditors-addition-c1) · [R226 weighted corner estimate](../../research/gpt-actual-opposite-leakage-226.md#a-weighted-corner-estimate-for-the-actual-columns)
 
-## 稠密的标记列截断试验（待复放）
+## Dense marked-column truncation trial (pending replay)
 
-同一会话在四对同宽域上测试如下子空间。对每侧 \(\sigma\)，记 \(k=Ke_0\)。取 \(e_0\) 和 21 条向量，在非根坐标上分别为 \((\sigma\sqrt n\,k_i-t)_+/\sqrt n\)，根坐标置零，\(t=-1.30,-1.17,\ldots,1.30\)。将这些向量投到 \(P_\sigma\) 并加入 \(j\)，得到由 23 个向量张成的实空间。在其中对所有坐标施加 \(u\ge0\) 及 \(u_0=1\)，最小化原二倍罚项目标 \(\langle u,B_\sigma(2)u\rangle\)。
+The same session tested the following subspace on four same-width pairs of fields. For each side \(\sigma\), write \(k=Ke_0\). Take \(e_0\) and 21 vectors which on the non-root coordinates are respectively \((\sigma\sqrt n\,k_i-t)_+/\sqrt n\), with the root coordinate set to zero, \(t=-1.30,-1.17,\ldots,1.30\). Project these vectors onto \(P_\sigma\) and add \(j\), obtaining a real space spanned by 23 vectors. Within it, impose \(u\ge0\) on all coordinates and \(u_0=1\), and minimize the original doubled-penalty objective \(\langle u,B_\sigma(2)u\rangle\).
 
-| 同宽真素数 / 真平方 | 真素数的双侧乘积 | 真平方的双侧乘积 |
+| Same-width true prime / true square | Two-sided product, true prime | Two-sided product, true square |
 |---|---:|---:|
 | \(1009/31^2\) | 4.63465 | 4.96547 |
 | \(10193/103^2\) | 4.49858 | 4.62093 |
 | \(100049/317^2\) | 4.30916 | 4.45746 |
 | \(1032193/1009^2\) | 4.14968 | 4.23509 |
 
-表中是 binary64 优化读数，来稿报告 16 个单侧问题的对偶与原始目标差均小于 \(2.1\cdot10^{-9}\)。对最小同宽对另报告 160 位向外证书。\(p=1009\) 的两个类内最小目标分别至少为 \(2.20248795864\)、\(2.10428020264\)。\(q=31^2\) 的对应下界为 \(2.01771495226\)、\(2.46093749999\)。两对下界相乘分别大于 \(4.63465\) 和 \(4.96547\)。其余六个域的读数来自浮点求解。
+The table shows binary64 optimization readings; the submission reports that for the 16 one-sided problems the difference between the dual and primal objectives is in every case less than \(2.1\cdot10^{-9}\). For the smallest same-width pair it additionally reports a 160-bit outward certificate. For \(p=1009\) the two within-class minimal objectives are at least \(2.20248795864\) and \(2.10428020264\) respectively. For \(q=31^2\) the corresponding lower bounds are \(2.01771495226\) and \(2.46093749999\). The products of the lower bounds in the two pairs are greater than \(4.63465\) and \(4.96547\) respectively. The readings for the other six fields come from floating-point solves.
 
-来稿以原始区间基矩阵 \(V\) 计算 \(G=V^*B_\sigma(2)V\)，把非负约束乘子 \(\mu_i\ge0\) 和根乘子 \(\lambda\) 转成精确二进有理数。取 \(f=\lambda V_0+\sum_i\mu_iV_i\)，配方给出类内下界 \(2\lambda-f^*G^{-1}f\)。来稿用 Acb DFT 及 Arb 的 Gram 矩阵和线性求解向外计算。证书范围是 \(1009\) 与 \(31^2\) 的四个受限单侧问题。该下界排除了这两个域在所试子空间内达到乘积 \(4\) 的可能。任意稠密非线性构造和全空间目标仍无此限制。
+The submission computes \(G=V^*B_\sigma(2)V\) from the original interval basis matrix \(V\), and converts the multipliers \(\mu_i\ge0\) of the nonnegativity constraints and the root multiplier \(\lambda\) into exact dyadic rationals. Taking \(f=\lambda V_0+\sum_i\mu_iV_i\), completing the square gives the within-class lower bound \(2\lambda-f^*G^{-1}f\). The submission computes outward using the Acb DFT and Arb's Gram matrix and linear solve. The scope of the certificate is the four restricted one-sided problems for \(1009\) and \(31^2\). This lower bound rules out the possibility that these two fields reach product \(4\) within the subspace tried. Arbitrary dense nonlinear constructions and the full-space objective are still not subject to this limit.
 
-## 严格扇区子类的平方域下界（待审）
+## Square-field lower bound for the strict-sector subclass (pending review)
 
-同一会话新增对照要求两侧根一非负行各自满足 \(P_{-\sigma}u_\sigma=0\)。仍取 R303 原宽 \(h\)、\(\eta=1/h\) 及两倍罚项。来稿给出充分大真平方 \(q=r^2\) 上的乘积缺口下界
+A control newly added by the same session requires the root-one nonnegative rows on the two sides each to satisfy \(P_{-\sigma}u_\sigma=0\). It still takes the original R303 width \(h\), \(\eta=1/h\) and the doubled penalty. The submission gives, on sufficiently large true squares \(q=r^2\), the product-gap lower bound
 \[
  \Delta=\prod_{\sigma=\pm}\langle u_\sigma,B_\sigma(2)u_\sigma\rangle-1
  \gtrsim h^{-2/3}.
 \]
-该下界沿平方域覆盖此子类中的任意可行行，物理侧反射交换两种符号。原宽上 \(h^{-2/3}/(L^2/h)=h^{1/3}/L^2\to\infty\)。此结论的条件包括两条行各自恰在允许扇区。
+Along the square fields this lower bound covers arbitrary feasible rows in this subclass; the physical-side reflection exchanges the two signs. At the original width, \(h^{-2/3}/(L^2/h)=h^{1/3}/L^2\to\infty\). The conditions of this conclusion include that each of the two rows lies exactly in its allowed sector.
 
-记 \(a_0=(r+1)/(2\sqrt n)\)、\(a=\langle j,u_+\rangle\)、\(b=\langle j,u_-\rangle\) 和 \(\lambda_i=n(Ke_0)_i/r\)。R305 的负扇区见证给出精确根缺额
+Write \(a_0=(r+1)/(2\sqrt n)\), \(a=\langle j,u_+\rangle\), \(b=\langle j,u_-\rangle\) and \(\lambda_i=n(Ke_0)_i/r\). The R305 negative-sector witness gives the exact root deficit
 \[
  \frac1{\sqrt n}\sum_{i\ne0}(1-\lambda_i)u_{+,i}
     =(1+1/r)(a-a_0).
 \]
-真平方子域梳给出 \(a_0 b\ge1\)。在严格扇区上，乘积为 \((a^2+2\eta\|(I-J)u_+\|^2)(b^2+2\eta\|(I-J)u_-\|^2)\)，故小缺口 \(\Delta\) 同时约束 \(a-a_0\) 与 \(\eta\|(I-J)u_+\|^2\)。来稿在 \(\Delta\le\eta^{2/3}\) 的分支取 \(\varepsilon=C\eta^{2/3}\)，用根缺额把至少 \(c\sqrt n\) 的质量集中到 \(\lambda_i\ge1-\varepsilon\) 的非根列帽。R305 的定量角矩给出帽大小 \(O(n(\sqrt\varepsilon+(r\varepsilon)^{-1}))=O(n\sqrt\varepsilon)\)，其中原宽满足 \(r\eta\to\infty\)。Cauchy 给出 \(\|u_+\|^2\gtrsim\varepsilon^{-1/2}\)。这一步把平方域对照从指定的有限生成子空间扩到整个严格扇区子类。候选论证待独审。[R305 两个见证及列帽估计](../../research/gpt-review-square-prefix-energy-305.md#the-two-rows)
+The true-square subfield comb gives \(a_0 b\ge1\). On the strict sectors the product is \((a^2+2\eta\|(I-J)u_+\|^2)(b^2+2\eta\|(I-J)u_-\|^2)\), so a small gap \(\Delta\) constrains both \(a-a_0\) and \(\eta\|(I-J)u_+\|^2\). In the branch \(\Delta\le\eta^{2/3}\) the submission takes \(\varepsilon=C\eta^{2/3}\) and uses the root deficit to concentrate mass at least \(c\sqrt n\) on the non-root column cap \(\lambda_i\ge1-\varepsilon\). The R305 quantitative angle moments give the cap size \(O(n(\sqrt\varepsilon+(r\varepsilon)^{-1}))=O(n\sqrt\varepsilon)\), where the original width satisfies \(r\eta\to\infty\). Cauchy gives \(\|u_+\|^2\gtrsim\varepsilon^{-1/2}\). This step extends the square-field control from the designated finitely generated subspace to the whole strict-sector subclass. The candidate argument awaits independent review. [The two R305 witnesses and the column-cap estimate](../../research/gpt-review-square-prefix-energy-305.md#the-two-rows)
 
-### 同宽证书与允许泄漏的对照
+### Same-width certificates and the leakage-allowed control
 
-| 真素数 / 真平方 | \(h\) | 真素数严格扇区最优乘积 | 真平方严格扇区最优乘积 | 允许泄漏乘积，真素数 / 真平方 |
+| True prime / true square | \(h\) | Strict-sector optimal product, true prime | Strict-sector optimal product, true square | Leakage-allowed product, true prime / true square |
 |---|---:|---:|---:|---:|
 | \(1009/31^2\) | 6 | \([3.06361999612143,3.06361999612146]\) | \([4.17557937857402,4.17557937857407]\) | 2.08846454 / 2.12438241 |
 | \(10193/103^2\) | 14 | \([1.87818936864486,1.87818936864496]\) | \([3.00701879302840,3.00701879302867]\) | 1.55389750 / 1.58050951 |
 | \(100049/317^2\) | 28 | 1.4226821 | 2.5273680 | 1.2902864 / 1.3132046 |
-| \(1032193/1009^2\) | 60 / 59 | 1.19248415 至 1.19257345 | 2.24155953 至 2.24156001 | 1.13854083 / 1.15625900 |
+| \(1032193/1009^2\) | 60 / 59 | 1.19248415 to 1.19257345 | 2.24155953 to 2.24156001 | 1.13854083 / 1.15625900 |
 
-前两对的 160 位检查已由协调端复放，12 行与来稿逐字节相同。表中严格扇区乘积使用向外舍入，复放后校正了 \(h=14\) 两个右端点。允许泄漏列保留约数。后两对为 binary64 浮点诊断，最大一对的原宽分别是 \(60\) 和 \(59\)。\(p=1032193\) 的严格扇区试验给出经浮点修复的双行乘积约 \(1.192573453\)。已核对来稿的 12 行大样本输出及单侧值的乘积，向外复放回执覆盖前两对。[大样本浮点原输出](round-305-strict-sector-replay/reported-large-binary64.jsonl) [复放回执](round-305-strict-sector-replay/replay.json) · [检查器](round-305-strict-sector-replay/check.py) · [区间输出](round-305-strict-sector-replay/coordinator-interval.jsonl)
+The 160-bit check for the first two pairs has been replayed by the coordinator side; the 12 lines are byte-for-byte identical to the submission. The strict-sector products in the table use outward rounding; after the replay the two right endpoints for \(h=14\) were corrected. The leakage-allowed column keeps approximate values. The last two pairs are binary64 floating-point diagnostics; the original widths for the largest pair are \(60\) and \(59\) respectively. The strict-sector trial for \(p=1032193\) gives a floating-point-repaired two-row product of about \(1.192573453\). The submission's 12-line large-sample output and the products of the one-sided values have been checked; the outward replay receipt covers the first two pairs. [Original large-sample floating-point output](round-305-strict-sector-replay/reported-large-binary64.jsonl) [Replay receipt](round-305-strict-sector-replay/replay.json) · [Checker](round-305-strict-sector-replay/check.py) · [Interval output](round-305-strict-sector-replay/coordinator-interval.jsonl)
 
-来稿在允许扇区取逆 \(H_\sigma^{-1}=J+(h/2)P_\sigma\)，令 \(k=H_\sigma^{-1}e_0\)、\(x^{(0)}=k/k_0\)、\(R=H_\sigma^{-1}-kk^\top/k_0\)。把求出的非负对偶乘子取为任意满足 \(\lambda\ge0,\lambda_0=0\) 的精确二进有理向量，并置 \(x=x^{(0)}+R\lambda\)。对偶下界为 \(1/k_0-\langle\lambda,x+x^{(0)}\rangle\)。向 \(x\) 加非负常数使其逐点非负，再除以新的根坐标，给出严格扇区可行上界。来稿报告以 Acb/Arb 向外复核两条式子和允许泄漏的固定点。
+The submission takes the inverse on the allowed sector, \(H_\sigma^{-1}=J+(h/2)P_\sigma\), and sets \(k=H_\sigma^{-1}e_0\), \(x^{(0)}=k/k_0\), \(R=H_\sigma^{-1}-kk^\top/k_0\). The nonnegative dual multipliers found are taken to be an arbitrary exact dyadic rational vector satisfying \(\lambda\ge0,\lambda_0=0\), and it sets \(x=x^{(0)}+R\lambda\). The dual lower bound is \(1/k_0-\langle\lambda,x+x^{(0)}\rangle\). Adding a nonnegative constant to \(x\) to make it pointwise nonnegative, and then dividing by the new root coordinate, gives a strict-sector feasible upper bound. The submission reports rechecking the two formulas and the leakage-allowed fixed point outward with Acb/Arb.
 
-### 真平方负扇区的闭式值（待独审）
+### Closed-form value for the true-square negative sector (pending independent review)
 
-按普通侧 \(K\) 的号约定，来稿给出严格负扇区最优值
+With the sign convention of the ordinary-side \(K\), the submission gives the strict negative-sector optimal value
 \[
  2\frac{r-1}{r+1}+4\eta\left(\frac{r-1}{r+1}\right)^2.
 \]
-子域梳给出 \(b\ge b_0=(r-1)/\sqrt n\)。根坐标与 \(\|P_-e_0\|^2=1/2\) 给出 \(\|(I-J)u_-\|^2\ge2(1-b/\sqrt n)^2\)。合并下界 \(b^2+4\eta(1-b/\sqrt n)^2\) 在 \(b\ge b_0\) 递增。R305 的负扇区见证按根归一后为 \(b_0j+2(1-b_0/\sqrt n)P_-e_0\)，达到该值。以公式作精确有理数代入，\(r=31,h=6\) 给出 \(315/128=2.4609375\)，与此前的有限子空间负侧下界一致。[R305 负扇区见证](../../research/gpt-review-square-prefix-energy-305.md#the-two-rows)
+The subfield comb gives \(b\ge b_0=(r-1)/\sqrt n\). The root coordinate and \(\|P_-e_0\|^2=1/2\) give \(\|(I-J)u_-\|^2\ge2(1-b/\sqrt n)^2\). The combined lower bound \(b^2+4\eta(1-b/\sqrt n)^2\) is increasing for \(b\ge b_0\). The R305 negative-sector witness, after normalization by the root, is \(b_0j+2(1-b_0/\sqrt n)P_-e_0\), and attains this value. Substituting exact rationals into the formula, \(r=31,h=6\) gives \(315/128=2.4609375\), which agrees with the earlier finite-subspace negative-side lower bound. [R305 negative-sector witness](../../research/gpt-review-square-prefix-energy-305.md#the-two-rows)
 
-### 允许泄漏时的子域梳带符号估计（待审）
+### Signed subfield-comb estimate when leakage is allowed (pending review)
 
-同一会话将范围扩到真平方上的任意两条根一非负行。保留原 \(h,\eta\) 和两倍罚项乘积缺口 \(\Delta\)，令
+The same session extends the scope to any two root-one nonnegative rows on true squares. Keeping the original \(h,\eta\) and the doubled-penalty product gap \(\Delta\), let
 \[
  S=\bigl(\langle\mathbf1_C,P_+u_-\rangle\bigr)_+,
  \qquad \Delta^2(\Delta+S)\gtrsim\eta^2
- \quad\text{（待审）}.
+ \quad\text{(pending review)}.
 \]
-\(C\) 是真实子域梳，\(P_+u_-\) 是普通侧负行在错误扇区的投影。来稿利用 \(B_+(2)^{-1}=B_-(1/2)\) 和 \(\langle u_+,u_-\rangle\ge1\) 控制两侧的 \(D_\sigma\) 能量，得到 \(\Delta\gtrsim\eta\)。配对子域梳后有 \(b\ge(1-S)/a_0\)。正行原根缺额多出 \(2\sqrt n\,(P_-u_+)_0/r\)，其绝对值由 \(O(\sqrt{\eta\Delta})\) 支付。取列帽阈值 \(C_1(\Delta+S)\)，来稿以同一 Katz 帽估计得到 \(\|u_+\|^2\gtrsim(\Delta+S)^{-1/2}\)，再和罚项给出的上界比较。
+\(C\) is the actual subfield comb, and \(P_+u_-\) is the projection of the ordinary-side negative row onto the wrong sector. The submission uses \(B_+(2)^{-1}=B_-(1/2)\) and \(\langle u_+,u_-\rangle\ge1\) to control the \(D_\sigma\) energies on both sides, obtaining \(\Delta\gtrsim\eta\). After pairing with the subfield comb one has \(b\ge(1-S)/a_0\). The original root deficit of the positive row gains an extra \(2\sqrt n\,(P_-u_+)_0/r\), whose absolute value is paid by \(O(\sqrt{\eta\Delta})\). Taking the column-cap threshold \(C_1(\Delta+S)\), the submission obtains \(\|u_+\|^2\gtrsim(\Delta+S)^{-1/2}\) by the same Katz cap estimate, and then compares it with the upper bound given by the penalty term.
 
-严格扇区给 \(S=0\)。若 \(\Delta=o(\eta^{2/3})\)，候选不等式要求 \(S\gtrsim(\eta/\Delta)^2\)。只用 Cauchy 上界 \(S\lesssim\sqrt{r\eta\Delta}\)，在原对数宽只回到 R305 的软响应下界 \(L^{2/5}\) 量级。原允许泄漏的上界义务仍待解决。
+The strict sector gives \(S=0\). If \(\Delta=o(\eta^{2/3})\), the candidate inequality requires \(S\gtrsim(\eta/\Delta)^2\). Using only the Cauchy upper bound \(S\lesssim\sqrt{r\eta\Delta}\), at the original logarithmic width one only gets back to the order \(L^{2/5}\) of the R305 soft-response lower bound. The original leakage-allowed upper-bound obligation remains to be resolved.
 
-### 半罚项严格扇区的原始–对偶构造（待审）
+### Primal–dual construction for the half-penalty strict sector (pending review)
 
-固定原 \(h,\eta\) 和一个符号 \(\sigma\)。在 \(u\ge0,\ u_0=1,\ u\in\operatorname{ran}(J+P_\sigma)\) 上最小化
+Fix the original \(h,\eta\) and a sign \(\sigma\). Over \(u\ge0,\ u_0=1,\ u\in\operatorname{ran}(J+P_\sigma)\), minimize
 \[
  f=\langle u,(J+(\eta/2)P_\sigma)u\rangle .
 \]
-来稿用 KKT 得到 \(d=f e_0+\lambda\ge0\)，其中 \(\lambda_0=0\)、\(\lambda_i u_i=0\)，并且 \((J+P_\sigma)d=(J+(\eta/2)P_\sigma)u\)。取该最优行 \(u\) 与根归一的对偶行 \(d/f\)，可作为允许泄漏的两倍罚项问题的一对试验行。两行的目标乘积为
+The submission uses KKT to obtain \(d=f e_0+\lambda\ge0\), where \(\lambda_0=0\), \(\lambda_i u_i=0\), and \((J+P_\sigma)d=(J+(\eta/2)P_\sigma)u\). This optimal row \(u\) and the root-normalized dual row \(d/f\) can serve as a pair of trial rows for the leakage-allowed doubled-penalty problem. The product of the objectives of the two rows is
 \[
  \left(1+\frac{3\eta\,\|P_\sigma u\|_2^2}{2f}\right)
  \left(1+\frac{2\eta\,\|P_{-\sigma}d\|_2^2}{f}\right).
 \]
-这里 \(Jd=Ju\) 且 \(P_\sigma d=(\eta/2)P_\sigma u\)，故对偶代价中的常数项与禁止扇区罚项之和恰为 \(f\)。来稿给出 \(f\asymp1\)，于是对此构造，只要在真素数上选到一个符号的最优原始行与某个 KKT 对偶，使 \(\|P_\sigma u\|_2^2\) 和 \(\|P_{-\sigma}d\|_2^2\) 均为 \(o(L^2)\)，就达到目标乘积预算。当前仍待这两项能量的统一估计。
+Here \(Jd=Ju\) and \(P_\sigma d=(\eta/2)P_\sigma u\), so the sum of the constant term and the forbidden-sector penalty term in the dual cost is exactly \(f\). The submission gives \(f\asymp1\); thus, for this construction, as soon as one can choose on true primes the optimal primal row for one sign and some KKT dual such that \(\|P_\sigma u\|_2^2\) and \(\|P_{-\sigma}d\|_2^2\) are both \(o(L^2)\), the target product budget is reached. A uniform estimate of these two energies is currently still awaited.
 
-对真平方取普通 \(K\) 的 \(\sigma=-\)。半罚项的原始最优行沿用根归一的闭式负扇区见证。互补性迫使 \(d\) 仅支撑在根及 \(n(Ke_0)_i/r=1\) 的非根位置。初步列帽估计给出支撑 \(O(nq^{-1/6})\)，下文的 Fejér 检验将它收紧到 \(O(nq^{-1/4})\)。因 \(\|d\|_1\asymp\sqrt n\)，且常数与负扇区的平方范数有界，来稿给出每个此类对偶的 \(\|P_+d\|_2^2\gtrsim q^{1/4}\)。适用范围是普通侧严格负扇区的半罚项 KKT 构造。有限原始–对偶证书见下节。[R305 定量列帽](../../research/gpt-review-square-prefix-energy-305.md#jacobi-column-and-the-moving-cap)
+For true squares take \(\sigma=-\) for the ordinary \(K\). The primal optimal row of the half penalty continues to be the root-normalized closed-form negative-sector witness. Complementarity forces \(d\) to be supported only on the root and on the non-root positions with \(n(Ke_0)_i/r=1\). A preliminary column-cap estimate gives support \(O(nq^{-1/6})\); the Fejér test below tightens it to \(O(nq^{-1/4})\). Since \(\|d\|_1\asymp\sqrt n\), and the squared norms of the constant and of the negative sector are bounded, the submission gives \(\|P_+d\|_2^2\gtrsim q^{1/4}\) for every such dual. The scope is the half-penalty KKT construction for the ordinary-side strict negative sector. The finite primal–dual certificates are in the next section. [R305 quantitative column cap](../../research/gpt-review-square-prefix-energy-305.md#jacobi-column-and-the-moving-cap)
 
-### 半罚项配对的有限可行乘积
+### Finite feasible products for the half-penalty pairing
 
-固定普通侧 \(\sigma=-\)。4096 步浮点迭代只提出精确二进有理的非负乘子。检查器用向外算术重算正的对偶根 \(\beta\)，修复原始行的少量负值并按根重标，使原始行留在严格扇区。另一条试验行取 \(d/\beta\)。表中能量来自修复前的原始行与未归一的对偶行，乘积则用修复后的可行行直接计算。互补残差接近零只用于诊断。两符号合计 8 行已在协调端逐字节复放。
+Fix the ordinary side \(\sigma=-\). The 4096-step floating-point iteration only proposes exact dyadic rational nonnegative multipliers. The checker recomputes the positive dual root \(\beta\) in outward arithmetic, repairs the small amount of negative values in the primal row and rescales by the root, so that the primal row stays in the strict sector. The other trial row is taken to be \(d/\beta\). The energies in the table come from the primal row before repair and the unnormalized dual row, whereas the products are computed directly from the repaired feasible rows. The complementarity residual being close to zero is used only as a diagnostic. The 8 lines in total over the two signs have been replayed byte-for-byte on the coordinator side.
 
-| 域 | \(h\) | 原始计数能量 | 对偶允许扇区计数能量 | 构造的双行乘积 |
+| Field | \(h\) | Primal counting energy | Dual allowed-sector counting energy | Two-row product of the construction |
 |---|---:|---:|---:|---:|
 | \(1009\) | 6 | 2.29578 | 3.16920 | 2.81277616 |
 | \(31^2\) | 6 | 1.75781 | 54.38568 | 12.13488938 |
 | \(10193\) | 14 | 2.72474 | 3.01982 | 1.76175831 |
 | \(103^2\) | 14 | 1.92382 | 198.11774 | 16.45729147 |
 
-在两个真素数例子上，向外区间确认这对可行行的乘积低于双严格扇区的最优下界，同时高于允许泄漏的全空间最优值。平方的数值行展示固定负符号的行为，正符号结果也见原输出。[半罚项区间](round-305-strict-sector-replay/half-penalty/coordinator-half-interval.jsonl) · [复放回执](round-305-strict-sector-replay/half-penalty/replay.json)
+On the two true-prime examples, the outward intervals confirm that the product of this pair of feasible rows is below the lower bound for the double-strict-sector optimum and at the same time above the leakage-allowed full-space optimum. The numerical rows for the squares show the behavior with the negative sign fixed; the positive-sign results are also in the original output. [Half-penalty intervals](round-305-strict-sector-replay/half-penalty/coordinator-half-interval.jsonl) · [Replay receipt](round-305-strict-sector-replay/half-penalty/replay.json)
 
-同宽 \(h=28\) 的 binary64 原输出也已存档。固定 \(\sigma=-\)，\(p=100049\) 两项能量约为 \(2.75147,3.00235\)，构造乘积约 \(1.371506\)。\(317^2\) 的相应读数为 \(1.97492,626.03836,24.3164\)。[中档浮点原输出](round-305-strict-sector-replay/half-penalty/reported-half-medium.jsonl)
+The original binary64 output for the same-width \(h=28\) has also been archived. With \(\sigma=-\) fixed, for \(p=100049\) the two energies are about \(2.75147,3.00235\), and the product of the construction is about \(1.371506\). The corresponding readings for \(317^2\) are \(1.97492,626.03836,24.3164\). [Original mid-range floating-point output](round-305-strict-sector-replay/half-penalty/reported-half-medium.jsonl)
 
-### 双严格行的质量和能量拆账
+### Mass and energy ledger breakdown for the double strict rows
 
-对两条严格扇区的修复后根一非负行，均值系数为 \(a,b\)，中心平方范数为 \(E_+,E_-\)。乘积缺口分为 \((ab)^2-1\)、\(2\eta(a^2E_-+b^2E_+)\) 和 \(4\eta^2E_+E_-\)。正负扇区正交给 \(ab-1=\sum_{i\ne0}u_{+,i}u_{-,i}\)。因此第一项来自两行在非根处的非负重叠。半罚项构造在精确 KKT 时通过对偶根归一消去这一独立质量项。
+For the two repaired root-one nonnegative rows in the strict sectors, the mean coefficients are \(a,b\) and the centered squared norms are \(E_+,E_-\). The product gap splits into \((ab)^2-1\), \(2\eta(a^2E_-+b^2E_+)\) and \(4\eta^2E_+E_-\). Orthogonality of the positive and negative sectors gives \(ab-1=\sum_{i\ne0}u_{+,i}u_{-,i}\). Hence the first term comes from the nonnegative overlap of the two rows off the root. Under exact KKT, the half-penalty construction eliminates this independent mass term through the dual root normalization.
 
-双严格行拆账的 160 位检查共 12 行，已逐字节复放。\(p=1009,10193\) 的纯质量项约为 \(0.11260,0.04571\)，线性能量项约为 \(1.46731,0.71147\)。\(31^2,103^2\) 的纯质量项约为 \(0.83228,0.93929\)。来稿的 \(p=100049\) 浮点质量项与线性能量项约为 \(0.01409,0.37409\)。[双严格行区间拆账](round-305-strict-sector-replay/half-penalty/coordinator-ledger-interval.jsonl) · [浮点拆账](round-305-strict-sector-replay/half-penalty/reported-ledger-medium.jsonl)
+The 160-bit check of the double-strict-row ledger breakdown has 12 lines in total and has been replayed byte-for-byte. For \(p=1009,10193\) the pure mass terms are about \(0.11260,0.04571\), and the linear energy terms are about \(1.46731,0.71147\). For \(31^2,103^2\) the pure mass terms are about \(0.83228,0.93929\). The submission's floating-point mass term and linear energy term for \(p=100049\) are about \(0.01409,0.37409\). [Interval ledger breakdown for the double strict rows](round-305-strict-sector-replay/half-penalty/coordinator-ledger-interval.jsonl) · [Floating-point ledger breakdown](round-305-strict-sector-replay/half-penalty/reported-ledger-medium.jsonl)
 
-### Fejér 检验与真平方的全最优面（待审）
+### The Fejér test and the full optimal face for true squares (pending review)
 
-取吸收 Gauss 固定号后的 \(\lambda_i=\operatorname{Re} z_i\)。来稿用非负检验
+Take \(\lambda_i=\operatorname{Re} z_i\) after absorbing the fixed Gauss sign. The submission uses the nonnegative test
 \[
  {\cal F}_D(z)=\frac{|1+z+\cdots+z^{D-1}|^2}{D^2}.
 \]
-它在 \(z=1\) 取 \(1\)，Haar 均值为 \(1/D\)，Laurent 系数非负且总和为 \(1\)。用已登记的 Katz 9.6 阶数界，非根行的均值至多 \(1/D+O(D/\sqrt q+1/q)\)。取 \(D\asymp q^{1/4}\) 得到
+It takes the value \(1\) at \(z=1\), has Haar mean \(1/D\), and its Laurent coefficients are nonnegative with total sum \(1\). Using the registered Katz 9.6 degree bound, the mean over the non-root rows is at most \(1/D+O(D/\sqrt q+1/q)\). Taking \(D\asymp q^{1/4}\) gives
 \[
  \#\{i\ne0:\lambda_i=1\}\ll n q^{-1/4}.
 \]
-近端帽 \(\lambda_i\ge1-\varepsilon\) 可取 \(D\asymp\varepsilon^{-1/2}\) 且比例常数充分小，给出相对密度 \(O(\sqrt\varepsilon+(\sqrt\varepsilon\sqrt q)^{-1})\)。[R305 Gauss 比与变阶矩](../../research/gpt-review-square-prefix-energy-305.md#jacobi-column-and-the-moving-cap)
+For the near-end cap \(\lambda_i\ge1-\varepsilon\) one can take \(D\asymp\varepsilon^{-1/2}\) with a sufficiently small proportionality constant, which gives relative density \(O(\sqrt\varepsilon+(\sqrt\varepsilon\sqrt q)^{-1})\). [R305 Gauss ratio and variable-degree moments](../../research/gpt-review-square-prefix-energy-305.md#jacobi-column-and-the-moving-cap)
 
-在真平方上，质量归一为 \(\sqrt n\) 的负侧 theta 最优见证 \(B\) 的非根坐标正比于 \(1-\lambda_i\)。任何同质量归一的正侧 theta 最优行 \(A\) 都与 \(B\) 互补，因此同样只在根和精确帽上有质量，给出 \(\|A\|^2\gtrsim q^{1/4}\)。此范围覆盖整个正侧最优面。任意归一最优对的内积为 \(1\)，故其距离平方至少为 \(\|A\|^2-2\)，从而 R219 的最小距离平方 \(D_q^2\gtrsim q^{1/4}\)。这排除了充分条件 \(D_q^2=o(n^{1/6})\) 的平方域扩展。R219 在真素数上的条件和原第一关仍开放。[R219 的条件 (S) 与最优面](../../research/gpt-isolated-audit-219.md)
+On true squares, the non-root coordinates of the negative-side theta-optimal witness \(B\), with mass normalized to \(\sqrt n\), are proportional to \(1-\lambda_i\). Any positive-side theta-optimal row \(A\) with the same mass normalization is complementary to \(B\), and therefore likewise has mass only on the root and on the exact cap, giving \(\|A\|^2\gtrsim q^{1/4}\). This scope covers the whole positive-side optimal face. The inner product of any normalized optimal pair is \(1\), so its squared distance is at least \(\|A\|^2-2\), and hence the R219 minimal squared distance satisfies \(D_q^2\gtrsim q^{1/4}\). This rules out the extension of the sufficient condition \(D_q^2=o(n^{1/6})\) to square fields. The R219 condition on true primes and the original first gate remain open. [R219 condition (S) and the optimal face](../../research/gpt-isolated-audit-219.md)
 
-### 精确列帽与子域梳的有限整数对照
+### Finite integer comparison of the exact column cap and the subfield comb
 
-原会话报告检查 21 个平方底域。协调端另复核来稿列出的四个域。以整数生成真平方符号 \(s_j\)，对每个非平凡模式阶 \(m\mid n\) 将系数按指数模 \(m\) 合并，在 \(\mathbb Z[X]\) 中计算
+The original session reports checking 21 square base fields. The coordinator side separately rechecked the four fields listed in the submission. Generate the true-square signs \(s_j\) in integers; for each nontrivial mode order \(m\mid n\), merge the coefficients by exponent modulo \(m\), and compute in \(\mathbb Z[X]\)
 \[
  \left(\sum_{j=0}^{n-1}s_jX^j-r\right)\bmod\Phi_m(X).
 \]
-该余式为零时，阶 \(m\) 的 \(\varphi(m)\) 个模式全属精确帽。子域梳对应阶整除 \((r+1)/2\) 的模式。下表均排除根坐标。
+When this remainder is zero, all \(\varphi(m)\) modes of order \(m\) belong to the exact cap. The subfield comb corresponds to the modes whose order divides \((r+1)/2\). The table below excludes the root coordinate throughout.
 
-| \(q\) | 精确帽点数 | 子域梳点数 | 帽中梳外的模式阶 |
+| \(q\) | Exact-cap point count | Subfield-comb point count | Mode orders in the cap but outside the comb |
 |---|---:|---:|---|
 | \(31^2\) | 29 | 15 | 6, 10, 30 |
 | \(103^2\) | 101 | 51 | 6, 34, 102 |
-| \(317^2\) | 158 | 158 | 无 |
+| \(317^2\) | 158 | 158 | none |
 | \(1009^2\) | 512 | 504 | 30 |
 
-四个域都验证子域梳包含在精确帽中，其中三例是严格包含。Fejér–Katz 的精确帽上界直接计数帽内所有模式，只需这一包含关系来理解子域见证的范围。[真平方整数符号生成器](../../python/square_control.py)
+All four fields verify that the subfield comb is contained in the exact cap; in three of them the containment is strict. The Fejér–Katz upper bound for the exact cap directly counts all modes inside the cap, and this containment is needed only to understand the scope of the subfield witness. [True-square integer sign generator](../../python/square_control.py)
 
-### 独审范围评估
+### Assessment of the independent-review scope
 
-这条支线已有明确的限定复核问题。可核查平方域的 \(h^{-2/3}\) 缺口、负扇区闭式值及两对有限证书。两对有限证书的检查器、输入摘要和逐字节复放已保存。当前有区分力的真素数问题可固定普通侧 \(\sigma=-\)。沿所有 \(p\equiv1\bmod4\) 真素数，在原 \(h=\lceil T^{3/4}L\rceil\) 解 \(J+(1/(2h))P_-\) 的严格扇区问题，问对唯一的原始最优行 \(u_p\) 能否选取 KKT 对偶 \(d_p\)，使
+This side branch now has well-defined limited recheck questions. One can check the \(h^{-2/3}\) gap on square fields, the negative-sector closed-form value and the two pairs of finite certificates. The checker, the input digests and the byte-for-byte replay for the two pairs of finite certificates have been saved. The true-prime question that currently has discriminating power can fix the ordinary side \(\sigma=-\). Along all true primes \(p\equiv1\bmod4\), at the original \(h=\lceil T^{3/4}L\rceil\), solve the strict-sector problem for \(J+(1/(2h))P_-\), and ask whether, for the unique primal optimal row \(u_p\), a KKT dual \(d_p\) can be chosen such that
 \[
  \|P_-u_p\|_2^2+\|P_+d_p\|_2^2=o(L^2).
 \]
-这是该构造达到 R303 乘积预算的充分条件。平方下界关乎每个这种 KKT 对偶，依赖 Fejér 检验在 \(D\asymp q^{1/4}\) 时的变阶角矩。形式复核应核对这一列帽、原始–对偶乘积恒等式及两项能量有没有素数特有的控制入口。严格扇区和允许泄漏的试验都服务于同一个 R303 能量义务，协调维持 hold。
+This is a sufficient condition for the construction to reach the R303 product budget. The square lower bound concerns every such KKT dual, and relies on the variable-degree angle moments of the Fejér test at \(D\asymp q^{1/4}\). A formal recheck should verify this column cap, the primal–dual product identity, and whether the two energies have any prime-specific entry point for control. The strict-sector and leakage-allowed trials both serve the same R303 energy obligation, and coordination maintains the hold.
 

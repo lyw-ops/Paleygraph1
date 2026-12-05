@@ -66,7 +66,7 @@ The \(w\) term consists of the endpoint floor and one-step change, together with
  \|\mathbf1_\Omega e\|_\infty\ll_A
        \frac{\sqrt{\mathcal M}+T^{3/4}v}{\sqrt n}=O_A(T^{-7/8}).
 \]
-Here \(v=O(T^{-1/8})\) is the [uniform speed estimate](delayed-window-terminal-occupation.md#末端速度), applied at \(a\) and \(b-1\).
+Here \(v=O(T^{-1/8})\) is the [uniform speed estimate](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6), applied at \(a\) and \(b-1\).
 
 Both tails vanish on \(E\). For fixed \(\eta>0\), the union of their supports is contained, for all sufficiently large \(T\), in
 \[

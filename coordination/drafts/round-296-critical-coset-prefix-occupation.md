@@ -95,4 +95,4 @@ With `--binary64-comparison` the same script evaluates (4) through the original 
 | \(1{,}032{,}193\) | 0.001486 | \(1009^2\) | 0.002571 | 0.002571 |
 | \(10{,}000{,}121\) | no eligible divisor | \(3167^2\) | 0.001081 | 0.000903 |
 
-The figures decrease for both sampled families. In particular this finite comparison shows no positive early-prefix plateau even on the subfield comb, which produced the square-order obstruction at the late clock. The runs verify the contact sum against the projected endpoint and velocity norms and provide finite diagnostics for the proposed early-prefix test. [Late square-order comparison](round-296-square-order-control.md#结果)
+The figures decrease for both sampled families. In particular this finite comparison shows no positive early-prefix plateau even on the subfield comb, which produced the square-order obstruction at the late clock. The runs verify the contact sum against the projected endpoint and velocity norms and provide finite diagnostics for the proposed early-prefix test. [Late square-order comparison](round-296-square-order-control.md#%E7%BB%93%E6%9E%9C)

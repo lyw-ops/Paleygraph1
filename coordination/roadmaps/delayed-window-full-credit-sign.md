@@ -68,7 +68,7 @@ Off the root, \(A_{-,a}\le|z_a|+\sqrt{\tau/n}\) and \(A_{-,b}\ge x\). Also \(|A_
 \quad}
 \tag{6}
 \]
-Here one can take \(e_i=2|v_{b-1}(i)|+2|(P_+(v_{b-1}-v_a))(i)|+2\sqrt{\tau/n}\) off the root. The norm estimate follows from the [uniform speed bound](delayed-window-terminal-occupation.md#末端速度), \(a\asymp\sqrt T\), and \(\tau=1/T\). Neither (5) nor (6) uses the critical total-energy hypothesis.
+Here one can take \(e_i=2|v_{b-1}(i)|+2|(P_+(v_{b-1}-v_a))(i)|+2\sqrt{\tau/n}\) off the root. The norm estimate follows from the [uniform speed bound](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6), \(a\asymp\sqrt T\), and \(\tau=1/T\). Neither (5) nor (6) uses the critical total-energy hypothesis.
 
 Thus the constant time component of \(KU_{j,h}\) is \((h/D)KC\), with the one-sided margin (6). Substituting \(KU_{j,h}-hKC/D\) for \(KU_{j,h}\) and retaining the negative baseline \(-(h/D)(2B_\eta+C+2\eta q)\) gives an upper bound for the positive output up to the stated endpoint error. At \(h\asymp\sqrt T\) the unresolved part is the variation about this mean.
 

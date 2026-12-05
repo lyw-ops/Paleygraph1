@@ -89,7 +89,7 @@ B_\eta(i)=\left((-z_b(i))_+-|z_a(i)|
 -\sum_{a<t<b} A_{+,t}(i)-\eta d/\sqrt n\right)_+ .
 \]
 
-The [terminal identity](delayed-window-terminal-occupation.md#固定阈值下的等价条件) identifies the desired all-threshold tail with \(\|B_\eta\|_{\mathrm{bulk}}^2=o(\sqrt T)\) for every fixed \(\eta>0\). Using the positive-floor endpoints in this hinge is valid in the stated terminal identity. Equivalently they can be replaced by the zero-floor endpoints at an \(O(1)\) counting-norm cost, keeping the actual positive occupations.
+The [terminal identity](delayed-window-terminal-occupation.md#%E5%9B%BA%E5%AE%9A%E9%98%88%E5%80%BC%E4%B8%8B%E7%9A%84%E7%AD%89%E4%BB%B7%E6%9D%A1%E4%BB%B6) identifies the desired all-threshold tail with \(\|B_\eta\|_{\mathrm{bulk}}^2=o(\sqrt T)\) for every fixed \(\eta>0\). Using the positive-floor endpoints in this hinge is valid in the stated terminal identity. Equivalently they can be replaced by the zero-floor endpoints at an \(O(1)\) counting-norm cost, keeping the actual positive occupations.
 
 Let
 

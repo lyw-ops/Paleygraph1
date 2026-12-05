@@ -1,11 +1,11 @@
-# R302 · Abel 符号锥审查派工评估
+# R302 · Dispatch assessment for the Abel sign-cone review
 
-第 44 代主脑登记后的具名协调修订。R302 限定验收沿用原哈希；派后稿冻结为待审附件。甲只审 Abel 法向比较、标记归一、居中投影、零位互补和实际支撑逆。把对数窗的等价条件与未付真素数算术分开。R302 已审的 A⇒B 沿用同一依赖。
+A named coordination revision made after the generation-44 coordinator was registered. The R302 limited acceptance keeps its original hash; the post-dispatch draft is frozen as an attachment awaiting review. Call A reviews only the Abel normal comparison, the mark normalization, the centered projection, the zero-position complementarity and the actual support inverse. The equivalent condition for the logarithmic window is kept separate from the unpaid genuine-prime arithmetic. The A⇒B already reviewed in R302 keeps the same dependency.
 
-## R298 时序平方和
+## R298 time-ordered sum of squares
 
-保留每个合格奇素数幂、两侧真冷轨道、零起点、原零体底板及 b=4T。R302 独审给全部可用时差的平方损失不超过 E_l/2≤l。以 m=ceil(sqrt(b)) 取连续满块及末尾余块。块内方差等于块长倒数乘该块所有无序时间对的平方差。满块在每个时差共享原预算，故总额至多 (m−1)/2；余块长度 r>0 时再加至多 (r−1)/2。以块均值平方替换逐时平方使原带符号缺额恰好增加这笔非负 O(sqrt(T))，仍计入均值大于 1 的信用。两个缺额的 O(sqrt(T)) 目标等价。
+Keep every eligible odd prime power, the genuine cold orbits on both sides, the zero start, the original zero-bulk floor and b=4T. The R302 independent review gives that the squared loss over all available time differences does not exceed E_l/2≤l. With m=ceil(sqrt(b)), take consecutive full blocks and a final remainder block. The variance within a block equals the reciprocal of the block length times the squared differences of all unordered time pairs in that block. The full blocks share the original budget at each time difference, so the total is at most (m−1)/2; when the remainder block has length r>0, at most (r−1)/2 more is added. Replacing the per-time squares by the squares of the block means increases the original signed deficit by exactly this nonnegative O(sqrt(T)), still counting the credit for means greater than 1. The O(sqrt(T)) targets for the two deficits are equivalent.
 
-此试验的同阶方差预算已由既有不等式决定。剩余问题是全体合格有限域上的带符号块均值平方缺额。R301 的真素数标记预算与 R302 的真素数全程恒等式给了相关能量及波动控制，尚无支付这项全域块均值的独立算术机制，乙维持未派。R298 的逐时 r_t≤2μ_t 已排除。
+The same-order variance budget of this trial is already determined by existing inequalities. The remaining problem is the signed block-mean squared deficit over all eligible finite fields. The genuine-prime mark budget of R301 and the genuine-prime full-horizon identity of R302 gave control of the relevant energy and fluctuation; there is as yet no independent arithmetic mechanism that pays for this block mean over all fields, and call B remains undispatched. The per-time r_t≤2μ_t of R298 has been ruled out.
 
-[滞后预算](../../research/gpt-independent-audit-302.md#b-full-horizon-signed-budget) · [R298 原目标](../../research/gpt-independent-audit-298.md#energy-identity-and-the-first-unpaid-estimate) · [R302 协调](../round-302.json)
+[Lag budget](../../research/gpt-independent-audit-302.md#b-full-horizon-signed-budget) · [R298 original target](../../research/gpt-independent-audit-298.md#energy-identity-and-the-first-unpaid-estimate) · [R302 coordination](../round-302.json)

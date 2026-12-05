@@ -1,91 +1,91 @@
-# 检验 A：R257–R295 的判别输入清点
+# Test A: discriminating-input ledger for R257–R295
 
-Claude Fable 5.2 会话应用户要求于 2026-12-04 完成。它执行[路线复核](round-296-first-gate-route-review.md)里的检验 A。这是 agent 评估：我对 R257–R295 的 82 份研究与审计报告（约 2.86 MB）做了关键词定位并阅读了命中段落，没有逐行重推。分类中标为"我的判断"的部分没有经过独立复核。它不是验收或协调记录。
+Completed by a Claude Fable 5.2 session at the user's request on 2026-12-04. It carries out Test A of the [route review](round-296-first-gate-route-review.md). This is an agent assessment: for the 82 research and audit reports of R257–R295 (about 2.86 MB) I located keywords and read the passages that matched, without re-deriving them line by line. The parts of the classification marked "my judgment" have not been independently reviewed. It is not an acceptance or a coordinator record.
 
-## 结论
+## Conclusions
 
-1. **R257–R295 已验收的估计里，我没有找到任何在平方阶失效、并在主阶上起作用的输入。** 所用算术全部是有限域上的完全特征和，这类界对任意 `𝔽_q` 成立。
-2. **平方阶反侧和 Walsh 模型在数值上正好落在临界类里。** 两者的冷终端能量都是 `E_b≈2√T`，尾量停在约 0.11。素数的能量停在约 5.65。
-3. **因此 (7) 的证明必须加入一个在平方阶失效的输入，并且它要在主阶上起作用。** 档案里唯一指认出的这种把手是小阶子群上的混合特征和，`d≤√T≈(p/2)^{1/6}`。R288 的审计和研究都记录了这个范围没有已知的界。
-4. **R257 之后没有任何一步用平方阶对照检验过。** 这些轮次的对照只有 Walsh 反射模型，而 Walsh 模型本来就不具备完全特征和的性质，区分力弱。
-5. 按路线复核里检验 A 的规则，结果是否定的：当前路线没有已识别的机制能给出常数因子增益。建议暂停 (7) 的后续支付类派工，先做下文的检验 A2。
+1. **Among the accepted estimates of R257–R295, I did not find any input that fails at square order and acts at leading order.** The arithmetic used consists entirely of complete character sums over finite fields, and bounds of this kind hold for any `𝔽_q`.
+2. **Numerically, the reverse side at square order and the Walsh model fall exactly in the critical class.** For both, the cold terminal energy is `E_b≈2√T`, and the tail stops at about 0.11. The energy for primes stops at about 5.65.
+3. **Therefore a proof of (7) must bring in an input that fails at square order, and it must act at leading order.** The only handle of this kind identified in the archive is the mixed character sum over subgroups of small order, `d≤√T≈(p/2)^{1/6}`. Both the audit and the research of R288 record that there is no known bound in this range.
+4. **No step after R257 has been tested against a square-order control.** The only control in these rounds is the Walsh reflection model, and the Walsh model does not have the complete-character-sum property in the first place, so its discriminating power is weak.
+5. By the rule for Test A in the route review, the result is negative: the current route has no identified mechanism that can give a constant-factor gain. The recommendation is to pause further payment-type dispatches on (7) and first run Test A2 below.
 
-## 三类输入
+## Three classes of input
 
-- **第一类，一般反射。** 只用 `K` 实对称、`K²=P`、收缩、入口平坦、非负性和轨道动力学。在 Walsh 模型和平方阶都成立。
-- **第二类，域上的完全特征和。** Jacobi 和的模、Weil 界、Hasse 界、Katz 型固定次数矩。对任意有限域成立，所以在 `q=p²` 也成立。Walsh 模型不具备。
-- **第三类，素域专属。** 需要 `p` 是素数，或需要小子群、短区间上的不完全和。
+- **Class one, general reflection.** Uses only that `K` is real symmetric, `K²=P`, contraction, flatness of the entries, nonnegativity and the orbit dynamics. Holds both in the Walsh model and at square order.
+- **Class two, complete character sums over a field.** The modulus of Jacobi sums, the Weil bound, the Hasse bound, Katz-type fixed-degree moments. These hold for any finite field, so they also hold at `q=p²`. The Walsh model does not have them.
+- **Class three, specific to prime fields.** Needs `p` to be a prime, or needs incomplete sums over small subgroups or short intervals.
 
-## 清单
+## Ledger
 
-| 输入 | 出现的轮次 | 类别 | 说明 |
+| Input | Rounds where it appears | Class | Notes |
 | --- | --- | --- | --- |
-| 轨道恒等式、收缩、速度与能量界、Schur 与伴随代数 | 全部 | 一 | 各轮自己用 Walsh 模型说明这些不足以得出结论 |
-| 入口界 `|K_ij|≤√p/n`，由两个 Jacobi 和给出 | R257–R295 | 一、二 | R218 的复核记录平方阶上取等号到 10 位 |
-| 椭圆曲线三次和的 Hasse 界，用于平方列卷积 | R257 | 二 | 单个平移上的完全和 |
-| 固定根的 Weil 界、两平移完全和 | R258、R281、R282、R290、R291 | 二 | R282 审计写明逐点的两平移界不给出联合带符号抵消 |
-| Katz 固定次数四中心估计，及由它得到的 `‖Kf‖₄≪n^{-1/4}(‖f‖+p^{-1/8}‖f‖₁)` | R258、R275–R283、R288 | 二 | 完全特征平均；各稿称之为"素数四阶矩" |
-| Legendre 正游程计数，长度到 `⌊(9/20)log₂p⌋`，Weil 界加 Möbius 反演 | R286、R287 | 二 | 证明只要求 `L` 小于特征；我的判断是在 `q=p²` 同样成立 |
-| 商模与类均值，`d|n` | R287–R294 | 二 | 阶为 `n` 的循环群上的精确代数，任意 `𝔽_q` 都有 |
-| `μ_d` 上的 Legendre 符号 `χ_p(1−ζ)`，不变量 `Γ_d`、`M⁻` | R288–R290 | 定义属二；所需估计属三 | 需要 `d≍p^{1/6}` 处的单侧混合特征和节省。R288 审计：Gong、Chang–Shparlinski、Hanson–Petridis 都不给出这个范围的估计 |
-| 因子间隙：`n` 在 `(√T/(d(n)G⁴),√T]` 内无因子时残余银行为空，Ford 的密度估计 | R295 | 三（关于移位素数的因子） | 已使用。只给环境密度一；合资格可以集中在例外素数上 |
-| Hanson–Petridis | R288 | 三 | 只被引用来说明它在 `√p` 尺度，不适用 |
-| Burgess | 无 | — | R257–R295 没有出现 |
+| Orbit identities, contraction, velocity and energy bounds, Schur and adjoint algebra | All | One | The rounds themselves use the Walsh model to show that these are not enough to reach the conclusion |
+| Entry bound `|K_ij|≤√p/n`, given by two Jacobi sums | R257–R295 | One, two | The R218 review records that at square order equality is attained to 10 digits |
+| Hasse bound for the elliptic-curve cubic sum, used for the squared-column convolution | R257 | Two | A complete sum over a single translate |
+| Weil bound with fixed roots, two-translate complete sums | R258, R281, R282, R290, R291 | Two | The R282 audit states explicitly that the pointwise two-translate bound does not give joint signed cancellation |
+| Katz fixed-degree four-center estimate, and the bound `‖Kf‖₄≪n^{-1/4}(‖f‖+p^{-1/8}‖f‖₁)` obtained from it | R258, R275–R283, R288 | Two | A complete character average; the drafts call it the "prime fourth moment" |
+| Count of Legendre-positive runs, of length up to `⌊(9/20)log₂p⌋`, by the Weil bound plus Möbius inversion | R286, R287 | Two | The proof only requires `L` to be smaller than the characteristic; my judgment is that it holds equally at `q=p²` |
+| Quotient modes and class means, `d|n` | R287–R294 | Two | Exact algebra on the cyclic group of order `n`, present for any `𝔽_q` |
+| The Legendre symbol `χ_p(1−ζ)` on `μ_d`, the invariants `Γ_d`, `M⁻` | R288–R290 | The definition is class two; the estimate needed is class three | Needs a one-sided saving in the mixed character sum at `d≍p^{1/6}`. R288 audit: none of Gong, Chang–Shparlinski, Hanson–Petridis gives an estimate in this range |
+| Divisor gap: when `n` has no divisor in `(√T/(d(n)G⁴),√T]` the residual bank is empty; Ford's density estimate | R295 | Three (about the divisors of shifted primes) | Already used. Gives only ambient density one; qualification can concentrate on the exceptional primes |
+| Hanson–Petridis | R288 | Three | Cited only to state that it is at the `√p` scale and does not apply |
+| Burgess | None | — | Does not appear in R257–R295 |
 
-**对照的覆盖。** Walsh 模型出现在 R257–R273 和 R286–R288 的报告里。平方阶只在 R257、R258、R261 被提到，三处都是声明：所用的 Walsh 构造既不是素数 Paley 算子，也不是平方阶有限域 Paley 局部化，没有使用平方阶反例。我没有找到任何一步用平方阶域做过对照。R287 审计说 Walsh 模型"不提供忠实的循环 Legendre 正序"，这一点对 Walsh 成立，对平方阶域不成立。
+**Coverage of the controls.** The Walsh model appears in the reports of R257–R273 and R286–R288. Square order is mentioned only in R257, R258 and R261, and all three places are statements that the Walsh construction used is neither the prime Paley operator nor a square-order finite-field Paley localization, and that no square-order counterexample is used. I did not find any step that was checked against a square-order field as a control. The R287 audit says that the Walsh group and planted kernel "do not provide the faithful cyclic Legendre-positive ordering"; this is true of Walsh and not true of square-order fields.
 
-## 已存数据：两个对照都在临界类里
+## Stored data: both controls are in the critical class
 
-以下数字来自 R218 已保存的三张表，`E_b` 取 `y0_l2` 的平方。没有新的计算。平方阶两侧共用同一条零底轨道（反侧是它的相反数），所以能量相同，差别只在尾量。
+The numbers below come from the three tables saved in R218, with `E_b` taken to be the square of `y0_l2`. There is no new computation. The two sides at square order share the same zero-floor orbit (the reverse side is its negative), so the energy is the same and the difference is only in the tail.
 
-| 族 | 规模 | `T` | `E_b` | `E_b/√T` | η=0.005 的尾量 |
+| Family | Size | `T` | `E_b` | `E_b/√T` | Tail at η=0.005 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 素数 | 10009 | 18 | 5.462 | 1.287 | 0.0002 |
-| 素数 | 1000033 | 80 | 5.645 | 0.631 | 0.0000 |
-| 素数 | 10000121 | 171 | 5.655 | 0.432 | 0.0000 |
-| 平方阶反侧 | 97² | 17 | 12.465 | 3.023 | 0.0915 |
-| 平方阶反侧 | 1009² | 80 | 22.118 | 2.473 | 0.1103 |
-| 平方阶反侧 | 3167² | 172 | 30.457 | 2.322 | 0.1137 |
+| Primes | 10009 | 18 | 5.462 | 1.287 | 0.0002 |
+| Primes | 1000033 | 80 | 5.645 | 0.631 | 0.0000 |
+| Primes | 10000121 | 171 | 5.655 | 0.432 | 0.0000 |
+| Reverse side at square order | 97² | 17 | 12.465 | 3.023 | 0.0915 |
+| Reverse side at square order | 1009² | 80 | 22.118 | 2.473 | 0.1103 |
+| Reverse side at square order | 3167² | 172 | 30.457 | 2.322 | 0.1137 |
 | Walsh | n=2¹⁹ | 81 | 20.923 | 2.325 | 0.1112 |
 | Walsh | n=2²⁹ | 813 | 58.840 | 2.064 | 0.1170 |
 | Walsh | n=2³⁷ | 5161 | 142.969 | 1.990 | 0.1179 |
 
-对 `q≥9000` 的 17 个平方阶做线性拟合得 `E_b≈4.36+2.00√T`。Walsh 的 `E_b/√T` 在 `T=5161` 处为 1.990。平方阶正侧能量相同而尾量为零。
+A linear fit over the 17 square orders with `q≥9000` gives `E_b≈4.36+2.00√T`. For Walsh, `E_b/√T` is 1.990 at `T=5161`. On the positive side at square order the energy is the same and the tail is zero.
 
-来源：[平方阶表](../../research/paley-218-tail-scaling-squares.csv) · [素数表](../../research/paley-218-tail-scaling-primes.csv) · [Walsh 表](../../research/paley-218-tail-scaling-walsh.csv) · [R218 标度报告](../../research/native-claude-delayed-window-tail-scaling-218.md)
+Sources: [square-order table](../../research/paley-218-tail-scaling-squares.csv) · [prime table](../../research/paley-218-tail-scaling-primes.csv) · [Walsh table](../../research/paley-218-tail-scaling-walsh.csv) · [R218 scaling report](../../research/native-claude-delayed-window-tail-scaling-218.md)
 
-这些是有限浮点数据。它们说明三件事：
+These are finite floating-point data. They show three things:
 
-- 临界能量 `E_b≍√T` 加上大小为 `N_T` 的铰链，在一个真正的 Paley 型域乘子上出现。按 D2 等价，尾量平台对应 `H≍N_T`。
-- 两个对照都没有进入增长能量分支。`O(T)` 的一般界远离任何已知族的实际值。
-- 素数与平方阶在 `√T` 尺度上差的是量级：5.65 对 `2√T`。
+- The critical energy `E_b≍√T`, together with a hinge of size `N_T`, occurs on a genuine Paley-type field multiplier. By the D2 equivalence, the tail plateau corresponds to `H≍N_T`.
+- Neither control enters the growing-energy branch. The general `O(T)` bound is far from the actual value for any known family.
+- At the `√T` scale, primes and square order differ in order of magnitude: 5.65 against `2√T`.
 
-## 推论与它的条件
+## The inference and its conditions
 
-如果第二类输入在平方阶成立，并且 R257–R287 的归约在平方阶反侧原样成立，那么 (7) 的对应命题在平方阶反侧必然为假。于是：
+If the class-two inputs hold at square order, and the reductions of R257–R287 hold as they stand on the reverse side at square order, then the statement corresponding to (7) is necessarily false on the reverse side at square order. Hence:
 
-- 只用第一、二类输入不可能证明 (7)。
-- R288–R295 的支付都属于第一、二类，所以它们在平方阶同样成立，不会缩小素数与平方阶之间的差别。
-- 在因子间隙素数类上银行为空，档案里剩下的输入全是第一、二类。除非平方阶的失败完全由银行承担，否则这个类上的 (7) 也需要新的第三类输入。
+- It is impossible to prove (7) using only inputs of classes one and two.
+- The payments of R288–R295 all belong to classes one and two, so they hold equally at square order and will not narrow the difference between primes and square order.
+- On the class of divisor-gap primes the bank is empty, and the inputs left in the archive are all of classes one and two. Unless the failure at square order is carried entirely by the bank, (7) on this class also needs a new class-three input.
 
-这个推论依赖三点，我都没有核实：
+This inference depends on three points, none of which I have verified:
 
-1. 第二类输入在 `q=p²` 成立是我的判断，依据是它们都是完全和。Katz 四中心估计在平方阶有约 `√q` 个纯 Gauss 和对应的例外提升，其贡献与误差项同阶，值得单独核对。
-2. 合资格类的继承前提（空的正冷访问、活动量与第一矩形前提）在平方阶反侧是否成立没有检查。
-3. 关键词定位可能漏掉没有用这些词写出的输入。
+1. That the class-two inputs hold at `q=p²` is my judgment, on the ground that they are all complete sums. At square order the Katz four-center estimate has about `√q` exceptional lifts corresponding to pure Gauss sums, whose contribution is of the same order as the error term; this deserves a separate check.
+2. Whether the inherited premises of the qualifying class (empty positive cold visits, the activity and the first-rectangle premises) hold on the reverse side at square order has not been checked.
+3. Keyword location may miss inputs that were not written using these words.
 
-## 平方阶与银行的关系
+## The relation between square order and the bank
 
-在 `q=p²`，对 `d|(p−1)` 有 `μ_d⊂𝔽_p`，而 `𝔽_p` 的元素在 `𝔽_{p²}` 中都是平方，所以对每个 `ζ≠1` 有 `χ_q(1−ζ)=+1`。这些商模完全同号，反侧上全为负。R288 把 `s_d≡−1` 解释为 `μ_d` 是 Paley 图的余团，并指出它在固定 `d` 上对正密度的素数出现。这是我的观察：R287–R290 的"坏银行"正是子域结构在小阶上的投影。它是否承担了平方阶失败的主要部分，要靠计算回答。
+At `q=p²`, for `d|(p−1)` one has `μ_d⊂𝔽_p`, and the elements of `𝔽_p` are all squares in `𝔽_{p²}`, so `χ_q(1−ζ)=+1` for every `ζ≠1`. These quotient modes all have the same sign, and on the reverse side they are all negative. R288 interprets `s_d≡−1` as saying that `μ_d` is a coclique of the Paley graph, and points out that for fixed `d` it occurs for a positive density of primes. This is my observation: the "bad bank" of R287–R290 is exactly the projection of the subfield structure onto small orders. Whether it carries the main part of the failure at square order has to be answered by computation.
 
-## 建议的下一步：检验 A2
+## Recommended next step: Test A2
 
-检验 A2 的行级部分已于 2026-12-04 完成，见[平方阶对照](round-296-square-order-control.md)。结果对应下面的第三种情形：超额不在银行里。
+The row-level part of Test A2 was completed on 2026-12-04; see the [square-order control](round-296-square-order-control.md). The result corresponds to the third case below: the excess is not in the bank.
 
-把 R287 的算例流程（现有 `p=181` 档案）在平方阶反侧运行，例如 `31²`、`59²`、`97²`，并逐条检查 R257–R295 已验收的不等式。
+Run the R287 worked-example pipeline (the existing `p=181` archive) on the reverse side at square order, for example `31²`, `59²`, `97²`, and check the accepted inequalities of R257–R295 one by one.
 
-- **若某条已验收的不等式在平方阶失败**：它就是真正的素数输入。应当把它单独拿出来，看能否加强到主阶。
-- **若全部成立，且超额集中在银行项 `S_Λ`**：所需的素数输入就定位为 `d≤√T` 的子群混合特征和。这是一个可以直接陈述的数论问题，但目前没有文献结果。
-- **若全部成立，且银行为空时超额仍在**：在因子间隙素数类上，(7) 不能由现有输入证明。(7) 路线应标为保留。
+- **If some accepted inequality fails at square order**: it is the genuine prime input. It should be taken out on its own, to see whether it can be strengthened to leading order.
+- **If all of them hold, and the excess is concentrated in the bank term `S_Λ`**: the prime input needed is then located as the subgroup mixed character sum with `d≤√T`. This is a number-theoretic problem that can be stated directly, but at present there is no result in the literature.
+- **If all of them hold, and the excess is still there when the bank is empty**: on the class of divisor-gap primes, (7) cannot be proved from the existing inputs. The (7) route should be marked as shelved.
 
-另外，对路线复核里的检验 B 有一处修正：两个对照的能量都在 `2√T` 附近，所以"`E_b=O(√T)` 对任意域成立"可能是一个只用第二类输入就能证明的命题。它会直接关闭增长能量分支，并且不受平方阶的阻碍。
+In addition, there is one correction to Test B of the route review: the energies of both controls are near `2√T`, so "`E_b=O(√T)` holds for any field" may be a statement that can be proved using only class-two inputs. It would directly close the growing-energy branch, and it is not obstructed by square order.

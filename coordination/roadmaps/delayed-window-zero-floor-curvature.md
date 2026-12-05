@@ -11,7 +11,7 @@ The firmly nonexpansive update gives, for \(j\ge1\),
 \sum_{k=r}^{s}\|v_{k+j}^\rho-v_k^\rho\|^2
 \le\|z_{r+j}^\rho-z_r^\rho\|^2\le\|z_j^\rho\|^2.
 \]
-This is the [lag budget](delayed-window-terminal-occupation.md#末端速度) applied starting at time \(r\), retaining just its squared velocity loss. For \(1\le h\le a+1\), take the backward velocity average
+This is the [lag budget](delayed-window-terminal-occupation.md#%E6%9C%AB%E7%AB%AF%E9%80%9F%E5%BA%A6) applied starting at time \(r\), retaining just its squared velocity loss. For \(1\le h\le a+1\), take the backward velocity average
 \[
 u_{t,h}^\rho=\frac1h\sum_{j=0}^{h-1} v_{t-j}^\rho
 =\frac{z_{t+1}^\rho-z_{t-h+1}^\rho}{h},\qquad a\le t<b.
