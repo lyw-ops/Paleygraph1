@@ -1,0 +1,122 @@
+{
+  "round": 308,
+  "dispatch_status": "single independent scoped review terminal; report, post-dispatch finite replay and dependency closeout verified",
+  "coordinator_chat": "01a243c5-03df-77f1-ba49-991b90c23cb7",
+  "coordinator": {
+    "path": "coordination/round-307.json",
+    "sha256": "90e3e7683adf3a769d142c7e36884276f04f01d41038aa08b0f5eedb11fcc6e4"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-307.md",
+    "sha256": "8e612776ec84e8354f9c16990225a226139dc11b8842c426cdbdd7c8df8426ea"
+  },
+  "pending_attachment": {
+    "path": "coordination/checkpoints/round-307-direct-optimizer-energy-reassessment.md",
+    "sha256": "eaae5810f28a344d08e2b344b1db92c3a0868d4d13ee85ac1332a5fbe92a6a05"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-308-dependency-assessment.json",
+    "sha256": "f6dcb125b5ba33cc42d429be201629aa9e5ad5c0df06eec05064502f8f58df19"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-308-before.json",
+    "sha256": "59932df21a26fd90eb32d19d1b92b511f510866e2e8b7e607c3f92b0cfe6e7f7"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-307-r308-direct-optimizer-energy-dispatch-version.json",
+    "sha256": "90e3e7683adf3a769d142c7e36884276f04f01d41038aa08b0f5eedb11fcc6e4"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-307-hold-before-r308-direct-optimizer-energy-audit.json",
+    "sha256": "f7078cdfe15c729a4be95cb836570d846e1c560107c22c7d19ca30562456174c"
+  },
+  "launcher": {
+    "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/study-driver.py",
+    "sha256": "a31f66f80e424ace1072a8557e90cc07f07766ea440395c2165ae7375baf8937"
+  },
+  "scratch_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4",
+  "lanes": [
+    {
+      "session_id": "01a243e2-3610-7f71-bd6a-4d7746623fc3",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796435229.845,
+      "requested_utc_epoch": 1796435227.7664871,
+      "call_id": "audit-direct-optimizer-energy"
+    }
+  ],
+  "calls": {
+    "audit-direct-optimizer-energy": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/audit-direct-optimizer-energy",
+      "report": "research/gpt-review-direct-optimizer-energy-308.md",
+      "mission": {
+        "path": "coordination/missions/round-308/audit-direct-optimizer-energy.md",
+        "sha256": "97bdc6ab408f954567f844385d23734c9ae47d49299691777575f5b271e850e6"
+      },
+      "brief": {
+        "path": "coordination/missions/round-308/audit-direct-optimizer-energy.brief.md",
+        "sha256": "ed3f687e8a8ba064d8b5488f56a20bccb0fd992f70cbbe7d683f84fbf15eb51b"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/audit-direct-optimizer-energy.prompt.md",
+        "sha256": "e241e9e6bc08caab5a97dba8f3e0b432d559a3e0479eeff31e2c9d9995107cbb"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/audit-direct-optimizer-energy.inputs.json",
+        "sha256": "5fc0b5c76093311d321f1af3fdd95d4f9f9a59cf5dc7442035e65580c74716ec"
+      },
+      "requested_utc_epoch": 1796435227.7664871,
+      "pid": 11726,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/audit-direct-optimizer-energy.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r308-direct-optimizer-energy.4jdwr1k4/audit-direct-optimizer-energy.exit",
+      "session_id": "01a243e2-3610-7f71-bd6a-4d7746623fc3",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T09-47-08-01a243e2-3610-7f71-bd6a-4d7746623fc3.jsonl",
+      "started_utc_epoch": 1796435229.845,
+      "started_utc": "2026-12-05T01:47:09.845Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 39.6,
+          "Codex weekly": 64.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T01:51:38.440Z",
+      "report_sha256": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f",
+      "report_archived": true
+    }
+  },
+  "review_artifacts": {
+    "session_id": "01a243e2-3610-7f71-bd6a-4d7746623fc3",
+    "report": {
+      "path": "research/gpt-review-direct-optimizer-energy-308.md",
+      "sha256": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f"
+    },
+    "exit_code": 0,
+    "trace_check": {
+      "cli_last_event": "turn.completed",
+      "outline_written_event": "item_4",
+      "first_candidate_read_event": "item_8",
+      "source_files_rehashed": 9
+    },
+    "scope": "Direct uniform negative-fixed-point to ordinary inclusive prefix comparison and original D2 tail interface; genuine-square comb-localized product and one-sided lower bound at all assigned widths. True-prime norm estimates remain open."
+  },
+  "coordinator_post_dispatch_replay": {
+    "path": "coordination/drafts/round-308-damped-bulk-replay/replay.json",
+    "sha256": "608bda974ec007c53ec126f2e8fa16328d155ecf0a873a985b49143feed01a32"
+  },
+  "post_dispatch_static_sector_candidate": {
+    "path": "coordination/drafts/round-308-post-dispatch-static-sector-screen.md",
+    "sha256": "4cb55d78c035ed88766c1064db97afe71c39197614ba1e44e3af11bd3a9917bc"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-308-after.json",
+    "sha256": "565937dab35783b53e59aba55b7ead4a3653ce4bb51a1ae21371113976595f27"
+  }
+}

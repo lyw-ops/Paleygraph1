@@ -1,0 +1,123 @@
+{
+  "round": 305,
+  "coordinator_chat": "01a24366-4cd6-7633-97d8-ebd440b72c74",
+  "coordinator": {
+    "path": "coordination/round-304.json",
+    "sha256": "b5b4c622856798b61647ce5b891620a5a569ce2386c77143846f4ef36bb556bb"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-304-hold-before-square-prefix-energy-review.json",
+    "sha256": "df453cf1b4f55c7f6dd3f008acfd24474dde0eaaaa737f947665acbc062b4970"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-304.md",
+    "sha256": "8e3891e17da3df5f075de75f1f88d8544e57d94dafb5baf0dba9c9863305300e"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-305-square-prefix-energy-candidate.md",
+    "sha256": "a406e25c23a50c97bc0d2f09861e197f36830a1ff50a709383af55ae0efb8133"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-305-before.json",
+    "sha256": "be19c3a23206dfe562da92676759bf7c178bb9e6b3da53114b3b786f652240c6"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-305-dependency-assessment.json",
+    "sha256": "54dff24b810d66b470f4f1bd6e57a8081575dee3d4881d265520041d91d6792d"
+  },
+  "dispatch_status": "Square draft independently reviewed, both coordinator replays passed and shared closeout complete. Combined R305 acceptance pending prime diagnostic review.",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo",
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/study-driver.py",
+    "sha256": "796f408548cf4a5bb7cff30e46316f6b8da1fac1ba15413fe29bd614b43db1d7"
+  },
+  "lanes": [
+    {
+      "session_id": "01a2437a-890f-7b42-9ee3-eca83bab72cf",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796428435.258,
+      "requested_utc_epoch": 1796428433.255098,
+      "call_id": "review-square-prefix-energy"
+    }
+  ],
+  "calls": {
+    "review-square-prefix-energy": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/isolate",
+      "report": "research/gpt-review-square-prefix-energy-305.md",
+      "optional_checker": "research/paley-305-square-prefix-energy-check.py",
+      "mission": {
+        "path": "coordination/missions/round-305/review-square-prefix-energy.md",
+        "sha256": "edcc9df2b00c1b244ba42fed0f325fc21b3bb4383ad68998677fc20306334988"
+      },
+      "brief": {
+        "path": "coordination/missions/round-305/review-square-prefix-energy.brief.md",
+        "sha256": "50f2599759976ee68f445eaad8888df7dbc6bf2fbc69df46918846e1886ca151"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/review-square-prefix-energy.prompt.md",
+        "sha256": "7111eb48838f9c715fa0f5549c14d7ed4415d15750e717e98e778ad5daffcfa5"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/inputs.json",
+        "sha256": "0a0f67242918c514195dc672e6b7d92d4df3388b6fe3b89bd7fd1b2ff2ea8ab9"
+      },
+      "requested_utc_epoch": 1796428433.255098,
+      "pid": 93139,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/review-square-prefix-energy.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-review.b8p1c8xo/review-square-prefix-energy.exit",
+      "session_id": "01a2437a-890f-7b42-9ee3-eca83bab72cf",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T07-53-53-01a2437a-890f-7b42-9ee3-eca83bab72cf.jsonl",
+      "started_utc_epoch": 1796428435.258,
+      "started_utc": "2026-12-04T23:53:55.258Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 41.5,
+          "Codex weekly": 58.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T23:59:33.495Z",
+      "report_sha256": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0"
+    }
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-304-r305-square-review-dispatch-version.json",
+    "sha256": "b5b4c622856798b61647ce5b891620a5a569ce2386c77143846f4ef36bb556bb"
+  },
+  "frozen_inputs_archived": {
+    "path": "coordination/drafts/round-305-frozen-inputs.json",
+    "sha256": "a6850406a970f50622209056c93568cfdd2a982d4ef1764c34987a3f4bddce6c"
+  },
+  "review_artifacts": [
+    {
+      "path": "research/gpt-review-square-prefix-energy-305.md",
+      "sha256": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0"
+    },
+    {
+      "path": "research/paley-305-square-prefix-energy-check.py",
+      "sha256": "b3873d7d7367961b1fec3037df8f55c74258e8b4c35075051580a963c52a79b3"
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-305-after.json",
+    "sha256": "d5f47807da85cb6cad74a826f57cc0332220459a92e43e56b5272ea7903ec5d6"
+  },
+  "coordinator_replays": [
+    {
+      "path": "coordination/drafts/round-305-original-replay.txt",
+      "sha256": "1fa8a33d84d17ec8e7afc5515b3af8b2e94215daa179652ce57327830d05d707"
+    },
+    {
+      "path": "coordination/drafts/round-305-independent-replay.txt",
+      "sha256": "be1bc95e96f112b4517e164f08ff443e98e8fd5ea1347f9e9ef61a0e4a84f9ac"
+    }
+  ]
+}

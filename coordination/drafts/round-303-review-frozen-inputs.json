@@ -1,0 +1,46 @@
+{
+  "pre_launch": [
+    {
+      "path": "coordination/missions/round-303/review-abel-sign-cone.md",
+      "sha256": "cc1f6063eaa3d02df0cad443accb1b7e4aad160b3c58512d92d8db41ff41e232"
+    },
+    {
+      "path": "coordination/missions/round-303/review-abel-sign-cone.brief.md",
+      "sha256": "4834add05cb62737a11cea1bf360a235fad37068db18d83de794ff24d90b7e0c"
+    },
+    {
+      "path": "coordination/drafts/round-303-r302-abel-sign-cone-frozen.md",
+      "sha256": "24dc52aa43532b4b0c12c99f671ea17075c7621095cd1bd8acb9b9623654e9df"
+    },
+    {
+      "path": "coordination/roadmaps/delayed-window-activation-majorant.md",
+      "sha256": "726d855a70b5cb1f9a7eb8577894a15cf9fac61f1cd24851637ba61ce4e25782"
+    },
+    {
+      "path": "research/round-302-acceptance.json",
+      "sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c"
+    },
+    {
+      "path": "research/gpt-independent-audit-302.md",
+      "sha256": "7dcae0b3c0b60298a717db9b8fe5f098768d88da51e1c27b70cd1b0e36365af0"
+    },
+    {
+      "path": "research/gpt-independent-audit-298.md",
+      "sha256": "0d60cef79270ae7bb3254a6c235f05fbecb1c17139e8f8218e2800a0ce7aea6b"
+    },
+    {
+      "path": "python/square_control.py",
+      "sha256": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122"
+    },
+    {
+      "path": "python/theta.py",
+      "sha256": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+    }
+  ],
+  "independently_recorded_after_start": {
+    "path": "python/smoothing.py",
+    "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "recorded_at_utc": "2026-12-04T22:28:28.649396+00:00",
+    "reason": "Pre-existing transitive import needed to load the already frozen square_field_sign helper. This addition supplies no mathematical proof input and the pre-launch input list is unchanged."
+  }
+}

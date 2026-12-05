@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "round": 303,
+  "record_status": "ready",
+  "prepared_by": "Registered generation 45 Codex coordinator 01a24366-4cd6-7633-97d8-ebd440b72c74, limited review proposal after R303",
+  "sources": {
+    "baseline": {
+      "path": "research/round-302-acceptance.json",
+      "sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c"
+    },
+    "current": {
+      "path": "research/round-303-acceptance.json",
+      "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+    }
+  },
+  "changes": [
+    {
+      "id": "abel-sign-cone-review",
+      "route": "Abel sign-constrained marked response",
+      "effect": "reformulated",
+      "before": "A post-dispatch draft proposed an equivalence between the cold prefix energy and the response of a cone from the actual infinite Abel sign mask. The normal-term comparison, marked normalization, and selected support required independent review.",
+      "after": "At integer h>=2 on either real zero-start, zero-bulk-floor side with a unit soft mark, the normal comparison, uniform marked factor and exact mean-zero support inverse are reviewed. Complementarity selects the support at the actual Abel mask. At h=ceil(T^(3/4)L) with L=0.5 log(2+T), on genuine primes, M_h=o(L^2) iff the squared response is o(L^2).",
+      "remaining": "Establish ||v||^2=o(L^2) on genuine primes for the actual Abel mask and its VI-selected support. No unsupported constraint on support, marked sign or tie signs may be substituted.",
+      "evidence": [
+        {
+          "path": "research/gpt-review-abel-sign-cone-303.md",
+          "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+        }
+      ]
+    },
+    {
+      "id": "square-and-finite-scope",
+      "route": "Square and finite cone controls",
+      "effect": "evidence_only",
+      "before": "The pending draft used the R197 fixed-time marked convergence and listed six finite cone diagnostics.",
+      "after": "The transfer from the R197 fixed-time input is reviewed in the slower square window. The independent 160-bit replay certifies two exact-orbit finite rows with both marked signs. The 32 F_9 cases check the support selection and projection in exact rational arithmetic.",
+      "remaining": "The square logarithmic window outside the slow diagonal regime has only finite controls here. The switching premise for the unrestricted W route remains open.",
+      "evidence": [
+        {
+          "path": "research/gpt-review-abel-sign-cone-303.md",
+          "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+        }
+      ]
+    },
+    {
+      "id": "r298-signed-terminal-deficit",
+      "route": "Field-uniform signed temporal deficit",
+      "effect": "reformulated",
+      "before": "For both actual sides of every admissible odd prime power and b=4T, R298 requires b−sum_{t<b}mu_t^2=O(sqrt(T)), retaining all credit from mu_t>1.",
+      "after": "The same target is equivalent to the signed difference b−sum_I |I|*(mean_I mu)^2=O(sqrt(T)) for consecutive ceil(sqrt(b)) blocks including the tail, by the R302 audited lag bound. The total lost within-block variance is O(sqrt(T)). No R298 worker was needed for this identity.",
+      "remaining": "Find a distinct arithmetic estimate for the signed block-mean square deficit on both real zero-start, zero-floor sides over all admissible odd prime powers.",
+      "evidence": [
+        {
+          "path": "research/round-303-acceptance.json",
+          "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+        },
+        {
+          "path": "research/round-302-acceptance.json",
+          "sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c"
+        }
+      ]
+    },
+    {
+      "id": "original-r287-and-theta",
+      "route": "Original first gate and theta target",
+      "effect": "unchanged",
+      "before": "Both original R302 prime estimates are open with A=>B. Original R287 (7) keeps both crossings, one complete receiver price, exceptional-prime corrections and the prime limit at fixed M.",
+      "after": "Both original R302 prime estimates are open with A=>B. Original R287 (7) keeps both crossings, one complete receiver price, exceptional-prime corrections and the prime limit at fixed M.",
+      "remaining": "Obtain the original first-gate estimate in its stated order of limits; ordinary prime Lovasz theta limit remains open.",
+      "evidence": [
+        {
+          "path": "research/gpt-review-abel-sign-cone-303.md",
+          "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+        },
+        {
+          "path": "research/round-302-acceptance.json",
+          "sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "A new, narrowly testable convolution estimate and two-sided replacement error arrived after R303. One fresh draft review will decide their validity and scope. The original weighted orbit deficit has no independent proposed bound.",
+  "next_calls": [
+    {
+      "id": "review-quartic-displacement-weight",
+      "priority": 1,
+      "change_id": "r298-signed-terminal-deficit",
+      "question": "Do the first-step square and fourth-power displacement weights have uniformly square-root-small nontrivial multipliers, and does their finite or Abel replacement preserve the exact R298 signed deficit scale?",
+      "why_now": "The frozen candidate reduces the fourth-power bound to a tame tensor product with a moving singularity, a distinct completed arithmetic estimate. The p=13 and larger fields give a direct sign check on the replacement error.",
+      "scope": "All q=p^h≡1 mod 4 with p odd, n=(q-1)/2, b=4 ceil(n^(1/3)), both actual R298 cold sides, zero start, unit soft mark, zero bulk floor, counting norm. Review the exact convolution, local inertia and quadratic twist, four punctures and dimension, uniform completed cancellation, and absolute replacement errors. Distinguish finite from true infinite Abel and classify exact integers, interval replay, and binary64 output. Review only this claimed bridge and the named finite controls; no new asymptotic weighted-deficit assignment.",
+      "if_yes": "Record the review and the sharper replacement allowance, keep both the weighted orbit bound and the original first gate open, and state what would distinguish quartic weighting from the already simpler square weight.",
+      "if_no": "Identify the failing equality, cohomology input, normalization, or numerical value; retain independently valid portions with their exact scope.",
+      "if_inconclusive": "Record the first unresolved step or missing control and the R303 hold except for a specific new supported follow-up.",
+      "inputs": [
+        {
+          "path": "research/round-303-acceptance.json",
+          "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+        },
+        {
+          "path": "research/gpt-review-abel-sign-cone-303.md",
+          "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+        },
+        {
+          "path": "research/round-302-acceptance.json",
+          "sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c"
+        }
+      ]
+    }
+  ]
+}

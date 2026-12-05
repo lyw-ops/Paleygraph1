@@ -1,0 +1,23 @@
+# Prime Jacobi exterior interface
+
+Work in the supplied isolated scratch workspace. Write progressively to research/gpt-prime-jacobi-exterior-interface-309.md. Any optional checker or saved diagnostic uses the paley-309-jacobi-exterior prefix. Preserve all frozen inputs. Use no subagents or further dispatch. This call is the single true-prime theory lane. Any independent abstract audit is neither a premise nor an input.
+
+Use the archived block test and its real sign conventions. Let e be the actual late warm activation average minus the actual damped activation, r the original credited weak receiver restricted to its persistent subset, A the disjoint block compression, B=(I+A)^(-1), and psi=K'Br-ABr. The target from the archived block test is the signed exterior pairing with the original nonnegative price subtracted. Derive which two-column expression really appears and keep the block removal, diagonal, constant, root, orientations, credit and finite-time errors with their original signs. Replace the notation above as needed to distinguish e from anything denoted e=K'e' in the two-column calculation. Keep fixed h=b=4T and t=1/(2b). The original threshold eta is fixed before the prime limit, and the published weak branch uses fixed 0<gamma<=1/8 and a positive ell=o(sqrt(T)).
+
+The following is a candidate input from the coordinator's source chat. Check the exact factors and exceptions independently. For column difference d=j-k nonzero and a lift nu of eta_d to the full multiplicative group, put T_nu(u)=p^(-1/2) sum_{v!=0} conjugate(nu(v)) chi((1-v)(v-u)). Fourier on H of the product of actual translates is expressed using T_nu and T_{nu chi}. Candidate Mellin with rho is p^(-1/2) J(rho conjugate(nu) chi,chi) J(rho,chi), including the trivial parameters if the characters have the correct zero convention. Confirm signs, the trivial and quadratic lifts, transform normalization and diagonal, and distinguish lisse points or degeneracies needed to invoke any trace bound. Pinpoint the finite-field argument of the trace function and the index domains of sums after taking Fourier.
+
+The direct Type II per-pair argument followed by an absolute sum over j,k has been flagged as too expensive. Test whether grouping or weighting can keep the joint dependence and yield a subcritical estimate for the actual e and Br and any original price. Quantify every claimed saving after summation. If the best option requires a structured additive-field support or a weighted incidence bound, give the exact required upgraded input and explain whether current orbit/control data imply it. Compare against Fouvry–Kowalski–Michel–Sawin arXiv:2511.09459 Theorem 1.3 and Xi arXiv:2211.14702 Theorems 1.1–1.2 at statement level where relevant. The first theorem has a non-solvable monodromy premise and an interval parameter in the displayed Type II bound. Verify assumptions before invoking it. Use source links, and distinguish any inference or unchecked literature detail. Orthogonality or averaging over common translations still needs an estimate at the fixed marked alignment. A specific uniformly cheaper obligation or precise rejection of this method is enough. A branch-specific bound does not prove the accepted two-dual sufficient criterion or discharge the full tail. Close with a section ## Verdict and state exactly what is paid, unproved, or obstructed, including any wider estimate left outside scope.
+
+## Separately frozen post-dispatch inputs
+
+- coordination/drafts/round-308-one-sided-endpoint/blocked-late-window/block-test.md (SHA-256 c162b189092154ff8afe4db3d49a173541605ffb08f6c896b6744d197f498485)
+- coordination/roadmaps/delayed-window-passage-gram.md (SHA-256 942920ef33cd5c1045182f9e8d3c517fd292baa2f0d6c99f33e30854cdf39c1d)
+- coordination/roadmaps/delayed-window-receiver-fourth-moment.md (SHA-256 27a94573ed65ade6169dc305f246a2b264f5f41a994c1b6a055ceb9954854a7a)
+
+## Additional input received before either dispatch
+
+The source chat supplied the following frozen arithmetic diagnostic. It states the weighted Gram identity, the Mellin exceptions, the candidate (2,2) monodromy and a pairwise Plancherel stop. Check the relevant argument and normalization independently. The floating-point checks are finite evidence. Prioritize the coupled j,k summation or the original signed estimate.
+
+- coordination/drafts/round-309-jacobi-two-column-input/diagnostic.md (SHA-256 eaceb30f7d40fd010b3d4be48ff2798f39249923b73081bc0dce92e62a682a99)
+- coordination/drafts/round-309-jacobi-two-column-input/check.py (SHA-256 7ad7c2e104ebe8a7c551aa5a915d5a19b2dfac303faca115cbce7b76927351b8)
+- coordination/drafts/round-309-jacobi-two-column-input/replay.jsonl (SHA-256 99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0)

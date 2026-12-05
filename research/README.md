@@ -6,31 +6,23 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **295** — [round-295-acceptance.json](round-295-acceptance.json).
-- Target status reported by this record: `Open. No independent lower receiver-mass bound, full first gate, cofinal qualifying family, growing energy estimate, ordered Jacobi bound or ordinary prime theta limit.`.
-- Acceptance timestamp in the record: `2026-12-02T18:34:19.442912Z`.
+- Round: **309** — [round-309-acceptance.json](round-309-acceptance.json).
+- Target status reported by this record: `Open. R309 accepts only the cofinal abstract reflection obstruction. The actual prime persistent weak receiver bound, true-prime two-dual norm estimate, original credited first tail and ordinary prime Lovasz theta limit remain open. User requested a pause after R309.`.
+- Acceptance timestamp in the record: `2026-12-05T08:23:31.007606+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [round-294.md](../coordination/checkpoints/round-294.md)
-- [round-295-blind-assessment.md](../coordination/drafts/round-295-blind-assessment.md)
-- [round-295-sender-uniform-endpoint-occupation.md](../coordination/drafts/round-295-math-inputs/round-295-sender-uniform-endpoint-occupation.md)
-- [round-295-residual-bank-empty-density-one.md](../coordination/drafts/round-295-residual-bank-empty-density-one.md)
-- [round-295-warm-debit-two-sided-cold-depth.md](../coordination/drafts/round-295-warm-debit-two-sided-cold-depth.md)
-- [signed-recent-warm-increments.brief.md](../coordination/missions/round-295/signed-recent-warm-increments.brief.md)
-- [signed-recent-warm-increments.md](../coordination/missions/round-295/signed-recent-warm-increments.md)
-- [gpt-independent-audit-294.md](gpt-independent-audit-294.md)
-- [gpt-independent-audit-295.md](gpt-independent-audit-295.md)
-- [gpt-signed-high-component-crossings-287.md](gpt-signed-high-component-crossings-287.md)
-- [gpt-signed-recent-warm-increments-295.md](gpt-signed-recent-warm-increments-295.md)
+- [cofinal-model.md](../coordination/drafts/round-308-one-sided-endpoint/cofinal-reflection/cofinal-model.md)
+- [gpt-review-cofinal-reflection-budgets-309.md](gpt-review-cofinal-reflection-budgets-309.md)
 
 ### Priorities recorded by the research session
 
-1. Test for an independent positive lower bound on bδ for the genuine common sender on the original qualifying prime class.
-2. If that test repeats qualification, retain all exceptional corrections and test the signed physical contrast of the residual warm classes in (10).
+1. Accept the independently reviewed cofinal abstract obstruction at h=b=4T, with the exact original credit.
+2. Preserve the recovered prime report and its fixed-alignment candidates pending independent review, and retain the separate full-source exact-price interface and mass hypotheses.
+3. Hold all new research and audit dispatch after R309 at user request.
 
 ## Acceptance record archive
 
@@ -38,6 +30,20 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 309 | [round-309-acceptance.json](round-309-acceptance.json) |
+| 308 | [round-308-acceptance.json](round-308-acceptance.json) |
+| 307 | [round-307-acceptance.json](round-307-acceptance.json) |
+| 306 | [round-306-acceptance.json](round-306-acceptance.json) |
+| 305 | [round-305-acceptance.json](round-305-acceptance.json) |
+| 304 | [round-304-acceptance.json](round-304-acceptance.json) |
+| 303 | [round-303-acceptance.json](round-303-acceptance.json) |
+| 302 | [round-302-acceptance.json](round-302-acceptance.json) |
+| 301 | [round-301-acceptance.json](round-301-acceptance.json) |
+| 300 | [round-300-acceptance.json](round-300-acceptance.json) |
+| 299 | [round-299-acceptance.json](round-299-acceptance.json) |
+| 298 | [round-298-acceptance.json](round-298-acceptance.json) |
+| 297 | [round-297-acceptance.json](round-297-acceptance.json) |
+| 296 | [round-296-acceptance.json](round-296-acceptance.json) |
 | 295 | [round-295-acceptance.json](round-295-acceptance.json) |
 | 294 | [round-294-acceptance.json](round-294-acceptance.json) |
 | 293 | [round-293-acceptance.json](round-293-acceptance.json) |

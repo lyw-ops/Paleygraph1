@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "round": 304,
+  "record_status": "ready",
+  "prepared_by": "Registered generation 45 Codex coordinator 01a24366-4cd6-7633-97d8-ebd440b72c74, scoped square prefix-energy review proposal",
+  "sources": {
+    "baseline": {
+      "path": "research/round-303-acceptance.json",
+      "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+    },
+    "current": {
+      "path": "research/round-304-acceptance.json",
+      "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+    }
+  },
+  "changes": [
+    {
+      "id": "r298-displacement-multiplier",
+      "route": "First-step square and fourth-power displacement weights",
+      "effect": "reformulated",
+      "before": "The genuine R298 signed finite deficit on both sides of every admissible odd prime power required its original uniform displacement sum. The post-R303 draft proposed replacing this law by first-step square or fourth-power weights.",
+      "after": "Both weights have nonconstant multipliers O(q^(-1/2)) for every admissible field. The signed finite law changes relatively by at most that multiplier norm, costing O(T^(-1/2)) in the cumulative deficit at b=4T. The true normalized infinite Abel law changes relatively by the same factor and absolutely by O(q^(-1/2)).",
+      "remaining": "Bound the weighted genuine finite deficit F_nu=O(sqrt(T)) on either physical side with a true zero start, one unit soft mark, zero bulk floor, counting norm and b=4 ceil(n^(1/3)). A comparable Abel claim has its own width and maximum-energy target.",
+      "evidence": [
+        {
+          "path": "research/gpt-review-quartic-displacement-weight-304.md",
+          "sha256": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977"
+        }
+      ]
+    },
+    {
+      "id": "r298-finite-displacement-controls",
+      "route": "Replayed finite Fourier, sign and half-displacement checks",
+      "effect": "evidence_only",
+      "before": "Three exact reported Fourier ratios and larger binary64 differences, an Arb p=13 positive-control claim, and one paired half-turn Abel diagnostic awaited replay.",
+      "after": "The three nonconstant Fourier maxima are reproduced by exact integer convolutions. The quartic-minus-uniform difference is positive at p=13 and negative at the three larger fields, as established by outward interval replay. The half-turn at 103^2 vanishes on the subfield frequency subgroup and gives about 0.162785 versus 0.201594 at p=10009 in the scaled Abel deficit.",
+      "remaining": "A field-uniform estimate for the true weighted deficit is still required. A single displacement can miss an entire subfield frequency subgroup. The finite Abel comparison includes a controlled geometric tail and binary64 trajectory arithmetic.",
+      "evidence": [
+        {
+          "path": "research/round-304-acceptance.json",
+          "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+        },
+        {
+          "path": "coordination/drafts/round-304-coordinator-replay.txt",
+          "sha256": "2bc04ef8a3d3cd05c57a983afde920d8dfca2fa8b9da246e03bb401a4ba99252"
+        }
+      ]
+    },
+    {
+      "id": "r303-cone-r287-theta",
+      "route": "Original Abel sign-cone, first gate and ordinary theta",
+      "effect": "unchanged",
+      "before": "The R303 VI-selected genuine-prime response bound, R302 prime estimates with A=>B, original R287 (7) and ordinary Lovasz theta limit are open.",
+      "after": "The R303 VI-selected genuine-prime response bound, R302 prime estimates with A=>B, original R287 (7) and ordinary Lovasz theta limit are open.",
+      "remaining": "For R287 (7), retain both crossings, the complete receiver price, exceptional-prime corrections and the prime-first limit at fixed M. The R303 response uses its actual Abel sign mask and complementary support.",
+      "evidence": [
+        {
+          "path": "research/round-303-acceptance.json",
+          "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+        },
+        {
+          "path": "research/round-304-acceptance.json",
+          "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The square prefix audit is already active and frozen under its named version. The user authorized parallel independent work. One genuine-prime diagnostic now tests the marked source on the actual R303 VI-selected support, independent of the square proof.",
+  "next_calls": [
+    {
+      "id": "prime-selected-source-diagnostic",
+      "priority": 1,
+      "change_id": "r303-cone-r287-theta",
+      "question": "At the exact R303 genuine-prime logarithmic horizon, does the marked left singular source of the actual VI-selected inverse support a dyadic O(1) payment per scale, or which actual scale and weight require new arithmetic?",
+      "why_now": "The accepted R303 formula exposes the source and selected support. Earlier sign-block low-spectrum work concerns a different self-adjoint operator and an occupation row. This bounded diagnosis may distinguish a marked-source mechanism from a rank-only bound.",
+      "scope": "Genuine primes, exact infinite Abel mask, actual VI-selected support, counting norm and within-support centering. Verify nonnormal left-source orientation, examine fixed finite p=149,1009,10193 with real VI conditions, and state evidence level. Neither the active R305 square call nor any square hypothesis supplies an input.",
+      "if_yes": "State the uniform source estimate and its log allowance if proved; a finite screen supplies a quantified next arithmetic question.",
+      "if_no": "Locate the failed statement or its smallest verified finite control, preserving the actual mask and support.",
+      "if_inconclusive": "Identify the missing support/tie check or the first unbounded source scale and stop.",
+      "inputs": [
+        {
+          "path": "research/round-304-acceptance.json",
+          "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+        },
+        {
+          "path": "research/round-303-acceptance.json",
+          "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+        }
+      ]
+    }
+  ]
+}

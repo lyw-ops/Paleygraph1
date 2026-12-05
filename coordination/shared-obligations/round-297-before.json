@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-04T15:21:41.346221Z",
+  "prepared_by": "Registered Codex coordinator 01a23801-5b4c-7510-9556-8f59aa0a1075",
+  "coordinator": "coordination/round-296.json#next_calls",
+  "coordinator_sha256": "e4edc7a5ba0dd02b277895f41d04383ca07f3cbbf0d6be4e335b9c0fc187d382",
+  "call_ids": [
+    "independent-affine-coset-review"
+  ],
+  "routes": {
+    "r297/independent-affine-coset-review": {
+      "question": "Does the affine-overlap draft establish its claimed ordinary-side gaps at the stated constants and scopes, including the single-coset estimate it uses? Independently review the affine argument first, then give the supporting single-coset draft its own verdict.",
+      "scope": "Examine coordination/drafts/round-296-affine-overlap-progression-gap.md first and coordination/drafts/round-296-ordinary-side-single-coset-gap.md second. Check all claimed results, constants and necessary hypotheses, including signs and weighted receiver depths, using their own scripts and explicit prerequisites. Record the controls on prime ordinary, square reversed, prime reversed and square ordinary sides before any new estimate. Finite binary64 is diagnostic. The first-gate conclusion on the reverse square and R287 (7) have distinct scope. Do not extrapolate a structured-support result to general receivers. One problem and one review report at a time.",
+      "remaining": "Determine the validity and precise scope of the proposed affine-overlap and coset gaps. Growing energy, cofinal qualification, ordered Jacobi and ordinary theta remain open."
+    }
+  },
+  "candidate_ids_by_call": {
+    "independent-affine-coset-review": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One reviewer examines the affine-overlap draft and independently verifies its single-coset premise, sequentially in one call. The affine progression result uses the coset gap; neither is assumed. No simultaneous energy or general-receiver call."
+}

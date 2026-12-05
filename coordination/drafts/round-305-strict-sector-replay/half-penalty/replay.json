@@ -1,0 +1,43 @@
+{
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "coordinator_chat": "01a24383-a017-7472-bf50-b8032d94cb12",
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "python-flint": "0.9.0"
+  },
+  "invocation_prefix": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B",
+  "base_inputs_sha256": {
+    "coordination/drafts/round-305-strict-sector-replay/check.py": "f40aecf021a4c7ea2dc838d9e3d5e8382b5675490c6e1226df5c8873e750ceaf",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca"
+  },
+  "runs": [
+    {
+      "script": "coordination/drafts/round-305-strict-sector-replay/half-penalty/half_penalty.py",
+      "script_sha256": "ae83719bf12ae402970cf8e0bd0b4c5a838357ea41817fef99229d5872305f97",
+      "exit_code": 0,
+      "source": "coordination/drafts/round-305-strict-sector-replay/half-penalty/reported-half-interval.jsonl",
+      "coordinator_output": "coordination/drafts/round-305-strict-sector-replay/half-penalty/coordinator-half-interval.jsonl",
+      "common_sha256": "60f3e4673f10ccbcf7b991ba77e4d9705e2b0a163ff44e1f812f92905b3a20b8",
+      "rows": 8
+    },
+    {
+      "script": "coordination/drafts/round-305-strict-sector-replay/half-penalty/ledger.py",
+      "script_sha256": "8b72210b8821317aa5ff19252242aeb3f977f3905acf323098ab30eb40b1f766",
+      "exit_code": 0,
+      "source": "coordination/drafts/round-305-strict-sector-replay/half-penalty/reported-ledger-interval.jsonl",
+      "coordinator_output": "coordination/drafts/round-305-strict-sector-replay/half-penalty/coordinator-ledger-interval.jsonl",
+      "common_sha256": "9d434b4ada7324f0799d3a6525a5a4afe7147ebcb5f27c0f20ef9e0f72b31e09",
+      "rows": 12
+    }
+  ],
+  "reported_binary64_ledger": {
+    "path": "coordination/drafts/round-305-strict-sector-replay/half-penalty/reported-ledger-medium.jsonl",
+    "sha256": "06d96b3b236410ed39b1e4017ebc39d97d22dc2f9a9613d88a5f73da9717e5ec",
+    "rows": 6
+  },
+  "scope": "Byte-for-byte finite replay of the constructed feasible products and repaired strict-sector mass/energy decomposition. No exact KKT or asymptotic claim is made by the replay."
+}

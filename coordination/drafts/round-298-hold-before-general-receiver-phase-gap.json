@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "round": 298,
+  "record_status": "ready",
+  "prepared_by": "Registered coordinator 01a23801-5b4c-7510-9556-8f59aa0a1075 after independent two-stage agent review",
+  "sources": {
+    "baseline": {
+      "path": "research/round-297-acceptance.json",
+      "sha256": "64b92af473283c000ae971d97a19ba67491802bac58f7cacc83654d0507ab1f0"
+    },
+    "current": {
+      "path": "research/round-298-acceptance.json",
+      "sha256": "3de016c50b0930beb512c29c051623a83819f27984c31d23312df1217f6d57c2"
+    }
+  },
+  "changes": [
+    {
+      "id": "growing-energy-signed-tail",
+      "route": "Field-uniform cold energy",
+      "effect": "weakened",
+      "before": "E₄T≤8T with the field-uniform square-root target open.",
+      "after": "The integrated marked-column inequality gives E₄T≤4T+4+8T/(√q+1), improving the earlier 8T envelope. The exponent is one.",
+      "remaining": "The goal E₄T=O(√T) is equivalent to ∑_{0≤t<4T} μ_t²≥4T−A₀√T for an absolute A₀, using the audited identity and kinetic loss bound. The signed deficit includes times with μ_t>1.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-298.md",
+          "sha256": "0d60cef79270ae7bb3254a6c235f05fbecb1c17139e8f8218e2800a0ce7aea6b"
+        },
+        {
+          "path": "research/gpt-finite-field-cold-terminal-energy-298.md",
+          "sha256": "4d2f33dc1374d62c252c03e1d3b51c462d764a90c51f7eecb678966782388516"
+        }
+      ]
+    },
+    {
+      "id": "pointwise-marked-comparison",
+      "route": "Pointwise replacement",
+      "effect": "new_obstruction",
+      "before": "A factor-one replacement in the marked recurrence could imply the desired averaged lower bound.",
+      "after": "On the true orbit the sufficient replacement r_t≤2μ_t fails already at t=1 for arbitrarily large admissible fields on both sides. The averaged bound remains open.",
+      "remaining": "A time-integrated argument is required. Critical R287 (7) and its signed price comparison also remain open.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-298.md",
+          "sha256": "0d60cef79270ae7bb3254a6c235f05fbecb1c17139e8f8218e2800a0ce7aea6b"
+        },
+        {
+          "path": "research/gpt-finite-field-cold-terminal-energy-298.md",
+          "sha256": "4d2f33dc1374d62c252c03e1d3b51c462d764a90c51f7eecb678966782388516"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Report the bounded result and first unpaid estimate now, under the user-confirmed stop rule. No new general-receiver assignment.",
+  "next_calls": []
+}

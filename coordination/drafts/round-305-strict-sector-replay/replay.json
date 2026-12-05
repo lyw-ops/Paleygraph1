@@ -1,0 +1,52 @@
+{
+  "purpose": "Coordinator replay of the post-dispatch strict-sector finite comparison",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "coordinator_chat": "01a24383-a017-7472-bf50-b8032d94cb12",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B coordination/drafts/round-305-strict-sector-replay/check.py",
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "python-flint": "0.9.0"
+  },
+  "exit_code": 0,
+  "rows": 12,
+  "output_matches_source_byte_for_byte": true,
+  "inputs_sha256": {
+    "coordination/drafts/round-305-strict-sector-replay/check.py": "f40aecf021a4c7ea2dc838d9e3d5e8382b5675490c6e1226df5c8873e750ceaf",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca"
+  },
+  "outputs_sha256": {
+    "coordination/drafts/round-305-strict-sector-replay/reported-interval.jsonl": "3b2f4fd750251ae309299eb9f20f80cad70f6d3a43e84910f34c0dc350290ee8",
+    "coordination/drafts/round-305-strict-sector-replay/coordinator-interval.jsonl": "3b2f4fd750251ae309299eb9f20f80cad70f6d3a43e84910f34c0dc350290ee8"
+  },
+  "checked_product_outer_intervals": [
+    {
+      "field": 1009,
+      "h": 6,
+      "lower": "3.06361999612143",
+      "upper": "3.06361999612146"
+    },
+    {
+      "field": 961,
+      "h": 6,
+      "lower": "4.17557937857402",
+      "upper": "4.17557937857407"
+    },
+    {
+      "field": 10193,
+      "h": 14,
+      "lower": "1.87818936864486",
+      "upper": "1.87818936864496"
+    },
+    {
+      "field": 10609,
+      "h": 14,
+      "lower": "3.00701879302840",
+      "upper": "3.00701879302867"
+    }
+  ],
+  "scope": "Finite interval replay for 1009, 31^2, 10193 and 103^2. Fresh mathematical audit and the large binary64 run are outside this receipt."
+}

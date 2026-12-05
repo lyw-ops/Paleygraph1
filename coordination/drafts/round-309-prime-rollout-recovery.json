@@ -1,0 +1,42 @@
+{
+  "verified_at_utc": "2026-12-05T08:21:54.899369+00:00",
+  "session_id": "01a244be-5c8f-7fa0-bb5e-f297675d42f5",
+  "rollout": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T13-47-35-01a244be-5c8f-7fa0-bb5e-f297675d42f5.jsonl",
+  "rollout_sha256": "0d36dfdfe73303796c5e7287b2d5bf43b6ca97acd2367bba8436e83cead9b356",
+  "started_utc": "2026-12-05T05:47:38.296Z",
+  "last_rollout_event_utc": "2026-12-05T05:58:44.684Z",
+  "normal_terminal_observed": false,
+  "exit_code": null,
+  "former_launcher_and_scratch_present": false,
+  "report": {
+    "path": "research/gpt-prime-jacobi-exterior-interface-309.md",
+    "sha256": "61d3ce64e5e7d52d9a8b2ecab2d3de3e0877ce6a0ae014a70eda929bb5e64de2",
+    "bytes": 30173,
+    "lines": 181,
+    "words": 3726
+  },
+  "source_writes": [
+    {
+      "rollout_line": 77,
+      "call_id": "call_86e90662b7a04ebc946c95d857b84d43",
+      "write_exit_code": 0
+    },
+    {
+      "rollout_line": 138,
+      "call_id": "call_33c0e98363594360bedae3f3f637faea",
+      "write_exit_code": 0
+    },
+    {
+      "rollout_line": 156,
+      "call_id": "call_57d378ddba074d14b7168b845cfdf4aa",
+      "write_exit_code": 0
+    },
+    {
+      "rollout_line": 189,
+      "call_id": "call_4af26e7e6f96437ca850aa5ce5adac17",
+      "write_exit_code": 0
+    }
+  ],
+  "final_report_check_call": "call_d3e16e7765d5425baa04dcb70f021057",
+  "scope": "Recovered the authored report by decoding literal successful tool writes and the logged text replacement. The pre-interruption coordinator observed 30173 bytes and the final recorded worker check reported 181 lines and 3726 words. The rollout supplies no task_complete, and the missing CLI exit record cannot be inferred from the report."
+}

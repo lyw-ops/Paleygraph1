@@ -1,0 +1,124 @@
+{
+  "coordinator": {
+    "path": "coordination/round-304.json",
+    "sha256": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-304.md",
+    "sha256": "8e3891e17da3df5f075de75f1f88d8544e57d94dafb5baf0dba9c9863305300e"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-305-b2-prime-selected-source-diagnostic.md",
+    "sha256": "8460f7cf6736c031de95c9409493ea4c40430148dd49139729409e38ba637967"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-305-b2-before.json",
+    "sha256": "61e4d16deae452737f351dcb205301c55e9d62beda83af54c588c9fc973c62fb"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-305-b2-dependency-assessment.json",
+    "sha256": "9093a488e2c91dc610713c41e0ad9c291c63c018961f93796156123d43bbcecb"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-304-r305-b2-prime-diagnostic-dispatch-version.json",
+    "sha256": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990"
+  },
+  "round": 305,
+  "coordinator_chat": "01a24366-4cd6-7633-97d8-ebd440b72c74",
+  "lanes": [
+    {
+      "session_id": "01a24381-f819-72a0-affa-14b8c2848efe",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796428922.697,
+      "requested_utc_epoch": 1796428920.350044,
+      "call_id": "audit-prime-selected-source"
+    }
+  ],
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr",
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/study-driver.py",
+    "sha256": "9104a18cc423f86fdc9d1d4f9a40881ea70926487fa1fd7e56c16a94d249a883"
+  },
+  "dispatch_status": "independent review terminal; audit archive, coordinator replays and shared-obligation closeout verified",
+  "calls": {
+    "audit-prime-selected-source": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/isolate",
+      "report": "research/gpt-independent-audit-prime-selected-source-305.md",
+      "optional_checker": "research/paley-305-prime-selected-source-audit-check.py",
+      "mission": {
+        "path": "coordination/missions/round-305-b2/prime-selected-source-diagnostic.md",
+        "sha256": "ccd275cc6e6c76c831eeda079d3fa794527d9ec10f39ea2d46f3331741be656f"
+      },
+      "brief": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/audit-brief.md",
+        "sha256": "4668ebbb8c4f88ac7bbac3e6e65b8966348d320325af8e2d9c9d3af158e912d0"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/audit.prompt",
+        "sha256": "4668ebbb8c4f88ac7bbac3e6e65b8966348d320325af8e2d9c9d3af158e912d0"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/inputs.json",
+        "sha256": "f72f558533166952e1eabb42182029eade79f400efa6f297b5cc1956d37b4116"
+      },
+      "requested_utc_epoch": 1796428920.350044,
+      "pid": 94540,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/audit-prime-selected-source.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-audit.o04iaulr/audit-prime-selected-source.exit",
+      "session_id": "01a24381-f819-72a0-affa-14b8c2848efe",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T08-02-00-01a24381-f819-72a0-affa-14b8c2848efe.jsonl",
+      "started_utc_epoch": 1796428922.697,
+      "started_utc": "2026-12-05T00:02:02.697Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 49.3,
+          "Codex weekly": 59.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T00:07:08.352Z",
+      "report_sha256": "4c1a417bbcc4bff0bc31a7c1eeec658116ef334d3ebb2834cc0e0cde6daa2b45"
+    }
+  },
+  "closeout_coordinator_chat": "01a24383-a017-7472-bf50-b8032d94cb12",
+  "frozen_inputs_archived": {
+    "path": "coordination/drafts/round-305-b2-audit-frozen-inputs.json",
+    "sha256": "af7003c7d16018bec23227516ab19c777d9d37038d5a07bc12dd8ee412afccfe"
+  },
+  "review_artifacts": [
+    {
+      "path": "research/gpt-independent-audit-prime-selected-source-305.md",
+      "sha256": "4c1a417bbcc4bff0bc31a7c1eeec658116ef334d3ebb2834cc0e0cde6daa2b45"
+    },
+    {
+      "path": "research/paley-305-prime-selected-source-audit-check.py",
+      "sha256": "ed5a33ccfcd731520ba03f9500f666ea762d0052459e54ee89b7e6433f828325"
+    }
+  ],
+  "trace_check": {
+    "path": "coordination/drafts/round-305-b2-audit-trace-check.json",
+    "sha256": "cb3ea7db903f2af7be82ae71ffdb60f434f769b515234cf293d15e9de6272662"
+  },
+  "coordinator_replays": [
+    {
+      "path": "coordination/drafts/round-305-b2-coordinator-replay.txt",
+      "sha256": "ca63fe0e18d1e71db97a16b993bb1c9d359d7fed8a5e33114979347d6e07c006"
+    },
+    {
+      "path": "coordination/drafts/round-305-b2-independent-replay.txt",
+      "sha256": "9d1be5fde5bdd7169a892541b2c383189207210ba936f4d512961694dd338cf5"
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-305-b2-after.json",
+    "sha256": "067556208980007407219da6a937ca8d85ab99346ef0508fbb06bc3145a067c8"
+  }
+}

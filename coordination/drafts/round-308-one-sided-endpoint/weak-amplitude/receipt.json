@@ -1,0 +1,71 @@
+{
+  "verified_at_utc": "2026-12-05T04:49:00.978664+00:00",
+  "coordinator_chat": "01a24477-3f72-7151-9951-11ef2fc236ae",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "python-flint": "0.9.0"
+  },
+  "received_file_sha256": {
+    "certificate.py": "75073de071e49d045ff132316ded479f5fb9c7245949fc99431e28d3efccc898",
+    "certificate.json": "0f73cea8599a5c1380bded620a23ca846850fc74011c62024bd74bdf1c19f661",
+    "scan.py": "b77173b20e3d53a5c7f73443f68608d7ac3606952539dba0f5e22903998b10bb",
+    "scan.jsonl": "fbf6cfc404bf758e540985d2a223c062b09245fafdfd32308bd7de7229915aeb",
+    "medium.py": "d808d221a4673ffdc00083890f102d49e55fce3cf841c1a46f170c742c683658",
+    "medium.jsonl": "154158ed505c6405e9dbabb15ed3dae2762ba31af99f7614b9b4cd17dd173434"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "runs": {
+    "arb_certificate": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/certificate.py"
+      ],
+      "compared_output": "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/certificate.json",
+      "records": 1,
+      "stdout_matches_received_bytes": true,
+      "pipeline_exit_code": 0
+    },
+    "binary64_through_6000": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/scan.py",
+        "--limit",
+        "6000"
+      ],
+      "compared_output": "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/scan.jsonl",
+      "records": 403,
+      "stdout_matches_received_bytes": true,
+      "pipeline_exit_code": 0
+    },
+    "binary64_extra_primes": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/medium.py"
+      ],
+      "compared_output": "coordination/drafts/round-308-one-sided-endpoint/weak-amplitude/medium.jsonl",
+      "records": 96,
+      "stdout_matches_received_bytes": true,
+      "pipeline_exit_code": 0
+    }
+  },
+  "scope": {
+    "arb_certificate": "160-bit Arb enclosure at q=289 for two fixed thresholds and one inversion pair, with exact field symbol construction and a contraction residual.",
+    "scans": "Binary64 diagnostics for 479 distinct genuine primes and 20 prime squares. All three runs were byte-compared with pipefail."
+  }
+}

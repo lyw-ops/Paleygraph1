@@ -1,0 +1,72 @@
+{
+  "round": 304,
+  "accepted_at_utc": "2026-12-04T23:43:41.580172+00:00",
+  "acceptance_authority": "Scoped local agent assessment by the registered generation 45 Codex coordinator 01a24366-4cd6-7633-97d8-ebd440b72c74. Fresh independent Astra high mathematical review, terminal receipt and two coordinator replays.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-303-acceptance.json",
+  "previous_sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41",
+  "previous_coordinator_assessment": {
+    "path": "coordination/drafts/round-303-r304-review-dispatch-version.json",
+    "sha256": "6a91f34ae49f4704c8a0418ea86fa18dba18ce4ddf7208a9145acf46da8fc8b5"
+  },
+  "goal_status": "Scoped independent review of the arithmetic replacement of uniform same-time displacements in R298. Uniform field estimates on both weight multipliers and on replacement error supported. Original orbit deficit open.",
+  "target_status": "Open. The signed R298 weighted finite deficit, R303 genuine-prime VI-selected bound, the two R302 prime estimates, original R287 (7) and the ordinary prime Lovasz theta limit remain open.",
+  "proof_scope": [
+    "For any odd prime power q=1 mod 4, set n=(q-1)/2, T=ceil(n^(1/3)), b=4T. On either genuine cold side with counting norm, true zero start, one unit soft mark and zero bulk floor, the first-step weights nu_j(d) proportional to (Ke_0(d))^j for j=2,4 have maximal nonconstant multiplier eta_j=O(q^(-1/2)), uniformly in characteristic, extension degree, and side.",
+    "With unnormalized multiplicative convolution c=s*s on the square subgroup, the respective multiplier ratios are c(a)/(n-1) and (c*c)(a)/(c*c)(1). For a different from 1, complete the ordinary Legendre product tau(t) tau(a/t) on P1 minus {0,1,a,infinity}. At 1, one irreducible factor has nontrivial inertia, while the other and the optional Kummer chi(t) twist are unramified. The twisted and untwisted rank-four weight-two tensors have H_c^0=H_c^2=0, Swan conductor zero, and dim H_c^1=8, giving the absolute bound 8 q^(3/2) for each completed sum. Exceptional convolution terms t=1 and t=a are retained separately.",
+    "For the signed finite deficit F=b-sum_{t<b}mu_t^2=(E_b+V_b)/2, the replacement satisfies |F_{nu_j}-F|<=eta_j F, so its cumulative absolute error is O(T^(-1/2)). The normalized finite error is O(q^(-1/2)). This uses terminal energy and total kinetic energy through the exact same-time displacement difference identity.",
+    "For the true normalized infinite Abel deficit at b, the absolute replacement is at most eta_j times the uniform Abel deficit, hence O(q^(-1/2)). The zero-start shift pays the weighted displacement-state squares with coefficient 1/(b-1) and the velocity squares with coefficient one. The finite criterion has its separate kinetic term and its original endpoint.",
+    "Replayed exact integer nonconstant maxima for nu_4 at q=1009,31^2,17^3: 11396/126671,37948/349245,426716/9121325. The finite quartic-minus-uniform sign is positive on both sides at 13 (192-bit Arb) and negative at the three larger fields (640,640,2048-bit Arb/Acb on the plus orbit, with exact reflection for the opposite side). The two signs occur within the tested finite collection.",
+    "On the single half-turn at 103^2, the subfield frequency subgroup of stride 52 is annihilated by the displacement difference. The normalized Abel half-turn comparisons at 103^2 and 10009 are binary64 trajectory diagnostics with controlled omitted geometric tails. They imply no positive-density or asymptotic comparison."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Proving the O(q^(-1/2)) Fourier replacement for nu_4 does not bound the resulting weighted sum of actual same-time contacts. The first unpaid obligation is the field-uniform signed F_{nu_j}=O(sqrt(T)) for either weight at the original b=4T, equivalently E_b=O(sqrt(T)) using the R298 kinetic bound. The simpler nu_2 gives equal replacement precision.",
+    "A one-sided sign shortcut for the replacement fails among the finite controls. A single square-field half-turn can miss an entire subfield frequency subgroup.",
+    "The genuine-prime Abel complementary-support estimate R303, both R302 prime estimates with A=>B, the original R287 (7) with both crossings, the complete receiver price and exceptional corrections in the original order of limits, and the ordinary theta limit remain open."
+  ],
+  "main_ranked_closeout": [
+    "Admit the scoped square/quartic Fourier and finite/normalized Abel replacement estimates on the stated genuine trajectories, with the exact and finite interval controls recorded separately.",
+    "The shared first unpaid R298 obligation remains the genuine field-uniform signed weighted orbit deficit at b=4T. Require a distinct estimate of the dynamic sum before proposing another call.",
+    "Retain R303 and R302 historical acceptance bytes and continue to track the unchanged Abel and first-gate obligations."
+  ],
+  "independent_review": [
+    {
+      "session_id": "01a24369-38e3-7dd3-89a8-77dd5adebaad",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "started_utc": "2026-12-04T23:35:00.531Z",
+      "completed_utc": "2026-12-04T23:40:52.970Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-quartic-displacement-weight-304.md",
+        "sha256": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977"
+      },
+      "receipt": {
+        "path": "coordination/round-304-inflight.json",
+        "sha256": "bab43166446a2a9472d9ab4c2ed4b15cbec23a6c294e6eee4c320146146abea0"
+      }
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-review-quartic-displacement-weight-304.md": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977",
+    "research/paley-304-quartic-displacement-weight-check.py": "9c28839b0e80b79e32cc8e42ba64e403b336e0f05a473fa7f79d9c7099dadf59",
+    "coordination/drafts/round-304-coordinator-replay.py": "ca8b7db9afbc16b92004652b1bdfce798e07e71cbd852b9a4a706c3cc1a7f43a"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/drafts/round-303-hold-before-quartic-weight-review.json": "1d2b83d245f4372a2e982129cd98edc23fe9dc654658b9cedf6c302ffa486009",
+    "coordination/checkpoints/round-303.md": "c4708cf97b82fc6b3556a0ddef002d24994ddde25dd76af73530937e5556e91e",
+    "coordination/drafts/round-304-quartic-displacement-candidate.md": "d8dc82723e1d14cdfa0aac6ebf62e86a6e8a83cebf9c3d2f71a29f53a861fa53",
+    "coordination/shared-obligations/round-304-before.json": "06d7e1f5b777c21413d8d6d50f899f3ededc4406b3813505064b730421797b53",
+    "coordination/shared-obligations/round-304-after.json": "90b377e5af27559d132f6a77c67b2a8df10f8cbe3b936bbe8f51def2b9163920",
+    "coordination/drafts/round-304-dependency-assessment.json": "697f55c7b203e1b567b8a7f74d6648482bdb9bb8bd1aeffc29ddbb47b8ccd50c",
+    "coordination/drafts/round-303-r304-review-dispatch-version.json": "6a91f34ae49f4704c8a0418ea86fa18dba18ce4ddf7208a9145acf46da8fc8b5",
+    "coordination/drafts/round-304-review-frozen-inputs.json": "619e515adf95bb9ceab2fde6d01971eb56cf4a21c94de7a6c79cf74f687636e2",
+    "coordination/missions/round-304/review-quartic-displacement-weight.md": "2070bc552a9a39517be5f049590ddd70fa3ca0d7f1474a66ee7be91587e5e250",
+    "coordination/missions/round-304/review-quartic-displacement-weight.brief.md": "5748a5ef1904da67345daedfb1306219c74d342c53d4e7209232a8704ed49a84",
+    "coordination/drafts/round-304-closeout-assessment.json": "c74662cc4c195e5b8c2634e6f3af888c8ca0a12721160e5fffb98e9b606e5577"
+  },
+  "replay_sha256": {
+    "coordination/drafts/round-304-coordinator-replay.txt": "2bc04ef8a3d3cd05c57a983afde920d8dfca2fa8b9da246e03bb401a4ba99252",
+    "coordination/drafts/round-304-independent-replay.txt": "b29fc57c268077993d355178e8757f31e21caa8cfcb75d1791bea61ae8661b05"
+  }
+}

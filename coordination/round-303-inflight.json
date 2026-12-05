@@ -1,0 +1,129 @@
+{
+  "round": 303,
+  "coordinator_chat": "01a24329-a1cd-7e83-a0cc-fc52c039caeb",
+  "coordinator": {
+    "path": "coordination/round-302.json",
+    "sha256": "b20daff2fefbfb77a76b860c864ef43444230f6e6ddbafaba4589251be28c6de"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-302-hold-before-abel-sign-cone-review.json",
+    "sha256": "77e4e48fa61f5c5a27cc5369d470e7c46cc55f152a0b2b969bcb493527110853"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-302.md",
+    "sha256": "aea3a05501e08006b2b14e78780971144ff7558f2a3ad53e916abc5ec56e70e1"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-303-r302-abel-sign-cone-frozen.md",
+    "sha256": "24dc52aa43532b4b0c12c99f671ea17075c7621095cd1bd8acb9b9623654e9df"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-303-before.json",
+    "sha256": "09d6d34c15c8fc573f8a697badfb23af04e154d9d9a2fde2146e1fb94130f2a7"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-303-dependency-assessment.json",
+    "sha256": "356934bf29d8d9b7359fc3c8f5b44f1a7f04f030563a79f165683a14ba8afa3a"
+  },
+  "dispatch_status": "Independent draft review and coordinator replay completed. Scoped coordinator closeout.",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5",
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/study-driver.py",
+    "sha256": "d2959d3514cb53a33345004749509b38074e4a2bdbc84398f838e237f5bdc5a2"
+  },
+  "lanes": [
+    {
+      "session_id": "01a2432b-dcb8-7fc0-b098-7a6f926878d5",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796423279.575,
+      "requested_utc_epoch": 1796423277.326247,
+      "call_id": "review-abel-sign-cone"
+    }
+  ],
+  "calls": {
+    "review-abel-sign-cone": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/isolate",
+      "report": "research/gpt-review-abel-sign-cone-303.md",
+      "optional_checker": "research/paley-303-abel-sign-cone-check.py",
+      "mission": {
+        "path": "coordination/missions/round-303/review-abel-sign-cone.md",
+        "sha256": "cc1f6063eaa3d02df0cad443accb1b7e4aad160b3c58512d92d8db41ff41e232"
+      },
+      "brief": {
+        "path": "coordination/missions/round-303/review-abel-sign-cone.brief.md",
+        "sha256": "4834add05cb62737a11cea1bf360a235fad37068db18d83de794ff24d90b7e0c"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/inputs.json",
+        "sha256": "e0b6394a3f6a7e40d0786bc2c75dd42ffbd58e1bb8957cf32b227fe690380d93"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/review-abel-sign-cone.prompt.md",
+        "sha256": "538d42e8b9d7f8abaa130c1020b77926a8eb753f93b8af64f62f61cd234d11e6"
+      },
+      "requested_utc_epoch": 1796423277.326247,
+      "pid": 78978,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/review-abel-sign-cone.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/review-abel-sign-cone.exit",
+      "session_id": "01a2432b-dcb8-7fc0-b098-7a6f926878d5",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T06-27-57-01a2432b-dcb8-7fc0-b098-7a6f926878d5.jsonl",
+      "started_utc_epoch": 1796423279.575,
+      "started_utc": "2026-12-04T22:27:59.575Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 17.6,
+          "Codex weekly": 54.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T22:34:22.129Z",
+      "report_sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+    }
+  },
+  "post_launch_replay_dependency": {
+    "original": "python/smoothing.py",
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r303-review.kndq44d5/isolate/python/smoothing.py",
+    "sha256": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "recorded_at_utc": "2026-12-04T22:28:28.649396+00:00",
+    "reason": "Pre-existing transitive import needed to load the already frozen square_field_sign helper. This addition supplies no mathematical proof input and the pre-launch input list is unchanged."
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-302-r303-review-dispatch-version.json",
+    "sha256": "b20daff2fefbfb77a76b860c864ef43444230f6e6ddbafaba4589251be28c6de"
+  },
+  "frozen_inputs_archived": {
+    "path": "coordination/drafts/round-303-review-frozen-inputs.json",
+    "sha256": "d0668dd8199379b2d544bd0ec5c6b2701a58da63617ea1f94cd7e5a0d1ef78ae"
+  },
+  "review_artifacts": [
+    {
+      "path": "research/gpt-review-abel-sign-cone-303.md",
+      "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+    },
+    {
+      "path": "research/paley-303-abel-sign-cone-check.py",
+      "sha256": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6"
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-303-after.json",
+    "sha256": "305bb9953a7abefd2cb0f1b8209f6bd1d75017027bcdd234530ba61951e166a3"
+  },
+  "coordinator_replay": {
+    "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/lyuyuwei/Paley/.venv/bin/python -B research/paley-303-abel-sign-cone-check.py",
+    "exit_code": 0,
+    "stdout": {
+      "path": "coordination/drafts/round-303-coordinator-replay.txt",
+      "sha256": "675bf4cb9e7ecbe4342b7e4ec0d142c49660fc17c856e875b087d2dfd4854ed6"
+    },
+    "scope": "32 exact F_9 dense KKT controls and 160-bit outward checks at 10193 and 103^2. Both marked signs tested. Opposite physical side follows by exact reflection."
+  }
+}

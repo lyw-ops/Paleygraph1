@@ -1,0 +1,36 @@
+{
+  "coordinator_chat": "01a243a4-4a1c-7252-9643-a52da30517f0",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "replayed_at_utc": "2026-12-05T01:12:36.548734+00:00",
+  "versions": {
+    "flint": "0.9.0",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "coordination/drafts/round-306-top-mass-replay/check.py"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "sha256": {
+    "check.py": "1aa0462de101d8771e9a72f58bedd9573acaeb2ef2c2ede6afa16d982d3240db",
+    "interval.jsonl": "87f37f056915e1b09c1344be43a338bbf9ef7885e8f01a361e5463929702b559"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-305-strict-sector-replay/check.py": "f40aecf021a4c7ea2dc838d9e3d5e8382b5675490c6e1226df5c8873e750ceaf",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca"
+  },
+  "exit_code": 0,
+  "rows": 8,
+  "stdout_matches_archived_interval_byte_for_byte": true,
+  "max_fixed_point_counting_norm_radius_upper": "1.33e-13",
+  "max_normalized_top_sum_interval_half_width_upper": "6e-13",
+  "scope": "Finite actual optimizer dual top-k sum at the two prescribed widths, two primes and two genuine squares, both signs. Pairwise square-negative separation confirmed. The hard-trial value gaps and sixth moments were not checked by this script. Post-dispatch only."
+}

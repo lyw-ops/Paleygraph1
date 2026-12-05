@@ -1,0 +1,204 @@
+{
+  "round": 301,
+  "coordinator_chat": "01a241d3-dd9e-7303-be4e-287df4e32948",
+  "coordinator": {
+    "path": "coordination/round-300.json",
+    "sha256": "5b553cccda0dbbeefdff90ef362c5b4e4dd26ee0a0e17481c5efd2b0e9b0674b"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-300-hold-before-cold-marked-windows.json",
+    "sha256": "9502a96e1743747bdcb463924cd27961a03ecce6e01b6a5ad3694ef999bf748d"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-300-cold-marked-window-reassessment.md",
+    "sha256": "fbac69583ad5a193d26a2171fcc477c3cbe37a12765b78079e95367ed8628647"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-301-before.json",
+    "sha256": "78e410d05e96559c88e54300ee3ea9932799be78f34a5ce9c1b3d389e92858c0"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-301-dependency-assessment.json",
+    "sha256": "92e62b58bc79ff8d4eeed91bff9247e7a540b6af56b3742297b3733987048b8b"
+  },
+  "replay_and_workflow_inputs": [
+    {
+      "path": "coordination/drafts/round-296-convergence-rules.md",
+      "sha256": "fb5d13ba9ad1382dee1a05c1fbf4f32a609e3fe3d300e32568dcf8ed7ae99f68"
+    },
+    {
+      "path": "research/gpt-independent-audit-298.md",
+      "sha256": "0d60cef79270ae7bb3254a6c235f05fbecb1c17139e8f8218e2800a0ce7aea6b"
+    },
+    {
+      "path": "research/gpt-finite-field-cold-terminal-energy-298.md",
+      "sha256": "4d2f33dc1374d62c252c03e1d3b51c462d764a90c51f7eecb678966782388516"
+    },
+    {
+      "path": "research/paley-298-finite-field-cold-terminal-energy-check.py",
+      "sha256": "4b478f1d0f3e234f3dc74058a532001d632c8fb8dd9a2995b2c9af7829d51d05"
+    },
+    {
+      "path": "research/gpt-zero-floor-mass-trajectory-219.md",
+      "sha256": "e859034343673286fb4223d8b571ad600e275a8e54d1cf232618a31ced6f5a18"
+    },
+    {
+      "path": "research/gpt-isolated-audit-219.md",
+      "sha256": "da46c4749b761d578da491dda4ffb30c1e2871903fd9cade61a55b82fecfce60"
+    },
+    {
+      "path": "coordination/drafts/round-296-full-marked-mean-energy-boundary.md",
+      "sha256": "2e7c78d5a3e5e6e64413a1d25188f6705b52dd07f6b902091bcd4c7d23cae166"
+    },
+    {
+      "path": "coordination/checkpoints/round-300.md",
+      "sha256": "377d3d3a85d8990738376d5b982fbb44b328367c52899558b734df962d297b39"
+    }
+  ],
+  "dispatch_status": "sole study and two-stage independent audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7",
+  "calls": {
+    "prime-cold-marked-window": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-301/prime-cold-marked-window.md",
+        "sha256": "b2bf8012a80c15765ef7c680887a796b55df23f0aff750a2f3448794de9b1048"
+      },
+      "brief": {
+        "path": "coordination/missions/round-301/prime-cold-marked-window.brief.md",
+        "sha256": "1c9d668bb090e34737ca84f49dfcbce188e4df3dadc90d3d4bf28ec59f4ffd81"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/prime-cold-marked-window.prompt.md",
+        "sha256": "614176d7205851b8391d17e0a7e2acc6ad1980bb983d154ee9b852039d4db704"
+      },
+      "report": "research/native-claude-prime-cold-marked-window-301.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796407066.603847,
+      "pid": 38698,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/prime-cold-marked-window.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/prime-cold-marked-window.exit",
+      "session_id": "01a24234-8045-73c1-9e3b-1e82dd335d32",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T01-57-46-01a24234-8045-73c1-9e3b-1e82dd335d32.jsonl",
+      "started_utc_epoch": 1796407068.023,
+      "started_utc": "2026-12-04T17:57:48.023Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 47.9,
+          "Codex weekly": 44.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T18:04:59.264Z",
+      "report_sha256": "a11ed8fb32ef4d9b1b3ea9fae10e569127454c2d275232079e9f68f0782e9ba8"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a24234-8045-73c1-9e3b-1e82dd335d32",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796407068.023,
+      "requested_utc_epoch": 1796407066.603847,
+      "call_id": "prime-cold-marked-window"
+    }
+  ],
+  "closeout_coordinator_chat": "01a24237-a9aa-7063-ac15-8fb36c410ee9",
+  "coordinator_replays": {
+    "scope": "Both official binary64 commands exited zero on all six fields. Their six summary rows match byte for byte. No interval certification.",
+    "screen": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/coordinator-screen.log",
+      "sha256": "0badb1a58218e9a6773d839a5cb84f6ea7861cfe958f3c594817c82e632d178c"
+    },
+    "history": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/coordinator-history.log",
+      "sha256": "e7d36b38fd758470b3c6fb95250449b88129f745a9972240c673bbf24cb99059"
+    }
+  },
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/audit-frozen.json",
+      "sha256": "b5de1bfbd647c6013df179abf78f3879f33588846c9698a6039bd5322a2fc589",
+      "count": 670,
+      "archived_list": {
+        "path": "coordination/drafts/round-301-audit-frozen-inputs.json",
+        "sha256": "b5de1bfbd647c6013df179abf78f3879f33588846c9698a6039bd5322a2fc589"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 40637,
+      "requested_utc_epoch": 1796407542.2173598,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/audit-blind.prompt",
+        "sha256": "de0dc227e73232d26602ad3a29ccfdfaf3c8d73bdd95fa58e7835e2bcd0a27d7"
+      },
+      "session_id": "01a2423b-c21d-73f3-a101-19d421ec79cf",
+      "exit_code": 0,
+      "events_sha256": "923e4d6c386c2ce974737e9c674366e42e0257ef3b21493266e1e0a82bf50b14",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T02-05-42-01a2423b-c21d-73f3-a101-19d421ec79cf.jsonl",
+      "turn_id": "01a2423b-c758-7473-8832-f8904c93359e",
+      "started_utc": "2026-12-04T18:05:43.649Z",
+      "completed_utc": "2026-12-04T18:06:27.179Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-301-blind-assessment.md",
+        "sha256": "d8872ca1066cd33ae8fd0a274fe9c4f63286fc7830bbf0fcd9f8e35c0a857133"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 40788,
+      "requested_utc_epoch": 1796407596.01124,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r301.37z5tmg7/audit-math.prompt",
+        "sha256": "fec3922eb223edc0a6120a79e8c38c13f88b87813c93cdd708a8fea1b93b62f2"
+      },
+      "session_id": "01a2423b-c21d-73f3-a101-19d421ec79cf",
+      "exit_code": 0,
+      "events_sha256": "5d21fadba8aad1ddf1cf58a4ec42692e7f4eb3bf7e2a0c1cf637c8532b1d5fc8",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T02-05-42-01a2423b-c21d-73f3-a101-19d421ec79cf.jsonl",
+      "turn_id": "01a2423c-99a6-7190-bac1-3055b03169b8",
+      "started_utc": "2026-12-04T18:06:37.487Z",
+      "completed_utc": "2026-12-04T18:10:13.845Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-301.md",
+        "sha256": "8386dac2ca6a3722f1670bdfd6b3d84cbff3dc3f8b718fa651325e30c2c2c0f0"
+      }
+    },
+    "embedded_replays": {
+      "path": "coordination/drafts/round-301-embedded-audit-replays.json",
+      "sha256": "181736179f76de0d0270c7ceec76e26d0f3dd07c8c6fd79fc6edb21dcea31cdc"
+    }
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-301-closeout-assessment.json",
+    "sha256": "67054a81d7abddfa4cb5e7612ac95ead76652ed9c7ca8ce3b779f5391b568e0e"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-301-after.json",
+    "sha256": "44a118ca8de57d3049c6d7a8a8cda11939380abe06629ee2a9e3d6f2e9dd9483"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "research/paley-301-marked-window.py",
+      "sha256": "33e637a13251f70ba4cb890e0f6390a075d24c7ac3094bbcbbb9ee6ea0c7c7ab"
+    }
+  ]
+}

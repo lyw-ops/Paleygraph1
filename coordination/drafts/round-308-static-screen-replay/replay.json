@@ -1,0 +1,64 @@
+{
+  "replayed_at_utc": "2026-12-05T04:29:08.880485+00:00",
+  "coordinator_chat": "01a243c5-03df-77f1-ba49-991b90c23cb7",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "runs": {
+    "width": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-static-screen-replay/width.py"
+      ],
+      "exit_code": 0,
+      "rows": 18,
+      "script_sha256": "454bafdedb597afb0d67d528351b9d3c93087c7aeb4f9c735c88d47665f0a159",
+      "stdout_sha256": "200049f6a54adbc9ac1f77a2208911e5aa0cc1f546436cf89cb9bf57839a06fa",
+      "stdout_matches_received_bytes": true
+    },
+    "fejer": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-static-screen-replay/fejer.py"
+      ],
+      "exit_code": 0,
+      "rows": 24,
+      "script_sha256": "189dcaa33acf5ec1e38f9b70287fa877f4e54eb871806cf7918aee135f65b4e8",
+      "stdout_sha256": "e63b97e1943605c140e704263c1c3cca23b817ca459b188aef7679aeb5b32e97",
+      "stdout_matches_received_bytes": true
+    },
+    "seed_lp": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-static-screen-replay/seed_lp.py"
+      ],
+      "exit_code": 0,
+      "rows": 12,
+      "script_sha256": "673ffcfbaed83ac53e95ad4a47b1db0d5225355458a134886743b2a0a453c4a5",
+      "stdout_sha256": "447e4585ac551d3912d394667cc2c7598dc0bd1dff8c60f27d36263a11bf158c",
+      "stdout_matches_received_bytes": true
+    }
+  },
+  "scope": {
+    "width": "Binary64 damped fixed-point comparison on six fields at three widths.",
+    "fejer": "Integer sign and order checks on generated finite group symbols with exact rational feasible energy; scaled display is floating point.",
+    "seed_lp": "Binary64 feasible lower-bound screen for twelve field/sign rows, not a global maximum."
+  }
+}

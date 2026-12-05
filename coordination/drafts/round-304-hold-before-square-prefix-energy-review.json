@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "round": 304,
+  "record_status": "ready",
+  "prepared_by": "Registered generation 45 Codex coordinator 01a24366-4cd6-7633-97d8-ebd440b72c74, scoped review and reproduced evidence",
+  "sources": {
+    "baseline": {
+      "path": "research/round-303-acceptance.json",
+      "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+    },
+    "current": {
+      "path": "research/round-304-acceptance.json",
+      "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+    }
+  },
+  "changes": [
+    {
+      "id": "r298-displacement-multiplier",
+      "route": "First-step square and fourth-power displacement weights",
+      "effect": "reformulated",
+      "before": "The genuine R298 signed finite deficit on both sides of every admissible odd prime power required its original uniform displacement sum. The post-R303 draft proposed replacing this law by first-step square or fourth-power weights.",
+      "after": "Both weights have nonconstant multipliers O(q^(-1/2)) for every admissible field. The signed finite law changes relatively by at most that multiplier norm, costing O(T^(-1/2)) in the cumulative deficit at b=4T. The true normalized infinite Abel law changes relatively by the same factor and absolutely by O(q^(-1/2)).",
+      "remaining": "Bound the weighted genuine finite deficit F_nu=O(sqrt(T)) on either physical side with a true zero start, one unit soft mark, zero bulk floor, counting norm and b=4 ceil(n^(1/3)). A comparable Abel claim has its own width and maximum-energy target.",
+      "evidence": [
+        {
+          "path": "research/gpt-review-quartic-displacement-weight-304.md",
+          "sha256": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977"
+        }
+      ]
+    },
+    {
+      "id": "r298-finite-displacement-controls",
+      "route": "Replayed finite Fourier, sign and half-displacement checks",
+      "effect": "evidence_only",
+      "before": "Three exact reported Fourier ratios and larger binary64 differences, an Arb p=13 positive-control claim, and one paired half-turn Abel diagnostic awaited replay.",
+      "after": "The three nonconstant Fourier maxima are reproduced by exact integer convolutions. The quartic-minus-uniform difference is positive at p=13 and negative at the three larger fields, as established by outward interval replay. The half-turn at 103^2 vanishes on the subfield frequency subgroup and gives about 0.162785 versus 0.201594 at p=10009 in the scaled Abel deficit.",
+      "remaining": "A field-uniform estimate for the true weighted deficit is still required. A single displacement can miss an entire subfield frequency subgroup. The finite Abel comparison includes a controlled geometric tail and binary64 trajectory arithmetic.",
+      "evidence": [
+        {
+          "path": "research/round-304-acceptance.json",
+          "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+        },
+        {
+          "path": "coordination/drafts/round-304-coordinator-replay.txt",
+          "sha256": "2bc04ef8a3d3cd05c57a983afde920d8dfca2fa8b9da246e03bb401a4ba99252"
+        }
+      ]
+    },
+    {
+      "id": "r303-cone-r287-theta",
+      "route": "Original Abel sign-cone, first gate and ordinary theta",
+      "effect": "unchanged",
+      "before": "The R303 VI-selected genuine-prime response bound, R302 prime estimates with A=>B, original R287 (7) and ordinary Lovasz theta limit are open.",
+      "after": "The R303 VI-selected genuine-prime response bound, R302 prime estimates with A=>B, original R287 (7) and ordinary Lovasz theta limit are open.",
+      "remaining": "For R287 (7), retain both crossings, the complete receiver price, exceptional-prime corrections and the prime-first limit at fixed M. The R303 response uses its actual Abel sign mask and complementary support.",
+      "evidence": [
+        {
+          "path": "research/round-303-acceptance.json",
+          "sha256": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41"
+        },
+        {
+          "path": "research/round-304-acceptance.json",
+          "sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The new Fourier bridge, scoped independent review and all named replays are complete. Both weight choices leave the same first unpaid orbit deficit, with no independent mechanism paying its signed budget. One pointwise half-turn control is finite evidence. No current proposal.",
+  "next_calls": []
+}

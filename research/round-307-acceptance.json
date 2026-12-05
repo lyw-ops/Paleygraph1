@@ -1,0 +1,100 @@
+{
+  "round": 307,
+  "accepted_at_utc": "2026-12-05T01:25:13.126186+00:00",
+  "acceptance_authority": "Scoped local assessment by registered generation 48 Codex coordinator 01a243c5-03df-77f1-ba49-991b90c23cb7 after the fresh independent audit. Agent assessment only.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-306-acceptance.json",
+  "previous_sha256": "d450db2e303d42dc924f783fe8d366f385b4e01bee71cb83cf638f4ac3255b24",
+  "previous_coordinator_assessments": {
+    "r306_original_hold": {
+      "path": "coordination/drafts/round-306-hold-before-r307-optimizer-repair-audit.json",
+      "sha256": "ccb675be6338029bf006a8aa8d5018719528cdd87451e121a0923e30f7231ce3"
+    },
+    "r307_isolated_review_dispatch": {
+      "path": "coordination/drafts/round-306-r307-optimizer-repair-audit-dispatch-version.json",
+      "sha256": "160940e6d01395fea1c94e0d7e6d9e5585de1fdeb8bae93d4d12bea52a454a71"
+    }
+  },
+  "goal_status": "Scoped acceptance of two strict-competitor criteria, an obstruction to the actual-optimizer Fourier-extension budget, and the genuine-square top-sum and sixth-moment obstruction.",
+  "target_status": "Open. The genuine-prime wide-gap scalar and original first credited tail, R298 full-field terminal upper bound, R303 exact logarithmic width, both R302 prime estimates, R287 (7), and the ordinary prime Lovasz theta limit remain open.",
+  "proof_scope": [
+    "Use ordinary K, fixed negative sector, admissible q=1 mod 4, n=(q-1)/2, T=ceil(n^(1/3)), h=ceil(2 T^(9/10)), t=1/(2h), s=h/T^(3/2) and L=s/t. Let x_- be the actual nonnegative root-one soft minimizer for Q_-=J+t P_-+t^(-1) P_+, d_-=Q_- x_-, M_-=x_-^T Q_- x_-, and y a root-normalized hard competitor for H_-(2t). Under counting measure the constant competitor costs M_-+o(s) exactly when the signed off-root peak and opposite-signed squared mass meet the paired o(L) criterion in review equation (3). The termwise Gauss estimate and the order-two obstruction for general positive even weights hold as specified in the review.",
+    "For every sufficiently large genuine prime p=1 mod 4 at this width, the actual optimizer weight w=x_-+d_- satisfies A_p(w)>=c p^(1/4), where A_p is the minimum additive Fourier l1 norm among extensions on F_p of chi(1-u)(B_w(u)-w_0) prescribed only on nonidentity nonzero squares. The proof removes the additive zero coefficient in the inversion pairing and uses a positive KKT column distance with the two-lift Katz law. Thus the proposed o(L) budget fails for the actual optimizer.",
+    "For the specified translated positive witness at rank k=ceil(sqrt(n)), the normalized feasible hard competitor costs M_-+o(s) if and only if S_k(d_-)=o(L) and ||P_- x_-||_2^2=o(L). S_k is the sum of the k largest nonroot coordinates with ties counted by rank. This characterizes only the displayed competitor. For the positive soft problem at the same t, reciprocal KKT gives d_+=x_-/M_-. Its off-root squared counting norm is equivalent to the second little-o budget. These are two budgets for the same sufficient comparison.",
+    "On all sufficiently large genuine squares q=r^2 with r an odd prime power, using the accepted R306 same-width hard value and gap, the genuine subfield comb forces S_k(d_-)>=c L and n^2 sum_{i!=0} d_{-,i}^6>=c n^(1/10). On primes the sufficient input n^2 sum_{i!=0} d_{-,i}^6=O(n^delta) at any fixed delta<1/10, or o(n^(1/10)) at the endpoint, would pay only the top-sum budget."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The additive extension o(L) is eliminated. Its failure places no lower bound on the original prime hard-to-soft gap or on either signed repair budget.",
+    "The true-prime estimates S_k(d_-)=o(L) and ||(d_+)_{bulk}||_2^2=o(L) for the translated competitor remain open, and are sufficient for G_-(h)=o(T^(-3/5)) at the original wide window. Necessity is specific to this competitor. The distinct mathematical obligation is still the genuine-prime scalar.",
+    "The post-dispatch signed sum over excluded coordinates is a candidate rewriting of the top-sum input, with binary64 diagnostics and no independent review in this round.",
+    "R298 retains the full-field terminal upper bound. R303 retains the exact logarithmic width. R302 retains both prime estimates and A=>B. R287 (7) retains both crossings, signed quotient, one whole price, original exceptions and the qualifying-prime-first limit at fixed M. Ordinary theta is open."
+  ],
+  "main_ranked_closeout": [
+    "Retire the actual-optimizer additive Fourier extension criterion at the original wide window. Preserve the directly signed trial criteria within their specific scope.",
+    "Use the translated trial as a sufficient comparison with two distinct budgets belonging to one scalar. The true-square obstruction proves separation for the positive budget and for sufficiently strong sixth-moment inputs.",
+    "Hold further dispatch. The later cross-set description and finite diagnostics do not supply a mechanism for controlling the signed sum of the true-prime optimizer or the reciprocal bulk budget."
+  ],
+  "independent_review": [
+    {
+      "role": "Fresh independent mathematical review of the frozen R306 prime report and post-closeout optimizer repairs",
+      "session_id": "01a243c8-08a5-7561-b9d7-e7ae9a7dc035",
+      "started_utc": "2026-12-05T01:18:33.939Z",
+      "completed_utc": "2026-12-05T01:23:51.011Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-wide-gap-optimizer-repairs-307.md",
+        "sha256": "e5ef820d3d6c02fef2f1543e3ee086028a41c3d2ce03a6c642de47a63fcf5892"
+      },
+      "receipt": {
+        "path": "coordination/round-307-inflight.json",
+        "sha256": "d5a107c89fb52c0cab2af5aefafc4a797927c8afe68dbb804f6cd23f0f8c572d"
+      },
+      "trace_check": {
+        "cli_last_event": "turn.completed",
+        "exit_code": 0,
+        "outline_written_event": "item_4",
+        "first_candidate_read_event": "item_5",
+        "frozen_isolate_and_live_source_hashes_verified": 11,
+        "baseline_and_dispatch_digests_verified_by_coordinator": true
+      },
+      "frozen_scope_note": "Eleven inputs were in the isolate. The coordinator verified the cited R305 baseline and R306 dispatch digests separately. Neither omitted file supplies a mathematical premise of the independent proof."
+    }
+  ],
+  "finite_evidence_scope": "The review checked the eight archived outward endpoints at h=13,27, and the coordinator reran the 160-bit interval code and obtained a byte-for-byte match. Original trial costs, sixth-moment computations, and later cross-set diagnostics are binary64. No finite replay supports the asymptotic proof.",
+  "proof_and_code_sha256": {
+    "research/gpt-review-wide-gap-optimizer-repairs-307.md": "e5ef820d3d6c02fef2f1543e3ee086028a41c3d2ce03a6c642de47a63fcf5892"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/checkpoints/round-306.md": "54326e9b3d10f3d3027084f3738d0f0cfe51eca7aaf6a41f5226b24181f5aa79",
+    "coordination/drafts/round-305-post-dispatch-hard-soft-gap.md": "ac20ed22a9d0134017824094505c2c227ffc6cf42afacdd035d6670e0f066d46",
+    "coordination/drafts/round-306-top-mass-replay/interval.jsonl": "87f37f056915e1b09c1344be43a338bbf9ef7885e8f01a361e5463929702b559",
+    "coordination/drafts/round-306-top-mass-replay/replay.json": "def73bddcfbb337f71ee18104117c2a71158f7cc759a26552128e83524f1e7f9",
+    "coordination/round-306-inflight.json": "0f08bdb55bbef17c31045886c53087634d30c2a0980f5286f6017592faf5df73",
+    "research/gpt-prime-wide-negative-gap-306.md": "8d386fbcd45d51e85c22609e6c7f1e60bd04f0433aa1a6b80bf60ea2d3951347",
+    "research/gpt-review-square-prefix-energy-305.md": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0",
+    "research/gpt-review-wide-gap-transfer-square-306.md": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88",
+    "research/iterate-majorants.md": "5326913e86c2788ad7a33c488f9ba66e27f26cd16d25a424d17e3555f5af3c8b",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/round-306-acceptance.json": "d450db2e303d42dc924f783fe8d366f385b4e01bee71cb83cf638f4ac3255b24"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-307-inflight.json": "d5a107c89fb52c0cab2af5aefafc4a797927c8afe68dbb804f6cd23f0f8c572d",
+    "coordination/shared-obligations/round-307-before.json": "0c7a522928aa93ba9e8b192572af71befd8d218bb9ca96b715d94203dae5df28",
+    "coordination/shared-obligations/round-307-after.json": "56ed08205e307e2fc1d05b8e662ebc53a9061e0e185c12bf27ec03e441f3b7d5",
+    "coordination/drafts/round-306-r307-optimizer-repair-audit-dispatch-version.json": "160940e6d01395fea1c94e0d7e6d9e5585de1fdeb8bae93d4d12bea52a454a71",
+    "coordination/drafts/round-306-hold-before-r307-optimizer-repair-audit.json": "ccb675be6338029bf006a8aa8d5018719528cdd87451e121a0923e30f7231ce3",
+    "coordination/drafts/round-307-dependency-assessment.json": "bb7e8eb1be0baf24e64099a7a92c603aa6e125e32abe35e7ce70549576f95f8e",
+    "coordination/drafts/round-307-closeout-assessment.json": "661cd8d4062cad869f1326e8161219acf417ca38834f8b9f9896516df70182ba",
+    "coordination/drafts/round-307-top-mass-coordinator-replay.json": "76236321fcd9297cc62b7ff59c0ccfdf0c4c294374157990ec536a9d35d1700e",
+    "coordination/missions/round-307/audit-wide-gap-optimizer-repairs.md": "f32f56813fbf133a40530dfe250db862d126c36fde47363f3a58a9057ed621d4",
+    "coordination/missions/round-307/audit-wide-gap-optimizer-repairs.brief.md": "c7cee7b775d9b6352646e4db2ed61d57dafc05cced37cc3ddd2730e9eafa53c1",
+    "coordination/checkpoints/round-306-optimizer-repair-reassessment.md": "41ac5762b66bd10e7956797a6c851f4f753aec2783077ee833a0f4bb42652d47"
+  },
+  "post_dispatch_evidence_scope": {
+    "cross_set_candidate": {
+      "path": "coordination/drafts/round-307-post-dispatch-top-mass-cross-set.md",
+      "sha256": "ca547bd2c15de3738592776db8ce3e8e1e8aaf527dbeece11c9600731ae6637c"
+    },
+    "scope": "Received after the frozen R307 dispatch. Outside mathematical acceptance."
+  }
+}

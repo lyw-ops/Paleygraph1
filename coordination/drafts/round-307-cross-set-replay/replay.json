@@ -1,0 +1,48 @@
+{
+  "replayed_at_utc": "2026-12-05T01:27:00.904747+00:00",
+  "coordinator_chat": "01a243c5-03df-77f1-ba49-991b90c23cb7",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "runs": {
+    "crossing": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-307-cross-set-replay/crossing.py"
+      ],
+      "rows": 12,
+      "exit_code": 0,
+      "source_sha256": "aa7791f9f337658bd8eb46addf3865de3b9ad512a67dc80fa5e33a6cb218036b",
+      "stdout_sha256": "07f3f5a0c8658b710351e5061c81d9c775973ecd4b1dc78502f5b6893bd36114",
+      "stdout_matches_received_bytes": true
+    },
+    "top-comparison": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-307-cross-set-replay/top-comparison.py"
+      ],
+      "rows": 4,
+      "exit_code": 0,
+      "source_sha256": "1b9fd4617e826c6a8886ad81fa4c6839450363fe2ca23893a81e92462693a878",
+      "stdout_sha256": "6a67680877a802d3b000282dfd6b12f12c579ee54cf18c9b2530e0bc796eb55c",
+      "stdout_matches_received_bytes": true
+    }
+  },
+  "dependency_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "scope": "Post-dispatch binary64 diagnostic. Operator and selected sets on the saved finite rows only. No outward intervals, no general-set supremum, no R307 independent audit coverage."
+}

@@ -1,0 +1,109 @@
+{
+  "round": 305,
+  "coordinator_chat": "01a24366-4cd6-7633-97d8-ebd440b72c74",
+  "coordinator": {
+    "path": "coordination/round-304.json",
+    "sha256": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-304-hold-before-square-prefix-energy-review.json",
+    "sha256": "df453cf1b4f55c7f6dd3f008acfd24474dde0eaaaa737f947665acbc062b4970"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-304.md",
+    "sha256": "8e3891e17da3df5f075de75f1f88d8544e57d94dafb5baf0dba9c9863305300e"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-305-b2-prime-selected-source-diagnostic.md",
+    "sha256": "8460f7cf6736c031de95c9409493ea4c40430148dd49139729409e38ba637967"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-305-b2-before.json",
+    "sha256": "61e4d16deae452737f351dcb205301c55e9d62beda83af54c588c9fc973c62fb"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-305-b2-dependency-assessment.json",
+    "sha256": "9093a488e2c91dc610713c41e0ad9c291c63c018961f93796156123d43bbcecb"
+  },
+  "dispatch_status": "independent review terminal; coordinator closeout due",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp",
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/study-driver.py",
+    "sha256": "1916b30886a69ff3743a6261616e7da00ccb033d810663c4fe98bf4bd19c0d0c"
+  },
+  "lanes": [
+    {
+      "session_id": "01a2437c-af37-7c32-8837-12c0c16c3fa1",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796428575.979,
+      "requested_utc_epoch": 1796428574.103149,
+      "call_id": "prime-selected-source-diagnostic"
+    }
+  ],
+  "calls": {
+    "prime-selected-source-diagnostic": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/isolate",
+      "report": "research/gpt-prime-selected-source-diagnostic-305.md",
+      "optional_checker": "research/paley-305-prime-selected-source-diagnostic-check.py",
+      "mission": {
+        "path": "coordination/missions/round-305-b2/prime-selected-source-diagnostic.md",
+        "sha256": "ccd275cc6e6c76c831eeda079d3fa794527d9ec10f39ea2d46f3331741be656f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-305-b2/prime-selected-source-diagnostic.brief.md",
+        "sha256": "a892f2f62e065e74a4eda960199460dae702cb2047aa3e0a0c97fdfb581fb31a"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/prime-selected-source-diagnostic.prompt.md",
+        "sha256": "20668cb2dc96e7a02fd1856f406820c8433a73f0b287d61620c6d6a62f88546e"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/inputs.json",
+        "sha256": "584991a907c502fdf087f38028aadf010c6ad8195ac2033444ab0081e2a89a07"
+      },
+      "requested_utc_epoch": 1796428574.103149,
+      "pid": 93627,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/prime-selected-source-diagnostic.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r305-b2-study.sd53vsxp/prime-selected-source-diagnostic.exit",
+      "session_id": "01a2437c-af37-7c32-8837-12c0c16c3fa1",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T07-56-14-01a2437c-af37-7c32-8837-12c0c16c3fa1.jsonl",
+      "started_utc_epoch": 1796428575.979,
+      "started_utc": "2026-12-04T23:56:15.979Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 46.3,
+          "Codex weekly": 58.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T00:00:46.719Z",
+      "report_sha256": "585194b8db5a70d2984bba252df26839e3363e347a9d3e27bb76863aad556315"
+    }
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-304-r305-b2-prime-diagnostic-dispatch-version.json",
+    "sha256": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990"
+  },
+  "frozen_inputs_archived": {
+    "path": "coordination/drafts/round-305-b2-frozen-inputs.json",
+    "sha256": "ac48251f890a0c5a98fa7d0bcf3f147ce3bb70e8b89d90c6190eec620952511b"
+  },
+  "review_artifacts": [
+    {
+      "path": "research/gpt-prime-selected-source-diagnostic-305.md",
+      "sha256": "585194b8db5a70d2984bba252df26839e3363e347a9d3e27bb76863aad556315"
+    },
+    {
+      "path": "research/paley-305-prime-selected-source-diagnostic-check.py",
+      "sha256": "dc10b85d6a90e47d1a9dbe9e1c9fed3fe444c260fffc7e6d5287a0f13ed92ae5"
+    }
+  ]
+}

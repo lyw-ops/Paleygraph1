@@ -1,0 +1,35 @@
+{
+  "verified_at_utc": "2026-12-05T04:59:08.845037+00:00",
+  "coordinator_chat": "01a24477-3f72-7151-9951-11ef2fc236ae",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "received_file_sha256": {
+    "flat-model.md": "12ef3948dfe798871229cebb99203e628884b8e85d3edf6a2c88fa9b2fb3fdba",
+    "flat-path-input.json": "8670586fb390b6ba20a3e938b7b6cc314a4b97ba6c02da313f3749ed61f52fdd",
+    "flat-certificate.py": "a2ed85d610f6b7a2f26b3755efa648c8945f20cacf1978ffed738d683bb537c3",
+    "flat-certificate.json": "0a6afbce341188c282774d8f3888762a653ac4d72b0442229f544fcd8701ff9a"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "python-flint": "0.9.0"
+  },
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "coordination/drafts/round-308-one-sided-endpoint/flat-reflection/flat-certificate.py"
+  ],
+  "stdout_matches_received_bytes": true,
+  "pipeline_exit_code": 0,
+  "additional_checks": {
+    "integer_walsh_magnitudes": [
+      16
+    ],
+    "max_after_deleting_zero": 17,
+    "walsh_16_trace": 0,
+    "entry_cap_and_endpoint_bounds": "verified"
+  },
+  "scope": "192-bit Arb outward certificate for a finite abstract centered reflection. The entry cap is checked on the abstract matrix class used by the model."
+}

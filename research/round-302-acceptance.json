@@ -1,0 +1,60 @@
+{
+  "round": 302,
+  "accepted_at_utc": "2026-12-04T20:42:09.028236Z",
+  "acceptance_authority": "Scoped agent assessment by registered coordinator 01a242ac-1b9c-79e2-a64a-48422ef032fc, with independent two-stage GPT Astra review 01a242be-6254-79c0-a85b-cbfd749adc86.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-301-acceptance.json",
+  "previous_sha256": "05c53ece3b2f012d60b5ffbe5617f639eee272c4bae6405c780799881bde7e36",
+  "previous_coordinator_assessment": {
+    "path": "coordination/round-301.json",
+    "sha256": "e74e9fbb7d2da20e7b01ed79ecd4a08d6c35d287f59e633531e78d4139a7f4e7"
+  },
+  "goal_status": "Open. Scoped agent acceptance of two independently reviewed reductions, a one-way conditional transfer between their targets, and limited finite and analytic obstructions.",
+  "target_status": "Open. Both R302 prime estimates, the R301 prime marked-window estimate, growing normalized energy, the decision-scale hinge, original R287 (7), and the ordinary prime Lovász theta limit remain open.",
+  "proof_scope": [
+    "Use the original counting norms, zero-start cold midpoint orbit and full soft mark on genuine primes p≡1 mod 4. Set n=(p−1)/2, T=ceil(n^(1/3)), a=ceil(T^(3/4)), b=4T, and λ²=T/n. A averages the clipped moment Qλ on states 0 through a. B includes every signed r_t−2μ_t for 0≤t<b and the final update into x_b in its endpoint and kinetic terms. Side reversal negates the states and preserves the target scalars.",
+    "A is equivalent to limsup B_keep/√T≤0 for the signed one-step work with fixed deleted displacements of total |k|-mass at most 1/2. The actual receiver and orbit retain the full K and soft mark. The maximal sorted deletion has |S_p|/√n→∞ by the inherited fixed-threshold angular law. A is also equivalent to Dλ=o(√T), the ordered distinct-input four-column contraction with its exact high-output subtraction. The inherited four-column absolute envelope yields a p^(3/2) majorant on the actual time-averaged tensor even after dropping the first tenth of the prefix. This obstructs that absolute majorization only.",
+    "The A two-block transfer gives E_b≪1+Qλ+T^(1/3)Qλ^(1/3) and the corresponding tail maximum at the decision scale. On growing odd prime-power square orders the subfield comb gives Qλ≳T on both sides at the actual λ. The mark mean cutoff is λ+(Qλ/T)^(1/2) and the comb low-amplitude first-norm cost is O(T^(1/2)). These are the corrected scales in the separately recorded clarification.",
+    "B is equivalent to W_G+(b/4)〈k,F°〉²≤B_opp+o(√T). Here k=Ke_0, F° removes the mark from the actual full-horizon mean activation, W_G is the off-mark product of that mean and the genuine geometric endpoint history where both exceed G/√n for G=log(2+T), and B_opp retains every off-mark same-site opposite-sign pair through bΣP_iN_i. The exact time-mean identity and the cutoff give two-sided O(G²) error. Absolute summation of the marked-column pairing would cost Ω(b) at the squared-mark scale.",
+    "The independent mathematical audit establishes A⇒B by a mixed contact between the good short block and the entire horizon, with their overlap retained. Its short marked mean square and the original low/high contact bounds give b[F(0)−2·Av μ]=o(√T) if A holds. The geometric endpoint is lower order. The reverse implication remains open. B alone implies E_b=o(√T), hinge norm o(T^(1/4)), and small accumulated kinetic, mean and soft-mark losses. The separately submitted dyadic proof and its quantitative variant were outside this audit.",
+    "Independent outward checks establish 0.03325<Dλ/√3<0.03326 at p=37 with positive high-output subtraction, and 0.01063743<S_b<0.01063746 at p=209953. These refute the two everywhere-nonpositive strengthenings at finite primes. Independent field and DCT replays cover three prime/square pairs on both sides and both horizons. On the final square the reproduced Dλ/√T rounds to +.27787169 at eight decimal places. The third B prime has positive total +.03252970 by binary64 with opposite-sign prefix and suffix contributions.",
+    "The 84-file frozen audit verified both phases, blind zero-tool provenance and the mathematical review in the same Astra session. Seven coordinator replays and the audit’s eight archived-command replays passed. Independent command receipts preserve the separate field/DCT, two outward and mixed-contact checks. The R300 acceptance was digest-referenced and its bytes were outside the isolate. The inherited angular and four-column inputs were used in scope and their external proofs were outside this audit."
+  ],
+  "failed_paths_and_open_bounds": [
+    "A needs a genuine-prime bound for the actual signed clipped work, with the real prefix and remaining displacements, or the equivalent weighted ordered four-column contraction after the exact clip subtraction.",
+    "B needs the genuine-prime full-horizon joint high-site and signed-mark estimate against same-site opposite-sign credit. The audited implication A⇒B gives a stronger sufficient route. A direct solution of B would leave A open.",
+    "The exact finite positive examples and the square obstruction leave both prime asymptotics unsettled. R301’s true-positive-time signed bulk lower bound remains open in its distinct all-window scope.",
+    "Original R287 (7) remains unpaid with both directed crossings, the signed quotient, the full price once, exceptional-prime corrections, and the qualifying-prime limit first at fixed M. The first gate and ordinary theta limit remain open."
+  ],
+  "main_ranked_closeout": [
+    "Record the two original reductions and finite obstructions and the independently proved A⇒B implication. Both original calls had discriminating value and their arithmetic estimates remain open.",
+    "Hold new dispatch. The original first unpaid estimates remain distinct, B is the weaker sufficient target for terminal energy, and the side evaluation needs a concrete new prime cancellation mechanism before exporting another mission.",
+    "Keep the supplementary quantitative dependency, square budget and A displacement/orthogonal-direction analyses separately pending review."
+  ],
+  "proof_and_code_sha256": {
+    "coordination/checkpoints/round-301-parallel-energy-dispatch.md": "27a85adfd0c2f7850e52905e51a3414e100496855ca5b6c6f68356a4d009bb0a",
+    "coordination/drafts/round-301-hold-before-parallel-energy.json": "5dffbe17fb3ca7372f310b7d7a9f1a0d74855e4b63fab5fcb5ad253b5761342a",
+    "coordination/drafts/round-302-audit-frozen-inputs.json": "dac6aaf7cfb896cb8dba1d5df1b12c6ea13bf870f762c3e87a89d9ad8bbf0f7a",
+    "coordination/drafts/round-302-blind-assessment.md": "903d13bb61bc2c7d093d03b12bddf9f05645d155530210cc8253c4ceba3f764c",
+    "coordination/drafts/round-302-closeout-assessment.json": "24376dba4043663c40e63ea3a19f2d6e6b1784757041101850557dac2e0b57d3",
+    "coordination/drafts/round-302-coordinator-replays.json": "cb98211b9f3fb0688240fdf92edc7200f73a6e8e669183210e10a1e372f0dfbe",
+    "coordination/drafts/round-302-dependency-assessment.json": "94060ed51d543291ea2581bde73643b68885860d4e643f93fca32e7c91673612",
+    "coordination/drafts/round-302-independent-replays.json": "f95cae6069abbeabe1660b26d1e0d4293434df243bec3162ba85ed82dcd93a66",
+    "coordination/drafts/round-302-post-freeze-clarification.md": "a3729efaa9c93a39bc813da55446aff6ba22d684eb39233ffd949ced60b298e5",
+    "coordination/missions/round-302/clipped-prime-prefix.brief.md": "b7efd94d4f3bb85925a0ebe13dd3b1d31541a1b8c8d63b902b7d169867736578",
+    "coordination/missions/round-302/clipped-prime-prefix.md": "ad18598df1f3b011a5f9df447b709ffbc317ba8033b8cf3c0b71bdde7ca70411",
+    "coordination/missions/round-302/prime-signed-marked-budget.brief.md": "4a44d8c6f4d7e624f88e95e241f637a2bfac85af7c728245cb22d10e04241200",
+    "coordination/missions/round-302/prime-signed-marked-budget.md": "fbfaea5187b9df5c53c831d0624b59b5742c209d8ba1f1fda97ab603fdd39354",
+    "coordination/round-301.json": "e74e9fbb7d2da20e7b01ed79ecd4a08d6c35d287f59e633531e78d4139a7f4e7",
+    "coordination/round-302-inflight.json": "1dd9de23e88fff6214e697322c19aab52fbb9936ea6ec9e844eb14bf919372db",
+    "coordination/shared-obligations/round-302-after.json": "5a690fa3605928422360ae325878d06969e4c494757e5faa809d5ce62c93f6fb",
+    "coordination/shared-obligations/round-302-before.json": "2a221c99f803b1971d25b55ae6e37ad23d784fff314007a4b95f40a87f04387c",
+    "research/gpt-independent-audit-302.md": "7dcae0b3c0b60298a717db9b8fe5f098768d88da51e1c27b70cd1b0e36365af0",
+    "research/native-claude-clipped-prefix-302.md": "6e478a904971488963988f2f54effa0d1ce4e832540403b6865c036264d167fb",
+    "research/native-claude-signed-marked-budget-302.md": "db910ca944dd4eaaa96a56c1d6728b4fda1166901dc8e506a431355e46d9554f",
+    "research/paley-302-clipped-prefix-screen.py": "30e1f1dcdae52f1524c31aa46cf57eaecb417ca2a63710d116414a9ecc445189",
+    "research/paley-302-clipped-prefix-sign.py": "8f35f182ad572e51942e94439b757023fa5213c6104755b5fffe12dad9d21895",
+    "research/paley-302-signed-marked-budget-check.py": "5109538257936efc95c1c8c7d9a68e8f326f54a19b4a0342347ae7a33bb6a8b5",
+    "research/paley-302-signed-marked-budget-enclose.py": "0958390e7248d858ebb2583e2d5a0a3dee5040b3b0be8021557f4d4142300be6"
+  }
+}

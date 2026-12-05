@@ -1,0 +1,109 @@
+{
+  "round": 306,
+  "accepted_at_utc": "2026-12-05T01:01:25.882274+00:00",
+  "acceptance_authority": "Scoped local agent assessment by registered generation 47 coordinator 01a243a4-4a1c-7252-9643-a52da30517f0. The exact scope follows the fresh independent audit. This does not represent human acceptance or formal certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-305-acceptance.json",
+  "previous_sha256": "e4601e8218b9c747c09c7845769ed46cadd8a5d43085f7e23180a2271a4c09e6",
+  "previous_coordinator_assessments": {
+    "r306_wide_gap_dispatch": {
+      "path": "coordination/drafts/round-305-r306-wide-gap-dispatch-version.json",
+      "sha256": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5"
+    },
+    "previous_hold": {
+      "path": "coordination/drafts/round-305-hold-before-r306-wide-gap.json",
+      "sha256": "e873e13556cfb00b5b66e6f75bce2a1eaae4b62073f40affb8ee60d13dbc604e"
+    }
+  },
+  "goal_status": "Scoped acceptance of the mixed hard-to-soft gap transfer and the genuine-square lower bound at the specified width. Original prime study archived separately pending independent review.",
+  "target_status": "Open. The uniform genuine-prime wide-gap bound, actual first credited tail, R298 full-field terminal upper bound, R303 exact logarithmic width, both R302 prime estimates, R287 (7), and the ordinary prime Lovasz theta limit remain open.",
+  "proof_scope": [
+    "Let q=1 mod 4 be an odd prime power, n=(q-1)/2, T=ceil(n^(1/3)), b=4T, and use ordinary K with the fixed negative sector. Let H_-(1/h) minimize J+(1/h)P_- on nonnegative root-one rows with P_+u=0; let M_-(1/(2h)) minimize J+(1/(2h))P_-+2h P_+ on nonnegative root-one rows. Write G_-(h) for their difference. For every integer 2<=h<=b, the inclusive squared prefix maximum of the genuine zero-start, zero-bulk-floor, unit-soft-mark orbit in counting norm is M_b<=C b^2 G_-(h)/h with absolute C. With t=1/(2h) and Q the soft quadratic, V=(x-Qx)/sqrt(M_-(t)) is the -K damped point and -V the ordinary +K point. Reflection preserves all prefix norms.",
+    "At h=ceil(2 T^(9/10)), the still-open scalar G_-(h)=o(h/T^(3/2))=o(T^(-3/5)) on all genuine p=1 mod 4 would imply M_b=o(sqrt(T)). The R227/R220 D2 comparison then implies the original credited first tail for each fixed positive hinge threshold, with a=floor(sqrt(T)), b=4T, floor tau=1/T (bulk weights tau/n), unit root, actual zero-floor endpoints, and the original nonnegative credit. No converse is established.",
+    "On genuine squares q=r^2 with r any odd prime power at this same exact rounded h, the reviewed hard negative row and the root-preserving clipped soft competitor give G_-(h)>=c h^(-2/3) with absolute c for all sufficiently large q. The moving column-cap calculation retains the degree error of the Katz moment estimate. Thus T^(3/2)G_-(h)/h has positive lower limit on this finite-field family. This is a one-sided square lower bound for the scalar test."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The original prime study proposes a constant-correction signed Jacobi test and a sufficient additive Fourier-extension estimate for actual soft optimizer weights. Its order-two example concerns general positive even weights. These claims await separate independent review. No proof or cofinal obstruction for the prime scalar gap is available.",
+    "No critical square endpoint lower bound or full-width square gap scale was obtained. The later h=b four-field finite comparison falls outside the independent audit and this acceptance scope.",
+    "R298 still requires the full-family terminal upper bound; R303 retains its exact logarithmic width; R302 retains both prime estimates and A=>B. R287 (7) retains both crossings, signed quotient, one complete receiver price, exceptions, and the qualifying-prime-first limit at fixed M. Ordinary theta is open."
+  ],
+  "main_ranked_closeout": [
+    "Accept the independently checked full-prefix gap transfer, the conditional first credited tail interface, and the same-width genuine-square gap lower bound.",
+    "Keep the all-prime scalar estimate open. The signed trial condition, additive extension, and general-weight obstruction are archived original work pending review. A next audit requires a sharply scoped claim; a further arithmetic study needs a mechanism respecting the actual optimizer equation.",
+    "Hold new dispatch pending a distinct next test. Earlier log-width half-penalty and left-source formulations should not become additional assignments for the same response question."
+  ],
+  "independent_review": [
+    {
+      "role": "Fresh independent Astra high audit of the frozen transfer and square-field construction",
+      "session_id": "01a243ad-f52c-7a62-8125-8274e4de4db6",
+      "started_utc": "2026-12-05T00:50:05.393Z",
+      "completed_utc": "2026-12-05T00:53:37.686Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-wide-gap-transfer-square-306.md",
+        "sha256": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88"
+      },
+      "receipt": {
+        "path": "coordination/round-306-inflight.json",
+        "sha256": "0f08bdb55bbef17c31045886c53087634d30c2a0980f5286f6017592faf5df73"
+      },
+      "trace_check": {
+        "cli_last_event": "turn.completed",
+        "exit_code": 0,
+        "outline_written_event": "item_4",
+        "first_candidate_read_event": "item_5",
+        "isolate_inputs_rehashed": true
+      }
+    }
+  ],
+  "unaccepted_original_studies": [
+    {
+      "role": "Original prime arithmetic research, pending separate independent review",
+      "session_id": "01a243ad-f52c-7a01-820e-1eaa1d06f286",
+      "started_utc": "2026-12-05T00:50:05.392Z",
+      "completed_utc": "2026-12-05T00:58:54.333Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-prime-wide-negative-gap-306.md",
+        "sha256": "8d386fbcd45d51e85c22609e6c7f1e60bd04f0433aa1a6b80bf60ea2d3951347"
+      },
+      "receipt": {
+        "path": "coordination/round-306-inflight.json",
+        "sha256": "0f08bdb55bbef17c31045886c53087634d30c2a0980f5286f6017592faf5df73"
+      }
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-review-wide-gap-transfer-square-306.md": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/checkpoints/round-305-wide-gap-reassessment.md": "2827621e5104e09fb9ba1b5a211fa584eb31dc7239f56b5de31dc63abf497b75",
+    "coordination/drafts/round-305-hard-soft-gap-replay/replay-interval.jsonl": "2b406b632284215c95a25b22e405e468055d84516d9c30a56e84c22bab86e54a",
+    "coordination/drafts/round-305-hard-soft-gap-replay/replay-wider-interval.jsonl": "439551900232a607a9017fbefcf03bde1bcaedd7f1b3996870de83b5054496bf",
+    "coordination/drafts/round-305-post-dispatch-hard-soft-gap.md": "ac20ed22a9d0134017824094505c2c227ffc6cf42afacdd035d6670e0f066d46",
+    "coordination/missions/round-306/audit-wide-gap-transfer-square.brief.md": "7e202272252d276ac95d2a03051cd619653fc6ca508e3275709e96cd7af85e6f",
+    "coordination/missions/round-306/audit-wide-gap-transfer-square.md": "ca50996a5b2c89f628046e17055d3dac202aaf9198a049ce25426366cb43bfce",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-review-abel-sign-cone-303.md": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147",
+    "research/gpt-review-square-prefix-energy-305.md": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/round-220-acceptance.json": "fe48291c8c7115817be1f903f7f93de5cab78e48eedf477a721970c38f58de9a",
+    "research/round-227-acceptance.json": "6825f7853c9b1d6da48ffebd227e44fcbd1e57974595527b676c8d2b0575f44e",
+    "research/round-304-acceptance.json": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32",
+    "research/round-305-acceptance.json": "e4601e8218b9c747c09c7845769ed46cadd8a5d43085f7e23180a2271a4c09e6"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/drafts/round-305-hold-before-r306-wide-gap.json": "e873e13556cfb00b5b66e6f75bce2a1eaae4b62073f40affb8ee60d13dbc604e",
+    "coordination/drafts/round-305-r306-wide-gap-dispatch-version.json": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5",
+    "coordination/drafts/round-306-closeout-assessment.json": "92aaf3eb8d0b10efb382c4fe26c13d3a2aa2fff60509946588e5657b07d0305b",
+    "coordination/drafts/round-306-dependency-assessment.json": "288e659411ec4259d8e4323d40291f4d5b2441b1e24e0519e2af606b6ef8e1ad",
+    "coordination/missions/round-306/prime-wide-negative-gap.brief.md": "3cfa78ad20a8503f1502f83ac306f528db638bc6f601cf0c5590caee1990f16b",
+    "coordination/missions/round-306/prime-wide-negative-gap.md": "3e19c6b434df8a7806f0d68ad91e3342e1258e3263cc19c9c3170d7d58746db6",
+    "coordination/round-305.json": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5",
+    "coordination/round-306-inflight.json": "0f08bdb55bbef17c31045886c53087634d30c2a0980f5286f6017592faf5df73",
+    "coordination/shared-obligations/round-306-after.json": "160305ca112c8805a19ad7ee98530a8475fa34cd8cd390effbabfe27f57bdd01",
+    "coordination/shared-obligations/round-306-before.json": "b9cc3dff96e40ef9404c618a9d59d204d3f8d6b6b3198d601b466e48e5e959dd"
+  },
+  "post_dispatch_evidence_scope": "The later finite h=4T diagnostic is recorded separately in the receipt. The independent report does not claim to have replayed numerical inputs."
+}

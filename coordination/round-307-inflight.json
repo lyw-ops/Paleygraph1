@@ -1,0 +1,125 @@
+{
+  "round": 307,
+  "dispatch_status": "single independent scoped review terminal; report archived, outward replay reproduced and shared closeout verified",
+  "coordinator_chat": "01a243c5-03df-77f1-ba49-991b90c23cb7",
+  "coordinator": {
+    "path": "coordination/round-306.json",
+    "sha256": "160940e6d01395fea1c94e0d7e6d9e5585de1fdeb8bae93d4d12bea52a454a71"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-306.md",
+    "sha256": "54326e9b3d10f3d3027084f3738d0f0cfe51eca7aaf6a41f5226b24181f5aa79"
+  },
+  "pending_attachment": {
+    "path": "research/gpt-prime-wide-negative-gap-306.md",
+    "sha256": "8d386fbcd45d51e85c22609e6c7f1e60bd04f0433aa1a6b80bf60ea2d3951347"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-307-dependency-assessment.json",
+    "sha256": "bb7e8eb1be0baf24e64099a7a92c603aa6e125e32abe35e7ce70549576f95f8e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-307-before.json",
+    "sha256": "0c7a522928aa93ba9e8b192572af71befd8d218bb9ca96b715d94203dae5df28"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-306-r307-optimizer-repair-audit-dispatch-version.json",
+    "sha256": "160940e6d01395fea1c94e0d7e6d9e5585de1fdeb8bae93d4d12bea52a454a71"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-306-hold-before-r307-optimizer-repair-audit.json",
+    "sha256": "ccb675be6338029bf006a8aa8d5018719528cdd87451e121a0923e30f7231ce3"
+  },
+  "launcher": {
+    "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/study-driver.py",
+    "sha256": "11c983803b8912e6f53416ffea548be4eb03c887664337dbf6d72fe3e4fa6309"
+  },
+  "scratch_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg",
+  "lanes": [
+    {
+      "session_id": "01a243c8-08a5-7561-b9d7-e7ae9a7dc035",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796433513.939,
+      "requested_utc_epoch": 1796433512.163551,
+      "call_id": "audit-wide-gap-optimizer-repairs"
+    }
+  ],
+  "calls": {
+    "audit-wide-gap-optimizer-repairs": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/audit-wide-gap-optimizer-repairs",
+      "report": "research/gpt-review-wide-gap-optimizer-repairs-307.md",
+      "mission": {
+        "path": "coordination/missions/round-307/audit-wide-gap-optimizer-repairs.md",
+        "sha256": "f32f56813fbf133a40530dfe250db862d126c36fde47363f3a58a9057ed621d4"
+      },
+      "brief": {
+        "path": "coordination/missions/round-307/audit-wide-gap-optimizer-repairs.brief.md",
+        "sha256": "c7cee7b775d9b6352646e4db2ed61d57dafc05cced37cc3ddd2730e9eafa53c1"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/audit-wide-gap-optimizer-repairs.prompt.md",
+        "sha256": "f324522713c541b206ea151a1cb605f299387939317e415744cb8d15a3e17cd1"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/audit-wide-gap-optimizer-repairs.inputs.json",
+        "sha256": "646017b02279c2ad35dadec771951aecd8c10bc50e52b0604aa98e9575f5980e"
+      },
+      "requested_utc_epoch": 1796433512.163551,
+      "pid": 8415,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/audit-wide-gap-optimizer-repairs.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r307-optimizer-repair.c3eoz9eg/audit-wide-gap-optimizer-repairs.exit",
+      "session_id": "01a243c8-08a5-7561-b9d7-e7ae9a7dc035",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T09-18-32-01a243c8-08a5-7561-b9d7-e7ae9a7dc035.jsonl",
+      "started_utc_epoch": 1796433513.939,
+      "started_utc": "2026-12-05T01:18:33.939Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 20.5,
+          "Codex weekly": 63.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T01:23:51.011Z",
+      "report_sha256": "e5ef820d3d6c02fef2f1543e3ee086028a41c3d2ce03a6c642de47a63fcf5892",
+      "report_archived": true
+    }
+  },
+  "review_artifacts": {
+    "role": "Fresh independent mathematical review of the frozen R306 prime report and post-closeout optimizer repairs",
+    "session_id": "01a243c8-08a5-7561-b9d7-e7ae9a7dc035",
+    "report": {
+      "path": "research/gpt-review-wide-gap-optimizer-repairs-307.md",
+      "sha256": "e5ef820d3d6c02fef2f1543e3ee086028a41c3d2ce03a6c642de47a63fcf5892"
+    },
+    "trace_check": {
+      "cli_last_event": "turn.completed",
+      "exit_code": 0,
+      "outline_written_event": "item_4",
+      "first_candidate_read_event": "item_5",
+      "frozen_isolate_and_live_source_hashes_verified": 11,
+      "baseline_and_dispatch_digests_verified_by_coordinator": true
+    },
+    "scope": "Supports the constant trial and its signed criterion, the termwise Gauss implication and general-weight obstruction, the actual-optimizer prime extension lower bound, the translated-trial two-budget equivalence and reciprocal KKT form, and the same-width genuine-square comb and sixth-moment obstructions conditional on the already accepted R306 square hard value and gap. No new prime scalar asymptotic.",
+    "finite_review_scope": "Auditor read the archived endpoints. Coordinator separately reran the eight outward rows byte for byte."
+  },
+  "coordinator_top_mass_replay": {
+    "path": "coordination/drafts/round-307-top-mass-coordinator-replay.json",
+    "sha256": "76236321fcd9297cc62b7ff59c0ccfdf0c4c294374157990ec536a9d35d1700e"
+  },
+  "unreviewed_after_dispatch": {
+    "path": "coordination/drafts/round-307-post-dispatch-top-mass-cross-set.md",
+    "sha256": "ca547bd2c15de3738592776db8ce3e8e1e8aaf527dbeece11c9600731ae6637c"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-307-after.json",
+    "sha256": "56ed08205e307e2fc1d05b8e662ebc53a9061e0e185c12bf27ec03e441f3b7d5"
+  }
+}

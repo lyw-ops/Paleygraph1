@@ -1,0 +1,32 @@
+{
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "replay_chat": "01a24383-a017-7472-bf50-b8032d94cb12",
+  "invocation_prefix": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B",
+  "dependency_hashes": {
+    "coordination/drafts/round-305-strict-sector-replay/check.py": "f40aecf021a4c7ea2dc838d9e3d5e8382b5675490c6e1226df5c8873e750ceaf",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca"
+  },
+  "runs": [
+    {
+      "script": "coordination/drafts/round-305-hard-soft-gap-replay/check.py",
+      "script_sha256": "248fbc12273548bce9e0c945b34d1cff8ce33b7028d5108a7585a8b9144384f5",
+      "source": "coordination/drafts/round-305-hard-soft-gap-replay/reported-interval.jsonl",
+      "replay": "coordination/drafts/round-305-hard-soft-gap-replay/replay-interval.jsonl",
+      "common_sha256": "2b406b632284215c95a25b22e405e468055d84516d9c30a56e84c22bab86e54a",
+      "rows": 4,
+      "exit_code": 0
+    },
+    {
+      "script": "coordination/drafts/round-305-hard-soft-gap-replay/wider.py",
+      "script_sha256": "d7ef451e4c9a20927c5571f32736b3d77f888522b153dabc093efca64f9a7f5b",
+      "source": "coordination/drafts/round-305-hard-soft-gap-replay/reported-wider-interval.jsonl",
+      "replay": "coordination/drafts/round-305-hard-soft-gap-replay/replay-wider-interval.jsonl",
+      "common_sha256": "439551900232a607a9017fbefcf03bde1bcaedd7f1b3996870de83b5054496bf",
+      "rows": 4,
+      "exit_code": 0
+    }
+  ],
+  "scope": "Two finite 160-bit windows in ordinary negative sector. Post-dispatch replay for the incumbent coordinator. No renewed R305 acceptance."
+}

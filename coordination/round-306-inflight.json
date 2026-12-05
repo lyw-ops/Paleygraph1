@@ -1,0 +1,206 @@
+{
+  "round": 306,
+  "coordinator_chat": "01a243a4-4a1c-7252-9643-a52da30517f0",
+  "coordinator": {
+    "path": "coordination/round-305.json",
+    "sha256": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-305-hold-before-r306-wide-gap.json",
+    "sha256": "e873e13556cfb00b5b66e6f75bce2a1eaae4b62073f40affb8ee60d13dbc604e"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-305-r306-wide-gap-dispatch-version.json",
+    "sha256": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-305.md",
+    "sha256": "2d1974e4988084c26bfbd2266499b03eea36d4d93fe6e6266bb2eb87075092b9"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-305-post-dispatch-hard-soft-gap.md",
+    "sha256": "ac20ed22a9d0134017824094505c2c227ffc6cf42afacdd035d6670e0f066d46"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-306-before.json",
+    "sha256": "b9cc3dff96e40ef9404c618a9d59d204d3f8d6b6b3198d601b466e48e5e959dd"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-306-dependency-assessment.json",
+    "sha256": "288e659411ec4259d8e4323d40291f4d5b2441b1e24e0519e2af606b6ef8e1ad"
+  },
+  "dispatch_status": "both lanes terminal, reports archived and shared closeout verified; only independent transfer/square scope accepted, original prime candidate pending review",
+  "scratch_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao",
+  "launcher": {
+    "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/study-driver.py",
+    "sha256": "30c3f75172f68d5c4d74798d08c22f6a8f396aa3c077d74d7d268bff9fc09b5e"
+  },
+  "lanes": [
+    {
+      "session_id": "01a243ad-f52c-7a01-820e-1eaa1d06f286",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796431805.392,
+      "requested_utc_epoch": 1796431803.253408,
+      "call_id": "prime-wide-negative-gap"
+    },
+    {
+      "session_id": "01a243ad-f52c-7a62-8125-8274e4de4db6",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796431805.393,
+      "requested_utc_epoch": 1796431803.321286,
+      "call_id": "audit-wide-gap-transfer-square"
+    }
+  ],
+  "calls": {
+    "prime-wide-negative-gap": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/prime-wide-negative-gap",
+      "report": "research/gpt-prime-wide-negative-gap-306.md",
+      "optional_checker": "research/paley-306-prime-wide-negative-gap-check.py",
+      "mission": {
+        "path": "coordination/missions/round-306/prime-wide-negative-gap.md",
+        "sha256": "3e19c6b434df8a7806f0d68ad91e3342e1258e3263cc19c9c3170d7d58746db6"
+      },
+      "brief": {
+        "path": "coordination/missions/round-306/prime-wide-negative-gap.brief.md",
+        "sha256": "3cfa78ad20a8503f1502f83ac306f528db638bc6f601cf0c5590caee1990f16b"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/prime-wide-negative-gap.prompt.md",
+        "sha256": "7b3b9ed8a06275e3882754f61a3f667a2aebd869b086027816fdb623d5780dbb"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/prime-wide-negative-gap.inputs.json",
+        "sha256": "1faa58e2b5b91168f3d666835bbee9dd30154d37b2f57e698c76b02f3f25e4e1"
+      },
+      "requested_utc_epoch": 1796431803.253408,
+      "pid": 4406,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/prime-wide-negative-gap.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/prime-wide-negative-gap.exit",
+      "session_id": "01a243ad-f52c-7a01-820e-1eaa1d06f286",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T08-50-03-01a243ad-f52c-7a01-820e-1eaa1d06f286.jsonl",
+      "started_utc_epoch": 1796431805.392,
+      "started_utc": "2026-12-05T00:50:05.392Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 30.2,
+          "Codex weekly": 61.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T00:58:54.333Z",
+      "report_sha256": "8d386fbcd45d51e85c22609e6c7f1e60bd04f0433aa1a6b80bf60ea2d3951347",
+      "report_archived": true
+    },
+    "audit-wide-gap-transfer-square": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/audit-wide-gap-transfer-square",
+      "report": "research/gpt-review-wide-gap-transfer-square-306.md",
+      "optional_checker": "research/paley-306-wide-gap-transfer-square-audit-check.py",
+      "mission": {
+        "path": "coordination/missions/round-306/audit-wide-gap-transfer-square.md",
+        "sha256": "ca50996a5b2c89f628046e17055d3dac202aaf9198a049ce25426366cb43bfce"
+      },
+      "brief": {
+        "path": "coordination/missions/round-306/audit-wide-gap-transfer-square.brief.md",
+        "sha256": "7e202272252d276ac95d2a03051cd619653fc6ca508e3275709e96cd7af85e6f"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/audit-wide-gap-transfer-square.prompt.md",
+        "sha256": "d72b015af728a5baf230843870adecbe428b3dec738d52478979be61450b6647"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/audit-wide-gap-transfer-square.inputs.json",
+        "sha256": "40af69aac071507f2e701e9e8e219cea902d06bccbc43affa2ecf3d463972ca2"
+      },
+      "requested_utc_epoch": 1796431803.321286,
+      "pid": 4410,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/audit-wide-gap-transfer-square.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r306-wide-gap.6qw5niao/audit-wide-gap-transfer-square.exit",
+      "session_id": "01a243ad-f52c-7a62-8125-8274e4de4db6",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T08-50-03-01a243ad-f52c-7a62-8125-8274e4de4db6.jsonl",
+      "started_utc_epoch": 1796431805.393,
+      "started_utc": "2026-12-05T00:50:05.393Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 30.2,
+          "Codex weekly": 61.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T00:53:37.686Z",
+      "report_sha256": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88",
+      "report_archived": true
+    }
+  },
+  "review_artifacts": {
+    "audit-wide-gap-transfer-square": {
+      "role": "Fresh limited independent audit of the existing wide-gap transfer and genuine-square lower bound",
+      "session_id": "01a243ad-f52c-7a62-8125-8274e4de4db6",
+      "completed_utc": "2026-12-05T00:53:37.686Z",
+      "report": {
+        "path": "research/gpt-review-wide-gap-transfer-square-306.md",
+        "sha256": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88"
+      },
+      "trace_check": {
+        "cli_last_event": "turn.completed",
+        "exit_code": 0,
+        "outline_written_event": "item_4",
+        "first_candidate_read_event": "item_5",
+        "isolate_inputs_rehashed": true
+      },
+      "scope": "Supports (4) for integers 2<=h<=4T for the genuine zero-start unit-soft-mark zero-floor inclusive prefix. V is the -K point and -V the ordinary +K point. The prescribed prime gap would suffice for the original R227/R220 credited fixed-threshold tail. The true-square lower bound at the prescribed h holds for q=r^2 with r any odd prime power. The prime uniform bound is still open.",
+      "finite_review_scope": "No optional checker or independent finite replay claimed by this review."
+    }
+  },
+  "study_artifacts": {
+    "prime-wide-negative-gap": {
+      "role": "Original prime arithmetic study. Its candidate criterion and exact obstruction are pending independent review.",
+      "session_id": "01a243ad-f52c-7a01-820e-1eaa1d06f286",
+      "completed_utc": "2026-12-05T00:58:54.333Z",
+      "report": {
+        "path": "research/gpt-prime-wide-negative-gap-306.md",
+        "sha256": "8d386fbcd45d51e85c22609e6c7f1e60bd04f0433aa1a6b80bf60ea2d3951347"
+      },
+      "cli_last_event": "turn.completed",
+      "exit_code": 0,
+      "isolated_inputs_rehashed": true
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-306-after.json",
+    "sha256": "160305ca112c8805a19ad7ee98530a8475fa34cd8cd390effbabfe27f57bdd01"
+  },
+  "post_dispatch_finite_diagnostic": {
+    "scope": "Coordinator replay at h=b=4T, four finite fields only, after dispatch and outside audit and acceptance scope",
+    "checker": {
+      "path": "coordination/drafts/round-305-hard-soft-gap-replay/wider.py",
+      "sha256": "d7ef451e4c9a20927c5571f32736b3d77f888522b153dabc093efca64f9a7f5b"
+    },
+    "in_memory_variant": "Replace the assigned width calculation with h = 4*T; preserve original 160-bit interval code and inputs.",
+    "scaled_gap_pairs": {
+      "h=32; 1009 vs 961": [
+        "0.054521803954",
+        "0.424909981083"
+      ],
+      "h=72; 10193 vs 10609": [
+        "0.040749401983",
+        "0.79744948040"
+      ]
+    }
+  }
+}

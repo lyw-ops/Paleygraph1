@@ -1,0 +1,35 @@
+{
+  "verified_at_utc": "2026-12-05T05:34:05.349075+00:00",
+  "coordinator_chat": "01a24477-3f72-7151-9951-11ef2fc236ae",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "coordination/drafts/round-308-one-sided-endpoint/cofinal-reflection/quotient.py",
+    "64",
+    "256",
+    "1024",
+    "4096",
+    "16384",
+    "65536"
+  ],
+  "received_file_sha256": {
+    "cofinal-model.md": "fc3fe8b20a088ea95eb5afa2ec06abe404b86db882e715d04b4494c6d22cba3d",
+    "quotient.py": "b6cd32cd84a58a5435e989669c43e287373291c958ba3adbb1ee5a47d8952bbb",
+    "quotient-4m.jsonl": "9744c4f5b45eb3f3299748003d0404c766723b4f8ce4b58550ee791f5b86071c"
+  },
+  "rows": 6,
+  "stdout_matches_received_bytes": true,
+  "pipeline_exit_code": 0,
+  "liminf_constant_binary64": 0.12588942730343403,
+  "scope": "Binary64 replay of only the five-dimensional quotient, in six sizes. The matrix completion and limiting arguments were checked analytically in the supplement."
+}

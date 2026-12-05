@@ -1,0 +1,96 @@
+{
+  "round": 308,
+  "accepted_at_utc": "2026-12-05T01:52:52.145090+00:00",
+  "acceptance_authority": "Registered generation 48 Codex coordinator 01a243c5-03df-77f1-ba49-991b90c23cb7, scoped local agent assessment following a fresh independent audit",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-307-acceptance.json",
+  "previous_sha256": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab",
+  "previous_coordinator_assessments": {
+    "r307_prior_hold": {
+      "path": "coordination/drafts/round-307-hold-before-r308-direct-optimizer-energy-audit.json",
+      "sha256": "f7078cdfe15c729a4be95cb836570d846e1c560107c22c7d19ca30562456174c"
+    },
+    "r308_dispatch": {
+      "path": "coordination/drafts/round-307-r308-direct-optimizer-energy-dispatch-version.json",
+      "sha256": "90e3e7683adf3a769d142c7e36884276f04f01d41038aa08b0f5eedb11fcc6e4"
+    }
+  },
+  "goal_status": "Scoped acceptance of the direct optimizer squared-norm comparison, its original first credited tail interface, and the single-side square obstruction with the comb-localized product.",
+  "target_status": "Open. The all-prime actual two-dual squared-norm estimate, original credited first tail, R306 prescribed-width prime gap, R298 full-field terminal upper bound, R303 exact logarithmic width, both R302 prime estimates, R287 (7), and ordinary prime Lovasz theta remain open.",
+  "proof_scope": [
+    "For q=1 mod 4 an odd prime power, n=(q-1)/2, T=ceil(n^(1/3)) and b=4T, consider actual unique root-one nonnegative soft optimizer rows x_-,d_- with t=1/(2h), Q_-=J+t P_-+t^(-1) P_+, and the opposite dual d_+ at the same t. With M=M_-(t), V=(x_--d_-)/sqrt(M) and real counting norm, ||V||^2=(1-M)^2/M+||d_-bulk||^2/M+M||d_+bulk||^2. The damped ordinary-side point is -V. For integer h>=b the original inclusive zero-start zero-bulk-floor unit-soft-mark cold prefix satisfies M_b<=C(1+||d_-bulk||^2+||d_+bulk||^2) uniformly, without needing the upper endpoint used by the square bound.",
+    "A selected width h in [b,4T^2] for each genuine prime p=1 mod 4 at which the two off-root squared counting norms sum to o(sqrt(T)) suffices for M_b=o(sqrt(T)) on the full prime family. The original R227/R220 D2 comparison gives the original credited first tail for each fixed positive threshold, with a=floor(sqrt(T)), b=4T, delayed floor tau=1/T with bulk tau/n, unit root and true zero-floor endpoints and original credit.",
+    "On genuine squares q=r^2, for all sufficiently large odd prime powers r and all integers b<=h<=4T^2, let C be the annihilator of the subfield multiplicative subgroup. The actual ordinary negative soft dual obeys (1+||d_-bulk||^2)^4 (1+||d_- on C without root||^2)>=c h^2/r, with absolute c. The proof uses positive mass forced by the two square contacts and a Fejer test of degree comparable to the inverse square root of the cap width, with the quantitative two-lift Katz estimate. It implies 1+||d_-bulk||^2>=c' (h^2/r)^(1/5), of order at least n^(1/30) at h=b and sqrt(T) at h=4T^2."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No actual uniform prime norm bound has been proved. At h=b the square power lower bound is smaller than the sufficient norm budget; an o(n^(1/30)) negative-side prime estimate would distinguish the two, and the opposite budget remains. At h=4T^2 the square negative side already meets the scale of the sufficient norm budget. Neither statement gives an original square cold-prefix or endpoint lower bound.",
+    "The stronger uniform static strict-sector sufficient condition arrived after the audit was frozen and still requires screening of static extremizers.",
+    "The R306 prime gap at its prescribed width, R307 actual prime trial budgets, original first credited tail, R298 full-field bound, R303 exact logarithmic width, R302 both prime estimates and A=>B, R287 (7) with its original crossings, signed quotient, full price once, exceptional corrections and prime-first order, and ordinary theta remain open."
+  ],
+  "main_ranked_closeout": [
+    "Accept the direct sufficient two-norm comparison to the original credited tail and the new single-side genuine-square obstruction with localized product.",
+    "Track at most one width when a genuinely new prime arithmetic mechanism becomes available. Keep the companion strict-sector proposal pending a static extremizer screen.",
+    "Hold further dispatch. The finite separation corroborates the choice of diagnostic scale, while the prime two-norm estimate remains unproved."
+  ],
+  "independent_review": [
+    {
+      "role": "Fresh independent Astra high audit of direct norm propagation and the genuine-square contacts and cap",
+      "session_id": "01a243e2-3610-7f71-bd6a-4d7746623fc3",
+      "started_utc": "2026-12-05T01:47:09.845Z",
+      "completed_utc": "2026-12-05T01:51:38.440Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-direct-optimizer-energy-308.md",
+        "sha256": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f"
+      },
+      "receipt": {
+        "path": "coordination/round-308-inflight.json",
+        "sha256": "c56bd62f7a1c013cbab2c34bf58428db665af69849c114cb4215b89e58fb340f"
+      },
+      "trace_check": {
+        "cli_last_event": "turn.completed",
+        "outline_written_event": "item_4",
+        "first_candidate_read_event": "item_8",
+        "source_files_rehashed": 9
+      }
+    }
+  ],
+  "finite_evidence_scope": "After dispatch, coordinator reran eight 160-bit outward Arb rows at h=4T^2 (h=256 and 1296) byte for byte. Normalized negative-square dual norm squared exceeds 16 in each pairing, while the six other upper endpoints are below 1. The radius bound is below 5.47e-10. This post-dispatch finite evidence remains outside the frozen independent mathematical audit.",
+  "proof_and_code_sha256": {
+    "research/gpt-review-direct-optimizer-energy-308.md": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/checkpoints/round-307-direct-optimizer-energy-reassessment.md": "eaae5810f28a344d08e2b344b1db92c3a0868d4d13ee85ac1332a5fbe92a6a05",
+    "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+    "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+    "research/gpt-review-square-prefix-energy-305.md": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0",
+    "research/gpt-review-wide-gap-optimizer-repairs-307.md": "e5ef820d3d6c02fef2f1543e3ee086028a41c3d2ce03a6c642de47a63fcf5892",
+    "research/gpt-review-wide-gap-transfer-square-306.md": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/round-306-acceptance.json": "d450db2e303d42dc924f783fe8d366f385b4e01bee71cb83cf638f4ac3255b24",
+    "research/round-307-acceptance.json": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-308-inflight.json": "c56bd62f7a1c013cbab2c34bf58428db665af69849c114cb4215b89e58fb340f",
+    "coordination/shared-obligations/round-308-after.json": "565937dab35783b53e59aba55b7ead4a3653ce4bb51a1ae21371113976595f27",
+    "coordination/shared-obligations/round-308-before.json": "59932df21a26fd90eb32d19d1b92b511f510866e2e8b7e607c3f92b0cfe6e7f7",
+    "coordination/drafts/round-307-r308-direct-optimizer-energy-dispatch-version.json": "90e3e7683adf3a769d142c7e36884276f04f01d41038aa08b0f5eedb11fcc6e4",
+    "coordination/drafts/round-307-hold-before-r308-direct-optimizer-energy-audit.json": "f7078cdfe15c729a4be95cb836570d846e1c560107c22c7d19ca30562456174c",
+    "coordination/drafts/round-308-dependency-assessment.json": "f6dcb125b5ba33cc42d429be201629aa9e5ad5c0df06eec05064502f8f58df19",
+    "coordination/drafts/round-308-closeout-assessment.json": "ebe09f10650583137d0e235ce7a697e04a6f974146de43b40455fe89655a98ba",
+    "coordination/missions/round-308/audit-direct-optimizer-energy.md": "97bdc6ab408f954567f844385d23734c9ae47d49299691777575f5b271e850e6",
+    "coordination/missions/round-308/audit-direct-optimizer-energy.brief.md": "ed3f687e8a8ba064d8b5488f56a20bccb0fd992f70cbbe7d683f84fbf15eb51b"
+  },
+  "finite_replay_sha256": {
+    "coordination/drafts/round-308-damped-bulk-replay/replay.json": "608bda974ec007c53ec126f2e8fa16328d155ecf0a873a985b49143feed01a32",
+    "coordination/drafts/round-308-damped-bulk-replay/check.py": "9fb3c8989d75908a69179ee0eaa057e4e50f19664247197bec226aba6a1dbb47",
+    "coordination/drafts/round-308-damped-bulk-replay/interval.jsonl": "1eda603aa4fe5846011cfb054f235279843f735553f6821795f6ac2700952d2f"
+  },
+  "post_dispatch_evidence_scope": {
+    "static_sector_candidate": {
+      "path": "coordination/drafts/round-308-post-dispatch-static-sector-screen.md",
+      "sha256": "4cb55d78c035ed88766c1064db97afe71c39197614ba1e44e3af11bd3a9917bc"
+    },
+    "scope": "Unreviewed candidate in the prime long-width budget."
+  }
+}

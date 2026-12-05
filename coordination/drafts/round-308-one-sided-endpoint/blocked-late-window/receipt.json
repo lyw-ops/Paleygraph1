@@ -1,0 +1,49 @@
+{
+  "verified_at_utc": "2026-12-05T05:21:20.018448+00:00",
+  "coordinator_chat": "01a24477-3f72-7151-9951-11ef2fc236ae",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "coordination/drafts/round-308-one-sided-endpoint/blocked-late-window/check.py",
+    "square:17",
+    "prime:173",
+    "square:31",
+    "prime:1009",
+    "square:103",
+    "prime:10009",
+    "square:317",
+    "prime:100049"
+  ],
+  "received_file_sha256": {
+    "block-test.md": "c162b189092154ff8afe4db3d49a173541605ffb08f6c896b6744d197f498485",
+    "check.py": "d6e21f0982d5f2bb52da5845013cba79d786402166c318bc50603b2a7c5d64e2",
+    "check.jsonl": "311d4464294dd36fb4cdef455eeece8d3ec1bd4d353455fc1c55a179568ce7d3"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "rows": 8,
+  "nonempty_masks": 7,
+  "gamma_for_nonempty_masks": [
+    1,
+    2
+  ],
+  "max_binary64_identity_residual": 2.7144952952085077e-13,
+  "stdout_matches_received_bytes": true,
+  "pipeline_exit_code": 0,
+  "scope": "Binary64 checks of the blockwise exterior identity with original credit. Nonempty masks exercise gamma=1 and 2 and the finite tail length is ell=a."
+}

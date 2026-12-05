@@ -1,0 +1,246 @@
+{
+  "round": 297,
+  "candidate_id": "cand:delayed-window-negative-tail",
+  "coordinator_chat": "01a23801-5b4c-7510-9556-8f59aa0a1075",
+  "coordinator": {
+    "path": "coordination/round-296.json",
+    "sha256": "e4edc7a5ba0dd02b277895f41d04383ca07f3cbbf0d6be4e335b9c0fc187d382"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-296.md",
+    "sha256": "e7036b6fe94e1e03c52e3b99df89b091cbad726d4b20c9a2efb328570f0af824"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-297-before.json",
+    "sha256": "f81923b6831b7e0f282f1f9d95ad044e7ab1dcb9fde2754ce5e59053d2572ae0"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-297-dependency-assessment.json",
+    "sha256": "68c524da3acf58e59f4f786f39b172b07915a84da894e38020cc349727e0a78b"
+  },
+  "dispatch_status": "one study and two-stage audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu",
+  "calls": {
+    "independent-affine-coset-review": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-297/independent-affine-coset-review.md",
+        "sha256": "3aa65532924d1da33d686fc821bebd68e8fdf46c1657196bc02888ca877d989e"
+      },
+      "brief": {
+        "path": "coordination/missions/round-297/independent-affine-coset-review.brief.md",
+        "sha256": "64f991e90ead483849f4f2e6f04e3d73f051edfa45e3e2fcafb147b44814fdff"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/independent-affine-coset-review.prompt.md",
+        "sha256": "bb7f70b39d740207583373ac4499d91ed194ea1a6e876c0ed2a48fbed25980f1"
+      },
+      "report": "research/gpt-independent-affine-coset-review-297.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796397701.4034681,
+      "pid": 23547,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/independent-affine-coset-review.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/independent-affine-coset-review.exit",
+      "session_id": "01a241a5-997c-78e1-ad51-836ff8650d76",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/04/rollout-2026-12-04T23-21-42-01a241a5-997c-78e1-ad51-836ff8650d76.jsonl",
+      "started_utc_epoch": 1796397702.825,
+      "started_utc": "2026-12-04T15:21:42.825Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 42.5,
+          "Codex weekly": 35.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T15:29:54.585Z",
+      "report_sha256": "36d432a3ee82375f2d51771acc936c3d3b3eafc29d6ecaa0bb43dd40b5077548"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a241a5-997c-78e1-ad51-836ff8650d76",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796397702.825,
+      "requested_utc_epoch": 1796397701.4034681,
+      "call_id": "independent-affine-coset-review"
+    }
+  ],
+  "review_subjects": [
+    {
+      "path": "coordination/drafts/round-296-affine-overlap-progression-gap.md",
+      "sha256": "9aec58ecc12b1c6e5b16c2d400376c595507df247602be91df343b8b4a6083bb"
+    },
+    {
+      "path": "coordination/drafts/round-296-affine-overlap-progression-gap-check.py",
+      "sha256": "59e460b1a95870ffd38b82622f9766a4990e75c36df166fa4f8a4309635a3917"
+    },
+    {
+      "path": "coordination/drafts/round-296-ordinary-side-single-coset-gap.md",
+      "sha256": "ea59c928e1c281dc7d9daa1dfab2c65cef812167b9e2c801a3d8d06cf09e17fd"
+    },
+    {
+      "path": "coordination/drafts/round-296-ordinary-side-single-coset-gap-check.py",
+      "sha256": "d300886e05be281f9927ed99c312bb673222444c64704c821bde8c5684b85f5d"
+    }
+  ],
+  "audit_prepared": {
+    "audit-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-driver.py",
+      "sha256": "2ab5a968618974c3cfae3804a5881cc6da20e2b6d959a3e6b53a8f825a77cbdf"
+    },
+    "prepare-audit.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/prepare-audit.py",
+      "sha256": "19378c6a4eb573c6e04ea54de10b4feecfb16ca48eb24be50b462bedf28a3de7"
+    },
+    "accept.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/accept.py",
+      "sha256": "00c37e62eba8028f42e580bd95a428cc26113ecae7ff256d262e54d91370f59e"
+    },
+    "study-driver.py": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/study-driver.py",
+      "sha256": "02803ffa5cbef830da39bf974a44845486f5ce16f686b836bf85632080fcb1d1"
+    }
+  },
+  "optional_unreviewed_inputs": [
+    {
+      "path": "coordination/drafts/round-296-common-sender-price-contrast.md",
+      "sha256": "cb846b86c601fdab02da1d497b8069436180ca93a09b55195fd846a4ba3b5abf"
+    },
+    {
+      "path": "coordination/drafts/round-296-critical-parallel-coset-phase-gap.md",
+      "sha256": "42808fa6775d050e397b92590dadd088c4906bad7a97bd309dc3ee745cd0a919"
+    },
+    {
+      "path": "coordination/drafts/round-296-mixed-coset-terminal-exterior-return.md",
+      "sha256": "97a4bdda4110e9990a0c225817624c5ce3c7387a4960c8b96cc4d73f817ff837"
+    },
+    {
+      "path": "coordination/drafts/round-296-price-weighted-receiver-first-norm.md",
+      "sha256": "23b5098d06adef6602744a223ca595abfe5c6f6dd94b4cc51dc9dac075dc4cfd"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control-check.py",
+      "sha256": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control.jsonl",
+      "sha256": "c7a60cdf78d2071002fe9ae9d01687194e02eaf9e300382e3e06690903976dde"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control.md",
+      "sha256": "8401e4b04d63a90527679da8ad3f7670b75ff337f6b4ef3abfdc231cff10c669"
+    },
+    {
+      "path": "python/square_control.py",
+      "sha256": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122"
+    },
+    {
+      "path": "research/paley-218-audit-recompute.py",
+      "sha256": "1b00759dbddca46bfd5573b2d4180d8406c1db9a4d3cc3b7f288becd188c0980"
+    },
+    {
+      "path": "research/paley-219-mass-trajectory-run.py",
+      "sha256": "b0fef42e07ad4cd4044af5752bc3dc04ba0df05315fa1d56140835133e8d908c"
+    }
+  ],
+  "supplement_scope": "Ten pinned dependencies for replay and documentary checks. Inclusion alone confers no mathematical acceptance.",
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-frozen.json",
+      "sha256": "8d45d36efd13460fc4895439ea84dc40238309ca7751d5deeab7cbcf0c1a9ae7",
+      "count": 594,
+      "archived_list": {
+        "path": "coordination/drafts/round-297-audit-frozen-inputs.json",
+        "sha256": "8d45d36efd13460fc4895439ea84dc40238309ca7751d5deeab7cbcf0c1a9ae7"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 26105,
+      "requested_utc_epoch": 1796399011.338016,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-blind.prompt",
+        "sha256": "2e7ed3ddab15be5d4c0035fa27d2cecb771fb92d650dd1a54ec300f9c92762ed"
+      },
+      "session_id": "01a241b9-9663-7190-bfc9-e630de0af86a",
+      "exit_code": 0,
+      "events_sha256": "86953f83d82bbc444bf954d8c66eba10c97ad2fb118a0c9202c3f88b42d50273",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/04/rollout-2026-12-04T23-43-31-01a241b9-9663-7190-bfc9-e630de0af86a.jsonl",
+      "turn_id": "01a241b9-9b34-7a30-b177-24b414f5797e",
+      "started_utc": "2026-12-04T15:43:32.673Z",
+      "completed_utc": "2026-12-04T15:43:49.744Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-297-blind-assessment.md",
+        "sha256": "6beee577ab9f30c55601fe2ea9404934a08314f6c09f5b9df0fc7d3afa138a2a"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 26240,
+      "requested_utc_epoch": 1796399035.553198,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r297._9shbwiu/audit-math.prompt",
+        "sha256": "075034d36e7a909e1d05d653c2eff4d0da0ceceee42f45bef7ae07fca20b27bf"
+      },
+      "session_id": "01a241b9-9663-7190-bfc9-e630de0af86a",
+      "exit_code": 0,
+      "events_sha256": "978edf53744f469d72d3c12d085208f25bdbff6d634ab87bf410fab02ed293e7",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/04/rollout-2026-12-04T23-43-31-01a241b9-9663-7190-bfc9-e630de0af86a.jsonl",
+      "turn_id": "01a241b9-fa67-7cc2-90d7-61760b2d5796",
+      "started_utc": "2026-12-04T15:43:57.040Z",
+      "completed_utc": "2026-12-04T15:54:08.787Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-297.md",
+        "sha256": "9fd501c77c2127471b4584b9d91abf3948118c4d7fed266464c9e050d5609c9d"
+      }
+    }
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-297-after.json",
+    "sha256": "d51e22beda13587e0d8f1fb975a854126ec4567e662a45f4c247b559eacaf954"
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-297-closeout-assessment.json",
+    "sha256": "05e5d9e27ef5dc6c6a0d30759503635faa4cd840da74d204367e8e866b362199"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "coordination/drafts/round-296-affine-overlap-progression-gap.md",
+      "sha256": "9aec58ecc12b1c6e5b16c2d400376c595507df247602be91df343b8b4a6083bb"
+    },
+    {
+      "path": "coordination/drafts/round-296-affine-overlap-progression-gap-check.py",
+      "sha256": "59e460b1a95870ffd38b82622f9766a4990e75c36df166fa4f8a4309635a3917"
+    },
+    {
+      "path": "coordination/drafts/round-296-ordinary-side-single-coset-gap.md",
+      "sha256": "ea59c928e1c281dc7d9daa1dfab2c65cef812167b9e2c801a3d8d06cf09e17fd"
+    },
+    {
+      "path": "coordination/drafts/round-296-ordinary-side-single-coset-gap-check.py",
+      "sha256": "d300886e05be281f9927ed99c312bb673222444c64704c821bde8c5684b85f5d"
+    },
+    {
+      "path": "research/paley-297-independent-affine-coset-review-receiver.py",
+      "sha256": "c386453f8ff6086b7acef27c8a8b1843f7a19d623a92c351d199ec3299547a6f"
+    }
+  ]
+}

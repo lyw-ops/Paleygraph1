@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "round": 308,
+  "record_status": "ready",
+  "prepared_by": "Registered generation 48 Codex coordinator 01a243c5-03df-77f1-ba49-991b90c23cb7, post-audit scoped agent assessment",
+  "sources": {
+    "baseline": {
+      "path": "research/round-307-acceptance.json",
+      "sha256": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab"
+    },
+    "current": {
+      "path": "research/round-308-acceptance.json",
+      "sha256": "10eff5b9bd7d62821b1dc1961f502319f0239df701b45fed3aa13a7d74ff4aff"
+    }
+  },
+  "changes": [
+    {
+      "id": "r308-direct-prefix",
+      "route": "Actual optimizer squared-norm transfer to cand:delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "R306 used a conditional strict-to-soft gap at a prescribed shorter width; R307 used hard competitors.",
+      "after": "For integer h>=b, the actual two soft-dual off-root squared counting norms uniformly control the original inclusive cold prefix, up to an absolute constant. A choice of h in [b,4T^2] with the two norms o(sqrt(T)) on all genuine primes suffices for the original credited tail.",
+      "remaining": "For the next actual genuine-prime arithmetic study use the single fixed width h=b=4T, t=1/(2b). Seek the off-root squared counting norms of the two actual duals summing to o(sqrt(T)) along every genuine p=1 mod 4. Preserve the ordinary sign, genuine endpoints, fixed thresholds and original credit. The R308 post-dispatch width reassessment records the comparison with all larger h; h=4T^2 stays a square diagnostic.",
+      "evidence": [
+        {
+          "path": "research/round-307-acceptance.json",
+          "sha256": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab"
+        },
+        {
+          "path": "research/round-308-acceptance.json",
+          "sha256": "10eff5b9bd7d62821b1dc1961f502319f0239df701b45fed3aa13a7d74ff4aff"
+        },
+        {
+          "path": "research/gpt-review-direct-optimizer-energy-308.md",
+          "sha256": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f"
+        }
+      ]
+    },
+    {
+      "id": "r308-square-localized-product",
+      "route": "Genuine-square lower bound for the actual negative damped dual",
+      "effect": "new_obstruction",
+      "before": "Earlier square bounds covered hard-gap and cycle or moment quantities on other scales.",
+      "after": "For all sufficiently large genuine squares of odd prime powers and all integers b<=h<=4T^2, the fourth power of one plus the bulk squared norm times one plus its comb squared norm is at least c h^2/r. The single-side fifth-root bound reaches sqrt(T) at h=4T^2 and n^(1/30) at h=b.",
+      "remaining": "This obstructs a field-uniform norm hypothesis at h=4T^2. The original square orbit lower bound and the actual true-prime estimate remain open.",
+      "evidence": [
+        {
+          "path": "research/round-307-acceptance.json",
+          "sha256": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab"
+        },
+        {
+          "path": "research/round-308-acceptance.json",
+          "sha256": "10eff5b9bd7d62821b1dc1961f502319f0239df701b45fed3aa13a7d74ff4aff"
+        },
+        {
+          "path": "research/gpt-review-direct-optimizer-energy-308.md",
+          "sha256": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f"
+        }
+      ]
+    },
+    {
+      "id": "r306-remaining-main-bounds",
+      "route": "Original R306, R298, R303, R302, R287 (7) and ordinary theta",
+      "effect": "unchanged",
+      "before": "Prime tests and original estimates remained open.",
+      "after": "The new direct implication and its square control establish no required uniform true-prime upper bound.",
+      "remaining": "Keep R306 prescribed width, R298 full-field scope, R303 original log width, both R302 prime estimates and implication, and R287 (7) with both crossings, signed quotient, complete price, exceptions, and prime-before-M order.",
+      "evidence": [
+        {
+          "path": "research/round-307-acceptance.json",
+          "sha256": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab"
+        },
+        {
+          "path": "research/round-308-acceptance.json",
+          "sha256": "10eff5b9bd7d62821b1dc1961f502319f0239df701b45fed3aa13a7d74ff4aff"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The next genuine-prime arithmetic study is fixed at h=b=4T. Hold dispatch pending a distinct arithmetic mechanism. The wider square control and stronger post-dispatch static-sector criterion do not add a second prime mission.",
+  "next_calls": []
+}

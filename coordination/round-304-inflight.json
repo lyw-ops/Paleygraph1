@@ -1,0 +1,123 @@
+{
+  "round": 304,
+  "coordinator_chat": "01a24366-4cd6-7633-97d8-ebd440b72c74",
+  "coordinator": {
+    "path": "coordination/round-303.json",
+    "sha256": "6a91f34ae49f4704c8a0418ea86fa18dba18ce4ddf7208a9145acf46da8fc8b5"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-303-hold-before-quartic-weight-review.json",
+    "sha256": "1d2b83d245f4372a2e982129cd98edc23fe9dc654658b9cedf6c302ffa486009"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-303.md",
+    "sha256": "c4708cf97b82fc6b3556a0ddef002d24994ddde25dd76af73530937e5556e91e"
+  },
+  "pending_attachment": {
+    "path": "coordination/drafts/round-304-quartic-displacement-candidate.md",
+    "sha256": "d8dc82723e1d14cdfa0aac6ebf62e86a6e8a83cebf9c3d2f71a29f53a861fa53"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-304-before.json",
+    "sha256": "06d7e1f5b777c21413d8d6d50f899f3ededc4406b3813505064b730421797b53"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-304-dependency-assessment.json",
+    "sha256": "697f55c7b203e1b567b8a7f74d6648482bdb9bb8bd1aeffc29ddbb47b8ccd50c"
+  },
+  "dispatch_status": "Scoped independent review terminal; frozen artifacts, both replays and shared dependency closeout recorded.",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_",
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/study-driver.py",
+    "sha256": "2942168400a3d768081b798a895cd91ff3fbb00b9924b5e745e0b364d16d91e7"
+  },
+  "lanes": [
+    {
+      "session_id": "01a24369-38e3-7dd3-89a8-77dd5adebaad",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796427300.531,
+      "requested_utc_epoch": 1796427298.655853,
+      "call_id": "review-quartic-displacement-weight"
+    }
+  ],
+  "calls": {
+    "review-quartic-displacement-weight": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/isolate",
+      "report": "research/gpt-review-quartic-displacement-weight-304.md",
+      "optional_checker": "research/paley-304-quartic-displacement-weight-check.py",
+      "mission": {
+        "path": "coordination/missions/round-304/review-quartic-displacement-weight.md",
+        "sha256": "2070bc552a9a39517be5f049590ddd70fa3ca0d7f1474a66ee7be91587e5e250"
+      },
+      "brief": {
+        "path": "coordination/missions/round-304/review-quartic-displacement-weight.brief.md",
+        "sha256": "5748a5ef1904da67345daedfb1306219c74d342c53d4e7209232a8704ed49a84"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/review-quartic-displacement-weight.prompt.md",
+        "sha256": "752d72b678eaac82fb4f49f808ab2079168b6ac5d465aaf92d30ee52aadcfbc1"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/inputs.json",
+        "sha256": "0828602cb7c7e4be34a7524d5afee08276d1cf7c7b1b202722a2e4417c116c3a"
+      },
+      "requested_utc_epoch": 1796427298.655853,
+      "pid": 89649,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/review-quartic-displacement-weight.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r304-review.vyuyx58_/review-quartic-displacement-weight.exit",
+      "session_id": "01a24369-38e3-7dd3-89a8-77dd5adebaad",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T07-34-59-01a24369-38e3-7dd3-89a8-77dd5adebaad.jsonl",
+      "started_utc_epoch": 1796427300.531,
+      "started_utc": "2026-12-04T23:35:00.531Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 18.2,
+          "Codex weekly": 57.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T23:40:52.970Z",
+      "report_sha256": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977"
+    }
+  },
+  "frozen_inputs_archived": {
+    "path": "coordination/drafts/round-304-review-frozen-inputs.json",
+    "sha256": "619e515adf95bb9ceab2fde6d01971eb56cf4a21c94de7a6c79cf74f687636e2"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-303-r304-review-dispatch-version.json",
+    "sha256": "6a91f34ae49f4704c8a0418ea86fa18dba18ce4ddf7208a9145acf46da8fc8b5"
+  },
+  "review_artifacts": [
+    {
+      "path": "research/gpt-review-quartic-displacement-weight-304.md",
+      "sha256": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977"
+    },
+    {
+      "path": "research/paley-304-quartic-displacement-weight-check.py",
+      "sha256": "9c28839b0e80b79e32cc8e42ba64e403b336e0f05a473fa7f79d9c7099dadf59"
+    }
+  ],
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-304-after.json",
+    "sha256": "90b377e5af27559d132f6a77c67b2a8df10f8cbe3b936bbe8f51def2b9163920"
+  },
+  "replays": [
+    {
+      "path": "coordination/drafts/round-304-coordinator-replay.txt",
+      "sha256": "2bc04ef8a3d3cd05c57a983afde920d8dfca2fa8b9da246e03bb401a4ba99252"
+    },
+    {
+      "path": "coordination/drafts/round-304-independent-replay.txt",
+      "sha256": "b29fc57c268077993d355178e8757f31e21caa8cfcb75d1791bea61ae8661b05"
+    }
+  ]
+}

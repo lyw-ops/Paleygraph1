@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-04T17:57:28.346101Z",
+  "prepared_by": "Registered generation 39 Codex coordinator 01a241d3-dd9e-7303-be4e-287df4e32948",
+  "coordinator": "coordination/round-300.json#next_calls",
+  "coordinator_sha256": "5b553cccda0dbbeefdff90ef362c5b4e4dd26ee0a0e17481c5efd2b0e9b0674b",
+  "call_ids": [
+    "prime-cold-marked-window"
+  ],
+  "routes": {
+    "r301/prime-cold-marked-window": {
+      "question": "For all primes p≡1 mod 4 in the genuine zero-start unit-mark cold midpoint orbit, is sup_{1≤m≤2T} Σ_{m≤t<2m} [(Kx_t)(0)−2μ_t]_+ bounded by an absolute constant?",
+      "scope": "Keep n=(p−1)/2, T=ceil(n^(1/3)), b=4T, every integer m, original K and j, φ_t(0)=sqrt(x_t(0)^2+4), off-mark |x_t|, μ_t=⟨j,φ_t⟩/2, true orbit and no qualification premise. Both signs give identical r_t and μ_t by even activation. Reproduce the four-way controls first. For the fixed tangent use z_i=sgn(x_(2m−1)(i)) off mark, z_0=x_(2m−1)(0)/φ_(2m−1)(0), plus 4/φ_(2m−1)(0), divided by √n. Its gap dominates the true gap by convexity. Seek a prime-specific relation between the fixed signed row, the genuine Jacobi column and the actual time-history, or identify where this stronger test loses useful information. Retain positive parts before summing and the full mark. A separate localizing proof is allowed only if it closes the original window bound.",
+      "remaining": "For all ordinary primes p≡1 mod 4 and all 1≤m≤2T, prove a uniform constant bound for the sum on [m,2m) of the positive part of the genuine marked-column excess r_t−2μ_t, or isolate the first unpaid estimate for the prime-specific weighted correlation."
+    }
+  },
+  "candidate_ids_by_call": {
+    "prime-cold-marked-window": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "The sole proposal approaches the persisted growing-energy branch through a dyadic positive marked-column estimate. R298 is terminal and supplies the original recurrence and kinetic identity. The new fixed-tangent upper test has a stronger statistic and a distinct time localization. R300 is terminal and its signed priced comparison concerns the qualifying hinge branch. No second research route is selected or active."
+}

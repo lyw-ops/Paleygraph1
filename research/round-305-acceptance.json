@@ -1,0 +1,180 @@
+{
+  "round": 305,
+  "accepted_at_utc": "2026-12-05T00:09:55.410544+00:00",
+  "acceptance_authority": "Scoped local agent assessment by the registered generation 46 Codex coordinator 01a24383-a017-7472-bf50-b8032d94cb12, closing the actual generation 45 dispatches. Separate independent Astra high reviews, checked terminal receipts, replay and dependency closeouts. This is not human acceptance or formal mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-304-acceptance.json",
+  "previous_sha256": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32",
+  "previous_coordinator_assessments": {
+    "square_review": {
+      "path": "coordination/drafts/round-304-r305-square-review-dispatch-version.json",
+      "sha256": "b5b4c622856798b61647ce5b891620a5a569ce2386c77143846f4ef36bb556bb"
+    },
+    "prime_diagnostic": {
+      "path": "coordination/drafts/round-304-r305-b2-prime-diagnostic-dispatch-version.json",
+      "sha256": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990"
+    }
+  },
+  "goal_status": "Scoped acceptance: genuine-square uniform prefix-product lower bound and its logarithmic-width lower corollary; genuine-prime actual selected inverse, conditional left-source criterion and six finite interval certificates.",
+  "target_status": "Open. R298 field-uniform signed finite deficit, R303 genuine-prime selected-response asymptotic, both R302 prime estimates, original R287 (7), and the ordinary prime Lovasz theta limit remain open.",
+  "proof_scope": [
+    "Square theorem: for all sufficiently large q=r^2 with r any odd prime power, n=(q-1)/2, T=ceil(n^(1/3)), b=4T, both genuine cold sides, true zero start, one unit soft mark, zero bulk floor and counting norm, there is an absolute c>0 such that (1+M_h)^4(1+E_h)>=c h^2/r for every integer 2<=h<=b. Here E_h=||x_h||^2 and M_h=max_{0<=t<=h} E_t. The two positive finite witnesses use the true endpoint; the moving Jacobi cap is controlled by the quantitative Katz two-twist moment (order m/r+4/(q-1)), applied with degree O(T^(1/4)), rather than by fixed-degree equidistribution.",
+    "At b=4T the product is bounded below at scale sqrt(T) and M_b is bounded below at scale T^(1/10). At the exact R303 width L=(1/2)log(2+T), h=ceil(T^(3/4)L), the square M_h and squared norm of the affine VI-selected R303 response on the true infinite Abel cone are bounded below at scale L^(2/5). Neither lower bound is a terminal critical-scale result or a prime result, and the latter is compatible with o(L^2).",
+    "The true finite two-witness inequality gives E_b at least 4b^2 G_b^2/(r-2+beta^2/2), with beta=(r-1)/sqrt(n), G_b as in the square audit and the mark angle reflected on the opposite side. Fixed mean separation from the subfield center, fixed positive rectangular angle variance, or S_b/b<=(3/sqrt(2)-2)/2 at all sufficiently large squares would yield E_b at least a positive constant times sqrt(T) on the corresponding family. No such separation is proved. If E_b=o(sqrt(T)) then mean-square angle locking holds and S_b/b tends to 3/sqrt(2)-2 with the original two endpoint corrections retained.",
+    "The square finite controls replay four binary64 rectangular rows and a 160-bit Arb/Acb actual 31^2 finite-orbit enclosure; a separate 192-bit Arb/Acb replay checks five fields 9^2,25^2,27^2,31^2,103^2, exact cap membership at three fixed thresholds and the finite signed budget. Those checks are not the source of uniformity.",
+    "Prime structure: for genuine p=1 mod 4, n=(p-1)/2, T=ceil(n^(1/3)), L=(1/2)log(2+T), h=ceil(T^(3/4)L)>=2, rho=1-1/h, kappa=(h+1)/(h-1). Use the actual infinite Abel bulk sign mask D (either permitted tie choice), either marked sign, the actual affine VI face I with the mark, within-face counting projection Q_I onto centered vectors, and A=kappa Id-Q_IKD, f=Q_IKe_0 on its range. Both physical sides follow by exact reflection. Define a=2/(h-1), W(u)=||1_[0,u^2](AA*) f||^2. The exact left-source inverse energy is the inverse-square Stieltjes integral, including endpoints. If W(u)<=C_p u^2 for every u in [a,ha], then ||v||^2<=C_p(1+2 log h). Even C_p=o(L) suffices for R303 M_h=o(L^2); no such growth estimate is established.",
+    "For h>2 the first half-open band [a,2a) has bounded inverse-square payment if and only if its total left-source mass is O(h^-2); include the final endpoint instead at h=2. The atom at a is the root diagonal of the nullspace projection for the Fourier restriction from actual selected marked-sign sites to frequencies with symbol different from the marked sign, including zero. The opposite-sign space contributes no root mass. An endpoint-only estimate would leave the near-endpoint modes unpaid.",
+    "Prime finite certificates only: p=149,1009,10193 at h=4,6,14 respectively, both marked signs, actual infinite masks and strict complementary faces of sizes 74,494,5028. The submitted 160-bit and independent 192-bit interval checks enclose the six selected inverse energies below .934 (independent strict slack >.00039529). Consequently all six W(u)/u^2 values are below .934 at every positive cutoff, without relying on an SVD. Individual singular values, mode counts, cluster/near-zero weights and sharper band/peak numbers are binary64 diagnostics."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The R303 true-prime left-source criterion remains unproved. For bounded first-band payment, bound its total O(h^-2) mass, including the exact marked root atom and all nearby modes, then control the higher shrinking cutoffs or their combined energy. The constant per-band criterion is sufficient, not necessary for the o(L^2) target. Rank or right-source weighting cannot substitute for this left-source estimate; R302 occupation and R267 Schur-pivot weights are different.",
+    "R298 still needs the field-uniform true signed finite deficit F_nu=O(sqrt(T)) at b=4T on both genuine sides, equivalently E_b=O(sqrt(T)) by the kinetic bound. R304 pays only the displacement-law replacement. An unconditional square critical terminal lower bound or an L^2 lower bound at the exact logarithmic width remains open.",
+    "Both R302 genuine-prime estimates with A=>B, original R287 (7) with both crossings, signed quotient, complete receiver price once, exceptional corrections and qualifying-prime-first limit at fixed M, and the ordinary Lovasz theta limit remain open."
+  ],
+  "main_ranked_closeout": [
+    "Admit the genuine-square prefix-product and logarithmic-width lower bounds at their exact scope, keeping the terminal critical-scale implication conditional.",
+    "Admit the prime left-source reduction and the six finite certificates; a subsequent prime proof attempt needs new arithmetic for the actual first-band mass or another demonstrably effective criterion for the same response, not an expanded finite screen or a duplicated estimate.",
+    "Hold new dispatch. Track the original R298, R303, R302, R287 and theta gaps without modifying historical acceptance bytes or admitting post-dispatch notes."
+  ],
+  "independent_review": [
+    {
+      "role": "Independent square-field proof and finite replay review",
+      "session_id": "01a2437a-890f-7b42-9ee3-eca83bab72cf",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "started_utc": "2026-12-04T23:53:55.258Z",
+      "completed_utc": "2026-12-04T23:59:33.495Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-square-prefix-energy-305.md",
+        "sha256": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0"
+      },
+      "receipt": {
+        "path": "coordination/round-305-inflight.json",
+        "sha256": "2b3597121d2999454dcbe58ba0128d2a3e0ed34f116c2c9814f30eeb56a95e92"
+      },
+      "checker": {
+        "path": "research/paley-305-square-prefix-energy-check.py",
+        "sha256": "b3873d7d7367961b1fec3037df8f55c74258e8b4c35075051580a963c52a79b3"
+      }
+    },
+    {
+      "role": "Independent genuine-prime structural and finite evidence review",
+      "session_id": "01a24381-f819-72a0-affa-14b8c2848efe",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "started_utc": "2026-12-05T00:02:02.697Z",
+      "completed_utc": "2026-12-05T00:07:08.352Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-independent-audit-prime-selected-source-305.md",
+        "sha256": "4c1a417bbcc4bff0bc31a7c1eeec658116ef334d3ebb2834cc0e0cde6daa2b45"
+      },
+      "receipt": {
+        "path": "coordination/drafts/round-305-b2-audit-inflight.json",
+        "sha256": "cfca45b54256ddf770fea9674a61b3a7a74beade6ed9bf09be2da7e2de8620e9"
+      },
+      "checker": {
+        "path": "research/paley-305-prime-selected-source-audit-check.py",
+        "sha256": "ed5a33ccfcd731520ba03f9500f666ea762d0052459e54ee89b7e6433f828325"
+      }
+    }
+  ],
+  "original_studies": [
+    {
+      "role": "Original genuine-prime diagnostic, not an independent review",
+      "session_id": "01a2437c-af37-7c32-8837-12c0c16c3fa1",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "started_utc": "2026-12-04T23:56:15.979Z",
+      "completed_utc": "2026-12-05T00:00:46.719Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-prime-selected-source-diagnostic-305.md",
+        "sha256": "585194b8db5a70d2984bba252df26839e3363e347a9d3e27bb76863aad556315"
+      },
+      "receipt": {
+        "path": "coordination/round-305-b2-inflight.json",
+        "sha256": "b2f9518d0bda79bd86f300b6904415ec35039e538dcdf435a24112571efa8170"
+      },
+      "checker": {
+        "path": "research/paley-305-prime-selected-source-diagnostic-check.py",
+        "sha256": "dc10b85d6a90e47d1a9dbe9e1c9fed3fe444c260fffc7e6d5287a0f13ed92ae5"
+      }
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-review-square-prefix-energy-305.md": "cd6b040932a631888c6f0c294fa2bc72b0afd9d0af87dc4ee5ac1e17c6972ec0",
+    "research/paley-305-square-prefix-energy-check.py": "b3873d7d7367961b1fec3037df8f55c74258e8b4c35075051580a963c52a79b3",
+    "research/gpt-prime-selected-source-diagnostic-305.md": "585194b8db5a70d2984bba252df26839e3363e347a9d3e27bb76863aad556315",
+    "research/paley-305-prime-selected-source-diagnostic-check.py": "dc10b85d6a90e47d1a9dbe9e1c9fed3fe444c260fffc7e6d5287a0f13ed92ae5",
+    "research/gpt-independent-audit-prime-selected-source-305.md": "4c1a417bbcc4bff0bc31a7c1eeec658116ef334d3ebb2834cc0e0cde6daa2b45",
+    "research/paley-305-prime-selected-source-audit-check.py": "ed5a33ccfcd731520ba03f9500f666ea762d0052459e54ee89b7e6433f828325"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/drafts/round-305-frozen-inputs.json": "a6850406a970f50622209056c93568cfdd2a982d4ef1764c34987a3f4bddce6c",
+    "coordination/drafts/round-305-b2-frozen-inputs.json": "ac48251f890a0c5a98fa7d0bcf3f147ce3bb70e8b89d90c6190eec620952511b",
+    "coordination/drafts/round-305-b2-audit-frozen-inputs.json": "af7003c7d16018bec23227516ab19c777d9d37038d5a07bc12dd8ee412afccfe",
+    "coordination/missions/round-305/review-square-prefix-energy.md": "edcc9df2b00c1b244ba42fed0f325fc21b3bb4383ad68998677fc20306334988",
+    "coordination/missions/round-305/review-square-prefix-energy.brief.md": "50f2599759976ee68f445eaad8888df7dbc6bf2fbc69df46918846e1886ca151",
+    "coordination/drafts/round-304-r305-square-review-dispatch-version.json": "b5b4c622856798b61647ce5b891620a5a569ce2386c77143846f4ef36bb556bb",
+    "coordination/checkpoints/round-304.md": "8e3891e17da3df5f075de75f1f88d8544e57d94dafb5baf0dba9c9863305300e",
+    "coordination/drafts/round-305-square-prefix-energy-candidate.md": "a406e25c23a50c97bc0d2f09861e197f36830a1ff50a709383af55ae0efb8133",
+    "coordination/drafts/round-304-square-finite-mark-angle.md": "e691d96604269ad27d1a4838650aa75758031820f19e4a29b5cfde6c8f4ee8b2",
+    "coordination/drafts/round-304-square-finite-mark-angle-replay.py": "4c4d34bc0a4ac5b5f7f06f75e0abcef789a6230d51304956358fa6b9989a20da",
+    "coordination/drafts/round-304-square-abel-mark-angle.md": "861d3bf334ced1fc4f9599dc3599dd226ae98a917fea9be1f2531892a67b74e5",
+    "research/round-304-acceptance.json": "f90b6f11cfe228c3191f4f882e107a936d0d2d085bad35a72687c1cea1034b32",
+    "research/round-303-acceptance.json": "1f9aeb9c1b3c8878a92046983fe5cee491fa44455d31346b9d6e50430116fb41",
+    "research/round-302-acceptance.json": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c",
+    "research/round-298-acceptance.json": "3de016c50b0930beb512c29c051623a83819f27984c31d23312df1217f6d57c2",
+    "research/gpt-review-abel-sign-cone-303.md": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147",
+    "research/gpt-independent-audit-298.md": "0d60cef79270ae7bb3254a6c235f05fbecb1c17139e8f8218e2800a0ce7aea6b",
+    "research/gpt-independent-audit-302.md": "7dcae0b3c0b60298a717db9b8fe5f098768d88da51e1c27b70cd1b0e36365af0",
+    "research/native-claude-review-iteration-parity-197.md": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b",
+    "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+    "research/gpt-independent-audit-226.md": "87062ef61bfb47c6fd8874d44af4e97f57d0ed843340b484933116e7fd4ca4dc",
+    "research/gpt-review-quartic-displacement-weight-304.md": "803058054fd59d4ad7684fe5f748183a024bcea6854386a9071e2ad61e7a8977",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "coordination/missions/round-305-b2/prime-selected-source-diagnostic.md": "ccd275cc6e6c76c831eeda079d3fa794527d9ec10f39ea2d46f3331741be656f",
+    "coordination/missions/round-305-b2/prime-selected-source-diagnostic.brief.md": "a892f2f62e065e74a4eda960199460dae702cb2047aa3e0a0c97fdfb581fb31a",
+    "coordination/drafts/round-304-r305-b2-prime-diagnostic-dispatch-version.json": "0f30fe771456736ad07091b0f9812cdeb4a16e8a2b0f41fc52f1f17ad4668990",
+    "coordination/drafts/round-305-b2-prime-selected-source-diagnostic.md": "8460f7cf6736c031de95c9409493ea4c40430148dd49139729409e38ba637967",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "coordination/drafts/round-303-r302-abel-sign-cone-frozen.md": "24dc52aa43532b4b0c12c99f671ea17075c7621095cd1bd8acb9b9623654e9df",
+    "coordination/drafts/round-267-marked-root-observability.md": "64d0d79002ca18f71921e7dd4e2df97cf56a46360ac7ebf03e521f60aeae2c55",
+    "research/gpt-prime-selected-source-diagnostic-305.md": "585194b8db5a70d2984bba252df26839e3363e347a9d3e27bb76863aad556315",
+    "research/paley-305-prime-selected-source-diagnostic-check.py": "dc10b85d6a90e47d1a9dbe9e1c9fed3fe444c260fffc7e6d5287a0f13ed92ae5"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-305-inflight.json": "2b3597121d2999454dcbe58ba0128d2a3e0ed34f116c2c9814f30eeb56a95e92",
+    "coordination/round-305-b2-inflight.json": "b2f9518d0bda79bd86f300b6904415ec35039e538dcdf435a24112571efa8170",
+    "coordination/drafts/round-305-b2-audit-inflight.json": "cfca45b54256ddf770fea9674a61b3a7a74beade6ed9bf09be2da7e2de8620e9",
+    "coordination/shared-obligations/round-305-before.json": "be19c3a23206dfe562da92676759bf7c178bb9e6b3da53114b3b786f652240c6",
+    "coordination/shared-obligations/round-305-after.json": "d5f47807da85cb6cad74a826f57cc0332220459a92e43e56b5272ea7903ec5d6",
+    "coordination/shared-obligations/round-305-b2-before.json": "61e4d16deae452737f351dcb205301c55e9d62beda83af54c588c9fc973c62fb",
+    "coordination/shared-obligations/round-305-b2-after.json": "067556208980007407219da6a937ca8d85ab99346ef0508fbb06bc3145a067c8",
+    "coordination/drafts/round-305-dependency-assessment.json": "54dff24b810d66b470f4f1bd6e57a8081575dee3d4881d265520041d91d6792d",
+    "coordination/drafts/round-305-closeout-assessment.json": "726059797751f3750508b93ccea37ac8432d73bbc83abf72839761fb3bb934c8",
+    "coordination/drafts/round-305-b2-dependency-assessment.json": "9093a488e2c91dc610713c41e0ad9c291c63c018961f93796156123d43bbcecb",
+    "coordination/drafts/round-305-b2-closeout-assessment.json": "47a340a477fba157db16c8749eea64e5473342d402b23037d32229acfbeec534",
+    "coordination/drafts/round-305-b2-audit-trace-check.json": "cb3ea7db903f2af7be82ae71ffdb60f434f769b515234cf293d15e9de6272662"
+  },
+  "replay_sha256": {
+    "coordination/drafts/round-305-original-replay.txt": "1fa8a33d84d17ec8e7afc5515b3af8b2e94215daa179652ce57327830d05d707",
+    "coordination/drafts/round-305-independent-replay.txt": "be1bc95e96f112b4517e164f08ff443e98e8fd5ea1347f9e9ef61a0e4a84f9ac",
+    "coordination/drafts/round-305-b2-coordinator-replay.txt": "ca63fe0e18d1e71db97a16b993bb1c9d359d7fed8a5e33114979347d6e07c006",
+    "coordination/drafts/round-305-b2-independent-replay.txt": "9d1be5fde5bdd7169a892541b2c383189207210ba936f4d512961694dd338cf5"
+  },
+  "unaccepted_post_dispatch_notes": [
+    {
+      "path": "coordination/drafts/round-305-b2-centered-mark-after-dispatch.md",
+      "sha256": "b87ca10dfa5e81c7f49494c64adfc4a54db207e73d6e6b086cff58d0af35c76a"
+    },
+    {
+      "path": "coordination/drafts/round-305-b2-square-spectrum-after-dispatch.md",
+      "sha256": "93a33f7048d2222922d1f28170fc12f4a623a2f60a02aba3a7f02b1cf2179bc2"
+    }
+  ]
+}

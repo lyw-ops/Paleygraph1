@@ -1,0 +1,69 @@
+{
+  "round": 303,
+  "accepted_at_utc": "2026-12-04T22:36:47.071471+00:00",
+  "acceptance_authority": "Scoped local assessment by the registered generation 44 Codex coordinator 01a24329-a1cd-7e83-a0cc-fc52c039caeb. Fresh independent GPT Astra high manuscript review, terminal receipt and coordinator replay. This is agent review.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "previous": "research/round-302-acceptance.json",
+  "previous_sha256": "dce6ab36afa83579598621045e2e435f314e1e2f82aa2e0939586076e893a94c",
+  "previous_coordinator_assessment": {
+    "path": "coordination/drafts/round-302-r303-review-dispatch-version.json",
+    "sha256": "b20daff2fefbfb77a76b860c864ef43444230f6e6ddbafaba4589251be28c6de"
+  },
+  "goal_status": "Scoped review of a pending R302 manuscript section. Structural equivalence supported, logarithmic-window prime arithmetic open.",
+  "target_status": "Open. The selected-inverse estimate on genuine primes, the two R302 prime estimates, original R287 (7), and the ordinary prime Lovász theta limit remain open.",
+  "proof_scope": [
+    "For the true zero-start cold orbit, unit soft mark, zero bulk floor and counting norm on either side, integer h>=2, the actual infinite Abel average and projected fixed point obey the exterior-normal comparison and energy equivalence with the inclusive prefix maximum M_h. The result holds for either marked sign and any assignment at tied bulk signs.",
+    "The affine cone solution v has uniformly nondegenerate marked normalization, with the actual mean-zero projection. On I={0} union supp(v) its compressed inverse uses the within-support mean-zero projection and is selected by the signed complementary inequalities at the zero sites. The dormant signs and the mean removal are required by the VI.",
+    "At h=ceil(T^(3/4)L), L=0.5 log(2+T), through genuine primes, M_h=o(L^2) is equivalent to ||v||^2=o(L^2). This is a reformulation; no asymptotic estimate for the VI-selected response was obtained.",
+    "The square slow-window transfer inherits the fixed-positive-floor fixed-time input of R197. The independent R303 reviewer verified the deduction conditional on that input. The coordinator checked the scope and accepted hash of the R197 verdict, without rereviewing its underlying proof. The slow window uses L=o(sqrt(d)) for its diagonal time d(q), or fixed L>=1. For the original logarithmic square window the review supplies finite controls.",
+    "The unrestricted W comparison is conditional on eventual switching cost P_sw<=eta B_off for fixed 0<=eta<1/2 along the growing window. That premise remains open.",
+    "Finite evidence: 160-bit Arb/Acb outward enclosures for q=10193 and q=103^2, with both marked signs and exact physical side reflection; 32 exact rational F_9 KKT cases. The original local 192-bit trials were unavailable. The other four manuscript rows and the unrestricted W numerical ratios were outside the interval replay."
+  ],
+  "failed_paths_and_open_bounds": [
+    "A support-free contraction bound grows with h and does not deliver the needed uniform arithmetic estimate.",
+    "Existing intentional R302 A⇒B dependency persists. Both genuine-prime estimates, R301 prime marked-window budget, growing normalized energy, decision-scale hinge, R287 (7), and the ordinary theta limit remain open.",
+    "The field-uniform R298 signed temporal deficit still requires a bound on the signed block-mean square deficit, after the existing lag bound pays within-block variance. R298 was not dispatched."
+  ],
+  "main_ranked_closeout": [
+    "Admit the scoped cone equivalence and compressed-support formula with the stated normalization and complementarity. Retain the original R302 acceptance bytes and hash.",
+    "Hold new dispatch until a distinct arithmetic mechanism for the genuine-prime VI-selected response or the field-uniform signed R298 deficit is identified.",
+    "Keep the square slow-window inherited input, finite outward checks and unrestricted switching premise at their recorded scope."
+  ],
+  "independent_review": [
+    {
+      "session_id": "01a2432b-dcb8-7fc0-b098-7a6f926878d5",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "started_utc": "2026-12-04T22:27:59.575Z",
+      "completed_utc": "2026-12-04T22:34:22.129Z",
+      "exit_code": 0,
+      "report": {
+        "path": "research/gpt-review-abel-sign-cone-303.md",
+        "sha256": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147"
+      },
+      "receipt": {
+        "path": "coordination/round-303-inflight.json",
+        "sha256": "5358f4f5542546c81619627d45b6a7cbf11ecc3cf8ba25b9bd5cb0c0b49fc992"
+      }
+    }
+  ],
+  "proof_and_code_sha256": {
+    "research/gpt-review-abel-sign-cone-303.md": "b1afb3ae6ed157a7fa7fa4291ce8380de1ea3ae05dc8f0a7fc60fe9606c2f147",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6"
+  },
+  "frozen_review_inputs_sha256": {
+    "coordination/drafts/round-303-r302-abel-sign-cone-frozen.md": "24dc52aa43532b4b0c12c99f671ea17075c7621095cd1bd8acb9b9623654e9df",
+    "coordination/drafts/round-303-review-frozen-inputs.json": "d0668dd8199379b2d544bd0ec5c6b2701a58da63617ea1f94cd7e5a0d1ef78ae",
+    "coordination/drafts/round-302-r303-review-dispatch-version.json": "b20daff2fefbfb77a76b860c864ef43444230f6e6ddbafaba4589251be28c6de",
+    "coordination/shared-obligations/round-303-before.json": "09d6d34c15c8fc573f8a697badfb23af04e154d9d9a2fde2146e1fb94130f2a7",
+    "coordination/shared-obligations/round-303-after.json": "305bb9953a7abefd2cb0f1b8209f6bd1d75017027bcdd234530ba61951e166a3",
+    "coordination/drafts/round-303-dependency-assessment.json": "356934bf29d8d9b7359fc3c8f5b44f1a7f04f030563a79f165683a14ba8afa3a",
+    "coordination/missions/round-303/review-abel-sign-cone.md": "cc1f6063eaa3d02df0cad443accb1b7e4aad160b3c58512d92d8db41ff41e232",
+    "coordination/missions/round-303/review-abel-sign-cone.brief.md": "4834add05cb62737a11cea1bf360a235fad37068db18d83de794ff24d90b7e0c",
+    "research/native-claude-review-iteration-parity-197.md": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b",
+    "research/round-197-acceptance.json": "84ac69604f9e8b4492984b5e1b301b75d3f591142bbbe6dcbb19c7c2331915c8"
+  },
+  "replay_sha256": {
+    "coordination/drafts/round-303-coordinator-replay.txt": "675bf4cb9e7ecbe4342b7e4ec0d142c49660fc17c856e875b087d2dfd4854ed6"
+  }
+}

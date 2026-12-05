@@ -1,0 +1,11 @@
+**R299 uses the same physical receiver probe as R297. Its centered quarter-gap is a different estimate on that probe.** Both use the actual weighted restriction \(f=\mathbf1_DU\), with its unequal receiver depths. R299 retains the endpoint-energy, hinge, and no-interior-positive-visit conditions, and asks for a bound on every restriction with \(\|f\|\ge c_1N\). It assumes no affine or single-coset structure on \(D\). In R297’s notation, the proposed bound is exactly
+\[
+\Delta(f)\ \ge\ \bigl(\tfrac14+j(f)\bigr)\|f\|^2.
+\]
+Subtracting the constant-mode mass \(j(f)\) matters. R297’s ordinary-side structural bounds give no such quarter-gap on a general qualified restriction.
+
+**The new evidence is finite.** The reported full-set replays distinguish the three ordinary primes from the three reversed squares. The reported exact matrix bound at \(p=10009\) goes further by covering every nonzero subset of that particular receiver. At \(103^2\), the reversed-side full receiver fails the quarter-gap. That failure rules out a field-and-side-uniform claim covering that order. Neither finite result decides the eventual ordinary-prime proposition, and qualification on a cofinal set of primes remains open.
+
+**The signed first gate remains unpaid.** R297 shows that a structured restriction can *require* signed exterior work of order \(N^2\). Excluding it by that argument takes an independent upper bound on the same work. R299 encounters the same unresolved need to control signed cancellation on the actual weighted masks. The packet does not establish that its centered inequality is equivalent to the earlier exterior or phase estimate, or that proving the quarter-gap would pay any fixed fraction of R287 (7).
+
+Independent review should reconstruct the qualified receivers and weights, check the side signs and constant-mode subtraction, reproduce the finite replays, and verify the exact all-subsets matrix inequality at \(10009\) and the failing full-set inequality at \(103^2\). An eventual claim would additionally need a uniform argument over qualifying primes and depth-qualified masks. Any claimed payment of R287 (7) would need a separate quantitative implication. This assessment uses the embedded excerpts alone.

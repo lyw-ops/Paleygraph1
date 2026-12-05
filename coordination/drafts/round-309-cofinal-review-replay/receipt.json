@@ -1,0 +1,42 @@
+{
+  "verified_at_utc": "2026-12-05T05:55:22.101409+00:00",
+  "coordinator_chat": "01a244b2-b911-7420-b0f4-f03150fb30ba",
+  "audit_chat": "01a244be-5c8f-7593-84ed-5a7e95cd53b0",
+  "audit_report": {
+    "path": "research/gpt-review-cofinal-reflection-budgets-309.md",
+    "sha256": "11ccee224bb63ddb2fe4353902342f4b3dbe33c1129e19eac941a83789e1f8fd"
+  },
+  "frozen_inputs_rehashed": 10,
+  "cli_first_outline_write": "item_4",
+  "cli_first_candidate_read": "item_5",
+  "cli_terminal": "turn.completed",
+  "cli_exit": 0,
+  "command": [
+    "/Users/lyuyuwei/Paley/.venv/bin/python",
+    "-B",
+    "coordination/drafts/round-308-one-sided-endpoint/cofinal-reflection/quotient.py",
+    "64",
+    "256",
+    "1024",
+    "4096",
+    "16384",
+    "65536"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "exit_code": 0,
+  "rows": 6,
+  "archived_stdout": {
+    "path": "coordination/drafts/round-309-cofinal-review-replay/quotient-review.jsonl",
+    "sha256": "9744c4f5b45eb3f3299748003d0404c766723b4f8ce4b58550ee791f5b86071c"
+  },
+  "candidate_stdout": {
+    "path": "coordination/drafts/round-308-one-sided-endpoint/cofinal-reflection/quotient-4m.jsonl",
+    "sha256": "9744c4f5b45eb3f3299748003d0404c766723b4f8ce4b58550ee791f5b86071c"
+  },
+  "matches_auditor_and_candidate_stdout_bytes": true,
+  "scope": "The five-dimensional binary64 quotient only. The full model and uniform cofinal limit are established within the analytic scope of the independent audit."
+}

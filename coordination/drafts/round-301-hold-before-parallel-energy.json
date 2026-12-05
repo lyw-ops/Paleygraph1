@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "round": 301,
+  "record_status": "ready",
+  "prepared_by": "Registered generation 40 Codex coordinator 01a24237-a9aa-7063-ac15-8fb36c410ee9, scoped agent assessment with independent mathematical review",
+  "sources": {
+    "baseline": {
+      "path": "research/round-300-acceptance.json",
+      "sha256": "f3caa42ba6b1506b09a9246bc15783cd5437fe316053646f3362294dce57215c"
+    },
+    "current": {
+      "path": "research/round-301-acceptance.json",
+      "sha256": "05c53ece3b2f012d60b5ffbe5617f639eee272c4bae6405c780799881bde7e36"
+    }
+  },
+  "changes": [
+    {
+      "id": "prime-cold-marked-window",
+      "route": "Prime cold terminal energy via positive marked-column windows",
+      "effect": "reformulated",
+      "before": "R298 gives a linear energy bound. R301 sought an absolute bound on A_m=Σ_{m≤t<2m}[r_t−2μ_t]_+ at every window of the genuine zero-start cold orbit.",
+      "after": "On the actual positive-time mask D, the exact signed split reduces A_m=O(1) to C_D+L_D^bulk≥(1−a_0)H(0)−O(1), with the uniform and marked tangent errors O(T^(−1/2)). A uniform A_m bound would yield E_4T=O(log(2+T)) and hinge norm o(T^(1/4)). These implications are conditional and the reduction is equivalent at bounded additive accuracy.",
+      "remaining": "Prove the signed lower bound with one absolute constant for all primes p≡1 mod 4 and every integer 1≤m≤2T, with n=(p−1)/2, T=ceil(n^(1/3)), the soft unit mark, true D, actual endpoint at 2m−1, and full geometric prefix. No qualification premise. Side symmetry concerns these cold statistics.",
+      "evidence": [
+        {
+          "path": "research/native-claude-prime-cold-marked-window-301.md",
+          "sha256": "a11ed8fb32ef4d9b1b3ea9fae10e569127454c2d275232079e9f68f0782e9ba8"
+        },
+        {
+          "path": "research/gpt-independent-audit-301.md",
+          "sha256": "8386dac2ca6a3722f1670bdfd6b3d84cbff3dc3f8b718fa651325e30c2c2c0f0"
+        }
+      ]
+    },
+    {
+      "id": "prime-fixed-tangent-mask",
+      "route": "Fixed endpoint tangent as a sufficient comparison",
+      "effect": "new_obstruction",
+      "before": "The fixed supporting tangent gives B_m≥A_m. The pre-dispatch finite screen left interior windows of the largest pair untested.",
+      "after": "In the exact p=10009 orbit the true mask on [12,24) is empty, with A_12=0, while 0.05733092<B_12<0.05733094. The six binary64 replays put the largest tested prime tangent maximum near 0.48076436 at m=5. Endpoint equality does not identify the masks.",
+      "remaining": "A uniform B_m bound would still suffice, using its own mask and full history. The demonstrated mask discrepancy applies to the exact first prime and does not refute the stronger uniform bound.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-301.md",
+          "sha256": "8386dac2ca6a3722f1670bdfd6b3d84cbff3dc3f8b718fa651325e30c2c2c0f0"
+        },
+        {
+          "path": "research/native-claude-prime-cold-marked-window-301.md",
+          "sha256": "a11ed8fb32ef4d9b1b3ea9fae10e569127454c2d275232079e9f68f0782e9ba8"
+        }
+      ]
+    },
+    {
+      "id": "signed-priced-high-crossings",
+      "route": "Original R287 (7) and qualifying hinge",
+      "effect": "unchanged",
+      "before": "Cofinal qualifying ordinary-prime fibers and the original signed price comparison were open. R300 gives the fixed-proportion obstruction conditional on cofinality.",
+      "after": "The possible logarithmic energy conclusion would exclude the energy and hinge qualification on cofinal genuine primes. The uniform marked-window premise remains unpaid. The R300 conditional comparison still uses plus the hinge before the fractional subtraction.",
+      "remaining": "The qualifying fibers and original R287 (7) remain open. Keep both directed crossings, the signed quotient, complete P_M* once, exceptional-prime corrections, and the prime limit at fixed M first. The current single question remains the cold marked-window estimate.",
+      "evidence": [
+        {
+          "path": "research/round-300-acceptance.json",
+          "sha256": "f3caa42ba6b1506b09a9246bc15783cd5437fe316053646f3362294dce57215c"
+        },
+        {
+          "path": "research/gpt-independent-audit-301.md",
+          "sha256": "8386dac2ca6a3722f1670bdfd6b3d84cbff3dc3f8b718fa651325e30c2c2c0f0"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The exact reduction and finite interval obstruction are diagnostics under the convergence rules. The remaining signed lower bound is equivalent to the assigned prime-window question. Complete-character evaluation yields no independent lower bound, and the checked low-mode truncation and tangent-mask identification fail at their documented scopes. Hold until a concrete independent estimate for the true positive-time history passes the four-way screen.",
+  "next_calls": []
+}

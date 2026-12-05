@@ -1,0 +1,212 @@
+{
+  "round": 309,
+  "coordinator_chat": "01a244b2-b911-7420-b0f4-f03150fb30ba",
+  "dispatch_status": "closed: abstract scoped audit terminal success; prime lane interrupted, authored report recovered pending independent review; user pause on new dispatch",
+  "scratch_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2",
+  "launcher": {
+    "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/study-driver.py",
+    "sha256": "8d1714ed445605dc30a0ddd3fe20a2ea7da92b5554c21df8e0c95beb8cf24519"
+  },
+  "coordinator": {
+    "path": "coordination/round-308.json",
+    "sha256": "dd8ae87dfa095dadfafedff75bbd1f71d180bb79c9cd69e0da9f2320d8fc25e3"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-308.md",
+    "sha256": "0c71013c48cdf952277b955650653d71f2a1c486ccf34042080afa7c85c08c71"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-308-hold-before-r309-jacobi-reflection.json",
+    "sha256": "d266970ef468f1ee13f215a70f9b961af89ac5876f775484ec5cd3473cda1868"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-308-r309-jacobi-reflection-dispatch-version.json",
+    "sha256": "dd8ae87dfa095dadfafedff75bbd1f71d180bb79c9cd69e0da9f2320d8fc25e3"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-309-dependency-assessment.json",
+    "sha256": "b4cd8b657c354050509e4090d8b53734ab5afcadde156317fb3914ac19791c01"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-309-before.json",
+    "sha256": "27a808635083c6363fa88f8ab761105428af121788ca25d1fed900e74b28e3c2"
+  },
+  "pending_attachment": {
+    "path": "coordination/checkpoints/round-308-terminal-width-reassessment.md",
+    "sha256": "8bc96f81da59fbfc0a0d81528db789a59bc25fa57069d7fcd9ef383492288233"
+  },
+  "calls": {
+    "prime-jacobi-exterior-interface": {
+      "status": "interrupted; report recovered from verified rollout writes",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/prime-jacobi-exterior-interface",
+      "report": "research/gpt-prime-jacobi-exterior-interface-309.md",
+      "mission": {
+        "path": "coordination/missions/round-309/prime-jacobi-exterior-interface.md",
+        "sha256": "515bcf29e1c9332fc7743860144f019155185ccc435579309d4ef218a8a61251"
+      },
+      "brief": {
+        "path": "coordination/missions/round-309/prime-jacobi-exterior-interface.brief.md",
+        "sha256": "6fbce58889d9c156f0e33d80daf2706e4729f341266f16b1cb3e8f9b088ad324"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/prime-jacobi-exterior-interface.prompt.md",
+        "sha256": "b4786dcdaaabf8e9311aca1ff75d085543107f7742242429bb694fac80d58ca6"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/prime-jacobi-exterior-interface.inputs.json",
+        "sha256": "6c76ffc1da42ff6906857d1ec525558af4f72df60874e99c72961671a0d1c18c"
+      },
+      "received_attachment_sha256": {
+        "coordination/drafts/round-309-jacobi-two-column-input/diagnostic.md": "eaceb30f7d40fd010b3d4be48ff2798f39249923b73081bc0dce92e62a682a99",
+        "coordination/drafts/round-309-jacobi-two-column-input/check.py": "7ad7c2e104ebe8a7c551aa5a915d5a19b2dfac303faca115cbce7b76927351b8",
+        "coordination/drafts/round-309-jacobi-two-column-input/replay.jsonl": "99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0"
+      },
+      "requested_utc_epoch": 1796449655.500254,
+      "pid": 35275,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/prime-jacobi-exterior-interface.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/prime-jacobi-exterior-interface.exit",
+      "session_id": "01a244be-5c8f-7fa0-bb5e-f297675d42f5",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T13-47-35-01a244be-5c8f-7fa0-bb5e-f297675d42f5.jsonl",
+      "started_utc_epoch": 1796449658.296,
+      "started_utc": "2026-12-05T05:47:38.296Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 31.7,
+          "Codex weekly": 67.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": null,
+      "report_archived": true,
+      "report_sha256": "61d3ce64e5e7d52d9a8b2ecab2d3de3e0877ce6a0ae014a70eda929bb5e64de2",
+      "recovery_receipt": {
+        "path": "coordination/drafts/round-309-prime-rollout-recovery.json",
+        "sha256": "190072c7a85a08033912470ae14602d57e817b2873abf89852f81827f39abb90"
+      },
+      "platform_terminal_observation": {
+        "observed_by": "generation 50 coordinator, Codex wait_threads",
+        "thread_status": "notLoaded",
+        "latest_turn_id": "01a244be-65ae-7453-85d4-01867d4115ad",
+        "latest_turn_status": "interrupted",
+        "completed_at": null,
+        "activity_complete": false
+      },
+      "recovered_report_checks": {
+        "matches_logged_math_delimiter_counts": [
+          21,
+          21,
+          353,
+          353
+        ],
+        "matches_last_observed_byte_count": 30173
+      }
+    },
+    "review-cofinal-reflection-budgets": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/review-cofinal-reflection-budgets",
+      "report": "research/gpt-review-cofinal-reflection-budgets-309.md",
+      "mission": {
+        "path": "coordination/missions/round-309/review-cofinal-reflection-budgets.md",
+        "sha256": "d9ecdccbb5e3ae1d89579d4335e28178ff15e64d8bcc46f9db7f63f12282b7d7"
+      },
+      "brief": {
+        "path": "coordination/missions/round-309/review-cofinal-reflection-budgets.brief.md",
+        "sha256": "a57d8bf8e105313a5d9349fe5a866edd3995426795a30ce1500a14f38958598a"
+      },
+      "prompt": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/review-cofinal-reflection-budgets.prompt.md",
+        "sha256": "e4adea019051288e66959d1bb1f7e4489f2b1a08414ba4173f307eeaf302c5f0"
+      },
+      "isolated_inputs": {
+        "path": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/review-cofinal-reflection-budgets.inputs.json",
+        "sha256": "2c2cba867be308a5f67aa42a7ff02573f64ac12f56a4535b4a62ebaf22e3ba8b"
+      },
+      "requested_utc_epoch": 1796449655.56376,
+      "pid": 35278,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/review-cofinal-reflection-budgets.events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r309-jacobi-reflection.ydsddww2/review-cofinal-reflection-budgets.exit",
+      "session_id": "01a244be-5c8f-7593-84ed-5a7e95cd53b0",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T13-47-36-01a244be-5c8f-7593-84ed-5a7e95cd53b0.jsonl",
+      "started_utc_epoch": 1796449657.841,
+      "started_utc": "2026-12-05T05:47:37.841Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 31.7,
+          "Codex weekly": 67.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-05T05:52:54.484Z",
+      "report_sha256": "11ccee224bb63ddb2fe4353902342f4b3dbe33c1129e19eac941a83789e1f8fd",
+      "report_archived": true,
+      "coordinator_replay": {
+        "path": "coordination/drafts/round-309-cofinal-review-replay/receipt.json",
+        "sha256": "ddca6953eb8c3ab60a3a85929137468ba21e8352806c9e17e6877d321d83e64a"
+      },
+      "audit_outline_event": "item_4",
+      "audit_first_candidate_read_event": "item_5",
+      "audit_frozen_inputs_rehashed": 10
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a244be-5c8f-7fa0-bb5e-f297675d42f5",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796449658.296,
+      "requested_utc_epoch": 1796449655.500254,
+      "call_id": "prime-jacobi-exterior-interface"
+    },
+    {
+      "session_id": "01a244be-5c8f-7593-84ed-5a7e95cd53b0",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796449657.841,
+      "requested_utc_epoch": 1796449655.56376,
+      "call_id": "review-cofinal-reflection-budgets"
+    }
+  ],
+  "coordinator_received_diagnostic_replay": {
+    "command": [
+      ".venv/bin/python",
+      "-B",
+      "coordination/drafts/round-309-jacobi-two-column-input/check.py"
+    ],
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "exit_code": 0,
+    "stdout_sha256": "99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0",
+    "stdout_matches_received_bytes": true,
+    "rows": 4,
+    "mellin_count": 40512,
+    "weighted_column_count": 10128,
+    "mellin_max_error": 3.4168906036440466e-14,
+    "weighted_column_max_error": 5.552196085204556e-17,
+    "scope": "Binary64 finite check on the four received prime fixtures. Not an audit of the signed estimate."
+  },
+  "prime_lane_post_dispatch_scope_note": {
+    "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+    "note": "For the Cauchy sufficient test, with a=|e| and unit f, retain ||a||_1 M=o(p^(1/6)). The test M=o(p^(-1/3)) uses the additional premise ||a||_1=O(sqrt(p)), which the frozen diagnostic does not establish in general. The two-column identity and the diagonal O(p^(-1)||a||_1) retain their scope. Check this distinction at closeout. Frozen files are preserved.",
+    "supplement": {
+      "path": "coordination/drafts/round-309-full-source-interface.md",
+      "sha256": "7a91ef1872785e4cfd24f77c9c38cc9790624f45246765da9c07da359d77290d"
+    },
+    "mass_scopes": "The critical branch W^2=O(sqrt(T)) supplies ||a||_1=O(sqrt(p)) via the late mass identity. The full range has the earlier logarithmic mass bound."
+  },
+  "dispatch_paused_by_user": "Finish R309 scoped closeout, then pause all new Paley research assignments and audits.",
+  "inflight_formal_remaining": 0,
+  "new_dispatch_authorized": false
+}

@@ -1,0 +1,40 @@
+{
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "coordinator_chat": "01a243c5-03df-77f1-ba49-991b90c23cb7",
+  "replayed_at_utc": "2026-12-05T01:37:21.182052+00:00",
+  "command": [
+    ".venv/bin/python",
+    "-B",
+    "coordination/drafts/round-307-terminal-fifth-replay/check.py"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "flint": "0.9.0",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "precision_bits": 160,
+  "exit_code": 0,
+  "rows": 8,
+  "sha256": {
+    "check.py": "03995bcf8bbd825e2ac2d364046863b420331585c272b108667d9bf1d273dc72",
+    "interval.jsonl": "ded1b7e8199d008eab8264a3df9f00c24147e73bada013cb9e1347d3b1ab7e06"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-305-strict-sector-replay/check.py": "f40aecf021a4c7ea2dc838d9e3d5e8382b5675490c6e1226df5c8873e750ceaf",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-303-abel-sign-cone-check.py": "134be064e68235e2b9e854844ae083f01b3bed81fee2aae4962fa89cd335a5c6",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca"
+  },
+  "stdout_matches_received_bytes": true,
+  "assertions": {
+    "square_negative_lower_strict": 300000,
+    "all_other_upper_strict": 160,
+    "max_counting_norm_radius_upper_strict": "1.011e-12"
+  },
+  "scope": "Finite outward Arb enclosures of the actual nonroot normalized fifth moment at h=4T for both signs of four specified fields. Post-dispatch evidence only. The additional h=172 figures and the original-window tail figures were not replayed."
+}

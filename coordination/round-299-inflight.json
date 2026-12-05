@@ -1,0 +1,205 @@
+{
+  "round": 299,
+  "coordinator_chat": "01a241d3-dd9e-7303-be4e-287df4e32948",
+  "coordinator": {
+    "path": "coordination/round-298.json",
+    "sha256": "8c53cb969dacc13a3e7e179ebf7eb1cbea8a74290974910926acfa54b2467bf0"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-298-hold-before-general-receiver-phase-gap.json",
+    "sha256": "682b1ac7ec17d57b13803ad23f5f5d8ad9209cf80749af3b60807e8e900a30e8"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-298-general-receiver-reassessment.md",
+    "sha256": "fa766f66f486b81ee7f4cbc9e7b2ec54dbc4d3260882f5b4a067cfd43883caf9"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-299-before.json",
+    "sha256": "4b8c833ea95961208e8b3488add7e9140790628d83e9924810ffc8a2e976e67e"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-299-dependency-assessment.json",
+    "sha256": "5342ba0a805586e1df321db132bad3da6f60fa0e7a9c0cac85b7048d605b6c76"
+  },
+  "dispatch_status": "sole study and two-stage independent audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf",
+  "calls": {
+    "general-receiver-positive-sector-gap": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "mission": {
+        "path": "coordination/missions/round-299/general-receiver-positive-sector-gap.md",
+        "sha256": "8bc5a9847e4ce0c2cc52bd1b1aec9d3c34f6ba16b3c78c72832f798456f7fe1b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-299/general-receiver-positive-sector-gap.brief.md",
+        "sha256": "3c2ddb97c7068999b1236ecbc55dfa2dad4b9257d943fc80b03425ecc4f19a70"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/general-receiver-positive-sector-gap.prompt.md",
+        "sha256": "0fd53b168986b7134aa40429d2c56a61b98e5d27b0bc736cdc365ad35f5818bb"
+      },
+      "report": "research/native-claude-general-receiver-positive-sector-gap-299.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796400897.254409,
+      "pid": 30161,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/general-receiver-positive-sector-gap.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/general-receiver-positive-sector-gap.exit",
+      "session_id": "01a241d6-5d34-78b2-a550-f414b7369618",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T00-14-57-01a241d6-5d34-78b2-a550-f414b7369618.jsonl",
+      "started_utc_epoch": 1796400898.966,
+      "started_utc": "2026-12-04T16:14:58.966Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 21.1,
+          "Codex weekly": 40.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T16:25:37.851Z",
+      "report_sha256": "ef385f050fa17eb8a751accc0253521d8f99f47bba7594e217c51b18f58943a6"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a241d6-5d34-78b2-a550-f414b7369618",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796400898.966,
+      "requested_utc_epoch": 1796400897.254409,
+      "call_id": "general-receiver-positive-sector-gap"
+    }
+  ],
+  "replay_and_workflow_inputs": [
+    {
+      "path": "coordination/drafts/round-296-convergence-rules.md",
+      "sha256": "fb5d13ba9ad1382dee1a05c1fbf4f32a609e3fe3d300e32568dcf8ed7ae99f68"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control-check.py",
+      "sha256": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control.md",
+      "sha256": "8401e4b04d63a90527679da8ad3f7670b75ff337f6b4ef3abfdc231cff10c669"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-control-transfer-audit.md",
+      "sha256": "39c3639d148af446b06abd67f44c094ddf7b311b3f7cc6277cc80938e87e5bce"
+    },
+    {
+      "path": "research/paley-297-independent-affine-coset-review-receiver.py",
+      "sha256": "c386453f8ff6086b7acef27c8a8b1843f7a19d623a92c351d199ec3299547a6f"
+    },
+    {
+      "path": "coordination/drafts/round-296-affine-overlap-progression-gap-check.py",
+      "sha256": "59e460b1a95870ffd38b82622f9766a4990e75c36df166fa4f8a4309635a3917"
+    }
+  ],
+  "prior_four_way_baseline_replay": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/four-way-baseline.jsonl",
+    "sha256": "26b812899ae05df177bc6e053663cb8a3b65ee56ea133923c162b92f02eed4a3"
+  },
+  "coordinator_replays": [
+    {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/four-way-weighted.log",
+      "sha256": "5c9bc0abaee839f24d019fba2bc2339cc652b36aa3f16faa01f1c6e0ec49081d",
+      "exit_code": 0
+    },
+    {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/receiver-interval.log",
+      "sha256": "0b2989f99d666c8b8dba1641c88bc1aacbd258f05090e723c43226716e4c7c74",
+      "exit_code": 0
+    },
+    {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/inherited-affine-interval.log",
+      "sha256": "c8166a4f2afb79a7deb2d4bf22fc491346013e31c75f374c758b3b94191a661a",
+      "exit_code": 0
+    }
+  ],
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/audit-frozen.json",
+      "sha256": "cd616723b428e9901a8dd8e1319f5d70f5350eb59a9436a482b6fe6b39df9d73",
+      "count": 634,
+      "archived_list": {
+        "path": "coordination/drafts/round-299-audit-frozen-inputs.json",
+        "sha256": "cd616723b428e9901a8dd8e1319f5d70f5350eb59a9436a482b6fe6b39df9d73"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 31837,
+      "requested_utc_epoch": 1796401636.8880472,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/audit-blind.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/audit-blind.prompt",
+        "sha256": "73b16c78607a1a3b873db94f1fe6c6560db84e3368be55517d03a8051f6d6277"
+      },
+      "session_id": "01a241e1-a66f-7c83-b257-98c9ff2f4657",
+      "exit_code": 0,
+      "events_sha256": "8e36aa037a2a65023695dc09a959395c99d31eb919a484082d5354d017341c2d",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T00-27-16-01a241e1-a66f-7c83-b257-98c9ff2f4657.jsonl",
+      "turn_id": "01a241e1-abff-7ae1-b15f-b8fe8b87d071",
+      "started_utc": "2026-12-04T16:27:18.407Z",
+      "completed_utc": "2026-12-04T16:27:36.441Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "coordination/drafts/round-299-blind-assessment.md",
+        "sha256": "1b8046e4a2fa7dd036229d60717ac60d4d8b8e0204a09180c8f6603f91167118"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 31975,
+      "requested_utc_epoch": 1796401668.510614,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/audit-math.events.jsonl",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r299.x4hlh3cf/audit-math.prompt",
+        "sha256": "004a79ad0524d8dfffb2dd693c06a041b5774de4302338bf1f444907bcc7e1c9"
+      },
+      "session_id": "01a241e1-a66f-7c83-b257-98c9ff2f4657",
+      "started_utc": "2026-12-04T16:27:50.057Z",
+      "turn_id": "01a241e2-27a0-7170-96e0-781ba91a2006",
+      "exit_code": 0,
+      "events_sha256": "dd90789dfb4abd4277454abf33992880f81878d30b194c6a68467464e316733d",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T00-27-16-01a241e1-a66f-7c83-b257-98c9ff2f4657.jsonl",
+      "completed_utc": "2026-12-04T16:44:57.760Z",
+      "startup_warnings": [
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "`[features].multi_agent` is deprecated. It still controls the V1 fallback. `[agents].enabled = false` disables subagent tools even when the model selects a subagent version, unless `[features].multi_agent_v2` is enabled.",
+        "Under-development features enabled: chronicle. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/lyuyuwei/.codex/config.toml."
+      ],
+      "archived_report": {
+        "path": "research/gpt-independent-audit-299.md",
+        "sha256": "91d87f91e5641ef884a5ceef4a8b581b5ef6c95e7486ba42df39cad0e84e2322"
+      }
+    }
+  },
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-299-closeout-assessment.json",
+    "sha256": "6981a5923ad41a7411ecd09501b0711f38e0721f787afb0688e542353b6488d5"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-299-after.json",
+    "sha256": "f2e5b213a332b8ceda70bed3e8288dee120ce203b46adb8baf8eefded9a466f5"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "research/paley-299-general-receiver-gap.py",
+      "sha256": "ebff669b3c6a54d46ff6e71ccd2490483bf237475eeef699c5f51dba104b345b"
+    },
+    {
+      "path": "research/paley-299-receiver-interval.py",
+      "sha256": "10334f488320f9a863cc0e2723f3f832064fc76427cbda1b823748fe6722e43d"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "round": 302,
+  "coordinator_chat": "01a242ac-1b9c-79e2-a64a-48422ef032fc",
+  "coordinator": {
+    "path": "coordination/round-301.json",
+    "sha256": "e74e9fbb7d2da20e7b01ed79ecd4a08d6c35d287f59e633531e78d4139a7f4e7"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-301-hold-before-parallel-energy.json",
+    "sha256": "5dffbe17fb3ca7372f310b7d7a9f1a0d74855e4b63fab5fcb5ad253b5761342a"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-301-parallel-energy-dispatch.md",
+    "sha256": "27a85adfd0c2f7850e52905e51a3414e100496855ca5b6c6f68356a4d009bb0a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-302-before.json",
+    "sha256": "2a221c99f803b1971d25b55ae6e37ad23d784fff314007a4b95f40a87f04387c"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-302-dependency-assessment.json",
+    "sha256": "94060ed51d543291ea2581bde73643b68885860d4e643f93fca32e7c91673612"
+  },
+  "dispatch_status": "both studies and two-stage independent audit complete; scoped closeout reviewed",
+  "scratch_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04",
+  "calls": {
+    "clipped-prime-prefix": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "provider_choice": "requested Astra lane",
+      "mission": {
+        "path": "coordination/missions/round-302/clipped-prime-prefix.md",
+        "sha256": "ad18598df1f3b011a5f9df447b709ffbc317ba8033b8cf3c0b71bdde7ca70411"
+      },
+      "brief": {
+        "path": "coordination/missions/round-302/clipped-prime-prefix.brief.md",
+        "sha256": "b7efd94d4f3bb85925a0ebe13dd3b1d31541a1b8c8d63b902b7d169867736578"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/clipped-prime-prefix.prompt.md",
+        "sha256": "39a59c121fad791d10a46a3a22ad198f65b861a9fffcf45a4e602b63a199cd28"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/clipped-prime-prefix/frozen-research-inputs.json",
+        "sha256": "11a9f898c18ba4c9030c5e46d0a0725b49f819a62e5592e7bfbd4f1336e363f3"
+      },
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/clipped-prime-prefix",
+      "report": "research/native-claude-clipped-prefix-302.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796415014.755123,
+      "pid": 54299,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/clipped-prime-prefix.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/clipped-prime-prefix.exit",
+      "session_id": "01a242ad-c7b8-7da3-a380-f782a3f47f64",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T04-10-14-01a242ad-c7b8-7da3-a380-f782a3f47f64.jsonl",
+      "started_utc_epoch": 1796415016.345,
+      "started_utc": "2026-12-04T20:10:16.345Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 8.0,
+          "Codex weekly": 49.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T20:21:13.917Z",
+      "report_sha256": "6e478a904971488963988f2f54effa0d1ce4e832540403b6865c036264d167fb"
+    },
+    "prime-signed-marked-budget": {
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "provider_choice": "Claude quota telemetry expired; leading authorized Codex fallback",
+      "mission": {
+        "path": "coordination/missions/round-302/prime-signed-marked-budget.md",
+        "sha256": "fbfaea5187b9df5c53c831d0624b59b5742c209d8ba1f1fda97ab603fdd39354"
+      },
+      "brief": {
+        "path": "coordination/missions/round-302/prime-signed-marked-budget.brief.md",
+        "sha256": "4a44d8c6f4d7e624f88e95e241f637a2bfac85af7c728245cb22d10e04241200"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/prime-signed-marked-budget.prompt.md",
+        "sha256": "326209562b7bb3d884aeb55ac2599dd22efe91c3b527716d34e50de91d8a4428"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/prime-signed-marked-budget/frozen-research-inputs.json",
+        "sha256": "4243a58706c11a6fb526310893e5e7a56000926fcd751ceaaf4c9d29bc137cce"
+      },
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/prime-signed-marked-budget",
+      "report": "research/native-claude-signed-marked-budget-302.md",
+      "status": "terminal success",
+      "requested_utc_epoch": 1796415014.8120499,
+      "pid": 54303,
+      "events_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/prime-signed-marked-budget.events.jsonl",
+      "exit_local": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/prime-signed-marked-budget.exit",
+      "session_id": "01a242ad-c7f9-7c20-990f-b050b0fdf53a",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T04-10-14-01a242ad-c7f9-7c20-990f-b050b0fdf53a.jsonl",
+      "started_utc_epoch": 1796415016.445,
+      "started_utc": "2026-12-04T20:10:16.445Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 8.0,
+          "Codex weekly": 49.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T20:28:05.932Z",
+      "report_sha256": "db910ca944dd4eaaa96a56c1d6728b4fda1166901dc8e506a431355e46d9554f"
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a242ad-c7b8-7da3-a380-f782a3f47f64",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796415016.345,
+      "requested_utc_epoch": 1796415014.755123,
+      "call_id": "clipped-prime-prefix"
+    },
+    {
+      "session_id": "01a242ad-c7f9-7c20-990f-b050b0fdf53a",
+      "provider": "GPT Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796415016.445,
+      "requested_utc_epoch": 1796415014.8120499,
+      "call_id": "prime-signed-marked-budget"
+    }
+  ],
+  "launcher": {
+    "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/study-driver.py",
+    "sha256": "1a857c3542498b1c7aee7791ac32370f07dba4d04764fb2bfde52ae8dae20b6e"
+  },
+  "prepared_by_coordinator_chat": "01a24280-1da2-7a31-869d-8116b8832e38",
+  "coordinator_replays": {
+    "path": "coordination/drafts/round-302-coordinator-replays.json",
+    "sha256": "cb98211b9f3fb0688240fdf92edc7200f73a6e8e669183210e10a1e372f0dfbe",
+    "count": 7
+  },
+  "independent_review": {
+    "frozen_inputs": {
+      "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-frozen.json",
+      "sha256": "dac6aaf7cfb896cb8dba1d5df1b12c6ea13bf870f762c3e87a89d9ad8bbf0f7a",
+      "count": 84,
+      "archived_list": {
+        "path": "coordination/drafts/round-302-audit-frozen-inputs.json",
+        "sha256": "dac6aaf7cfb896cb8dba1d5df1b12c6ea13bf870f762c3e87a89d9ad8bbf0f7a"
+      }
+    },
+    "blind": {
+      "status": "terminal success, zero tool calls",
+      "pid": 60770,
+      "requested_utc_epoch": 1796416102.8113868,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-blind.events.jsonl",
+      "exit": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-blind.exit",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-blind.prompt",
+        "sha256": "1013dd142afc38f55e7a32ff041349832d02c49bf9c36b5b0c77d03012d25b7b"
+      },
+      "session_id": "01a242be-6254-79c0-a85b-cbfd749adc86",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T04-28-22-01a242be-6254-79c0-a85b-cbfd749adc86.jsonl",
+      "started_utc": "2026-12-04T20:28:25.304Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 28.8,
+          "Codex weekly": 50.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "reasoning_effort_recorded": "high",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T20:29:48.954Z",
+      "events_sha256": "09d6017b845973b5a16fb440665b16566886be7513acfd84e84b741075f04afa",
+      "turn_id": "01a242be-6b4e-75c0-ad81-ac4ff4e95517",
+      "archived_report": {
+        "path": "coordination/drafts/round-302-blind-assessment.md",
+        "sha256": "903d13bb61bc2c7d093d03b12bddf9f05645d155530210cc8253c4ceba3f764c"
+      }
+    },
+    "math": {
+      "status": "terminal success, mathematical assessment archived",
+      "pid": 61039,
+      "requested_utc_epoch": 1796416225.020874,
+      "events": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-math.events.jsonl",
+      "exit": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-math.exit",
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r302.4obaws04/audit-math.prompt",
+        "sha256": "d2a8ce9ec61dd1bc13729dfd469d2fda57b11cb78301ebbb88a9a5603716dd35"
+      },
+      "session_id": "01a242be-6254-79c0-a85b-cbfd749adc86",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T04-28-22-01a242be-6254-79c0-a85b-cbfd749adc86.jsonl",
+      "started_utc": "2026-12-04T20:30:28.003Z",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 29.9,
+          "Codex weekly": 50.0
+        },
+        "limits_reached": []
+      },
+      "model_recorded": "gpt-6.2-astra",
+      "reasoning_effort_recorded": "high",
+      "exit_code": 0,
+      "completed_utc": "2026-12-04T20:38:41.145Z",
+      "events_sha256": "4efd7f50c82bfd8b7fb5cfd6dcfb4f477b9f88bab25003bb1dcf44ee5ceebc99",
+      "turn_id": "01a242c0-4a99-79d2-840a-36d2e1b64c54",
+      "archived_report": {
+        "path": "research/gpt-independent-audit-302.md",
+        "sha256": "7dcae0b3c0b60298a717db9b8fe5f098768d88da51e1c27b70cd1b0e36365af0"
+      },
+      "independent_replays": {
+        "path": "coordination/drafts/round-302-independent-replays.json",
+        "sha256": "f95cae6069abbeabe1660b26d1e0d4293434df243bec3162ba85ed82dcd93a66",
+        "count": 4
+      }
+    }
+  },
+  "research_artifacts": [
+    {
+      "path": "research/native-claude-clipped-prefix-302.md",
+      "sha256": "6e478a904971488963988f2f54effa0d1ce4e832540403b6865c036264d167fb"
+    },
+    {
+      "path": "research/paley-302-clipped-prefix-screen.py",
+      "sha256": "30e1f1dcdae52f1524c31aa46cf57eaecb417ca2a63710d116414a9ecc445189"
+    },
+    {
+      "path": "research/paley-302-clipped-prefix-sign.py",
+      "sha256": "8f35f182ad572e51942e94439b757023fa5213c6104755b5fffe12dad9d21895"
+    },
+    {
+      "path": "research/native-claude-signed-marked-budget-302.md",
+      "sha256": "db910ca944dd4eaaa96a56c1d6728b4fda1166901dc8e506a431355e46d9554f"
+    },
+    {
+      "path": "research/paley-302-signed-marked-budget-check.py",
+      "sha256": "5109538257936efc95c1c8c7d9a68e8f326f54a19b4a0342347ae7a33bb6a8b5"
+    },
+    {
+      "path": "research/paley-302-signed-marked-budget-enclose.py",
+      "sha256": "0958390e7248d858ebb2583e2d5a0a3dee5040b3b0be8021557f4d4142300be6"
+    }
+  ],
+  "closeout_assessment": {
+    "path": "coordination/drafts/round-302-closeout-assessment.json",
+    "sha256": "24376dba4043663c40e63ea3a19f2d6e6b1784757041101850557dac2e0b57d3"
+  },
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-302-after.json",
+    "sha256": "5a690fa3605928422360ae325878d06969e4c494757e5faa809d5ce62c93f6fb"
+  },
+  "supplemental_drafts": [
+    {
+      "path": "coordination/drafts/round-302-square-signed-budget-supplement.md",
+      "sha256": "69ab6917b544ba40625853417d9367a5fe68d44415023636225907e58d0b0655",
+      "scope": "post-dispatch draft outside the original independent audit"
+    },
+    {
+      "path": "coordination/drafts/round-302-post-dispatch-kinetic-link.md",
+      "sha256": "beccbb80d8b9d5c08b0031f8319049af525cbe03f4486f4c7eef24848b6e616b",
+      "scope": "post-dispatch draft outside the original independent audit"
+    },
+    {
+      "path": "coordination/drafts/round-302-displacement-count-supplement.md",
+      "sha256": "f5590f22f61b4555944f3e94d2322fc9c1a2226fc19011cd1ac47a6f9d341d39",
+      "scope": "post-dispatch draft outside the original independent audit"
+    },
+    {
+      "path": "coordination/drafts/round-302-orthogonal-witness-supplement.md",
+      "sha256": "e08aa027e5745cdedc106eb538e4eda65383f1bc71a8b2d2d30ef7f1eb8bc5e2",
+      "scope": "post-dispatch draft outside the original independent audit"
+    }
+  ]
+}

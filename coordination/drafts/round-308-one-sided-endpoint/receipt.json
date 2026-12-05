@@ -1,0 +1,63 @@
+{
+  "verified_at_utc": "2026-12-05T04:40:10.115655+00:00",
+  "coordinator_chat": "01a24477-3f72-7151-9951-11ef2fc236ae",
+  "source_chat": "01a23680-e24b-7361-b9dd-4c7e8dcfc1e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "versions": {
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "archived_script": "coordination/drafts/round-308-one-sided-endpoint/replay.py",
+  "received_file_sha256": {
+    "overlap.md": "a5985c5f2e829a67e2bb2e13225635a76f4effacd9813a37622a41745567187d",
+    "replay.py": "941fcb8bde5f225e9e4bff46110219d74010ffdfc8d64fa2467f738652b12870",
+    "replay.jsonl": "71f28a4bb985870b679bfd06c6f85b95436de78e16c44c8ff19fc11c667f4494",
+    "large.jsonl": "812d490c6aa367a540d1728cfbdf0f61441ff346c91df838e9a7b347cf47953e"
+  },
+  "source_dependency_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "research/paley-296-physical-sender-squared-receiver-mass-orbit.py": "544df72c14a058246974dc62ac199e51f0ceee7c0940473fef88726091d607ca",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "python/smoothing.py": "39c7a64f2473e3c25d6b06f1e14bb154da4913b451fd9413d64137a26e7e12bb",
+    "python/theta.py": "95acc41d80ca4df9a18d941040c3b98b0e673e7920a6e052f98ad79e49e4c2a2"
+  },
+  "runs": {
+    "first_eight": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "coordination/drafts/round-308-one-sided-endpoint/replay.py",
+        "square:13",
+        "prime:173",
+        "square:31",
+        "prime:1009",
+        "square:103",
+        "prime:10009",
+        "square:317",
+        "prime:100049"
+      ],
+      "compared_output": "coordination/drafts/round-308-one-sided-endpoint/replay.jsonl",
+      "stdout_matches_received_bytes": true,
+      "rows": 8,
+      "pipeline_exit_code": 0
+    },
+    "last_pair": {
+      "command": [
+        ".venv/bin/python",
+        "-B",
+        "/tmp/paley-r308-one-sided.mYGkwIWO/replay.py",
+        "square:1009",
+        "prime:1032193"
+      ],
+      "compared_output": "coordination/drafts/round-308-one-sided-endpoint/large.jsonl",
+      "stdout_matches_received_bytes": true,
+      "rows": 2,
+      "pipeline_exit_code": 0
+    }
+  },
+  "scope": "Binary64 fixed-width uncredited one-sided hinge and energy diagnostics. Each run used a byte comparison with pipefail. The large run used the incoming script path, whose bytes match the archived script."
+}

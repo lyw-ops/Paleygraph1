@@ -1,0 +1,29 @@
+{
+  "captured_at_utc": "2026-12-05T00:49:05.145945Z",
+  "prepared_by": "Registered generation 47 Codex coordinator 01a243a4-4a1c-7252-9643-a52da30517f0, pre-dispatch assessment based on the accepted R305 scope and separately frozen unaccepted candidates",
+  "coordinator": "coordination/round-305.json#next_calls",
+  "coordinator_sha256": "f562c6e9bfd6e87fca3133fe582d0e5499bc5fdac92bb8a04cd133e5bdd08de5",
+  "call_ids": [
+    "prime-wide-negative-gap",
+    "audit-wide-gap-transfer-square"
+  ],
+  "routes": {
+    "r306/prime-wide-negative-gap": {
+      "question": "Can one prove G_-(h)=o(T^(-3/5)) uniformly along genuine p=1 mod 4, or identify and verify a genuinely prime-specific arithmetic inequality that would pay this scalar gap at the required scale?",
+      "scope": "Ordinary Paley K sign convention, fixed negative sector sigma=-, real counting norm, T=ceil(n^(1/3)), n=(q-1)/2, b=4T, h=ceil(2 T^(9/10)), eta=1/h, t=eta/2. H_-(eta) minimizes the strictly allowed-sector quadratic J+eta P_- over root-one nonnegative strict rows; M_-(t) minimizes J+tP_-+t^(-1)P_+ over all root-one nonnegative rows. G_-(h)=H_-(eta)-M_-(t). Work solely on genuine-prime arithmetic. The conditional full-prefix transfer and square lower bound are audited in a separate session. No parallel attack on half-penalty or left-source formulations, no R287 or second Jacobi gate. A short supporting diagnostic is permitted when it tests a named inequality; finite evidence stays finite.",
+      "remaining": "For every genuine p=1 mod 4 at the prescribed width and fixed ordinary negative sign, prove G_-(h)=o(h/T^(3/2))=o(T^(-3/5)), obtain a verified quantitative prime-specific input that pays this gap, or precisely locate the first failed or unproved arithmetic estimate."
+    },
+    "r306/audit-wide-gap-transfer-square": {
+      "question": "Does the frozen wide-gap candidate correctly yield the actual full prefix M_b <= C b^2 G_-(h)/h, and is the fixed-negative-sign genuine-square lower bound G_-(h) >= c h^(-2/3) uniform at the same exact h?",
+      "scope": "Ordinary Paley K sign convention, fixed negative sector sigma=-, real counting norm, T=ceil(n^(1/3)), n=(q-1)/2, b=4T, h=ceil(2 T^(9/10)), eta=1/h, t=eta/2. H_-(eta) minimizes the strictly allowed-sector quadratic J+eta P_- over root-one nonnegative strict rows; M_-(t) minimizes J+tP_-+t^(-1)P_+ over all root-one nonnegative rows. G_-(h)=H_-(eta)-M_-(t). Audit only the existing structural transfer and genuine-square argument. For the transfer retain true zero start, unit soft mark, zero bulk floor, inclusive squared prefix, and original b=4T. For the R227/R220 interface retain a=floor(sqrt(T)), floor 1/T, all fixed positive hinge thresholds, and original credit. On squares include q=r^2 with r an odd prime power; any reduction of the family must be explicit. No search for a prime gap upper bound, Fejer exact-cap optimal-face extension, field-uniform R298 closure or further Jacobi gate.",
+      "remaining": "Independently verify the conditional transfer by the actual soft fixed point and nonexpansiveness, with the original R227/R220 scope, and determine whether the genuine-square h^(-2/3) obstruction holds at the exact prescribed width with uniform constants."
+    }
+  },
+  "candidate_ids_by_call": {
+    "prime-wide-negative-gap": [],
+    "audit-wide-gap-transfer-square": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Compared both exported briefs and zero earlier active routes before dispatch. Both reuse the same frozen ordinary-negative value problem, definitions and archived finite baselines. Prime lane must prove a genuine-prime uniform rate or sharpen the exact unpaid arithmetic; audit lane independently verifies a conditional deterministic transfer and a genuine-square bound from a closed square witness. Neither lane requires the other lane’s proof, computations, data or report. The final implication for the first credited tail will require both a valid transfer and the prime estimate, which is intentional downstream synthesis. No shared pending estimate at matching hypotheses and scale, and no needs edge. A further finite h scan is outside this batch because its samples would not decide the present proof or audit."
+}
