@@ -1,0 +1,26 @@
+{
+  "round": 310,
+  "observed_utc": "2026-12-05T09:19:56.452995+00:00",
+  "replayed_by": "Registered generation 51 Codex coordinator 01a2457c-fbec-7650-8751-f0a92f1cc71b",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B coordination/drafts/round-309-jacobi-two-column-input/check.py",
+  "script": {
+    "path": "coordination/drafts/round-309-jacobi-two-column-input/check.py",
+    "sha256": "7ad7c2e104ebe8a7c551aa5a915d5a19b2dfac303faca115cbce7b76927351b8"
+  },
+  "archived_output": {
+    "path": "coordination/drafts/round-309-jacobi-two-column-input/replay.jsonl",
+    "sha256": "99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0"
+  },
+  "replay_output_sha256": "99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0",
+  "byte_identical": true,
+  "row_count": 4,
+  "primes": [
+    13,
+    29,
+    101,
+    173
+  ],
+  "mellin_comparisons": 40512,
+  "column_comparisons": 10128,
+  "scope": "Finite binary64 check of the two unrestricted weighted column formula and its Mellin coefficients at the four listed primes. It does not test nonzero actual masked persistent receivers or provide an asymptotic bound."
+}

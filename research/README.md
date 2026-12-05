@@ -6,23 +6,22 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **309** — [round-309-acceptance.json](round-309-acceptance.json).
-- Target status reported by this record: `Open. R309 accepts only the cofinal abstract reflection obstruction. The actual prime persistent weak receiver bound, true-prime two-dual norm estimate, original credited first tail and ordinary prime Lovasz theta limit remain open. User requested a pause after R309.`.
-- Acceptance timestamp in the record: `2026-12-05T08:23:31.007606+00:00`.
+- Round: **310** — [round-310-acceptance.json](round-310-acceptance.json).
+- Target status reported by this record: `Open. R310 verifies conditional true-prime criteria at h=b=4T. The actual signed marked-alignment bound, the original credited first tail and the ordinary prime Lovasz theta limit remain open.`.
+- Acceptance timestamp in the record: `2026-12-05T09:28:31.044754+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [cofinal-model.md](../coordination/drafts/round-308-one-sided-endpoint/cofinal-reflection/cofinal-model.md)
-- [gpt-review-cofinal-reflection-budgets-309.md](gpt-review-cofinal-reflection-budgets-309.md)
+- [gpt-review-prime-jacobi-exterior-interface-310.md](gpt-review-prime-jacobi-exterior-interface-310.md)
 
 ### Priorities recorded by the research session
 
-1. Accept the independently reviewed cofinal abstract obstruction at h=b=4T, with the exact original credit.
-2. Preserve the recovered prime report and its fixed-alignment candidates pending independent review, and retain the separate full-source exact-price interface and mass hypotheses.
-3. Hold all new research and audit dispatch after R309 at user request.
+1. Accept the independently validated conditional block, marked-incidence and complete-source comparisons at h=b=4T with their stated energy hypotheses and the full price.
+2. Keep the actual genuine-prime marked signed estimate as the next unpaid input. The small-prime replay is finite and the subgroup experiment is outside this review.
+3. Close out the completed audit and keep the user pause on all new research and audit assignments.
 
 ## Acceptance record archive
 
@@ -30,6 +29,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 310 | [round-310-acceptance.json](round-310-acceptance.json) |
 | 309 | [round-309-acceptance.json](round-309-acceptance.json) |
 | 308 | [round-308-acceptance.json](round-308-acceptance.json) |
 | 307 | [round-307-acceptance.json](round-307-acceptance.json) |

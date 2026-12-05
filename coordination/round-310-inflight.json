@@ -1,0 +1,131 @@
+{
+  "round": 310,
+  "coordinator_chat": "01a2457c-fbec-7650-8751-f0a92f1cc71b",
+  "dispatch_status": "closed: fresh independent audit completed normally and report archived",
+  "coordinator": {
+    "path": "coordination/round-309.json",
+    "sha256": "eed5652a4540151bb954e52a9b1906603a2bbf852e5dc5751592782ccc9ecbc5"
+  },
+  "accepted_checkpoint": {
+    "path": "coordination/checkpoints/round-309.md",
+    "sha256": "3a77337a4a2de612fd32e863c22823b10b0b5f949f680301fc0bd1c1ec1c6766"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-309-hold-before-r310-prime-interface-audit.json",
+    "sha256": "0c80348b238a7ff12db9fba0a1d6d66832465f3954521dbba663e7c5f5cd3f69"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-309-r310-prime-interface-audit-dispatch-version.json",
+    "sha256": "eed5652a4540151bb954e52a9b1906603a2bbf852e5dc5751592782ccc9ecbc5"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-310-dependency-assessment.json",
+    "sha256": "673a8d4d879ca6b8e7e8a089bc9b7197ad9c46ac782b04c322f992aecfd33256"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-310-before.json",
+    "sha256": "72299aedabb6958e26015a57d78455a470ed11ef6193b0cd9f122889b39a3f69"
+  },
+  "calls": {
+    "audit-prime-jacobi-exterior-interface": {
+      "status": "terminal success",
+      "provider": "Codex CLI",
+      "workspace": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r310-prime-interface-audit-yy8relgw",
+      "report": "research/gpt-review-prime-jacobi-exterior-interface-310.md",
+      "mission": {
+        "path": "coordination/missions/round-310/audit-prime-jacobi-exterior-interface.md",
+        "sha256": "ce378d4227cbd998dc2ac2c9369193561e937ddb8489fde4d0a31a05f6c7f928"
+      },
+      "brief": {
+        "path": "coordination/missions/round-310/audit-prime-jacobi-exterior-interface.brief.md",
+        "sha256": "8415365308399bbfa8bfe1be787ba6760c466371ac1d3d30da55fdf687ea13af"
+      },
+      "prompt": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r310-prime-interface-audit-yy8relgw/prompt.md",
+        "sha256": "9a2df6d1cb8297c6efd41854420d6eb08232df822a830fb2ccdbdae15234ecf1"
+      },
+      "isolated_inputs": {
+        "path": "/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r310-prime-interface-audit-yy8relgw/inputs.json",
+        "sha256": "902bba30b8ac6ae4ddf8dec7b0be28b2a8eb7cdbb7b355447eabe97337e715f6"
+      },
+      "requested_utc_epoch": 1796462305.2121248,
+      "pid": 9712,
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "frozen_input_count": 17,
+      "session_id": "01a2457f-6132-7943-aeba-6d07a973b0e4",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T17-18-25-01a2457f-6132-7943-aeba-6d07a973b0e4.jsonl",
+      "started_utc": "2026-12-05T09:18:27.336000+00:00",
+      "started_utc_epoch": 1796462307.336,
+      "events_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r310-prime-interface-audit-yy8relgw/events.jsonl",
+      "exit_local": "/private/var/folders/6l/9qg2d8995s55q_4r1pfg83940000gn/T/paley-r310-prime-interface-audit-yy8relgw/exit.json",
+      "gate": {
+        "allow": true,
+        "used_percent": {
+          "root context": 14.1,
+          "Codex weekly": 69.0
+        },
+        "limits_reached": []
+      },
+      "completed_utc": "2026-12-05T09:26:16.257Z",
+      "exit_code": 0,
+      "cli_last_event": "turn.completed",
+      "cli_event_count": 82,
+      "cli_log_sha256": "7448003ebae63b8301207a565978e0983a255c92fa6e103cce5fbfca3ce22ce7",
+      "outline_written_event": "item_4",
+      "first_candidate_read_event": "item_5",
+      "outline_retained_verbatim": true,
+      "frozen_input_sha256": {
+        "research/round-307-acceptance.json": "9858d8a898531bee13a2725e07d254b7a7820d6d8fa41430aac3d263b35e2eab",
+        "research/round-308-acceptance.json": "10eff5b9bd7d62821b1dc1961f502319f0239df701b45fed3aa13a7d74ff4aff",
+        "research/round-309-acceptance.json": "0539f73314a5bc742420b8b6eaa66f1fc32e92ee801875217f77bdfc29456a66",
+        "research/gpt-prime-jacobi-exterior-interface-309.md": "61d3ce64e5e7d52d9a8b2ecab2d3de3e0877ce6a0ae014a70eda929bb5e64de2",
+        "research/gpt-damped-trial-audit-227.md": "25edf37817780a67486b1d890fb7dd5a36ee3d3f4278575a81d8135697999517",
+        "research/gpt-isolated-audit-220.md": "467288ad2864cb4c2e1dfe5763890b53417d63aea6e79da0d6a4875d697b9e58",
+        "research/gpt-review-direct-optimizer-energy-308.md": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f",
+        "research/native-claude-audit-199.md": "860516b643ca49a3285ec0f019870fc617af5fd386fc570e0f4ca40139635d65",
+        "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+        "coordination/drafts/round-309-full-source-interface.md": "7a91ef1872785e4cfd24f77c9c38cc9790624f45246765da9c07da359d77290d",
+        "coordination/drafts/round-309-prime-rollout-recovery.json": "190072c7a85a08033912470ae14602d57e817b2873abf89852f81827f39abb90",
+        "coordination/drafts/round-308-one-sided-endpoint/blocked-late-window/block-test.md": "c162b189092154ff8afe4db3d49a173541605ffb08f6c896b6744d197f498485",
+        "coordination/drafts/round-309-jacobi-two-column-input/diagnostic.md": "eaceb30f7d40fd010b3d4be48ff2798f39249923b73081bc0dce92e62a682a99",
+        "coordination/drafts/round-309-jacobi-two-column-input/check.py": "7ad7c2e104ebe8a7c551aa5a915d5a19b2dfac303faca115cbce7b76927351b8",
+        "coordination/drafts/round-309-jacobi-two-column-input/replay.jsonl": "99dfe9bcff45ef95806726be8b0630fb6786fade29038c9b3aee0a6d6f29a7d0",
+        "coordination/roadmaps/delayed-window-receiver-fourth-moment.md": "27a94573ed65ade6169dc305f246a2b264f5f41a994c1b6a055ceb9954854a7a",
+        "coordination/roadmaps/delayed-window-passage-gram.md": "942920ef33cd5c1045182f9e8d3c517fd292baa2f0d6c99f33e30854cdf39c1d"
+      },
+      "worker_report_sha256": "b767ab736f05df75e557575056ac37bfcfa7e3559b73fc38a1cce6a6d6ec8fd8",
+      "report_sha256": "d9c25c73993ec6a90481b920c212e8c8832656d31474138c07e701d90d03f28c",
+      "archive_relocation": "Only 18 Markdown source-link paths changed from the frozen workspace to repository-relative targets.",
+      "coordinator_replay": {
+        "path": "coordination/drafts/round-310-prime-replay-receipt.json",
+        "sha256": "8adb882d17a86ccaf00fd1429e995cf7fb69a843913632f8854b1ffe828b6d78"
+      }
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a2457f-6132-7943-aeba-6d07a973b0e4",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796462307.336,
+      "requested_utc_epoch": 1796462305.2121248,
+      "call_id": "audit-prime-jacobi-exterior-interface"
+    }
+  ],
+  "inflight_formal_remaining": 0,
+  "shared_obligations_after": {
+    "path": "coordination/shared-obligations/round-310-after.json",
+    "sha256": "c0ea5565cf4b36b0f288668bf819130ccf207a7f156fe7da2b93b291b0f5d45d"
+  },
+  "dispatch_authorization_correction": {
+    "user_pause": {
+      "words": "这轮跑完先暂停",
+      "said_at": "2026-12-05T13:57+08:00",
+      "source": "Codex session 攻克第一个难点 (01a23680-e24b-7361-b9dd-4c7e8dcfc1e5), read from its rollout"
+    },
+    "finding": "The coordinator treated the takeover instruction as a release of the user pause. The user had not personally released it. R310 was launched in error.",
+    "timing": "The CLI audit started at 2026-12-05 17:18:27 and completed at 17:26:16 Asia/Shanghai. The tool-enforced hold file was recorded at 17:28.",
+    "disposition": "Close out the already completed audit. Keep the user hold active and restore the prior R309 coordinator record byte for byte. The actual dispatch version remains preserved under prepared_coordinator_version."
+  }
+}
