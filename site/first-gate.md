@@ -1,6 +1,6 @@
 ---
 title: The first gate
-description: The credited negative tail and the signed comparison that remains open on the qualifying prime class.
+description: The credited negative tail and the two open estimates that lead toward it.
 ---
 
 (current-obstacle)=
@@ -9,20 +9,44 @@ description: The credited negative tail and the signed comparison that remains o
 ::::{div}
 :class: paley-gate-opening
 
-The remaining signed score must stay below the full receiver price, up to an asymptotically negligible excess. The score combines two crossings and a signed class mean.
+Two open estimates lead toward the gate. The direct one asks that two dual rows of a static optimizer stay small at every eligible prime. The signed one asks that a score on the actual orbit stay below the full receiver price on the critical-energy class.
 
 :::{div}
 :class: paley-actions
 
-[Exact estimate](#r287-equation-7) [Proof roadmap](#proof-roadmap) [Worked example at $p=181$](#r287-example-181)
+[Direct estimate](#r308-two-dual-norm) [Signed estimate](#r287-equation-7) [Proof roadmap](#proof-roadmap)
 :::
 ::::
+
+(the-direct-estimate)=
+## The direct estimate
+
+(r308-two-dual-norm)=
+### Two-dual norm estimate {span .paley-status .status-current}`Open`
+
+Let $P_\pm=(I-J\pm K)/2$ be the two sector projections of the Paley convolution $K$. Fix a width $h$ and put $t=1/(2h)$. Among rows with $x\ge0$ and $x_0=1$, let $x$ minimize the quadratic form of $J+tP_-+t^{-1}P_+$. Write $d_-=(J+tP_-+t^{-1}P_+)x$ for its dual row and $M=\langle x,d_-\rangle$. Exchanging $t$ and $t^{-1}$ gives the reciprocal problem, whose dual row is $d_+=x/M$. With $T=\lceil n^{1/3}\rceil$, the open estimate asks that each prime $p\equiv1\pmod4$ have a width $h\in[4T,4T^2]$ at which
+
+:::{math}
+:enumerated: false
+
+\|d_-\|_{\rm bulk}^2+\|d_+\|_{\rm bulk}^2=o(\sqrt T)
+\qquad(p\to\infty).
+:::
+
+Bulk norms are squared counting norms over the coordinates $i\ne0$.
+
+R308 shows that the cold orbit satisfies $\max_{0\le s\le b}\|x_s\|_2^2\le C\,(1+\|d_-\|_{\rm bulk}^2+\|d_+\|_{\rm bulk}^2)$ for every $h\ge b=4T$ on every admissible field. The estimate would therefore give $E_b=\|x_b\|_2^2=o(\sqrt T)$ at all eligible primes, and with it the credited tail at every fixed threshold. It assumes no energy or hinge qualification, so this route does not pass through equation (7). The estimate is sufficient for the gate. It is not known to be necessary. {span .paley-sources}`[R308 comparison, equation (2)](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/gpt-review-direct-optimizer-energy-308.md#both-soft-optimizers-and-the-inclusive-prefix) · [Transfer to the credited tail](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/gpt-review-direct-optimizer-energy-308.md#transfer-to-the-original-first-credited-tail) · [Scoped acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/round-308-acceptance.json)`
+
+(direct-estimate-controls)=
+### What the controls show
+
+On square orders $q=r^2$ the negative load satisfies $1+\|d_-\|_{\rm bulk}^2\gtrsim(h^2/r)^{1/5}$ for $4T\le h\le4T^2$. The bound is of order $n^{1/30}$ at $h=4T$ and reaches order $\sqrt T$ at $h=4T^2$, where the estimate fails on squares. R309 constructs abstract matrices with the kernel, square, sign ranks and entry cap of $K$ that meet a weaker pair of budgets at $h=4T$ and still keep a credited hinge of critical size. A proof must therefore use arithmetic of the prime-field symbol beyond those properties. {span .paley-sources}`[Square-order bound, equation (5)](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/gpt-review-direct-optimizer-energy-308.md#the-moving-cap-and-the-quantitative-degree-estimate) · [R309 independent audit](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/gpt-review-cofinal-reflection-budgets-309.md#verdict-and-componentwise-audit-scope) · [Latest results](./progress.md#recent-results)`
 
 (where-the-current-route-stops)=
 ## The signed estimate
 
 (r287-equation-7)=
-### R287 equation (7) {span .paley-status .status-current}`Open`
+### R287 equation (7) {span .paley-status .status-open}`Open`
 
 Take the prime limsup first at each sufficiently large fixed $M$, then let $M\to\infty$. Under the original comparison and transfer hypotheses, the open estimate is
 
@@ -38,7 +62,7 @@ The score is $Z_{287}=U_{\mathcal R}-V_{\mathcal R}+\int_{\mathcal C} b_{d(y)}(y
 
 **Qualifying primes.** Write $N_T=T^{1/4}$ and $G=\log(2+T)$. The cold terminal energy is $\|x_b\|_2^2\asymp\sqrt T$ with fixed comparison constants. The original off-mark terminal hinge has norm $H\ge\varepsilon N_T$ for fixed $\varepsilon>0$. These conditions apply to actual trajectories. The existence of a cofinal qualifying prime family is also open.
 
-R295 controls additional recently sign-changing warm contributions. The signed work in crowded late regions, the persistent minority mass, and the corrections on exceptional primes still enter the comparison against the shared price. The R296 draft sharpens a receiver-mass bound within this same critical-energy branch. {span .paley-sources}`[R295 reviewed result](./progress.md#r295-scoped-review) · [R296 draft](./progress.md#r296-receiver-mass)`
+R295 controls additional recently sign-changing warm contributions, and R296 sharpens the receiver-mass bound to $O(M^{-2})$ within this branch. The signed work in crowded late regions, the persistent minority mass, and the corrections on exceptional primes still enter the comparison against the shared price. R300 shows, under the original two-sided comparison, that a fixed fraction of the hinge can be paid exactly when the qualifying fibers are finite at every large $M$. {span .paley-sources}`[R288–R300 milestones](./progress.md#public-milestones)`
 
 (r287-reduction-proof)=
 ### R287 proof and review
@@ -48,7 +72,7 @@ R287 bounds one set of heights at a total absolute cost $O(N_T/G)$, replaces a s
 (proof-roadmap)=
 ## Proof roadmap
 
-Follow the route from Conjecture 26 to equation (7). Select any step for its proof, review, or precise statement.
+Follow the route from Conjecture 26 to the first gate and the two open estimates below it. Select any step for its proof, review, or precise statement.
 
 ::::{grid} 1
 :class: paley-proof-roadmap roadmap-chain
@@ -85,6 +109,41 @@ First estimate toward the $\vartheta_-$ upper bound.
 Equivalent cold terminal hinge with warm credit.
 :::
 
+::::
+
+(two-routes-to-the-tail)=
+### Two routes to the tail
+
+:::::{grid} 1
+:class: paley-proof-roadmap roadmap-branches
+
+::::{grid-item}
+:class: roadmap-lane
+
+**Direct route · all primes**
+
+:::{card} R308 prefix comparison
+:class: roadmap-node roadmap-proved
+:header: Proved
+:link: ./first-gate.md#r308-two-dual-norm
+
+Two dual loads bound the cold orbit through time $4T$.
+:::
+
+:::{card} Two-dual norm estimate
+:class: roadmap-node roadmap-current
+:header: Open
+:link: ./first-gate.md#r308-two-dual-norm
+
+Both loads must be $o(\sqrt T)$ at one width for each prime.
+:::
+::::
+
+::::{grid-item}
+:class: roadmap-lane
+
+**Signed route · critical-energy class**
+
 :::{card} R287 signed reduction
 :class: roadmap-node roadmap-proved
 :header: Proved on qualifying primes
@@ -94,19 +153,25 @@ Two signed crossings and a signed class mean remain.
 :::
 
 :::{card} R287 equation (7)
-:class: roadmap-node roadmap-current
+:class: roadmap-node
 :header: Open
 :link: ./first-gate.md#r287-equation-7
 
 The normalized excess must vanish on the qualifying class, with the prime limit taken before the $M$-limit.
 :::
-
 ::::
+
+::::{grid-item}
+:class: roadmap-conclusion
+
+The direct estimate would give the [credited tail](#what-the-first-gate-asks) at every prime. Equation (7) covers the critical-energy class and leaves the [growing-energy branch](#all-prime-tail).
+::::
+:::::
 
 (how-the-two-upper-bounds-fit-together)=
 ### How the upper bounds combine
 
-Equation (7) addresses the critical-energy comparison. The minus-side argument needs the full credited tail and the Jacobi estimate together. The plus-side upper bound is the other input to the product identity.
+The minus-side argument needs the full credited tail and the Jacobi estimate together. The direct estimate would supply the tail at every prime, while equation (7) addresses the critical-energy comparison. The plus-side upper bound is the other input to the product identity.
 
 :::::{grid} 1
 :class: paley-proof-roadmap roadmap-branches
@@ -121,7 +186,7 @@ Equation (7) addresses the critical-energy comparison. The minus-side argument n
 :header: Open
 :link: ./first-gate.md#all-prime-tail
 
-Cover the growing-energy branch and the full transfer.
+Bound the terminal energy at every prime, or cover the growing-energy branch separately.
 :::
 
 :::{card} Ordered Jacobi estimate
@@ -187,7 +252,7 @@ On the off-mark coordinates, the negative of the projected field, $-R_+$, equals
 (all-prime-tail)=
 ### Complete the all-prime tail
 
-To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le 8T$ still needs its own shifted signed comparison. {span .paley-sources}`[Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)`
+To finish the credited terminal estimate, show $H=o(N_T)$ for every fixed positive threshold along the original prime families. If the cold terminal energy is $E_b=\|x_b\|_2^2=o(\sqrt T)$, then $H\le\sqrt{E_b}$ gives this immediately. R287 equation (7) tests the critical class with $E_b\asymp\sqrt T$ and a sizable hinge. Its transfer retains the original activity and signed first-rectangle hypotheses. The growing-energy branch $\sqrt T\ll E_b\le(4+o(1))T$ still needs its own shifted signed comparison. Its upper limit is the R298 envelope $E_{4T}\le4T+4+8T/(\sqrt q+1)$. The [two-dual norm estimate](#r308-two-dual-norm) would give $E_b=o(\sqrt T)$ at every prime and make the division into branches unnecessary. {span .paley-sources}`[R298 envelope](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/round-298-acceptance.json) · [Energy branches and transfer conditions](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-270.md#what-resists) · [First-tail transfer hypotheses](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-signed-high-component-crossings-287.md#donor-transfer-and-first-tail-hypotheses)`
 
 (ordered-jacobi-estimate)=
 ### Ordered Jacobi estimate

@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-The conjecture is open. R295 is the latest round with recorded independent agent review. It controls more of the warm-orbit contribution to the critical-energy estimate. R296 is a draft that sharpens a receiver-mass bound.
+The conjecture is open. R309 is the latest round with recorded independent agent review. The search now approaches the first gate through a squared-norm estimate on two dual rows of a static optimizer, required at every eligible prime. Square-order fields and an abstract matrix family show that the estimate needs arithmetic specific to primes.
 
-[See the latest results](./progress.md#recent-results) [Read the open estimate](./first-gate.md#r287-equation-7)
+[See the latest results](./progress.md#recent-results) [Read the open estimate](./first-gate.md#r308-two-dual-norm)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -62,5 +62,5 @@ Find the public milestones, recent working results, and reproducible computation
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **4 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **5 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::

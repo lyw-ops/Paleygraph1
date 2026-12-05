@@ -3,11 +3,17 @@ title: Routes explored
 description: What each approach establishes and which estimates or examples bound its scope.
 ---
 
-All of these approaches start from the same ordinary-theta linear program. The active route controls a signed comparison on the actual orbit. Earlier approaches look for a direct Fourier certificate, a smoothed trajectory, or a pair of near-optimal rows. {span .paley-sources}`[The two Fourier linear programs](./problem-26.md#two-complementary-linear-programs)`
+All of these approaches start from the same ordinary-theta linear program. The active route bounds the actual orbit through a damped static optimizer. A signed comparison on the same orbit remains open beside it. Earlier approaches look for a direct Fourier certificate, a smoothed trajectory, or a pair of near-optimal rows. {span .paley-sources}`[The two Fourier linear programs](./problem-26.md#two-complementary-linear-programs)`
+
+## Damped static optimizer
+
+{span .paley-status .status-current}`Current route · first gate open` Compare the cold orbit with the fixed point of a damped iteration. That fixed point comes from the minimizer of a quadratic form that weights the two Fourier sectors by $t$ and $t^{-1}$, over nonnegative rows with root entry one. R306 bounds the squared norm of the orbit by the gap between this soft minimum and its hard counterpart. R308 bounds it directly by the squared bulk norms of two dual rows. A bound of $o(\sqrt T)$ on those norms at every eligible prime would give the first tail with no energy or hinge qualification. {span .paley-sources}`[Two-dual norm estimate](./first-gate.md#r308-two-dual-norm) · [Dated progress](./progress.md#recent-results)`
+
+{span .paley-status}`Obstructions on controls` On square orders the subfield forces the negative dual load to order $\sqrt T$ at the widest allowed window, and the hard-soft gap stays above the required size at its prescribed width. R307 shows that an additive Fourier extension budget fails for the actual prime optimizer. R309 gives abstract matrices with the kernel, square, sign ranks and entry cap of the Paley convolution whose credited hinge stays at the critical size. The missing input is arithmetic of the prime-field symbol that these controls lack. {span .paley-sources}`[What the controls show](./first-gate.md#direct-estimate-controls)`
 
 ## Delayed-window signed comparison
 
-{span .paley-status .status-current}`Current route · first gate open` Keep the true cold and warm trajectories, the two signed endpoint contributions, and the credit in the terminal inequality. One can remove some terms at a controlled cost and combine others by residue class. This produces a smaller test of the joint score, with its signs and its original shared price. The necessary arithmetic control on the surviving score is still missing. {span .paley-sources}`[R287 equation (7)](./first-gate.md#r287-equation-7) · [Dated progress](./progress.md)`
+{span .paley-status .status-open}`Open on the critical-energy class` Keep the true cold and warm trajectories, the two signed endpoint contributions, and the credit in the terminal inequality. One can remove some terms at a controlled cost and combine others by residue class. This produces a smaller test of the joint score, with its signs and its original shared price. The necessary arithmetic control on the surviving score is still missing. {span .paley-sources}`[R287 equation (7)](./first-gate.md#r287-equation-7) · [Dated progress](./progress.md)`
 
 ## Direct Fourier certificates
 
