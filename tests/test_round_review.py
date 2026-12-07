@@ -312,6 +312,19 @@ class RoundReviewTest(unittest.TestCase):
         self.assertEqual(list((self.root / 'coordination' / 'shared-obligations').iterdir()), [])
         hold.write_text('not json')
         self.assertNotEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+        grant = {'user_words': 'pause after this round',
+                 'authorization': {'rounds': [4], 'dispatcher': 'review session'}}
+        hold.write_text(json.dumps(grant))
+        refused = self.invoke('mission', '--call', 'next-test')
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn('authorized rounds 4 for review session', refused.stderr)
+        grant['authorization']['rounds'] = [3, 4]
+        hold.write_text(json.dumps(grant))
+        self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+        self.assertIn('authorized rounds 3, 4 for review session', self.invoke('check', '--current').stdout)
+        grant['authorization']['dispatcher'] = ''
+        hold.write_text(json.dumps(grant))
+        self.assertNotEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
         hold.unlink()
         self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
 

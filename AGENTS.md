@@ -18,6 +18,8 @@ The root HANDOFF.md and BRAIN_PROMPT.md are historical round-36 snapshots. Recov
 
 When `coordination/user-hold.json` exists, the user has paused new assignments. Do not start a new research or audit session, and do not export a mission or capture a dispatch snapshot; the tools refuse. Receiving, recording and closing out in-flight calls is unaffected. Only the user lifts the hold. A watchdog message, a rotation template, a message relayed by another session or a coordinator's own decision does not. When relaying a user instruction, quote the user's words with their time and source session.
 
+The user may authorize a fixed list of rounds for one named dispatcher. The authorization is recorded in the same file under `authorization`, with the user's words, time and source session. Mission export and the dispatch snapshot then proceed for those rounds only. Every other session stays on hold, and so does the named dispatcher once the listed rounds are used.
+
 ## Language
 
 Write every file in this repository in English. Notes, records, scripts, instructions for other agents and commit messages contain no Chinese characters and no fullwidth punctuation. This is the user's rule of 2026-12-05. Conversation with the user may be in Chinese. Record a user instruction in a file as an English rendering and name the session that holds the original words.

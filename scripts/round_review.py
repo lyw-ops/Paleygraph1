@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 
@@ -17,20 +18,36 @@ EFFECTS = {'removed', 'weakened', 'new_obstruction', 'reformulated', 'evidence_o
 USER_HOLD = ROOT / 'coordination' / 'user-hold.json'
 
 
-def user_hold() -> str | None:
-    """Describe the user's hold on new assignments, or return None when there is none.
+def user_hold(dispatch_round: int | None = None) -> str | None:
+    """Describe the user's hold on new assignments, or return None when it does not apply.
 
     The hold is the file itself. It is separate from the coordinator's own
-    continue/hold decision, which a coordinator may revise.
+    continue/hold decision, which a coordinator may revise. The user may record
+    in the file an authorization for listed rounds and one named dispatcher; the
+    hold then does not block the mission export and snapshot of those rounds.
+    A grant with a machine-readable session ID is matched to the Codex session.
     """
     if not USER_HOLD.exists():
         return None
     try:
-        words = json.loads(USER_HOLD.read_text()).get('user_words')
+        data = json.loads(USER_HOLD.read_text())
+        words, grant = data.get('user_words'), data.get('authorization')
     except (OSError, ValueError, AttributeError):
-        words = None
+        words = grant = None
+    rounds = grant.get('rounds') if isinstance(grant, dict) else None
+    listed = isinstance(rounds, list) and bool(rounds) and all(type(r) is int for r in rounds)
+    named = listed and isinstance(grant.get('dispatcher'), str) and bool(grant['dispatcher'].strip())
+    dispatcher_id = grant.get('dispatcher_session_id') if named else None
+    authorized_session = dispatcher_id is None or (
+        isinstance(dispatcher_id, str) and bool(dispatcher_id.strip())
+        and dispatcher_id == os.environ.get('CODEX_THREAD_ID')
+    )
+    if named and dispatch_round in rounds and authorized_session:
+        return None
     quoted = f' The user said: {words!r}.' if isinstance(words, str) and words.strip() else ''
-    return (f'The user has paused new assignments ({USER_HOLD.relative_to(ROOT).as_posix()}).{quoted} '
+    granted = (f' The user authorized rounds {", ".join(map(str, rounds))} for {grant["dispatcher"]}; '
+               'no other session dispatches them.') if named else ''
+    return (f'The user has paused new assignments ({USER_HOLD.relative_to(ROOT).as_posix()}).{quoted}{granted} '
             'In-flight calls may be received and closed out. Only the user lifts this hold; '
             'watchdog, rotation and relayed messages do not.')
 
@@ -340,8 +357,9 @@ def main() -> int:
         validate(data, selected.round_number, current_required)
         hold = user_hold()
         if args.command == 'mission':
-            if hold:
-                raise ValueError(hold)
+            blocked = user_hold(selected.round_number + 1)
+            if blocked:
+                raise ValueError(blocked)
             print(mission(data, args.call, path, hashlib.sha256(content).hexdigest()))
         elif args.command == 'checkpoint':
             print(checkpoint(data, path), end='')

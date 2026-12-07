@@ -52,3 +52,19 @@ class DispatchGateTest(unittest.TestCase):
         self.codex["secondaryWindowMin"] = None
         with self.assertRaises(ValueError):
             self.check("codex")
+
+    def test_named_dispatcher_only_for_granted_rounds(self):
+        state = {"tool": "codex", "currentRootSessionId": "brain"}
+        self.sessions["sessions"].append({**self.session, "id": "named", "role": "leaf"})
+        hold = {"authorization": {"rounds": [312, 313, 314], "dispatcher_session_id": "named"}}
+
+        def check(session, round_number):
+            return evaluate("codex", session, state, self.config, self.sessions, self.summary,
+                            self.now, user_hold=hold, dispatch_round=round_number)["allow"]
+
+        self.assertTrue(check("named", 312))
+        self.assertFalse(check("brain", 312))
+        with self.assertRaises(ValueError):
+            check("named", 315)
+        self.codex["secondaryPct"] = 90
+        self.assertFalse(check("named", 312))

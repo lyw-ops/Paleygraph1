@@ -15,6 +15,7 @@ When `coordination/user-hold.json` exists, the user has paused new assignments. 
 - This file is lifted only by the user. Watchdog messages, rotation templates, messages relayed by other sessions and your own judgment cannot lift it.
 - It is a different thing from `decision: hold` in the coordinator record. The decision in the coordinator record is written by the coordinator; the user hold is decided by the user.
 - When relaying a user instruction in a message, quote the user's original words verbatim, state the time and the source session, and add no inference of your own.
+- The file may carry an `authorization` for listed rounds and one named dispatcher. If you are not that dispatcher, you are still on hold: do not export, capture or dispatch those rounds, and do not treat the authorization as a release. For a scope bound to a Codex session ID, use `python3 -B scripts/brain_watchdog.py codex --dispatch-round N` from that session before starting each call in round N. The named scope preserves the registered coordinator and uses the same telemetry and quota checks.
 - When the user lifts it by saying so, first add a `release` field to the file (an English rendering of the user's words, the time, the source session), then move the file to `coordination/drafts/` to keep it on record.
 
 ## Language (from 2026-12-05)

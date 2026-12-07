@@ -55,10 +55,10 @@ def save_once(path, record, ignore_on_retry=()):
 
 
 def capture(batch, coordinator_path, call_ids, assessment):
-    hold = user_hold()
+    before, _, dispatch = batch_paths(batch)
+    hold = user_hold(int(batch.split('-')[1]))
     if hold:
         raise ValueError(hold)
-    before, _, dispatch = batch_paths(batch)
     coordinator = inside(coordinator_path)
     content = coordinator.read_bytes()
     plan = json.loads(content)

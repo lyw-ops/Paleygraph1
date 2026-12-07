@@ -1,4 +1,4 @@
-"""Gate new Paley assignments against the registered coordinator and MacOps samples."""
+"""Gate new Paley assignments using MacOps and the registered or named dispatcher."""
 
 import argparse
 import json
@@ -28,13 +28,25 @@ def percent(value, label):
 USER_HOLD = Path(__file__).resolve().parents[1] / "coordination" / "user-hold.json"
 
 
-def evaluate(provider, session_id, state, config, sessions, summary, now, rotation_signal=None, user_hold=False):
-    if state["tool"] != "codex" or session_id != state["currentRootSessionId"]:
+def named_dispatch_authorized(hold, session_id, dispatch_round):
+    grant = hold.get("authorization") if isinstance(hold, dict) else None
+    if not session_id or type(dispatch_round) is not int or not isinstance(grant, dict):
+        return False
+    rounds = grant.get("rounds")
+    return (grant.get("dispatcher_session_id") == session_id and isinstance(rounds, list)
+            and all(type(number) is int for number in rounds) and dispatch_round in rounds)
+
+
+def evaluate(provider, session_id, state, config, sessions, summary, now,
+             rotation_signal=None, user_hold=False, dispatch_round=None):
+    scoped = named_dispatch_authorized(user_hold, session_id, dispatch_round)
+    if not scoped and (state["tool"] != "codex" or session_id != state["currentRootSessionId"]):
         raise ValueError("this chat is not the registered Paley coordinator")
     fresh(sessions["updatedAt"], 10, now, "sessions")
     fresh(summary["updatedAt"], 10, now, "summary")
     root = next((s for s in sessions["sessions"] if s["id"] == session_id
-                 and s["tool"] == "codex" and s["project"] == "Paley" and s["role"] == "root"), None)
+                 and s["tool"] == "codex" and s["project"] == "Paley"
+                 and (scoped or s["role"] == "root")), None)
     if root is None:
         raise ValueError("registered Paley coordinator missing from session sample")
     fresh(root["lastActivity"], 10, now, "coordinator")
@@ -55,10 +67,9 @@ def evaluate(provider, session_id, state, config, sessions, summary, now, rotati
     reached = [k for k, v, limit in checks if readings[k] >= percent(limit, k + " limit")]
     if state.get("handoffReadyFor") == session_id:
         reached.append("coordinator handoff recorded")
-    if state.get("pendingRotation") or rotation_signal == session_id:
+    if (not scoped and state.get("pendingRotation")) or rotation_signal == session_id:
         reached.append("automatic coordinator rotation")
-    if user_hold:
-        # The user's pause on new assignments. Only the user lifts it.
+    if user_hold is not False and not scoped:
         reached.append("user hold on new assignments (coordination/user-hold.json)")
     return {"allow": not reached, "used_percent": readings, "limits_reached": reached}
 
@@ -66,6 +77,7 @@ def evaluate(provider, session_id, state, config, sessions, summary, now, rotati
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("provider", choices=("codex", "claude"))
+    parser.add_argument("--dispatch-round", type=int, help="round for a named user authorization")
     parser.add_argument("--run", nargs=argparse.REMAINDER, help="execute this assignment command only when allowed")
     args = parser.parse_args()
     home = Path.home() / ".local/share/macops"
@@ -74,10 +86,19 @@ def main():
         project = next(p for p in config["projects"] if p["name"] == "Paley")
         signal = home / "state/paley-rotation-due.json"
         latched_root = read(signal)["root"] if signal.exists() else None
-        result = evaluate(args.provider, os.environ.get("CODEX_THREAD_ID"),
+        hold = read(USER_HOLD) if USER_HOLD.exists() else None
+        session_id = os.environ.get("CODEX_THREAD_ID")
+        if named_dispatch_authorized(hold, session_id, args.dispatch_round):
+            import research_index
+
+            next_round = research_index.latest_record(research_index.records()).round_number + 1
+            if args.dispatch_round != next_round:
+                raise ValueError(f"the named authorization applies to the next round (R{next_round}) only")
+        result = evaluate(args.provider, session_id,
                           read(Path(project["stateFile"])), config,
                           read(home / "state/sessions.json"), read(home / "state/summary.json"),
-                          datetime.now(timezone.utc), latched_root, USER_HOLD.exists())
+                          datetime.now(timezone.utc), latched_root,
+                          hold if isinstance(hold, dict) else USER_HOLD.exists(), args.dispatch_round)
     except (OSError, KeyError, TypeError, ValueError, AttributeError, StopIteration) as error:
         result = {"allow": False, "reason": f"unavailable telemetry or registration: {error}"}
         if USER_HOLD.exists():
