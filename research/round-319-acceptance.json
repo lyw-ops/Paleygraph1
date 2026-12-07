@@ -1,0 +1,59 @@
+{
+  "round": 319,
+  "previous": "research/round-318-acceptance.json",
+  "previous_sha256": "1968049e92321d4ea5dcc131f02671146284a25cc6d5521cfdc84ca757a93832",
+  "accepted_at_utc": "2026-12-07T10:57:13.171488+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user authorization for R315 to R320), based on independent review. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The decisive test of the R314 (10) line, F_p -> 0 on ordinary primes, is inconclusive, and the line is parked under the decision rule the user confirmed. N_b=o(sqrt(T)), the original credited first tail and ordinary theta remain open.",
+  "proof_scope": [
+    "For the actual fixed terminal mask D_b on the ordinary prime cold orbit, equation (5) of the candidate removes the root correction and the within-block variation of energy production from sqrt(F_p) at a cost tending to zero. The remaining norm combines block-average energy production with the signed work of sites whose current and terminal signs disagree.",
+    "The audited prime bounds permit positive production of order T^(-1/2) sustained over T updates, which would keep F_p bounded away from zero; this is a statement about what the known bounds allow, not about the actual orbit.",
+    "Classification: inconclusive. Neither F_p -> 0 nor a cofinal prime sequence with F_p bounded below is established."
+  ],
+  "finite_evidence_scope": [
+    "Eighteen binary64 traces: cumulative squared late work first exceeds one at updates 45, 119, 278 on the reversed squares and 59, 124, 282 on the ordinary squares; neither prime orientation crosses. Positive mismatch work alone is small on the reversed squares (0.00438, 0.000498, 0.0000299) and is retired as a discriminator. The coordinator and the auditor reproduced the traces byte for byte."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Parked: the R314 (10) line (frozen-mask signed combination of bulk commutator, leading mark and exact mean), after R317 to R319. Retained results: the R317 low-degree bulk bound, the R318 Jacobi-level block bound and the R319 identity (5).",
+    "Not ranked: a direct proof of N_(4T)=o(sqrt(T)). It is a valid sufficient target, weaker than R314 (10) because it bypasses the restricted movement, but no new mechanism is offered.",
+    "Auditor recommendation: a broader route review before any new proof assignment, focused on estimates that retain the original warm credit. The original bulk numerator sum_i [L_i - C_i - eta(b-a)]_+^2 assigns zero to critical endpoint energy on sites already paid by C_i + eta(b-a), so replacing it by n N_b discards all credit.",
+    "Still open: the original delayed credited first tail; the R315/R316 receiver branches; R310 full-price marked estimate; genuine-square critical controls; R287 (7); ordered Jacobi; ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record R319 as inconclusive and park the R314 (10) line.",
+    "Proposed for R320, pending the user's decision: a GPT route review of estimates that retain the original warm credit, instead of another proof draft."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-late-positive-increments-319.md",
+    "session": "Codex CLI thread 01a25023-01e9-7570-aa72-1c50634a3664",
+    "scope": "Separate fresh-thread independent audit of the frozen candidate; items 1 to 5 confirmed, item 6 confirmed with a route correction."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-late-positive-increments-319.md": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf",
+    "research/gpt-independent-audit-late-positive-increments-319.md": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03",
+    "research/gpt-mark-minus-mean-318.md": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d",
+    "research/gpt-independent-audit-mark-minus-mean-318.md": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-one-sided-cold-energy-reduction-311.md": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354",
+    "research/native-claude-review-one-sided-cold-energy-reduction-311.md": "87a41d9e32a62ba9d79baacb104aef3686c3c3f0bf4c2fa2d1aec3e693572e53"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/user-hold.json": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3",
+    "coordination/round-318.json": "789c5cf646eb7362f668b80ee768a9079b6290224b0587e09b2b8583ee393b1d",
+    "coordination/missions/round-319/late-positive-increments-319.md": "4e3aa4387931032518bc6081d63d94e329b581e44e689530f57e23a7ea5750e8",
+    "coordination/missions/round-319/late-positive-increments-319.brief.md": "8b91a04a641dfe1fd8af0c435ce49c38a3bed2cbc3ff106249a287b64585ba67",
+    "coordination/missions/round-319/audit-319.brief.md": "89218b79ec2a08699e9f42441875de090c420af8eaf39778d79a51a04baa9c76",
+    "coordination/round-319-inflight.json": "e173088ffd7ccd04981c178f3a33357524df5ee90d113189c79fdff0beea3f95",
+    "coordination/shared-obligations/round-319-before.json": "55b1c026db5a46ffd14f86f33656d6a8285fe9919df651129663e83e278d42f8",
+    "coordination/shared-obligations/round-319-after.json": "72360bbf5110b340af25fb90029c7acf4c628277c4ee81d42a209215485b176e",
+    "coordination/drafts/round-319-closeout-assessment.json": "91b622ca7f15acfcb53d6a7f1b092181f2a2e57bbfb8293c4aaec5a8eea616c4"
+  },
+  "finite_replay_sha256": {
+    "research/paley-319-late-positive-increments-check.py": "92ca95d619969defb743067ad64e073689ae0ca61de1197eb1e889195fff8a5d",
+    "research/paley-319-late-positive-increments-check.jsonl": "c56ab4638146eb0af50a2e0fe89f9562f091e3da068c16954ea97ad8ae84f500",
+    "coordination/drafts/round-319-replay-receipt.json": "24c40851e8791a1ef048dcea49e07477aa1b85df441dc9eac5bef96569b9cddf"
+  }
+}

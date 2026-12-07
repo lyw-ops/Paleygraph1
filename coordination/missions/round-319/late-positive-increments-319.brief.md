@@ -1,0 +1,14 @@
+You are the R319 research worker (GPT). Read AGENTS.md, docs/WORKFLOW.md and the adjacent exported mission coordination/missions/round-319/late-positive-increments-319.md. Then read research/round-318-acceptance.json (proof_scope, failed_paths_and_open_bounds, main_ranked_closeout), coordination/checkpoints/round-318.md and the mission inputs.
+
+This round is the single decisive test of the R314 (10) line, chosen by the R318 independent auditor and confirmed by the user. Do not replace the question. The choice of proof method is yours. A cofinal prime sequence with F_p bounded below is as useful an answer as a proof.
+
+Working rules for this round, confirmed by the user on 2026-12-04 (full text, in Chinese, at coordination/drafts/round-296-convergence-rules.md):
+1. One question, two ways to finish. State the question as one decidable sentence. Finish with a proof or with a concrete reason it fails; both count. Then stop. Do not open a second question.
+2. Controls before proof. Compute the bounded quantity on ordinary prime, reversed square, reversed prime and ordinary square. The first gate fails on the reversed square side, so an estimate that also holds there cannot close the target: record a one-line retirement naming its discriminating input (primality, orientation or both) and do not write a proof draft for it. Controls are binary64 evidence used only to retire estimates. The existing entry point is coordination/drafts/round-296-square-order-control-check.py (read it; run it with OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B).
+3. Look at the real bad example first. Use computation to find the quantity and earliest time that separate the reversed square side from the other three combinations, then prove something about that quantity.
+4. One open proof draft. Your report is the only proof draft of this round. It will be frozen and independently audited before any further draft.
+5. Progress means: an audited statement that holds on the ordinary prime side, fails on the reversed square side, holds for a general receiver set without assuming coset, subgroup or progression structure, and pays a fixed positive fraction of the signed main term of R287 (7) or closes a registered branch. Everything else is a diagnostic; say plainly which one you produced.
+
+End the report with three lines: what was proved or refuted; what was retired; the single next question you would rank first.
+
+Write only research/gpt-late-positive-increments-319.md and, if needed, research/paley-319-late-positive-increments-check.py with its saved output research/paley-319-late-positive-increments-check.jsonl. Write in English only, with no Chinese characters or fullwidth punctuation. Preserve all existing proof and evidence bytes. Do not dispatch, do not commit, do not edit coordination records. Identify your actual role and keep proofs, conditional results and finite checks distinct. Save the report before returning.

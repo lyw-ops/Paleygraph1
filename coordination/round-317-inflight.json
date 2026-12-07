@@ -5,7 +5,7 @@
     "path": "coordination/user-hold.json",
     "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
   },
-  "dispatch_status": "independent audit running",
+  "dispatch_status": "closed after independent audit",
   "coordinator": {
     "path": "coordination/round-316.json",
     "sha256": "ed4fed61e7f4f8f7db13a216dd78ea9c63d6c465976365b84c826cb3ae9583de"
@@ -66,12 +66,14 @@
         "path": "research/gpt-bulk-commutator-317.md",
         "sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b"
       },
-      "status": "running",
+      "status": "completed",
       "session_id": "01a24ff5-b975-77a2-a7ce-097eb89fe1fe",
       "session_id_kind": "Codex CLI thread id from the first exec event",
       "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
       "requested_utc_epoch": 1796637833.5254662,
-      "started_utc_epoch_upper_bound": 1796637871.183199
+      "started_utc_epoch_upper_bound": 1796637871.183199,
+      "report_sha256": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298",
+      "completion_recorded_at_utc": "2026-12-07T10:11:12.102181+00:00"
     }
   }
 }

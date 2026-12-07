@@ -1,0 +1,22 @@
+{
+  "round": 319,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R319 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-07T10:53:55.382036+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-319-late-positive-increments-check.py",
+  "script": {
+    "path": "research/paley-319-late-positive-increments-check.py",
+    "sha256": "92ca95d619969defb743067ad64e073689ae0ca61de1197eb1e889195fff8a5d"
+  },
+  "saved_output": {
+    "path": "research/paley-319-late-positive-increments-check.jsonl",
+    "sha256": "c56ab4638146eb0af50a2e0fe89f9562f091e3da068c16954ea97ad8ae84f500"
+  },
+  "replay_output_sha256": "c56ab4638146eb0af50a2e0fe89f9562f091e3da068c16954ea97ad8ae84f500",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 18 saved traces. Reproducibility only; not an interval certificate and not a check of the proof."
+}

@@ -1,0 +1,22 @@
+{
+  "round": 318,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R318 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-07T10:28:22.511171+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-318-mark-minus-mean-check.py",
+  "script": {
+    "path": "research/paley-318-mark-minus-mean-check.py",
+    "sha256": "c1bc291ba805a1c8b3d75c39b865e93b86ef5f737015367e7b91b19473bbd702"
+  },
+  "saved_output": {
+    "path": "research/paley-318-mark-minus-mean-check.jsonl",
+    "sha256": "22218ff470a011fbf0b935d64dc38b5f5194ec8c8dabf3bc582a7282029c8fc8"
+  },
+  "replay_output_sha256": "22218ff470a011fbf0b935d64dc38b5f5194ec8c8dabf3bc582a7282029c8fc8",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 18 saved traces. Reproducibility only; not an interval certificate and not a check of the proof."
+}

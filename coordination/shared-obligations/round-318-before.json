@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-07T10:11:47.058257Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R315 to R320. Scoped agent assessment.",
+  "coordinator": "coordination/round-317.json#next_calls",
+  "coordinator_sha256": "30f04efcd14fa0e9232c13c5bdf27ae0cb481bf0cb86687a8e088317676146e8",
+  "call_ids": [
+    "mark-minus-mean-318"
+  ],
+  "routes": {
+    "r318/mark-minus-mean-318": {
+      "question": "On every genuine ordinary prime p=1 mod 4, for the actual fixed terminal negative mask D_b, is [sum_{t<b}(a_t alpha_t - r_t beta_t - Q_t)]_+ = o(sqrt(T))? Before writing a proof, compute the signed cumulative sum, its two large cancelling pieces and their difference over time on the four controls and on more primes if useful, and identify the prime-field structure that makes the difference small. You may replace the question with one better-placed single statement on the same term if you say why. Finish with a proof, a concrete reason it fails (for example a critical positive prime subsequence), or the strongest proved partial estimate with its first unpaid signed term.",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), b=4T, ordinary symmetric convolution K with marked column k=Ke_0, J=11*/n, and actual x_0=0, x_(t+1)=(x_t+K Phi(x_t))/2 with unit soft mark and zero bulk floor. D=D_b is the fixed projection onto the actual off-root sites with x_b<0. a_t=phi_t(0), r_t=x_t(0), alpha_t=<k,D x_t>, beta_t=<k,D phi_t>, Q_t=<J phi_t, D phi_t>, exactly as in research/gpt-prime-signed-negative-work-314.md (7)-(10). Keep the sum signed over t<b at the same horizon with the actual terminal mask. Squares in both orientations and reversed primes are controls for retirement only; this term appears to separate by primality, so a proof should use a prime-field input and say where it fails on q=r^2. Exact proofs, conditional estimates and binary64 evidence keep distinct scopes. Output: exactly one report research/gpt-mark-minus-mean-318.md in English, plus at most one script research/paley-318-mark-minus-mean-check.py with saved output research/paley-318-mark-minus-mean-check.jsonl. Do not edit any other file.",
+      "remaining": "Prove [sum_{t<b}(a_t alpha_t - r_t beta_t - Q_t)]_+ = o(sqrt(T)) on genuine ordinary primes for the actual fixed terminal mask, or find a critical positive prime subsequence."
+    }
+  },
+  "candidate_ids_by_call": {
+    "mark-minus-mean-318": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single-call batch. R317 and its audit have reached terminal state; no other Paley research or audit call is active. The call stays on cand:one-sided-cold-energy (R314 (10))."
+}

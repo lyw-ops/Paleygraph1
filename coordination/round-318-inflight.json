@@ -1,0 +1,79 @@
+{
+  "round": 318,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-317.json",
+    "sha256": "30f04efcd14fa0e9232c13c5bdf27ae0cb481bf0cb86687a8e088317676146e8"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-318-before.json",
+    "sha256": "cbbb6d09049e239ef9e3a94e7acda115a642b2d3a4a51d90da77b55e0a91038c"
+  },
+  "lanes": [
+    {
+      "call_id": "mark-minus-mean-318",
+      "session_id": "01a24ffd-2054-7c00-9251-ee4b487111c0",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796638318.59136,
+      "started_utc_epoch": 1796638318.59136,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796638330.908132
+    }
+  ],
+  "calls": {
+    "mark-minus-mean-318": {
+      "call_id": "mark-minus-mean-318",
+      "session_id": "01a24ffd-2054-7c00-9251-ee4b487111c0",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796638318.59136,
+      "started_utc_epoch": 1796638318.59136,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796638330.908132,
+      "status": "completed",
+      "report": "research/gpt-mark-minus-mean-318.md",
+      "mission": {
+        "path": "coordination/missions/round-318/mark-minus-mean-318.md",
+        "sha256": "b20a6942c2766918087adb4f65ef0e42c025c4519366aa11735383592e7fcdcf"
+      },
+      "brief": {
+        "path": "coordination/missions/round-318/mark-minus-mean-318.brief.md",
+        "sha256": "d5836f45099e9ffac17ec5ba175cf625845ad2f5e6c34d2eaa3f657168c5a327"
+      },
+      "report_sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d",
+      "evidence": {
+        "research/paley-318-mark-minus-mean-check.py": "c1bc291ba805a1c8b3d75c39b865e93b86ef5f737015367e7b91b19473bbd702",
+        "research/paley-318-mark-minus-mean-check.jsonl": "22218ff470a011fbf0b935d64dc38b5f5194ec8c8dabf3bc582a7282029c8fc8"
+      },
+      "completion_recorded_at_utc": "2026-12-07T10:27:32.456105+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-318": {
+      "report": "research/gpt-independent-audit-mark-minus-mean-318.md",
+      "brief": {
+        "path": "coordination/missions/round-318/audit-318.brief.md",
+        "sha256": "f7ca48afbdd095fd21cae159bf344800ce65ced582e30c3447848e29e280ed22"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-mark-minus-mean-318.md",
+        "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+      },
+      "status": "completed",
+      "session_id": "01a2500b-60d7-78b3-89f5-000a907349f2",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796639252.620476,
+      "started_utc_epoch_upper_bound": 1796639302.529423,
+      "report_sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99",
+      "completion_recorded_at_utc": "2026-12-07T10:32:07.854753+00:00"
+    }
+  }
+}

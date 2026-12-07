@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "round": 318,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R315 to R320. The proposed R319 question is the R318 independent auditor's single decisive test. It is not dispatched until the user answers whether to continue this line. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-317-acceptance.json",
+      "sha256": "88f9535dbdd3b604ca05b892f7c6a26a8de0a1fdbf14593826e393d006be0f81"
+    },
+    "current": {
+      "path": "research/round-318-acceptance.json",
+      "sha256": "1968049e92321d4ea5dcc131f02671146284a25cc6d5521cfdc84ca757a93832"
+    }
+  },
+  "changes": [
+    {
+      "id": "r318-mark-minus-mean-levels",
+      "route": "cand:one-sided-cold-energy, R314 (10) leading mark and exact mean",
+      "effect": "evidence_only",
+      "before": "R317 isolated the signed marked-minus-mean sum A_b as the term carrying most of the ordinary-prime residual of R314 (10).",
+      "after": "R318 proves on ordinary primes that A_b cannot concentrate on a few Jacobi levels: the positive block norm over blocks of at most floor(sqrt(T)) values is T^(1/4+o(1)). An abstract pattern shows this does not bound the signed sum.",
+      "remaining": "An o(sqrt(T)) upper bound for [A_b]_+ on the actual mask, and separately for the high-degree bulk remainder; or N_b=o(sqrt(T)) directly.",
+      "evidence": [
+        {
+          "path": "research/gpt-bulk-commutator-317.md",
+          "sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b"
+        },
+        {
+          "path": "research/gpt-independent-audit-bulk-commutator-317.md",
+          "sha256": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        }
+      ]
+    },
+    {
+      "id": "r318-route-assessment",
+      "route": "Window assessment R315 to R318",
+      "effect": "unchanged",
+      "before": "R314 left the signed combination in (10) as the unpaid part of the one-sided cold energy test.",
+      "after": "Four audited diagnostics. The R318 auditor finds no convergence to the one-sided cold energy bound: each round localized where the critical signed work can sit without bounding either full unpaid contribution.",
+      "remaining": "Decide, with the user, whether to run one decisive test of the R314 (10) line or to park it.",
+      "evidence": [
+        {
+          "path": "research/gpt-bulk-commutator-317.md",
+          "sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b"
+        },
+        {
+          "path": "research/gpt-independent-audit-bulk-commutator-317.md",
+          "sha256": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The auditor proposes one decisive test whose positive answer proves the mark-minus-mean mission and whose negative answer retires the time-square approach. Because four consecutive rounds were diagnostics, the coordinator does not dispatch it until the user decides whether to continue this line.",
+  "next_calls": [
+    {
+      "id": "late-positive-increments-319",
+      "priority": 1,
+      "change_id": "r318-mark-minus-mean-levels",
+      "question": "On every genuine ordinary prime p=1 mod 4, with s_t the time-t increment of the mark-minus-mean sum on the actual fixed D_b, does F_p = sum_{c<=t<4T} [s_t]_+^2 tend to 0, with c=floor(T^(2/5))? Finish with a proof, a cofinal prime sequence with F_p >= epsilon > 0, or the strongest proved partial estimate with its first unpaid term. Do not replace this question: it is the single decisive test for whether the R314 (10) line continues.",
+      "why_now": "The R318 auditor judged the R315 to R318 record non-convergent and named this as the one test worth running before parking the line. Readings: 0.551, 0.345, 0.215 on ordinary primes against 1.827, 1.537, 1.385 on reversed squares, and from t=T onward below 0.000054 on the primes.",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), c=floor(T^(2/5)), b=4T, ordinary symmetric convolution K with marked column k=Ke_0, and actual x_0=0, x_(t+1)=(x_t+K Phi(x_t))/2 with unit soft mark and zero bulk floor. D=D_b is the fixed projection onto the actual off-root sites with x_b<0, and s_t is the time-t increment of the R314 mark-minus-mean sum on D_b, a_t alpha_t - r_t beta_t - Q_t, as in research/gpt-mark-minus-mean-318.md and research/gpt-independent-audit-mark-minus-mean-318.md item 7. Squares in both orientations and reversed primes are controls for retirement only. Exact proofs, conditional estimates and binary64 evidence keep distinct scopes. Output: exactly one report research/gpt-late-positive-increments-319.md in English, plus at most one script research/paley-319-late-positive-increments-check.py with saved output research/paley-319-late-positive-increments-check.jsonl. Do not edit any other file.",
+      "if_yes": "With |s_t| << (1+mu_t)mu_t and the cumulative mean bound, the early part is O(c) and the late part is at most sqrt(4T) sqrt(F_p), so [A_b]_+=o(sqrt(T)): the mark-minus-mean mission is proved and R314 (10) reduces to the high-degree bulk remainder alone.",
+      "if_no": "The positive-time-square approach is retired; the signed mark-minus-mean estimate, R314 (10) and the cold energy stay open, and the coordinator recommends parking the R314 (10) line.",
+      "if_inconclusive": "Treated as a reason to park the R314 (10) line, per the auditor.",
+      "inputs": [
+        {
+          "path": "research/gpt-bulk-commutator-317.md",
+          "sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b"
+        },
+        {
+          "path": "research/gpt-independent-audit-bulk-commutator-317.md",
+          "sha256": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/paley-318-mark-minus-mean-check.py",
+          "sha256": "c1bc291ba805a1c8b3d75c39b865e93b86ef5f737015367e7b91b19473bbd702"
+        },
+        {
+          "path": "research/paley-318-mark-minus-mean-check.jsonl",
+          "sha256": "22218ff470a011fbf0b935d64dc38b5f5194ec8c8dabf3bc582a7282029c8fc8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "round": 317,
+  "previous": "research/round-316-acceptance.json",
+  "previous_sha256": "afb9d7cd12cf3991aed22ce499987c169fd119f3d1c44e4706e187cd5c14d29c",
+  "accepted_at_utc": "2026-12-07T10:11:12.179110+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user authorization for R315 to R320), based on independent review. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R317 proves that on ordinary primes the low algebraic degree part of the R314 bulk commutator is T^(9/20+o(1)) for every fixed off-mark receiver, using a mod-p reduction of Jacobi sums that fails on square fields. The high-degree remainder with the marked and mean terms is equivalent on primes to R314 (10); N_b=o(sqrt(T)) and the original credited first tail remain open.",
+  "proof_scope": [
+    "For an ordinary prime p=1 mod 4 and an off-mark site whose character lifts to nu of order m>2, the marked column satisfies 2n k_i = Y + conj(Y) with Y = J(nu,chi), and the reduction of sigma_a Y modulo a prime above p vanishes exactly for a<m/2. A half-interval character sum argument gives d_i = [Q(n k_i):Q] >> phi(m)^2/(m tau(m)^2 log^2(2m)) = m^(1-o(1)). Hence for fixed gamma>0 the number of off-mark sites with d_i <= T^gamma is at most T^(gamma+o(1)). The prime input is the nonvanishing of the surviving binomial coefficient mod p; on q=r^2 it can vanish, and the annihilator of F_r^x carries (r-1)/2 degree-one off-mark sites.",
+    "For the actual zero-start ordinary cold orbit with unit soft mark and b=4T, every fixed off-mark set M has |B_h(M)| << |M|((1+h)^(1/4) + h/sqrt(n)) for h<=b, from the R314 identities, the per-site movement bound sum_{t<h} delta_t(i)^2 << (1+h)^(1/4) and x_h(i)^2 << (1+h)^(1/4). The fixed-mask bulk flux decomposes exactly as B_h(D)=B_h(D cap L)+B_h(D minus L) into net fluxes.",
+    "With L the off-mark sites of degree at most T^(1/5), |B_b(R cap L)| <= T^(9/20+o(1)) = o(sqrt(T)) uniformly over fixed off-mark receivers R, which may depend on the orbit. Classification: audited diagnostic. It pays no fixed fraction of R287 (7) and closes no registered branch."
+  ],
+  "finite_evidence_scope": [
+    "Twelve binary64 rows: the low-degree flux over sqrt(T) is 1.506, 1.887, 1.882 on the reversed squares and at most 0.013 in absolute value on the primes; first unit crossings at prefixes 60, 107 and 233 on the reversed squares only. The degree classification groups conjugates by character order with tolerance 1e-7 (identical at 1e-6 and 1e-8). The coordinator and the auditor reproduced the rows byte for byte. Audit correction: the cited Lemma 3.17 locator does not match the current version of the source; the audit supplies an independent proof of the reduction."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Retired as a narrowing: the joint estimate [B_b(D_b minus L) + sum_t (a_t alpha_t - r_t beta_t - Q_t)]_+ = o(sqrt(T)), which on primes differs from R314 (10) by the proved o(sqrt(T)) term and is therefore equivalent to it.",
+    "Open, auditor-recommended next test: [sum_{t<b}(a_t alpha_t - r_t beta_t - Q_t)]_+ = o(sqrt(T)) on genuine ordinary primes for the actual fixed terminal mask. Readings over sqrt(T): 0.7276, 0.5689, 0.3779 on ordinary primes (raw 3.09, 3.46, 3.40), 2.3154, 2.3171, 2.2136 on ordinary squares and 2.6854, 2.4270, 2.2458 on reversed squares; its discriminating input appears to be primality.",
+    "Still open: the high-degree bulk remainder [B_b(D_b minus L)]_+; N_b=o(sqrt(T)); the original delayed credited first tail; the R315/R316 receiver branches; R310 full-price marked estimate; genuine-square critical controls; R287 (7); ordered Jacobi; ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record the prime-field low-degree bound on the bulk commutator as an audited diagnostic with the citation correction.",
+    "Next single question: the leading marked work minus the exact mean, as the independent auditor recommends."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-bulk-commutator-317.md",
+    "session": "Codex CLI thread 01a24ff5-b975-77a2-a7ce-097eb89fe1fe",
+    "scope": "Separate fresh-thread independent audit of the frozen candidate; seven items confirmed, one with a citation correction, with a route correction."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-bulk-commutator-317.md": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b",
+    "research/gpt-independent-audit-bulk-commutator-317.md": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-review-direct-optimizer-energy-308.md": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f",
+    "research/gpt-genuine-square-critical-comb-margin-312.md": "9648be5d8615d3a8d3ee49ab605c98902d527317a07e47b9fba0369f64d22bbb",
+    "research/gpt-signed-high-component-crossings-287.md": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/user-hold.json": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3",
+    "coordination/round-316.json": "ed4fed61e7f4f8f7db13a216dd78ea9c63d6c465976365b84c826cb3ae9583de",
+    "coordination/missions/round-317/bulk-commutator-317.md": "03a26f0d4521c7df7ccf22042bdb6f4d15bbd54bc963548d3f4f248940d09c45",
+    "coordination/missions/round-317/bulk-commutator-317.brief.md": "77fdc5c66672bed97b2298a55a3218ac23e24dd1addee909a96c57b1e125d46f",
+    "coordination/missions/round-317/audit-317.brief.md": "1d6142bf288be2a70e3574f8fa25c174c5d17888fa54d0e546ed0de1765bd147",
+    "coordination/round-317-inflight.json": "14f4dfd2ccbae4dba6d9495164673d1d96c2d39d73bda33fcdd2fb5995bcb381",
+    "coordination/shared-obligations/round-317-before.json": "23ebde12d3e85b5388a6f74b3eb50dc96ac50217a497d7dcbc73c7da3b1db2b4",
+    "coordination/shared-obligations/round-317-after.json": "bc9ece3d98f9a4a0d828d2d3b3d5427a58fcb261f59dff537eae5ffd59ae1223",
+    "coordination/drafts/round-317-closeout-assessment.json": "d4977bcd850433fa3e41d01a2776b53214886cd008b1d896fcc7d1ed7d2fde3b"
+  },
+  "finite_replay_sha256": {
+    "research/paley-317-bulk-commutator-check.py": "851404f350ac0f022d04be94e15e6862fde47ad507e106f4e233269794e83ac0",
+    "research/paley-317-bulk-commutator-check.jsonl": "9bb6c22db133e97ba76daf944daedb32d2799daa6762bdf16713f41332cab08a",
+    "research/paley-314-prime-signed-work-check.py": "5a46816487ced0fee579e4e5ccf7bbc5c989ec1f1ac89753c6933349ad28b9e6",
+    "research/paley-314-prime-signed-work-check.jsonl": "c729044a3af4aae9dcd93dd572e4670e38b719eccc6662f2aa4628e557f7e8c4",
+    "coordination/drafts/round-317-replay-receipt.json": "63ea464d51e586268d5136465c07a8f74643d535a7356602be43ce0410744e45"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "round": 318,
+  "previous": "research/round-317-acceptance.json",
+  "previous_sha256": "88f9535dbdd3b604ca05b892f7c6a26a8de0a1fdbf14593826e393d006be0f81",
+  "accepted_at_utc": "2026-12-07T10:32:07.917486+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user authorization for R315 to R320), based on independent review. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R318 proves on ordinary primes that the positive block norm of the marked-minus-mean work, grouped by up to floor(sqrt(T)) distinct Jacobi values, is T^(1/4+o(1)). It gives neither a sign nor an o(sqrt(T)) bound for the signed sum that R314 (10) needs. N_b=o(sqrt(T)) and the original credited first tail remain open.",
+  "proof_scope": [
+    "On an ordinary prime, each exact marked-column value n k_i occurs at only T^(o(1)) off-mark sites (from the R317 Jacobi-sum degree input); this fails on q=r^2, where the subfield comb gives one value at about r/2 sites.",
+    "For the actual zero-start ordinary cold orbit with unit soft mark and the off-mark site work u_t(i)=k_i{a_t x_t(i) - r_t|x_t(i)|} - mean_t(phi)|x_t(i)|, grouped by value y=n k_i into w_h(y) over any fixed off-mark receiver, the norm C_{h,L} of positive block totals over partitions into blocks of at most L=floor(sqrt(T)) values satisfies C_{h,L} <= T^(1/4+o(1)) uniformly over receivers and prefixes h<=4T. On D_b the sum of w_b over all values is exactly the R314 sum of a_t alpha_t - r_t beta_t - Q_t.",
+    "Classification: audited diagnostic. An abstract weight pattern with T positive levels of weight T^(-1/2) satisfies the same constraints with C of order T^(1/4) and signed sum sqrt(T), so the block bound cannot by itself bound the signed sum. No fixed fraction of R287 (7) is paid and no registered branch closes."
+  ],
+  "finite_evidence_scope": [
+    "Eighteen binary64 traces: the block norm first exceeds sqrt(T) at prefixes 38, 98, 225 on the reversed squares only; the full signed mark-minus-mean sum is large on squares in both orientations. The late squared positive increment sum F_p from floor(T^(2/5)) reads 0.551, 0.345, 0.215 on ordinary primes and 1.827, 1.537, 1.385 on reversed squares; from t=T onward it is below 0.000054 on the ordinary primes and above 1.13 on the reversed squares. The coordinator and the auditor reproduced the traces byte for byte."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Retired: the residual after deleting the largest positive Jacobi level as a discriminator (it passes the reversed-square screen at every prefix).",
+    "Route assessment by the independent auditor: across R315 to R318 the record does not show convergence to the one-sided cold energy bound; each round localized where the critical signed work can sit without bounding either unpaid contribution on the actual mask.",
+    "Open, auditor-recommended single decisive test: F_p = sum_{floor(T^(2/5)) <= t < 4T} [s_t]_+^2 = o(1) on ordinary primes for the actual fixed D_b. If yes, the mark-minus-mean mission is proved and R314 (10) reduces to the high-degree bulk remainder alone; if no, that sufficient test is retired and the signed estimate stays open. Another localization or partial result would be a reason to park the R314 (10) line.",
+    "Still open: the signed mark-minus-mean sum; the high-degree bulk remainder; N_b=o(sqrt(T)); the original delayed credited first tail; the R315/R316 receiver branches; R287 (7); ordered Jacobi; ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record the prime Jacobi-level block bound on the marked-minus-mean work as an audited diagnostic.",
+    "Fourth consecutive diagnostic in the R315 to R320 window; the coordinator asks the user whether to run the single decisive F_p test as R319 or to park the R314 (10) line."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-mark-minus-mean-318.md",
+    "session": "Codex CLI thread 01a2500b-60d7-78b3-89f5-000a907349f2",
+    "scope": "Separate fresh-thread independent audit of the frozen candidate; seven items confirmed, with a route assessment for the user."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-mark-minus-mean-318.md": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d",
+    "research/gpt-independent-audit-mark-minus-mean-318.md": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99",
+    "research/gpt-bulk-commutator-317.md": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b",
+    "research/gpt-independent-audit-bulk-commutator-317.md": "08b5da29211d305c82a57ca0e310d8f52f71d7699348bf29e4a4bc64009b4298",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-signed-high-component-crossings-287.md": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/user-hold.json": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3",
+    "coordination/round-317.json": "30f04efcd14fa0e9232c13c5bdf27ae0cb481bf0cb86687a8e088317676146e8",
+    "coordination/missions/round-318/mark-minus-mean-318.md": "b20a6942c2766918087adb4f65ef0e42c025c4519366aa11735383592e7fcdcf",
+    "coordination/missions/round-318/mark-minus-mean-318.brief.md": "d5836f45099e9ffac17ec5ba175cf625845ad2f5e6c34d2eaa3f657168c5a327",
+    "coordination/missions/round-318/audit-318.brief.md": "f7ca48afbdd095fd21cae159bf344800ce65ced582e30c3447848e29e280ed22",
+    "coordination/round-318-inflight.json": "c8d1c846d503b82abde7b6c51adc94a8f18fbb4ba5274a4507e747399861d6f5",
+    "coordination/shared-obligations/round-318-before.json": "cbbb6d09049e239ef9e3a94e7acda115a642b2d3a4a51d90da77b55e0a91038c",
+    "coordination/shared-obligations/round-318-after.json": "3a3afe350658f4a2c5284313beac64297a56613c1eb74be5587aff5392d0d773",
+    "coordination/drafts/round-318-closeout-assessment.json": "136c47baaa747455578f0124e48ff07a93d2fc3650cc08f4a95369c846f4a76f"
+  },
+  "finite_replay_sha256": {
+    "research/paley-318-mark-minus-mean-check.py": "c1bc291ba805a1c8b3d75c39b865e93b86ef5f737015367e7b91b19473bbd702",
+    "research/paley-318-mark-minus-mean-check.jsonl": "22218ff470a011fbf0b935d64dc38b5f5194ec8c8dabf3bc582a7282029c8fc8",
+    "coordination/drafts/round-318-replay-receipt.json": "b2e92be6356578c100a282df23bc09eff137b6f1eb938a412bf496a875940c98"
+  }
+}

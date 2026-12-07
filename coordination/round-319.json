@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "round": 319,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R315 to R320. The proposed R320 call is the route review recommended by the R319 independent GPT auditor. It is not dispatched until the user decides how to use R320. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-318-acceptance.json",
+      "sha256": "1968049e92321d4ea5dcc131f02671146284a25cc6d5521cfdc84ca757a93832"
+    },
+    "current": {
+      "path": "research/round-319-acceptance.json",
+      "sha256": "ade69dcfcc46b127347b10cc426c6c00cea3c90652074e31a34b0b742f288658"
+    }
+  },
+  "changes": [
+    {
+      "id": "r319-decisive-test",
+      "route": "cand:one-sided-cold-energy, R314 (10) line",
+      "effect": "new_obstruction",
+      "before": "R318 left one decisive test of the R314 (10) line: F_p -> 0 on ordinary primes.",
+      "after": "R319 is inconclusive: identity (5) removes two errors, but the audited prime bounds permit sustained positive production of order T^(-1/2) over T updates, so the known inputs cannot decide F_p. Under the user-confirmed decision rule the R314 (10) line is parked.",
+      "remaining": "No assignment on R314 (10). Its retained results are R317 low-degree bulk bound, R318 block bound and R319 identity (5).",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-late-positive-increments-319.md",
+          "sha256": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/native-claude-review-one-sided-cold-energy-reduction-311.md",
+          "sha256": "87a41d9e32a62ba9d79baacb104aef3686c3c3f0bf4c2fa2d1aec3e693572e53"
+        }
+      ]
+    },
+    {
+      "id": "r319-credited-tail",
+      "route": "Original delayed credited first tail",
+      "effect": "unchanged",
+      "before": "Since R311 the work has targeted the uncredited cold endpoint N_b through R314 (10) and the R315 to R316 receiver caps.",
+      "after": "The R319 auditor notes that replacing the original credited numerator sum_i [L_i - C_i - eta(b-a)]_+^2 by n N_b discards all warm credit; critical endpoint energy on paid sites contributes zero to the original numerator.",
+      "remaining": "The original credited first tail with a=floor(sqrt(T)), warm floor 1/(nT), full credit and every fixed eta>0; R287 (7); ordinary prime theta.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-late-positive-increments-319.md",
+          "sha256": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/native-claude-review-one-sided-cold-energy-reduction-311.md",
+          "sha256": "87a41d9e32a62ba9d79baacb104aef3686c3c3f0bf4c2fa2d1aec3e693572e53"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The R314 (10) line is parked. The auditor recommends a route review before any new proof assignment. R320 is the last authorized round; the coordinator asks the user before using it.",
+  "next_calls": [
+    {
+      "id": "credited-route-review-320",
+      "priority": 1,
+      "change_id": "r319-credited-tail",
+      "question": "After parking R314 (10), which single decidable statement about the original delayed credited first tail, keeping the actual warm credit, is best placed to pay a fixed fraction of R287 (7) or close a registered branch, and what does each outcome decide? Rank at most three, or say that none meets the convergence filters.",
+      "why_now": "Five consecutive rounds (R315 to R319) produced audited diagnostics on uncredited or receiver-cap surrogates, and the decisive R319 test was inconclusive. The R319 auditor recommends a broader review of estimates that retain the warm credit, because the surrogate n N_b discards all credit that the original numerator uses.",
+      "scope": "Review only; no proof draft. Survey the accepted record from R287 through R319 (acceptance records, coordinator records, audits) for estimates on the original delayed credited first tail that retain the actual warm credit: a=floor(sqrt(T)), b=4T, warm bulk floor 1/(nT), the credit C_i including sqrt(n)|x_a(i)| and the full interior warm credit, and each fixed eta>0, on genuine ordinary primes p=1 mod 4. Apply the user-confirmed convergence rules (coordination/drafts/round-296-convergence-rules.md, in Chinese) as filters: each candidate statement must be checkable on the four controls, must be expected to fail on reversed squares, must not assume coset, subgroup or progression structure, and must state what fixed fraction of R287 (7) or which registered branch it would pay. Exclude parked or retired routes (R314 (10), the R315 and R316 receiver caps, the R313 strict-to-soft gap) unless a concrete new input is named. Output: exactly one report research/gpt-credited-route-review-320.md in English, ranking at most three single decidable next questions with their four-control predictions and what each outcome would decide, and saying plainly if no candidate meets the filters. Do not edit any other file.",
+      "if_yes": "A ranked candidate meeting the filters becomes the next proof assignment, subject to a new user authorization after R320.",
+      "if_no": "The record shows no credited estimate ready for a proof assignment; the coordinator reports this to the user and recommends a pause or a different line of attack.",
+      "if_inconclusive": "The review's partial ranking and its stated gaps are recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        },
+        {
+          "path": "research/gpt-independent-audit-mark-minus-mean-318.md",
+          "sha256": "d2e289f3538724cb2987bf76b1701790adc0f1202bb2f45bad59f81bc14eee99"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-late-positive-increments-319.md",
+          "sha256": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf"
+        },
+        {
+          "path": "research/gpt-mark-minus-mean-318.md",
+          "sha256": "7340feabe8d2bb16c04a4e40fcd573d8fa4c33fc44104c77ce187be5109c2c3d"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/native-claude-review-one-sided-cold-energy-reduction-311.md",
+          "sha256": "87a41d9e32a62ba9d79baacb104aef3686c3c3f0bf4c2fa2d1aec3e693572e53"
+        }
+      ]
+    }
+  ]
+}

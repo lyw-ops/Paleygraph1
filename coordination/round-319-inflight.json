@@ -1,0 +1,83 @@
+{
+  "round": 319,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
+  },
+  "user_decision": {
+    "words": "Run decisive R319",
+    "note": "The user's answer, in English, to the coordinator's question whether to run R319 as the one decisive test or to park the R314 (10) line, 2026-12-07 in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-318.json",
+    "sha256": "789c5cf646eb7362f668b80ee768a9079b6290224b0587e09b2b8583ee393b1d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-319-before.json",
+    "sha256": "55b1c026db5a46ffd14f86f33656d6a8285fe9919df651129663e83e278d42f8"
+  },
+  "lanes": [
+    {
+      "call_id": "late-positive-increments-319",
+      "session_id": "01a25019-c322-7e33-9a2d-9b7fb0ebf56e",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796640195.2758012,
+      "started_utc_epoch": 1796640195.2758012,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796640207.580854
+    }
+  ],
+  "calls": {
+    "late-positive-increments-319": {
+      "call_id": "late-positive-increments-319",
+      "session_id": "01a25019-c322-7e33-9a2d-9b7fb0ebf56e",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796640195.2758012,
+      "started_utc_epoch": 1796640195.2758012,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796640207.580854,
+      "status": "completed",
+      "report": "research/gpt-late-positive-increments-319.md",
+      "mission": {
+        "path": "coordination/missions/round-319/late-positive-increments-319.md",
+        "sha256": "4e3aa4387931032518bc6081d63d94e329b581e44e689530f57e23a7ea5750e8"
+      },
+      "brief": {
+        "path": "coordination/missions/round-319/late-positive-increments-319.brief.md",
+        "sha256": "8b91a04a641dfe1fd8af0c435ce49c38a3bed2cbc3ff106249a287b64585ba67"
+      },
+      "report_sha256": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf",
+      "evidence": {
+        "research/paley-319-late-positive-increments-check.py": "92ca95d619969defb743067ad64e073689ae0ca61de1197eb1e889195fff8a5d",
+        "research/paley-319-late-positive-increments-check.jsonl": "c56ab4638146eb0af50a2e0fe89f9562f091e3da068c16954ea97ad8ae84f500"
+      },
+      "completion_recorded_at_utc": "2026-12-07T10:53:21.035737+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-319": {
+      "report": "research/gpt-independent-audit-late-positive-increments-319.md",
+      "brief": {
+        "path": "coordination/missions/round-319/audit-319.brief.md",
+        "sha256": "89218b79ec2a08699e9f42441875de090c420af8eaf39778d79a51a04baa9c76"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-late-positive-increments-319.md",
+        "sha256": "09fafddcfeabc5dda0e9aa6a976d3418c3dea22d459c5ec48b9abe570c7e8bbf"
+      },
+      "status": "completed",
+      "session_id": "01a25023-01e9-7570-aa72-1c50634a3664",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796640801.192061,
+      "started_utc_epoch_upper_bound": 1796640835.40083,
+      "report_sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03",
+      "completion_recorded_at_utc": "2026-12-07T10:57:13.103664+00:00"
+    }
+  }
+}

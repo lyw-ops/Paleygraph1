@@ -6,27 +6,28 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **316** — [round-316-acceptance.json](round-316-acceptance.json).
-- Target status reported by this record: `Open. R316 localizes the full-price signed return to the dominant positive frequencies S_b with an O(T^(1/4) log(2+T)) remainder, but the remaining high-branch cap is equivalent to the R315 cap and reversed squares pass it. The R314 signed combination, N_b=o(sqrt(T)) and the original credited first tail remain open.`.
-- Acceptance timestamp in the record: `2026-12-07T09:49:43.294781+00:00`.
+- Round: **319** — [round-319-acceptance.json](round-319-acceptance.json).
+- Target status reported by this record: `Open. The decisive test of the R314 (10) line, F_p -> 0 on ordinary primes, is inconclusive, and the line is parked under the decision rule the user confirmed. N_b=o(sqrt(T)), the original credited first tail and ordinary theta remain open.`.
+- Acceptance timestamp in the record: `2026-12-07T10:57:13.171488+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [gpt-independent-audit-late-positive-increments-319.md](gpt-independent-audit-late-positive-increments-319.md)
+- [gpt-independent-audit-mark-minus-mean-318.md](gpt-independent-audit-mark-minus-mean-318.md)
 - [gpt-independent-audit-prime-signed-negative-work-314.md](gpt-independent-audit-prime-signed-negative-work-314.md)
-- [gpt-independent-audit-route-select-315.md](gpt-independent-audit-route-select-315.md)
-- [gpt-independent-audit-signed-return-316.md](gpt-independent-audit-signed-return-316.md)
+- [gpt-late-positive-increments-319.md](gpt-late-positive-increments-319.md)
+- [gpt-mark-minus-mean-318.md](gpt-mark-minus-mean-318.md)
+- [gpt-one-sided-cold-energy-reduction-311.md](gpt-one-sided-cold-energy-reduction-311.md)
 - [gpt-prime-signed-negative-work-314.md](gpt-prime-signed-negative-work-314.md)
-- [gpt-route-select-315.md](gpt-route-select-315.md)
-- [gpt-signed-high-component-crossings-287.md](gpt-signed-high-component-crossings-287.md)
-- [gpt-signed-return-316.md](gpt-signed-return-316.md)
+- [native-claude-review-one-sided-cold-energy-reduction-311.md](native-claude-review-one-sided-cold-energy-reduction-311.md)
 
 ### Priorities recorded by the research session
 
-1. Record the frequency localization of the full-price return with its subcritical remainder as an audited diagnostic, with the two table corrections.
-2. Change route: test the positive part of the R314 bulk commutator next, as the independent auditor recommends, instead of the equivalent S_b cap.
+1. Record R319 as inconclusive and park the R314 (10) line.
+2. Proposed for R320, pending the user's decision: a GPT route review of estimates that retain the original warm credit, instead of another proof draft.
 
 ## Acceptance record archive
 
@@ -34,6 +35,9 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 319 | [round-319-acceptance.json](round-319-acceptance.json) |
+| 318 | [round-318-acceptance.json](round-318-acceptance.json) |
+| 317 | [round-317-acceptance.json](round-317-acceptance.json) |
 | 316 | [round-316-acceptance.json](round-316-acceptance.json) |
 | 315 | [round-315-acceptance.json](round-315-acceptance.json) |
 | 314 | [round-314-acceptance.json](round-314-acceptance.json) |
