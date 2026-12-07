@@ -1,0 +1,59 @@
+{
+  "round": 322,
+  "previous": "research/round-321-acceptance.json",
+  "previous_sha256": "0c726588b12f40baa1ae12014a287a864c9e267e4cad1c8aff6bf3121c5fcd43",
+  "accepted_at_utc": "2026-12-07T17:03:37.625648+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user's overnight authorization, rounds 322 to 332), based on an independent audit. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R322 is a new-route review that leaves the delayed-window framework for the static Fourier LP of theta_+. Its restricted question (Q) is proved by the audit from R20, but the coset-packet restriction is structural and no inverse theorem places near-optimal rows in the class, so the audit rejected a proof round on (Q). The unrestricted fixed improvement limsup theta_+/sqrt(p) < 1 and both sharp bounds remain open.",
+  "proof_scope": [
+    "Benchmark confirmed: the best recorded asymptotic upper coefficient for theta_+ is 1 in units of sqrt(p) (Hoffman ratio bound H_p = nL/(d+L) <= sqrt(p)-1 with L/sqrt(p) -> 1/2, R198, R200); a proof of limsup theta_+/sqrt(p) < 1 would improve it. The conjectured coefficient is 1/sqrt(2) in these units.",
+    "Feasible-row reduction confirmed: a plus-feasible row with objective T = n w_0 has off-root law with V = 0 and B = -d w_0/[sqrt(p)(1-w_0)], so (Q) at e gives T < (1-2e) sqrt(p) for rows whose off-root law lies in C_p(e).",
+    "Structural exclusion (proved qualitatively in the audit, section 3, from the within-set gap of R20 section 3; R20 has review history in the ledger but no acceptance record): there exist e > 0 and p_0 such that for every prime p = 1 mod 4 with p >= p_0, every conjugation-invariant probability in C_p(e) (mixtures of deleted or shifted coset packets of periods h <= (1+e) sqrt(p), plus at most p^{1/3} exceptional characters) with B <= -1/2+e has V >= e. No numerical e is proved. The reversed analogue holds by the same argument.",
+    "Ordinary square control fails (Q) exactly: H = F_r^x gives V = 0 and B = -(r+1)/(2r), the off-root law of the feasible row 1_H attaining theta_+ = r-1."
+  ],
+  "finite_evidence_scope": [
+    "Sixteen binary64 HiGHS rows at e = 0.01 (primes 101, 401, 1009; squares 11^2, 19^2, 29^2, 31^2; extra 5^3; both orientations), replayed byte for byte by the coordinator and the auditor. Unrestricted lower readings on the ordinary prime strip: 0.4996, 0.3251, 0.3619; ordinary squares exactly 0. Reversed entries bracket the cell-averaged statistic only (audit correction)."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Not advanced: a proof round on (Q). The coset-packet restriction is a structural hypothesis on the Fourier law; the proof needs a common small spatial union outside which every packet is zero or constant, and no reduction of general near-Hoffman rows to the class is known.",
+    "Missing input named by the audit: a theorem controlling all near-Hoffman competitors, either a justified reduction to the excluded class or an estimate on its complement. The unrestricted dispersion estimate (Q without the class restriction) would suffice and would also give a bounded-coefficient feasible row for the opposite side.",
+    "The control orientation differs from the first-gate rules: the static plus milestone fails on the ordinary square and is predicted to pass on the reversed square.",
+    "Still open: the original delayed credited first tail and its missing odd-displacement input (R320, R321); R287 (7); ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record the static LP route review, the proved structural exclusion and the audit's rejection of a proof round on (Q).",
+    "Next: a decisive finite control for the unrestricted dispersion estimate at larger primes, before any proof attempt on it."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-new-route-review-322.md",
+    "session": "Codex CLI thread 01a25170-8373-7ff0-a03b-b8bfccf3519a",
+    "scope": "Fresh-thread audit of the frozen review; items 1 to 3 confirmed with (Q) proved from R20, item 4 replay confirmed with an interpretation correction, item 5 promotion refuted."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-new-route-review-322.md": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e",
+    "research/gpt-independent-audit-new-route-review-322.md": "98f7776bd9e0618619af73133c1ef474b19410aa7dfbffabcfdad7d283389283",
+    "research/parallel-rectangle-20.md": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333",
+    "research/gpt-neighbourhood-projectors-198.md": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8",
+    "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-321.json": "aa0615bb441c2dc9a6d73c8df5ee84bb2b29e8b767c7ed693d2f428db27d0e42",
+    "coordination/drafts/round-321-coordinator-hold-version.json": "cd94b7123d3b20f64158fb18dfd857ff540042b0a934afef605206dce7101e08",
+    "coordination/drafts/round-321-dispatch-authorization.json": "194846479993e0f444f17ff19a43e53361c9acd400f00b8bb9f64c435c9d7909",
+    "coordination/missions/round-322/new-route-review-322.md": "8825a2e3ace3f2ad700d94ee86ac7ae45285c6b89db761c364879a845ce72cab",
+    "coordination/missions/round-322/new-route-review-322.brief.md": "83e3f7ac87e1269e2017bc645820d91cf86c2085af44c949e827076bf54edac6",
+    "coordination/missions/round-322/audit-322.brief.md": "91ce66eb36f73f015683e8adc79d997ca62188ca3bd3072a226fbdfdbb96a9c6",
+    "coordination/round-322-inflight.json": "0c5a4441b3b6fd0adf6aa96728190130e6bfbef8f3b8c4b784f78ed4253e490c",
+    "coordination/shared-obligations/round-322-before.json": "0d575bfbb45fa68a7fa1f5f141975a27abd7a7ac6a5cea6064efc1ebde1aa3a2",
+    "coordination/shared-obligations/round-322-after.json": "26a66a49eec6fa3f756abc5716de1fe924b4fb249fdf54171b3edb1b91164704",
+    "coordination/drafts/round-322-closeout-assessment.json": "826f60607128a9a4410104ef189f8f6b50d25f82258435ab01cbfb49ffe964d5"
+  },
+  "finite_replay_sha256": {
+    "research/paley-322-new-route-review-check.py": "71a20da7478c570b20ba6a4de8d6a8526cf1574bb36b9609defe86077c44ebc3",
+    "research/paley-322-new-route-review-check.jsonl": "87a1ac60a179bc65fe14349cd950cb8456a298630b38f54d4ce5c6726757b237",
+    "coordination/drafts/round-322-replay-receipt.json": "3b4c07f61ca84518821426a996f2c2a860654f9f16f74b287541e6eb315004d0"
+  }
+}

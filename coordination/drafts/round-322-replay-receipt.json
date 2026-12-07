@@ -1,0 +1,22 @@
+{
+  "round": 322,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R322 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-07T16:57:59.199451+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-322-new-route-review-check.py",
+  "script": {
+    "path": "research/paley-322-new-route-review-check.py",
+    "sha256": "71a20da7478c570b20ba6a4de8d6a8526cf1574bb36b9609defe86077c44ebc3"
+  },
+  "saved_output": {
+    "path": "research/paley-322-new-route-review-check.jsonl",
+    "sha256": "87a1ac60a179bc65fe14349cd950cb8456a298630b38f54d4ce5c6726757b237"
+  },
+  "replay_output_sha256": "87a1ac60a179bc65fe14349cd950cb8456a298630b38f54d4ce5c6726757b237",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 16 saved rows. Reproducibility only; not an interval certificate and not a check of the review."
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "round": 322,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user's overnight authorization (rounds 322 to 332). Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-321-acceptance.json",
+      "sha256": "0c726588b12f40baa1ae12014a287a864c9e267e4cad1c8aff6bf3121c5fcd43"
+    },
+    "current": {
+      "path": "research/round-322-acceptance.json",
+      "sha256": "3e597958377381b3c2471978003acf1f481d2c6a88998995bef284d5a28320b1"
+    }
+  },
+  "changes": [
+    {
+      "id": "r322-static-lp-route",
+      "route": "Static Fourier LP for a fixed gain in theta_+ (new route)",
+      "effect": "evidence_only",
+      "before": "Since R218 the work ran through the delayed window; R320 and R321 found the credited first tail lacking its odd-displacement input.",
+      "after": "The GPT review proposed the static LP route; the audit proved the restricted question (Q) from R20 (structural exclusion of near-Hoffman rows whose off-root law is a coset-packet mixture plus few exceptional characters) but rejected a proof round on (Q) because no inverse theorem places near-optimal rows in the class.",
+      "remaining": "An estimate controlling all near-Hoffman plus competitors: the unrestricted dispersion estimate (every conjugation-invariant probability on nonzero characters with B <= -1/2+e has V >= e, for some fixed e > 0 and all large primes), or a reduction of near-optimal rows to the excluded class; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7).",
+      "evidence": [
+        {
+          "path": "research/gpt-hoffman-strictness-200.md",
+          "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+        },
+        {
+          "path": "research/gpt-independent-audit-new-route-review-322.md",
+          "sha256": "98f7776bd9e0618619af73133c1ef474b19410aa7dfbffabcfdad7d283389283"
+        },
+        {
+          "path": "research/gpt-neighbourhood-projectors-198.md",
+          "sha256": "91b64b7a45a5fae508f646de26d395d6ece0663eea0074f068e3e2315dddc0b8"
+        },
+        {
+          "path": "research/gpt-new-route-review-322.md",
+          "sha256": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e"
+        },
+        {
+          "path": "research/parallel-rectangle-20.md",
+          "sha256": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The convergence rules require controls before any proof. The unrestricted dispersion estimate is the sufficient statement left by the R322 audit, and the saved lower readings exist only at p <= 1009. A decisive finite control at larger primes tells whether the route deserves a proof or inverse-theorem attempt or should be retired.",
+  "next_calls": [
+    {
+      "id": "unrestricted-dispersion-control-323",
+      "priority": 1,
+      "change_id": "r322-static-lp-route",
+      "question": "On ordinary primes p = 1 mod 4 of increasing size, does the unrestricted strip dispersion minimum V*(p,e), the least V over all conjugation-invariant probabilities on nonzero characters of the squares with B <= -1/2+e, stay bounded away from zero at e = 0.01 and e = 0.05, while it is exactly zero on ordinary squares?",
+      "why_now": "The R322 audit proved the class-restricted statement and named the unrestricted one as the missing sufficient input. The only unrestricted readings (0.4996, 0.3251, 0.3619 at p = 101, 401, 1009) are too few to show a trend. If V* decays toward zero the bounded-coefficient construction for a fixed gain should be retired before any proof effort.",
+      "scope": "Finite control only; no proof draft. Reuse or extend research/paley-322-new-route-review-check.py (unrestricted lower column, raw statistic on the ordinary side). Compute V*(p,e) at e = 0.01 and 0.05 on at least five ordinary primes spanning a factor of at least 20 in p, covering both classes modulo 8, up to the largest size the LP solver handles in reasonable time; on ordinary squares (at least three) and on the reversed orientation for comparison, stating which statistic (raw or cell-averaged) each reading is. Report the trend in p with a simple fit and say plainly whether the data support a fixed positive lower limit, a decay to zero, or neither. State the decision rule before looking at the largest sizes. Output: research/gpt-unrestricted-dispersion-control-323.md in English, one checker script and its saved output.",
+      "if_yes": "A stable positive V* supports the route; the next round is a GPT review of how to prove the unrestricted estimate or an inverse theorem reducing near-optimal laws to the R322 class.",
+      "if_no": "A decay toward zero retires the bounded-coefficient construction for a fixed gain in theta_+ (the unrestricted dispersion estimate), leaving the R322 structural exclusion as a diagnostic.",
+      "if_inconclusive": "The readings and the size limit are recorded; the coordinator stops proof dispatch on this route for the user's review.",
+      "inputs": [
+        {
+          "path": "research/gpt-new-route-review-322.md",
+          "sha256": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e"
+        },
+        {
+          "path": "research/gpt-independent-audit-new-route-review-322.md",
+          "sha256": "98f7776bd9e0618619af73133c1ef474b19410aa7dfbffabcfdad7d283389283"
+        },
+        {
+          "path": "research/paley-322-new-route-review-check.py",
+          "sha256": "71a20da7478c570b20ba6a4de8d6a8526cf1574bb36b9609defe86077c44ebc3"
+        },
+        {
+          "path": "research/paley-322-new-route-review-check.jsonl",
+          "sha256": "87a1ac60a179bc65fe14349cd950cb8456a298630b38f54d4ce5c6726757b237"
+        }
+      ]
+    }
+  ]
+}

@@ -6,27 +6,26 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **321** — [round-321-acceptance.json](round-321-acceptance.json).
-- Target status reported by this record: `Open. R321 is a route review of the literature inputs found after R320, not a proof. None of the three inputs (Xi's moments for the dual Jacobi kernel, prime-field Stickelberger and Frobenius rigidity, the random-circulant restricted isometry method) yields a decidable question that pays a fixed fraction of R287 (7) or closes the R315 high branch. Review and audit both recommend keeping proof assignments paused.`.
-- Acceptance timestamp in the record: `2026-12-07T16:36:24.946181+00:00`.
+- Round: **322** — [round-322-acceptance.json](round-322-acceptance.json).
+- Target status reported by this record: `Open. R322 is a new-route review that leaves the delayed-window framework for the static Fourier LP of theta_+. Its restricted question (Q) is proved by the audit from R20, but the coset-packet restriction is structural and no inverse theorem places near-optimal rows in the class, so the audit rejected a proof round on (Q). The unrestricted fixed improvement limsup theta_+/sqrt(p) < 1 and both sharp bounds remain open.`.
+- Acceptance timestamp in the record: `2026-12-07T17:03:37.625648+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [round-320-literature-scan.md](../coordination/drafts/round-320-literature-scan.md)
-- [round-320-literature-scout-a.md](../coordination/drafts/round-320-literature-scout-a.md)
-- [round-320-literature-scout-b.md](../coordination/drafts/round-320-literature-scout-b.md)
-- [gpt-credited-route-review-320.md](gpt-credited-route-review-320.md)
-- [gpt-independent-audit-literature-route-review-321.md](gpt-independent-audit-literature-route-review-321.md)
-- [gpt-independent-check-credited-route-review-320.md](gpt-independent-check-credited-route-review-320.md)
-- [gpt-literature-route-review-321.md](gpt-literature-route-review-321.md)
+- [gpt-hoffman-strictness-200.md](gpt-hoffman-strictness-200.md)
+- [gpt-independent-audit-new-route-review-322.md](gpt-independent-audit-new-route-review-322.md)
+- [gpt-neighbourhood-projectors-198.md](gpt-neighbourhood-projectors-198.md)
+- [gpt-new-route-review-322.md](gpt-new-route-review-322.md)
+- [parallel-rectangle-20.md](parallel-rectangle-20.md)
+- [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the literature route review and its independent audit: no input is ready for a proof assignment.
-2. R322 and R323 stay unused until the user decides, as the authorization requires when the review recommends pausing.
+1. Record the static LP route review, the proved structural exclusion and the audit's rejection of a proof round on (Q).
+2. Next: a decisive finite control for the unrestricted dispersion estimate at larger primes, before any proof attempt on it.
 
 ## Acceptance record archive
 
@@ -34,6 +33,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 322 | [round-322-acceptance.json](round-322-acceptance.json) |
 | 321 | [round-321-acceptance.json](round-321-acceptance.json) |
 | 320 | [round-320-acceptance.json](round-320-acceptance.json) |
 | 319 | [round-319-acceptance.json](round-319-acceptance.json) |

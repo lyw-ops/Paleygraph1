@@ -1,0 +1,83 @@
+{
+  "round": 322,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "228f2e596ce0d8631276becfafa01281dffcac42d52f9d62243501ec5c04096b"
+  },
+  "user_decision": {
+    "words": "After this finishes, follow up on your own. If there are tasks, dispatch them. If a new route is needed, evaluate the new route and then carry it out. I am going to sleep. You can set up an eight-hour work session; during this period I authorize any related operation of yours. I will look tomorrow morning.",
+    "note": "English rendering of the user's Chinese message in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, 2026-12-08 00:35 +08:00."
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-321.json",
+    "sha256": "aa0615bb441c2dc9a6d73c8df5ee84bb2b29e8b767c7ed693d2f428db27d0e42"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-322-before.json",
+    "sha256": "0d575bfbb45fa68a7fa1f5f141975a27abd7a7ac6a5cea6064efc1ebde1aa3a2"
+  },
+  "lanes": [
+    {
+      "call_id": "new-route-review-322",
+      "session_id": "01a2515f-28a2-79b1-a321-d44b72e07495",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796661520.472287,
+      "started_utc_epoch": 1796661520.472287,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796661535.981633
+    }
+  ],
+  "calls": {
+    "new-route-review-322": {
+      "call_id": "new-route-review-322",
+      "session_id": "01a2515f-28a2-79b1-a321-d44b72e07495",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796661520.472287,
+      "started_utc_epoch": 1796661520.472287,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796661535.981633,
+      "status": "completed",
+      "report": "research/gpt-new-route-review-322.md",
+      "mission": {
+        "path": "coordination/missions/round-322/new-route-review-322.md",
+        "sha256": "8825a2e3ace3f2ad700d94ee86ac7ae45285c6b89db761c364879a845ce72cab"
+      },
+      "brief": {
+        "path": "coordination/missions/round-322/new-route-review-322.brief.md",
+        "sha256": "83e3f7ac87e1269e2017bc645820d91cf86c2085af44c949e827076bf54edac6"
+      },
+      "report_sha256": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e",
+      "evidence": {
+        "research/paley-322-new-route-review-check.py": "71a20da7478c570b20ba6a4de8d6a8526cf1574bb36b9609defe86077c44ebc3",
+        "research/paley-322-new-route-review-check.jsonl": "87a1ac60a179bc65fe14349cd950cb8456a298630b38f54d4ce5c6726757b237"
+      },
+      "completion_recorded_at_utc": "2026-12-07T16:57:59.199451+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-322": {
+      "report": "research/gpt-independent-audit-new-route-review-322.md",
+      "brief": {
+        "path": "coordination/missions/round-322/audit-322.brief.md",
+        "sha256": "91ce66eb36f73f015683e8adc79d997ca62188ca3bd3072a226fbdfdbb96a9c6"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-new-route-review-322.md",
+        "sha256": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e"
+      },
+      "status": "completed",
+      "session_id": "01a25170-8373-7ff0-a03b-b8bfccf3519a",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796662657.837256,
+      "started_utc_epoch_upper_bound": 1796662679.255887,
+      "report_sha256": "98f7776bd9e0618619af73133c1ef474b19410aa7dfbffabcfdad7d283389283",
+      "completion_recorded_at_utc": "2026-12-07T17:03:37.359109+00:00"
+    }
+  }
+}
