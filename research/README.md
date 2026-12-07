@@ -6,26 +6,27 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **320** — [round-320-acceptance.json](round-320-acceptance.json).
-- Target status reported by this record: `Open. R320 is a route review, not a proof. Its single candidate, the clipped half-turn Fourier contrast of the fully credited receiver, is equivalent on the R315 high branch to the existing small-energy obligation and has no prime estimate yet. The independent check recommends pausing proof assignments until such an estimate exists.`.
-- Acceptance timestamp in the record: `2026-12-07T12:39:48.996443+00:00`.
+- Round: **321** — [round-321-acceptance.json](round-321-acceptance.json).
+- Target status reported by this record: `Open. R321 is a route review of the literature inputs found after R320, not a proof. None of the three inputs (Xi's moments for the dual Jacobi kernel, prime-field Stickelberger and Frobenius rigidity, the random-circulant restricted isometry method) yields a decidable question that pays a fixed fraction of R287 (7) or closes the R315 high branch. Review and audit both recommend keeping proof assignments paused.`.
+- Acceptance timestamp in the record: `2026-12-07T16:36:24.946181+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [round-320-literature-scan.md](../coordination/drafts/round-320-literature-scan.md)
+- [round-320-literature-scout-a.md](../coordination/drafts/round-320-literature-scout-a.md)
+- [round-320-literature-scout-b.md](../coordination/drafts/round-320-literature-scout-b.md)
 - [gpt-credited-route-review-320.md](gpt-credited-route-review-320.md)
-- [gpt-independent-audit-late-positive-increments-319.md](gpt-independent-audit-late-positive-increments-319.md)
+- [gpt-independent-audit-literature-route-review-321.md](gpt-independent-audit-literature-route-review-321.md)
 - [gpt-independent-check-credited-route-review-320.md](gpt-independent-check-credited-route-review-320.md)
-- [gpt-one-sided-cold-energy-reduction-311.md](gpt-one-sided-cold-energy-reduction-311.md)
-- [gpt-route-select-315.md](gpt-route-select-315.md)
-- [gpt-signed-high-component-crossings-287.md](gpt-signed-high-component-crossings-287.md)
+- [gpt-literature-route-review-321.md](gpt-literature-route-review-321.md)
 
 ### Priorities recorded by the research session
 
-1. Record the route review and its independent check: no credited estimate is ready for a proof assignment.
-2. The authorized window R315 to R320 is exhausted; dispatch returns to the user hold.
+1. Record the literature route review and its independent audit: no input is ready for a proof assignment.
+2. R322 and R323 stay unused until the user decides, as the authorization requires when the review recommends pausing.
 
 ## Acceptance record archive
 
@@ -33,6 +34,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 321 | [round-321-acceptance.json](round-321-acceptance.json) |
 | 320 | [round-320-acceptance.json](round-320-acceptance.json) |
 | 319 | [round-319-acceptance.json](round-319-acceptance.json) |
 | 318 | [round-318-acceptance.json](round-318-acceptance.json) |

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "round": 321,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R321 to R323. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-320-acceptance.json",
+      "sha256": "1b2206b3c2eb80711d793c256c82eb1a7ef03896b91957c1721645010e8c4c33"
+    },
+    "current": {
+      "path": "research/round-321-acceptance.json",
+      "sha256": "0c726588b12f40baa1ae12014a287a864c9e267e4cad1c8aff6bf3121c5fcd43"
+    }
+  },
+  "changes": [
+    {
+      "id": "r321-literature-route-review",
+      "route": "Original delayed credited first tail, literature inputs",
+      "effect": "evidence_only",
+      "before": "R320 found no credited estimate ready for a proof assignment and named the missing input; the user asked for a literature scan and authorized R321 to R323.",
+      "after": "The GPT review and its fresh-thread audit reject all three literature inputs (Xi's kernel moments, prime-field Stickelberger and Frobenius rigidity, random-circulant restricted isometry) as sources of a decidable question; the kernel identification holds with normalization (2n/sqrt(p)) xi(2) k(psi), and the Stickelberger split concerns u to u^{-1}, not the half-turn u to -u.",
+      "remaining": "A quantitative estimate from the ordinary prime dynamics for the odd-displacement correlations of the fully credited, unrestricted receiver at each fixed eta,c>0 with E >= c sqrt(T), strong enough after clipping to exclude M >= E/2; the original credited first tail; R287 (7); ordinary prime theta.",
+      "evidence": [
+        {
+          "path": "coordination/drafts/round-320-literature-scan.md",
+          "sha256": "b5a85cdd2cc19f63b5e585fb69bfdc16962c4956a890cab45d0b939e2ffd7fd4"
+        },
+        {
+          "path": "coordination/drafts/round-320-literature-scout-a.md",
+          "sha256": "6d6dc3559fecf44fb424cf8c6c15e81e0b67e7ecab113eb13c586ec3a95bc2a4"
+        },
+        {
+          "path": "coordination/drafts/round-320-literature-scout-b.md",
+          "sha256": "8548b17f1bbb39b8a2aadd620bf6422b86290cdcffc81a705453c0d24e80b7e3"
+        },
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-audit-literature-route-review-321.md",
+          "sha256": "f770eeb77f771b3f57fa29b055732b33078cd18e661ff39b5f5c486c2e38d19a"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        },
+        {
+          "path": "research/gpt-literature-route-review-321.md",
+          "sha256": "acad53a1690c4419200883e5cfc443a2dc7d672529d2a2171da26cac271f5e0c"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The review and its independent audit both recommend keeping proof assignments paused. The user's authorization for R321 to R323 requires the coordinator to ask before using R322 in that case, so no call is proposed until the user decides.",
+  "next_calls": []
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "round": 321,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator. Prepared under the R321 to R323 authorization and revised on 2026-12-08 under the user's overnight authorization (rounds 322 to 332, eight-hour window); the hold version is kept at coordination/drafts/round-321-coordinator-hold-version.json. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-320-acceptance.json",
+      "sha256": "1b2206b3c2eb80711d793c256c82eb1a7ef03896b91957c1721645010e8c4c33"
+    },
+    "current": {
+      "path": "research/round-321-acceptance.json",
+      "sha256": "0c726588b12f40baa1ae12014a287a864c9e267e4cad1c8aff6bf3121c5fcd43"
+    }
+  },
+  "changes": [
+    {
+      "id": "r321-literature-route-review",
+      "route": "Original delayed credited first tail, literature inputs",
+      "effect": "evidence_only",
+      "before": "R320 found no credited estimate ready for a proof assignment and named the missing input; the user asked for a literature scan and authorized R321 to R323.",
+      "after": "The GPT review and its fresh-thread audit reject all three literature inputs (Xi's kernel moments, prime-field Stickelberger and Frobenius rigidity, random-circulant restricted isometry) as sources of a decidable question; the kernel identification holds with normalization (2n/sqrt(p)) xi(2) k(psi), and the Stickelberger split concerns u to u^{-1}, not the half-turn u to -u.",
+      "remaining": "A quantitative estimate from the ordinary prime dynamics for the odd-displacement correlations of the fully credited, unrestricted receiver at each fixed eta,c>0 with E >= c sqrt(T), strong enough after clipping to exclude M >= E/2; the original credited first tail; R287 (7); ordinary prime theta.",
+      "evidence": [
+        {
+          "path": "coordination/drafts/round-320-literature-scan.md",
+          "sha256": "b5a85cdd2cc19f63b5e585fb69bfdc16962c4956a890cab45d0b939e2ffd7fd4"
+        },
+        {
+          "path": "coordination/drafts/round-320-literature-scout-a.md",
+          "sha256": "6d6dc3559fecf44fb424cf8c6c15e81e0b67e7ecab113eb13c586ec3a95bc2a4"
+        },
+        {
+          "path": "coordination/drafts/round-320-literature-scout-b.md",
+          "sha256": "8548b17f1bbb39b8a2aadd620bf6422b86290cdcffc81a705453c0d24e80b7e3"
+        },
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-audit-literature-route-review-321.md",
+          "sha256": "f770eeb77f771b3f57fa29b055732b33078cd18e661ff39b5f5c486c2e38d19a"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        },
+        {
+          "path": "research/gpt-literature-route-review-321.md",
+          "sha256": "acad53a1690c4419200883e5cfc443a2dc7d672529d2a2171da26cac271f5e0c"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The credited first-tail line has no ready input (R320, R321). The user asked, for the overnight window, that a new route be evaluated and then carried out if needed. R322 is a GPT route review above the credited first tail; R323 onward implements its audited top question.",
+  "next_calls": [
+    {
+      "id": "new-route-review-322",
+      "priority": 1,
+      "change_id": "r321-literature-route-review",
+      "question": "Since the credited first-tail line lacks its missing input, which route not depending on that input is best placed to give an audited advance on the original ordinary prime theta conjecture, either the full (1+o(1)) sqrt(n) bounds or a fixed-constant improvement over the best rigorous asymptotic upper bound for theta_+ or theta_-, and what is its first single decidable question with four-control predictions? Rank at most two.",
+      "why_now": "R320 and R321 found no input for the credited receiver's odd-displacement correlations, and the literature scan found none either. Continuing the same line would repeat restatements. The user asked for a new route to be evaluated and carried out in the overnight window.",
+      "scope": "Review only; no proof draft. Survey the project record (README, research/README.md, research/ledger.md, coordination/roadmaps/README.md and its route notes, accepted rounds, and the literature scan) and rank at most two routes. Each route needs: its target (full conjecture, theta_- or theta_+ upper bound, or a fixed-constant improvement, stating the best rigorous asymptotic bound it would beat, with source), a first single decidable question with full quantifiers, predicted readings on ordinary prime, reversed prime, ordinary square and reversed square controls (square fields must not satisfy what the route proves), an explanation of why it is not a retired route or a restatement of the missing estimate, and what a positive or negative answer decides. Routes may leave the delayed-window framework. Output: research/gpt-new-route-review-322.md in English, plus at most one checker script and saved output.",
+      "if_yes": "The audited top question becomes the R323 assignment.",
+      "if_no": "The coordinator records that no route is ready and keeps proof assignments paused for the user's morning review.",
+      "if_inconclusive": "The partial ranking is recorded; the coordinator may run one decisive control check if the audit names one.",
+      "inputs": [
+        {
+          "path": "research/gpt-literature-route-review-321.md",
+          "sha256": "acad53a1690c4419200883e5cfc443a2dc7d672529d2a2171da26cac271f5e0c"
+        },
+        {
+          "path": "research/gpt-independent-audit-literature-route-review-321.md",
+          "sha256": "f770eeb77f771b3f57fa29b055732b33078cd18e661ff39b5f5c486c2e38d19a"
+        },
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        }
+      ]
+    }
+  ]
+}

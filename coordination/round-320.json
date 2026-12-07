@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 320,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R315 to R320. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator. Prepared under the user authorization for R315 to R320 and revised on 2026-12-08 under the new user authorization for R321 to R323; the hold version of this record is kept at coordination/drafts/round-320-coordinator-hold-version.json. Scoped agent assessment, not mathematical certification.",
   "sources": {
     "baseline": {
       "path": "research/round-319-acceptance.json",
@@ -83,7 +83,45 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The authorized window R315 to R320 is exhausted and the R320 independent check recommends pausing proof assignments until an estimate exists for the credited receiver's odd-displacement correlations. Any further round needs a new user authorization.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user asked for a literature scan before any further round and then authorized R321 to R323. The scan (coordination/drafts/round-320-literature-scan.md, agent work, not bound by an acceptance) found no ready-made prime-specific estimate but three unused kinds of material. R321 is a GPT route review that decides whether any of them yields one decidable question passing the four controls; if it or its audit recommends pausing, the coordinator asks the user before R322.",
+  "next_calls": [
+    {
+      "id": "literature-route-review-321",
+      "priority": 1,
+      "change_id": "r320-credited-route-review",
+      "question": "Does any of the three new literature inputs recorded after R320 (Xi's arcsine law and twisted moments for the exact dual Jacobi kernel, valid over every F_q; the Stickelberger digit-set asymmetry between a character and its conjugate over F_p and the absence of Frobenius relations, absent or vacuous over p^2; the DFT-side LP with restricted isometry and dual feasible vectors from the random circulant theta model) yield one decidable statement about the original delayed credited first tail that passes the four controls and would pay a fixed fraction of R287 (7) or close the R315 high branch? Rank at most two, or say plainly that none does.",
+      "why_now": "The R320 independent check recommended pausing proof assignments until a new input exists for the credited receiver's odd-displacement correlations. The user asked for a literature scan first; it found no quantitative prime-specific estimate, so the route decision on whether the new material suffices belongs to a GPT reviewer.",
+      "scope": "Review only; no proof draft. Read the literature scan coordination/drafts/round-320-literature-scan.md and its two scout reports (agent work, not acceptance-bound; treat their source marks as stated) and, where needed, the cited sources themselves. Use the R320 review and check as the baseline obligation. Filters: one decidable sentence with full quantifiers and the original hypotheses; four-control predictions, expected to fail on reversed squares; any input valid over every F_q must be combined with an explicitly prime-specific step, and that step must be named; no coset, subgroup or progression assumption on the receiver; state what it pays and what a refutation decides; exclude parked routes unless the new input is what changes them. Output: exactly one report research/gpt-literature-route-review-321.md in English, plus at most one checker script and its saved output.",
+      "if_yes": "The top candidate becomes the R322 assignment, after the independent audit agrees.",
+      "if_no": "The coordinator reports to the user that the literature supplies no usable input and recommends keeping the pause; R322 and R323 are not used without the user's word.",
+      "if_inconclusive": "The partial ranking and its stated gaps are recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        }
+      ]
+    }
+  ]
 }

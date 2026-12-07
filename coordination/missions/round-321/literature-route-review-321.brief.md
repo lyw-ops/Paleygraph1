@@ -1,0 +1,21 @@
+You are the R321 route reviewer (GPT). This is a review, not a proof assignment. Read AGENTS.md, docs/WORKFLOW.md and the adjacent exported mission coordination/missions/round-321/literature-route-review-321.md. Then read research/round-320-acceptance.json, coordination/checkpoints/round-315.md through coordination/checkpoints/round-320.md, research/gpt-credited-route-review-320.md, research/gpt-independent-check-credited-route-review-320.md, and the literature scan coordination/drafts/round-320-literature-scan.md with its two scout reports coordination/drafts/round-320-literature-scout-a.md and coordination/drafts/round-320-literature-scout-b.md. Read earlier acceptance records and research notes (R287, R311, R315 to R319) only as needed.
+
+The user delegated mathematical route choice to GPT. After R320 the independent check recommended pausing proof assignments until a new input exists for the odd-displacement correlations of the credited receiver. The user then asked for a literature scan. It was done by Claude subagents and is agent work, not an acceptance; each scout marks what was read at source and what came only from an abstract or a summary, and you must keep those marks. If your sandbox can reach a cited source, you may read it; say which ones you read.
+
+The scan's bottom line: no quantitative prime-specific estimate was found. It records three unused kinds of material:
+(I1) P. Xi, arXiv:2105.15051: arcsine law and twisted moments for what the scout identifies as exactly the project's dual Jacobi kernel, valid over every F_q (so blind to the pure characters of F_{p^2});
+(I2) prime-specific but qualitative or p-adic facts: the Stickelberger digit-set asymmetry between a character and its conjugate over F_p (Alaca-Millar, arXiv:1809.04010, Theorem 4.3), the absence of Frobenius relations over F_p (Rojas-Leon, arXiv:2207.12439), Gross-Koblitz type congruences;
+(I3) a method: theta of random circulants via a DFT-side LP and restricted isometry, with the authors' suggestion of dual feasible vectors (Bandeira et al., arXiv:2502.16227).
+
+Your task: decide whether any of (I1) to (I3), alone or combined, yields one decidable next question about the original delayed credited first tail that keeps the actual warm credit, or say plainly that none does. Rank at most two.
+
+Filters, from the user-confirmed convergence rules (full text, in Chinese, at coordination/drafts/round-296-convergence-rules.md):
+1. One decidable sentence with full quantifiers and the original hypotheses (a=floor(sqrt(T)), b=4T, warm floor 1/(nT), full credit, every fixed eta>0, genuine ordinary primes p=1 mod 4).
+2. Checkable on ordinary prime, reversed square, reversed prime and ordinary square, with a predicted reading on each. An estimate expected to hold on the reversed square side cannot close the target. Any ingredient valid over every F_q must be combined with an explicitly named prime-specific step, and you must say where that step enters. You may run short binary64 checks.
+3. No coset, subgroup or progression assumption on the receiver set.
+4. State what fixed fraction of the signed main term of R287 (7), or which registered branch (for example the R315 high-common-mass branch), it would pay if true, and what a refutation would decide.
+5. Explain why the candidate is not a restatement of an open obligation already on record, in particular of the R320 contrast question and the existing small-energy obligation. Exclude parked or retired routes unless the new input is exactly what changes them.
+
+Also say, for each of (I1) to (I3) that you reject, the precise reason (for example: holds over p^2, so cannot separate the controls; or only qualitative).
+
+Write only research/gpt-literature-route-review-321.md, plus at most one script research/paley-321-literature-route-review-check.py with saved output research/paley-321-literature-route-review-check.jsonl if you run checks. English only, with no Chinese characters or fullwidth punctuation. Preserve all existing bytes. Do not dispatch, do not commit, do not edit coordination records. Identify your actual role and keep proofs, conditional results and finite checks distinct. Save the report before returning.
