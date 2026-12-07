@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "round": 320,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R315 to R320. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-319-acceptance.json",
+      "sha256": "ade69dcfcc46b127347b10cc426c6c00cea3c90652074e31a34b0b742f288658"
+    },
+    "current": {
+      "path": "research/round-320-acceptance.json",
+      "sha256": "1b2206b3c2eb80711d793c256c82eb1a7ef03896b91957c1721645010e8c4c33"
+    }
+  },
+  "changes": [
+    {
+      "id": "r320-credited-route-review",
+      "route": "Original delayed credited first tail, route review",
+      "effect": "evidence_only",
+      "before": "R319 parked the R314 (10) line and recommended a review of estimates that keep the warm credit.",
+      "after": "The GPT review found one candidate, the clipped half-turn Fourier contrast I_2 of the fully credited receiver. The independent check confirmed its algebra and refutation consequence but found it equivalent on the R315 high branch to the existing small-energy obligation, with no prime estimate for I_2.",
+      "remaining": "An estimate derived from the priced prime orbit that controls the odd-displacement correlations of the credited receiver and the part of the contrast surviving clipping at critical energy; the original credited first tail; R287 (7); ordinary prime theta.",
+      "evidence": [
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        }
+      ]
+    },
+    {
+      "id": "r320-window-close",
+      "route": "Authorized window R315 to R320",
+      "effect": "unchanged",
+      "before": "The user authorized R315 to R320 for this coordinator session on 2026-12-07.",
+      "after": "Six rounds closed: four audited diagnostics (R315 to R318), one inconclusive decisive test (R319) that parked the R314 (10) line, and one route review (R320) finding no credited estimate ready for a proof assignment. No fixed fraction of R287 (7) was paid.",
+      "remaining": "New dispatch needs the user's words. The independent check recommends pausing proof assignments until a new input exists.",
+      "evidence": [
+        {
+          "path": "research/gpt-credited-route-review-320.md",
+          "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+        },
+        {
+          "path": "research/gpt-independent-audit-late-positive-increments-319.md",
+          "sha256": "c8fcf3f1e32ae8dd110becc6c5749a20331116ed5bcfbcb7e7511726aefdec03"
+        },
+        {
+          "path": "research/gpt-independent-check-credited-route-review-320.md",
+          "sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The authorized window R315 to R320 is exhausted and the R320 independent check recommends pausing proof assignments until an estimate exists for the credited receiver's odd-displacement correlations. Any further round needs a new user authorization.",
+  "next_calls": []
+}

@@ -1,0 +1,83 @@
+{
+  "round": 320,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
+  },
+  "user_decision": {
+    "words": "Run route review",
+    "note": "The user's answer, in English, to the coordinator's question whether to use R320 for the GPT route review or to pause, 2026-12-07 in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
+  },
+  "dispatch_status": "closed after independent check; authorized window R315 to R320 exhausted",
+  "coordinator": {
+    "path": "coordination/round-319.json",
+    "sha256": "28e9ebde54c1a02fe1ca91448e3547a44545338d29a9e03d6d14152ebbcbd11a"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-320-before.json",
+    "sha256": "155f0982c99f3bfecb9dab003b2cfd28e1eddb53982e542e272ce8d1bb91aea8"
+  },
+  "lanes": [
+    {
+      "call_id": "credited-route-review-320",
+      "session_id": "01a25077-996c-73d0-bcab-56b715871d49",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796646344.9678578,
+      "started_utc_epoch": 1796646344.9678578,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796646357.443112
+    }
+  ],
+  "calls": {
+    "credited-route-review-320": {
+      "call_id": "credited-route-review-320",
+      "session_id": "01a25077-996c-73d0-bcab-56b715871d49",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796646344.9678578,
+      "started_utc_epoch": 1796646344.9678578,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796646357.443112,
+      "status": "completed",
+      "report": "research/gpt-credited-route-review-320.md",
+      "mission": {
+        "path": "coordination/missions/round-320/credited-route-review-320.md",
+        "sha256": "904de7273e85b3bc45cfe9b7a96db819bba95486f40bb7c7ab5a8e5772e23bc2"
+      },
+      "brief": {
+        "path": "coordination/missions/round-320/credited-route-review-320.brief.md",
+        "sha256": "3c3a6a7e64fdf6aca5a9ec49e9d6a6c8edf8667ea56321a0b2323c7dde224612"
+      },
+      "report_sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90",
+      "evidence": {
+        "research/paley-320-route-review-check.py": "2200152b56629a46bd8800e59b38a22332c318b80a91cd27ba40ce431377c184",
+        "research/paley-320-route-review-check.jsonl": "7f60aca67496c1249337b4d050cfa95c447ba0249a03e8c8715a01fd28b11c16"
+      },
+      "completion_recorded_at_utc": "2026-12-07T12:34:28.333225+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "check-320": {
+      "report": "research/gpt-independent-check-credited-route-review-320.md",
+      "brief": {
+        "path": "coordination/missions/round-320/check-320.brief.md",
+        "sha256": "04d4b4a202c91db0ee1b4fe3fa33d9f60f54f1b55bbf77579fc7a8fec5ac3dae"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-credited-route-review-320.md",
+        "sha256": "f11b6454193ee793fdf42c53049e9eb808678f91d459a3c44ca8e6330abd4b90"
+      },
+      "status": "completed",
+      "session_id": "01a2507f-9646-7cf3-a72f-b8b50246633a",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796646868.487527,
+      "started_utc_epoch_upper_bound": 1796646901.4465432,
+      "report_sha256": "ea2d38e937dc3c9804221d7478155fcf6ddd9994be99364ab7170a73a6832ce3",
+      "completion_recorded_at_utc": "2026-12-07T12:39:48.932317+00:00"
+    }
+  }
+}
