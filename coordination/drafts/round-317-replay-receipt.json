@@ -1,0 +1,22 @@
+{
+  "round": 317,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R317 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-07T10:04:31.164523+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-317-bulk-commutator-check.py",
+  "script": {
+    "path": "research/paley-317-bulk-commutator-check.py",
+    "sha256": "851404f350ac0f022d04be94e15e6862fde47ad507e106f4e233269794e83ac0"
+  },
+  "saved_output": {
+    "path": "research/paley-317-bulk-commutator-check.jsonl",
+    "sha256": "9bb6c22db133e97ba76daf944daedb32d2799daa6762bdf16713f41332cab08a"
+  },
+  "replay_output_sha256": "9bb6c22db133e97ba76daf944daedb32d2799daa6762bdf16713f41332cab08a",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 12 control rows, including the tolerance-based degree classification. Reproducibility only; not an interval certificate and not a check of the proof."
+}

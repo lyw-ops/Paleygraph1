@@ -1,0 +1,58 @@
+{
+  "round": 315,
+  "previous": "research/round-314-acceptance.json",
+  "previous_sha256": "ea28032b3dfa9db9b67ddb5de09ee822b0294f9dddbb1a1838c45bb7710b7617",
+  "accepted_at_utc": "2026-12-07T09:33:52.676810+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (R315 coordinator under the user authorization for R315 to R320), based on independent review. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R315 proves a full-price three-frequency inequality on every ordinary prime orbit that fails on reversed squares, which converts the receiver question into an upper bound for a signed return after price. That upper bound, the R314 signed combination, N_b=o(sqrt(T)) and the original credited first tail remain open.",
+  "proof_scope": [
+    "For q=p prime, p=1 mod 4, and u in H minus {1,-1}, the ordinary symbol s(u)=chi(1-u) satisfies s(u)s(-u)=s(u^2). Hence for every physical vector v the common Fourier mass M(v), the sum over such u of min(|v^(u)|^2,|v^(-u)|^2,|v^(u^2)|^2), satisfies M(v)/4 <= ||Pi v||^2, with Pi=(I-J+K)/2. Under reversal -K the product law is negated; on a genuine square field, u in F_r^x minus {1,-1} has three negative reversed signs, so the counting step fails exactly there.",
+    "On the genuine ordinary prime cold and warm orbits from zero with the unit soft mark, warm floor 1/(nT), a=floor(sqrt(T)), any fixed eta>0, any a<t<=b=4T and any receiver subset R of the off-mark sites, with f the credited hinge restricted to R, h=A_t-f and P=<f,c_t>, the exact identity ||Pi delta_t||^2 - D_t(R) = ||Pi h||^2 + (||Pi f||^2 - M(f)/4) >= 0 holds, where D_t(R)=M(f)/4+P+<f,Kh>-<f,Jh>. At t=b this is the original credited hinge, and the audited R314 speed estimate makes the left side O(T^(-1/2)) uniformly in R.",
+    "Consequently the signed return after full price, E_ret=-<f,(K-J)h>-P, satisfies E_ret >= M(f)/4+||Pi h||^2-O(T^(-1/2)) at the original horizon. This is a lower bound on what the return must supply; it is classified as a diagnostic, pays no fixed fraction of the signed main term of R287 (7) and closes no registered branch."
+  ],
+  "finite_evidence_scope": [
+    "Twelve binary64 rows (three primes and three genuine squares, both orientations) show the priced inequality crossing only on the reversed squares, first at steps 18, 27 and 39 for 103^2, 317^2 and 1009^2. The coordinator and the independent auditor each reproduced the saved rows byte for byte. Crossing times are binary64 observations, not certified."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Retired: extending the three-frequency charging step to both orientations; its discriminating input is orientation, since reversal negates the product law.",
+    "Open: an upper bound for E_ret on the actual ordinary prime fields. The GPT worker ranks first: for each fixed eta>0, on ordinary primes with R the full off-mark set, t=b and M(f)>=||f||^2/2, is E_ret <= ||f||^2/16 + o(sqrt(T))? Receivers with small common Fourier mass need a separate source of control.",
+    "Still open: the R314 signed combination of bulk boundary, leading mark and exact mean in (10); N_b=o(sqrt(T)) on the genuine ordinary prime orbit; the original delayed credited first tail with all its hypotheses; R310 full-price marked estimate; genuine-square critical controls; R287 (7); ordered Jacobi; ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record the full-price three-frequency inequality and its exact reversed-square failure as an audited diagnostic.",
+    "Next single question: the signed-return upper bound E_ret <= ||f||^2/16 + o(sqrt(T)) on the high common-mass branch, chosen by the GPT worker."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-route-select-315.md",
+    "session": "Codex CLI thread 01a24fd7-3ac3-7fc0-bef0-c66d41d600d2",
+    "scope": "Separate fresh-thread independent audit of the frozen candidate; all six items confirmed at diagnostic scope."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-route-select-315.md": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3",
+    "research/gpt-independent-audit-route-select-315.md": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-one-sided-cold-energy-reduction-311.md": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/user-hold.json": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3",
+    "coordination/round-314.json": "58df393c27266c020783bc19ba9797bf27394a31f76133f8615330cb040bacbb",
+    "coordination/drafts/round-314-coordinator-hold-version.json": "fb7e9afd160d9b02e342fd98cb0ed314bda9f415cebb9680a40d05c61561da3a",
+    "coordination/missions/round-315/route-select-315.md": "0a37dc053d55a7287ebea87ac89477a6d3ae1340751a4ca9f2037351e61af1cf",
+    "coordination/missions/round-315/route-select-315.brief.md": "1e0a85363f588f104f6ad1a47d6126ab709e77ce72eba6e817b405e41a40e992",
+    "coordination/missions/round-315/audit-315.brief.md": "a097ef0bef81cd1eb3268dc45642e75a0c74c9a666607acbc8e2ce74a5e21ebd",
+    "coordination/round-315-inflight.json": "36609bc9291d0f3bf92fe18d4824fe0f29b76dab649170218e8cd2df9549c472",
+    "coordination/shared-obligations/round-315-before.json": "176b6d84b3e5ebd62eac1be622adb18aa3b54f761b7ad5b024e354528b919518",
+    "coordination/shared-obligations/round-315-after.json": "f8fcbf9fac4626f6b4c18a9bd29d1354d3cf790d7559d4a0a4323f552441dae2",
+    "coordination/drafts/round-315-closeout-assessment.json": "bdd01aa676294f9916787fe400edd7f65d90ed35ba1c8009cdc7480ea6b259a8"
+  },
+  "finite_replay_sha256": {
+    "research/paley-315-route-select-check.py": "22b70ba4e5558f2483fbee2e6ed191ad77935a9f6ab08dc91d336950b95d751f",
+    "research/paley-315-route-select-check.jsonl": "3eb22b8b7fc080857543d7d908aa0aab2e146f699e7924148f53b04dba698daa",
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "coordination/drafts/round-315-replay-receipt.json": "c09f829776ea0cac4931670c07f78bd193e5e433115228de94ec36342fceed31"
+  }
+}

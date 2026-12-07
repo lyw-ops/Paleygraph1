@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "round": 314,
+  "record_status": "ready",
+  "prepared_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4. Scoped agent assessment.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-313-acceptance.json",
+      "sha256": "a941c638e14ab30885832bcdbae765f3f76d1404473c0ee2a8c1d7fc824a770a"
+    },
+    "current": {
+      "path": "research/round-314-acceptance.json",
+      "sha256": "ea28032b3dfa9db9b67ddb5de09ee822b0294f9dddbb1a1838c45bb7710b7617"
+    }
+  },
+  "changes": [
+    {
+      "id": "r311-one-sided-cold-energy",
+      "route": "cand:one-sided-cold-energy on the ordinary genuine-prime orbit",
+      "effect": "reformulated",
+      "before": "The sufficient moving work test used a time-dependent mask. Both the endpoint and the critical-scale temporal contributions were unpaid.",
+      "after": "The frozen terminal mask exact sum gives N_b plus restricted movement. The moving old-positive to new-negative crossing loss is bounded. The two temporal mark terms in the frozen commutator are O(b^(3/8)) after signed summation by parts. The leading mark and exact mean subtraction are retained.",
+      "remaining": "At n=(p-1)/2, T=ceil(n^(1/3)), b=4T through every p=1 mod 4 prime, prove an o(sqrt(T)) upper bound for the signed cumulative combination of the bulk boundary, leading mark and exact mean in (10), or prove N_b=o(sqrt(T)) directly on the actual ordinary zero-start orbit with the unit soft mark. Restricted movement V(D_b) is only O(sqrt(T)).",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        }
+      ]
+    },
+    {
+      "id": "r311-square-control",
+      "route": "Genuine-square endpoint control",
+      "effect": "unchanged",
+      "before": "R312 established rate-free reversed endpoint divergence and a conditional critical criterion. R313 refuted the strict-to-soft gap route for the dyadic upper budget.",
+      "after": "R314 applies its temporal marked estimate to both genuine square orientations. It does not establish the critical positive-scale lower control on reversal or the ordinary upper control.",
+      "remaining": "Keep the genuine-square critical bounds and the R312 late dyadic budget open. Preserve the original genuine ordinary prime credited tail, R287 (7), ordered Jacobi and ordinary theta.",
+      "evidence": [
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/round-313-acceptance.json",
+          "sha256": "a941c638e14ab30885832bcdbae765f3f76d1404473c0ee2a8c1d7fc824a770a"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The user authorized only R312 through R314 for this dispatcher. All three rounds are closed and new assignments remain paused.",
+  "next_calls": []
+}

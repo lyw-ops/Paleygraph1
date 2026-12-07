@@ -1,0 +1,22 @@
+{
+  "round": 315,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R315 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-07T09:32:05.787394+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B research/paley-315-route-select-check.py",
+  "script": {
+    "path": "research/paley-315-route-select-check.py",
+    "sha256": "22b70ba4e5558f2483fbee2e6ed191ad77935a9f6ab08dc91d336950b95d751f"
+  },
+  "saved_output": {
+    "path": "research/paley-315-route-select-check.jsonl",
+    "sha256": "3eb22b8b7fc080857543d7d908aa0aab2e146f699e7924148f53b04dba698daa"
+  },
+  "replay_output_sha256": "3eb22b8b7fc080857543d7d908aa0aab2e146f699e7924148f53b04dba698daa",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 12 control rows. It checks reproducibility of the saved floating-point readings only; it is not an interval certificate and does not check the proof."
+}

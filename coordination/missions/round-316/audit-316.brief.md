@@ -1,0 +1,12 @@
+You are the R316 independent auditor (GPT). You did not write the candidate. Read AGENTS.md, docs/WORKFLOW.md, the mission coordination/missions/round-316/signed-return-316.md and the frozen candidate research/gpt-signed-return-316.md (sha256 5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5), with its checker research/paley-316-signed-return-check.py and saved rows research/paley-316-signed-return-check.jsonl. Context: research/round-315-acceptance.json, research/gpt-route-select-315.md, research/gpt-independent-audit-route-select-315.md and research/gpt-independent-audit-prime-signed-negative-work-314.md (equations (4) and (5)).
+
+Audit the candidate line by line at its stated scope. In particular:
+1. The replacement of the mission question: is the claim that all three reversed-square controls pass the R315 cap supported by the saved rows, and is the replacement a legitimate single decidable statement under the mission?
+2. The decomposition of E_ret as the signed sum of E_t over positive modes, with the price counted once for a receiver restricted to R.
+3. Inequality (2) on S_t and the proof of (1), including that W_t uses hat A_j and that on positive frequencies hat A_j equals hat(Pi A_j).
+4. The block maximal estimate giving V_t << 1+log(t/a): the use of the speed bound ||delta_j||^2 << (1+j)^(-1/2) and the lag-one bound from R314 within their audited scope, the Cauchy-Schwarz step, and the dyadic covering of [a,t].
+5. Estimates (3) and (4) at t=b with L=2T^(1/8), uniformly in eta and R.
+6. Replay the checker and confirm the saved rows; judge whether the control table supports only what it claims.
+7. Classification and route judgment: is this correctly a diagnostic paying no fixed fraction of R287 (7)? Does it genuinely narrow the remaining obligation compared with R315, or does the proposed next question (sum over S_b of |hat f|^2 <= ||f||^2/16 + o(sqrt(T)) on the high branch) amount to the R315 question restated on a subset? Give a concrete reason either way, and say whether the next round should take that question or a different one.
+
+Give a verdict for each numbered item (confirmed, confirmed with correction, or rejected, with the exact reason) and an overall verdict. Write only research/gpt-independent-audit-signed-return-316.md, plus research/paley-316-audit-*.py and matching .jsonl if you need your own checks. English only, no Chinese characters or fullwidth punctuation. Do not edit the candidate or any other file. Do not dispatch or commit. Save the report before returning.

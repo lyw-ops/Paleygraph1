@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-07T09:50:28.218537Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R315 to R320. Scoped agent assessment.",
+  "coordinator": "coordination/round-316.json#next_calls",
+  "coordinator_sha256": "ed4fed61e7f4f8f7db13a216dd78ea9c63d6c465976365b84c826cb3ae9583de",
+  "call_ids": [
+    "bulk-commutator-317"
+  ],
+  "routes": {
+    "r317/bulk-commutator-317": {
+      "question": "On every genuine ordinary prime p=1 mod 4, is the positive part of the cumulative bulk cross-boundary commutator sum_{t<b} C_t^bulk for the actual fixed terminal negative mask D_b of R314 (7)-(10) o(sqrt(T))? Before writing a proof, compute the cumulative sum and its earliest separating time on the four control combinations, and identify which structure of the ordinary prime kernel or mask makes it small there and large on reversed squares. You may replace the question with one better-placed single statement on the same route if you say why. Finish with a proof, a concrete reason it fails (for example a critical positive subsequence), or the strongest proved partial estimate with its first unpaid signed term.",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), b=4T, ordinary symmetric convolution K and actual x_0=0, x_(t+1)=(x_t+K Phi(x_t))/2 with unit soft mark and zero bulk floor. D=D_b is the fixed projection onto the actual off-root sites with x_b<0. H_t=K phi_t with phi_t=Phi(x_t), and C_t^bulk is the sum over i in D and j' off the mark and outside D of K_{ij'}(H_t(i)phi_t(j')-H_t(j')phi_t(i)), exactly as in research/gpt-prime-signed-negative-work-314.md (7). Keep the sum signed over t<b at the same horizon and the actual terminal mask; do not replace D_b by a moving mask or a running maximum. Genuine squares in both orientations and reversed primes are controls for retirement only. Exact proofs, conditional estimates and binary64 evidence keep distinct scopes. Output: exactly one report research/gpt-bulk-commutator-317.md in English, plus at most one script research/paley-317-bulk-commutator-check.py with saved output research/paley-317-bulk-commutator-check.jsonl. Do not edit any other file.",
+      "remaining": "Prove [sum_{t<b} C_t^bulk]_+ = o(sqrt(T)) on genuine ordinary primes for the actual fixed terminal negative mask, or show a critical positive subsequence. The leading marked difference and exact mean would remain to be estimated together."
+    }
+  },
+  "candidate_ids_by_call": {
+    "bulk-commutator-317": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single-call batch. R316 and its audit have reached terminal state; no other Paley research or audit call is active. The call returns to the R314 frozen-mask route, which shares cand:one-sided-cold-energy with R315 and R316; those calls are closed."
+}

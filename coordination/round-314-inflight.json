@@ -1,0 +1,78 @@
+{
+  "round": 314,
+  "dispatcher": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "59593e0cbf242bda96bfa3214680299f578471b8264a8b974f99840015ff28da"
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-313.json",
+    "sha256": "3ae428c31063d0668e2454b75c28e1649fa59d856debab16d4f3096210abbf6f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-314-before.json",
+    "sha256": "a420df49f4cdf8fed256edd549ee1126a06ed9432f3f7c5ca7b4c8c6053444ad"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-314-dependency-assessment.json",
+    "sha256": "fc4164e88c9496cf25980f57929b2907887d71780a996f0e502370303107b386"
+  },
+  "lanes": [
+    {
+      "call_id": "prime-signed-negative-work",
+      "session_id": "/root/r314_work",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796474671.502521,
+      "started_utc_epoch": 1796474671.502521,
+      "started_note": "Lower bound sampled immediately before dispatch; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796474699.755172
+    }
+  ],
+  "calls": {
+    "prime-signed-negative-work": {
+      "call_id": "prime-signed-negative-work",
+      "session_id": "/root/r314_work",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796474671.502521,
+      "started_utc_epoch": 1796474671.502521,
+      "started_note": "Lower bound sampled immediately before dispatch; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796474699.755172,
+      "status": "completed",
+      "report": "research/gpt-prime-signed-negative-work-314.md",
+      "mission": {
+        "path": "coordination/missions/round-314/prime-signed-negative-work.md",
+        "sha256": "76f6cacb348a6899138d20d62f07258fcd260858008de75a9f8adffcd8a52251"
+      },
+      "brief": {
+        "path": "coordination/missions/round-314/prime-signed-negative-work.brief.md",
+        "sha256": "4e245e569e6716cff361d21dab8496d16a2716b50be909e10e82a17ffbe9aed3"
+      },
+      "report_sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+      "completion_recorded_at_utc": "2026-12-05T12:58:02.184817+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-314": {
+      "report": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+      "brief": {
+        "path": "coordination/missions/round-314/audit-314.brief.md",
+        "sha256": "2ee3cfd574cb26eecf44147a468aef3bff943f8d902965b5de6c9600123b775e"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-prime-signed-negative-work-314.md",
+        "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+      },
+      "status": "completed",
+      "session_id": "/root/r314_audit",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "requested_utc_epoch": 1796475482.2407732,
+      "started_utc_epoch_upper_bound": 1796475502.221416,
+      "report_sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+      "completion_recorded_at_utc": "2026-12-05T13:03:04.446388+00:00"
+    }
+  }
+}

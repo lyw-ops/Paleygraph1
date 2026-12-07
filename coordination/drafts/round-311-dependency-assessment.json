@@ -1,0 +1,11 @@
+{
+  "prepared_by": "Claude Fable 5.2 review session ec0aeb29-246f-43bc-81f6-b68e6ab830e2, dispatcher for rounds 311 to 314 under the user authorization in coordination/user-hold.json",
+  "known_shared": [
+    {
+      "id": "cand:one-sided-cold-energy",
+      "routes": ["r311/prove-one-sided-cold-energy-reduction", "r311/screen-one-sided-energy-controls"]
+    }
+  ],
+  "active_routes": [],
+  "comparison": "Two calls on one candidate, dispatched together on purpose. The proof call asks whether the one-sided energy N_b is a sufficient criterion for the credited first tail, whether a coherent subgroup inflates only the part of x_b with its own sign, and what the first missing estimate for N_b is. The screen measures N_b, P_b and E_b on primes, ordinary and reversed squares and planted subgroups, and searches for sign flips that raise N_b. Shared estimate: cand:one-sided-cold-energy, recognized before dispatch. Data dependency, checked call by call: the proof call compares its claims with the ordinary-square and reversed-square controls; those control values are produced by the screen, so the closeout reads the proof against the screen table and neither call may cite the other as proof. The screen's baseline for a planted subgroup is the saved unreviewed table coordination/drafts/round-309-localization-experiment.jsonl, which covers n from 5*10^4 to 5*10^6 and records E_b and the subgroup energy but not N_b or P_b; the screen recomputes rather than reuses it. The screen's adversarial search runs at n between 5*10^3 and 5*10^4, below the largest table size 5*10^6, so a negative search result does not extend to the larger sizes. No earlier route is active: R310 closed with zero in flight. Routes not compared because they need no output of this batch: R287 (7), ordered Jacobi, ordinary theta."
+}

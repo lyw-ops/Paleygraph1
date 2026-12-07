@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "round": 315,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R315 coordinator under the user authorization for R315 to R320. The mathematical route of R316 was chosen by the R315 GPT worker, as the user asked. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-314-acceptance.json",
+      "sha256": "ea28032b3dfa9db9b67ddb5de09ee822b0294f9dddbb1a1838c45bb7710b7617"
+    },
+    "current": {
+      "path": "research/round-315-acceptance.json",
+      "sha256": "5e67c22b44a3997c622b9d3e377645098e8b267bb3798e5daa45ee8512251fb0"
+    }
+  },
+  "changes": [
+    {
+      "id": "r315-credited-receiver-return",
+      "route": "cand:one-sided-cold-energy on the ordinary genuine-prime orbit, credited receiver form",
+      "effect": "reformulated",
+      "before": "R314 reduced the one-sided test to the frozen-mask signed combination of bulk boundary, leading mark and exact mean, with N_b=o(sqrt(T)) unpaid and no receiver-level inequality that distinguishes the ordinary prime side from the reversed square side.",
+      "after": "R315 proves, for every ordinary prime, prefix a<t<=b and receiver subset, the exact full-price identity ||Pi delta_t||^2 - D_t(R) = ||Pi h||^2 + (||Pi f||^2 - M(f)/4) >= 0, based on s(u)s(-u)=s(u^2). It fails exactly under reversal and, in binary64, only on the reversed squares. At t=b it forces E_ret >= M(f)/4 + ||Pi h||^2 - O(T^(-1/2)).",
+      "remaining": "An upper bound for the signed return after full price, E_ret=-<f,(K-J)h>-P, on the actual ordinary prime fields: first on the branch M(f)>=||f||^2/2 with ||f||^2 of order sqrt(T); receivers with small common Fourier mass need a separate source. The R314 signed combination, N_b=o(sqrt(T)) and the original credited first tail with a=floor(sqrt(T)), warm floor 1/(nT), full credit and every fixed eta>0 stay open.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        }
+      ]
+    },
+    {
+      "id": "r311-square-control",
+      "route": "Genuine-square endpoint control",
+      "effect": "evidence_only",
+      "before": "R312 established reversed endpoint divergence and a conditional critical criterion; R313 refuted the strict-to-soft gap route.",
+      "after": "R315 adds an exact algebraic identification of where the three-frequency step fails on reversed squares (u in F_r^x minus {1,-1}) and binary64 first crossings at steps 18, 27, 39. No square critical bound is proved.",
+      "remaining": "Keep the genuine-square critical bounds and the R312 late dyadic budget open. Preserve R287 (7), ordered Jacobi and ordinary theta.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "R315 is an audited diagnostic whose first unpaid term is a single signed-return upper bound. Under the convergence rules the next round takes one question; the GPT worker ranked this one first.",
+  "next_calls": [
+    {
+      "id": "signed-return-316",
+      "priority": 1,
+      "change_id": "r315-credited-receiver-return",
+      "question": "For each fixed eta>0, on the genuine ordinary prime orbits with R the full off-mark set and t=b, on the branch M(f)>=||f||^2/2, is E_ret <= ||f||^2/16 + o(sqrt(T))? This is the question the R315 worker ranked first. You may replace it with a different single statement only if the four-combination control or a short argument shows it is better placed to pay the first unpaid term; say why. Run the control on the bounded quantity before writing a proof, retire any estimate that also holds on the reversed square side, and finish with a proof, a concrete reason it fails, or the strongest proved partial estimate with its first unpaid signed term.",
+      "why_now": "Combined with the R315 lower bound E_ret >= M(f)/4 - O(T^(-1/2)), an upper bound of ||f||^2/16 + o(sqrt(T)) on this branch would force ||f||^2 = o(sqrt(T)) there, which is the receiver estimate the original credited tail needs on the high common-mass branch. A refutation would show that the three-frequency lower bound cannot close that branch.",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), a=floor(sqrt(T)), b=4T, ordinary symmetric convolution K with symbol s(u)=chi(1-u), J=11*/n, Pi=(I-J+K)/2. Cold and warm orbits from zero with midpoint update (z+K Phi(z))/2, unit soft mark sqrt(4+z(0)^2), cold off-mark |x(i)|, warm off-mark sqrt(y(i)^2+4/(nT)). Notation f, h, c_t, P, M, D_t(R) and E_ret exactly as in research/gpt-route-select-315.md. Keep sums signed and the full price. Genuine squares in both orientations and reversed primes are controls for retirement only. Exact proofs, conditional estimates and binary64 evidence keep distinct scopes. Output: exactly one report research/gpt-signed-return-316.md in English, plus at most one script research/paley-316-signed-return-check.py with saved output research/paley-316-signed-return-check.jsonl. Do not edit any other file.",
+      "if_yes": "The high common-mass branch of the credited receiver is closed at the original scale; the coordinator records the remaining low common-mass branch as the next obligation.",
+      "if_no": "The three-frequency route for the high common-mass branch is retired with the exact reason; the next round returns to the R314 signed combination or a GPT-ranked alternative.",
+      "if_inconclusive": "Record the strongest proved upper estimate for E_ret with full quantifiers and the first unpaid signed term; retirements from the control screen are listed so they are not reopened.",
+      "inputs": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+          "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        }
+      ]
+    }
+  ]
+}

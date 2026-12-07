@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-05T12:36:37.523542Z",
+  "prepared_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "coordinator": "coordination/round-312.json#next_calls",
+  "coordinator_sha256": "b9c936bfabf9853f9dfacc200f45d506cd179d882e39a37c05c05fe21a0d1750",
+  "call_ids": [
+    "square-dyadic-comparator"
+  ],
+  "routes": {
+    "r313/square-dyadic-comparator": {
+      "question": "Can the actual midpoint orbit on genuine square orders be bounded by E_u <= C(u^(1-delta)+u^2/r) for some absolute C,delta>0 for all dyadic u<=L, or by an independently obtained upper estimate that directly pays the late dyadic sum in R312 (7)? Test the strict-to-soft gap route via the negative hard comparator and the actual damped fixed point. If that fails, identify an explicit scale, obstruction or new bound.",
+      "scope": "q=r^2, r any odd prime power, n=(r^2-1)/2, T=ceil(n^(1/3)), b=4T, L=largest power of two <=b, genuine ordinary +K, unit soft root and no bulk floor, zero start. Keep the actual full energy E_u=||x_u||^2 and the precise order d fixed, r->infinity, then d->infinity in R312 (7). At a scale u the R306 transfer can be run with h=u and comparison prefix length u, so an admissible sufficient gap estimate is G_-(u)=O(u^(-delta)+u/r) at eta=1/u, t=1/(2u). Retain the original hard feasibility and actual soft optimum and seek new control on those two values. Identify any reuse of earlier fixed-depth or R306 estimates. A counterexample must specify whether it addresses the comparator, a generalization, or genuine squares.",
+      "remaining": "Prove the strict upper bound in R312 (7) under the original genuine-square hypotheses. It suffices to prove E_u=O(u^(1-delta)+u^2/r) uniformly through L, with a fixed delta>0. Prove the separate ordinary-square negative-energy control independently."
+    }
+  },
+  "candidate_ids_by_call": {
+    "square-dyadic-comparator": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research mission. The preceding formal round is closed. Related formulations under the same estimate are handled in this mission. Independent review will follow and is excluded from overlap counting."
+}

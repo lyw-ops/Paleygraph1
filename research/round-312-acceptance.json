@@ -1,0 +1,51 @@
+{
+  "round": 312,
+  "previous": "research/round-311-acceptance.json",
+  "previous_sha256": "714512cdd073e63dc1d4d1b72a939def6a02fbd8826449bd9cdac623a353e019",
+  "accepted_at_utc": "2026-12-05T12:36:36.544847+00:00",
+  "acceptance_authority": "Scoped agent closeout by Codex session 01a2461f-3c56-7200-a827-4c7846e92df4, based on independent review.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The genuine-square reverse terminal negative energy is omega(1/r). A dyadic prefix-energy condition would give the sqrt(T) lower bound. The ordinary-prime criterion, first credited tail and ordinary theta remain open.",
+  "proof_scope": [
+    "For every genuine square q=r^2 with r an odd prime power tending to infinity, n=(r^2-1)/2, T=ceil(n^(1/3)) and b=4T, use the genuine ordinary zero-start orbit with unit soft mark. The off-mark comb sum S_b tends to infinity and r P_b tends to infinity for the ordinary positive terminal energy. Reversal gives r N_b tending to infinity. These are qualitative divergence statements and provide no scale close to sqrt(T).",
+    "Using the exact lag loss already implicit in R8 and the genuine-square marked contact witness from R311, equations (5) and (6) give a finite dyadic test for the actual terminal energy. For L the largest power of 2 at most b and every dyadic d<L, take the sum of sqrt(E_u/u) over dyadic d<=u<L. A late-scale double-limit upper bound strictly below 2 sqrt(2) log(sqrt(2)) suffices for the critical endpoint lower bound. A uniform E_u=O(u^(1-delta)+u^2/r), delta>0, implies that premise.",
+    "Conversely any cofinal sequence with P_b=o(sqrt(T)) forces liminf of the late dyadic energy sum at least 2 sqrt(2) log(sqrt(2)) for every fixed d, and a growing dyadic u with E_u/u at least a constant times (log b)^(-2). This uses R197 at fixed positive floor and fixed iteration time, followed by the zero-floor comparison at that fixed time."
+  ],
+  "finite_evidence_scope": [
+    "This round adds proof and a conditional quantitative test. The delayed R311 screening supplement is a separate finite diagnostic."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The late dyadic upper bound is unpaid. An inclusive square prefix-work lower bound gives no upper bound on this sum. The critical reversed endpoint lower bound and the ordinary square small-negative-energy control remain open.",
+    "For genuine ordinary primes, prove N_b=o(sqrt(T)) through all qualifying primes or the original credited first tail directly. R310 fixed-alignment full-price comparison, R287 (7), ordered Jacobi and ordinary theta remain open."
+  ],
+  "main_ranked_closeout": [
+    "Record the endpoint divergence and the new use of the earlier midpoint lag estimate with the R311 contact witness.",
+    "Test a quantitative square prefix-energy upper bound at all late dyadic scales through the original b."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-square-critical-comb-margin-312.md",
+    "session": "/root/r312_audit",
+    "scope": "Separate independent audit of the frozen research report."
+  },
+  "proof_and_code_sha256": {
+    "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+    "research/gpt-genuine-square-critical-comb-margin-312.md": "9648be5d8615d3a8d3ee49ab605c98902d527317a07e47b9fba0369f64d22bbb",
+    "research/gpt-independent-audit-square-critical-comb-margin-312.md": "b9783cd9fc3e2256f285c61482d184e7febe7d1ccb0083bd052ea5a377c75775",
+    "research/gpt-one-sided-cold-energy-reduction-311.md": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354",
+    "research/gpt-review-direct-optimizer-energy-308.md": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f",
+    "research/gpt-review-wide-gap-transfer-square-306.md": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88",
+    "research/native-claude-review-iteration-parity-197.md": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/drafts/round-312-closeout-assessment.json": "29dda916118259a64e1bbbf05ecc05f43196ee699109e3f722e1b1f737e2b813",
+    "coordination/drafts/round-312-dependency-assessment.json": "cb3fe6907302b3f6e70abce8fc68cacaf87bca71e0ce4f93561c69cbb35a9cd3",
+    "coordination/missions/round-312/audit-312.brief.md": "024bd31b4ef3be82a7b19e6518f41d6b305e3a36459783c69eb451569248877a",
+    "coordination/missions/round-312/genuine-square-critical-comb-margin.brief.md": "c68c135f7d724ab79b208078e7310a70fc99895bdcb2c560765b3293fc9f10aa",
+    "coordination/missions/round-312/genuine-square-critical-comb-margin.md": "5accd8a207f05af71a23b13e3557c0291b26fb2f4fb0281f74e2cd3a438e545e",
+    "coordination/round-312-inflight.json": "a6c60096587fd6bc4adf0a1f7f302c9020bf7a6f1de7a3c556d6df83d49f981a",
+    "coordination/shared-obligations/round-312-after.json": "c77df50b1028838f8e871256474549dcd7f29539c011ec912df698686058ec2e",
+    "coordination/shared-obligations/round-312-before.json": "cfef2b9355b2b6d5eae55c7f7afeb7c8115b03036177cbe5d84f9195d181e42d"
+  },
+  "finite_replay_sha256": {}
+}

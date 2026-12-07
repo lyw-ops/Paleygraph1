@@ -6,22 +6,27 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **310** — [round-310-acceptance.json](round-310-acceptance.json).
-- Target status reported by this record: `Open. R310 verifies conditional true-prime criteria at h=b=4T. The actual signed marked-alignment bound, the original credited first tail and the ordinary prime Lovasz theta limit remain open.`.
-- Acceptance timestamp in the record: `2026-12-05T09:28:31.044754+00:00`.
+- Round: **316** — [round-316-acceptance.json](round-316-acceptance.json).
+- Target status reported by this record: `Open. R316 localizes the full-price signed return to the dominant positive frequencies S_b with an O(T^(1/4) log(2+T)) remainder, but the remaining high-branch cap is equivalent to the R315 cap and reversed squares pass it. The R314 signed combination, N_b=o(sqrt(T)) and the original credited first tail remain open.`.
+- Acceptance timestamp in the record: `2026-12-07T09:49:43.294781+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [gpt-review-prime-jacobi-exterior-interface-310.md](gpt-review-prime-jacobi-exterior-interface-310.md)
+- [gpt-independent-audit-prime-signed-negative-work-314.md](gpt-independent-audit-prime-signed-negative-work-314.md)
+- [gpt-independent-audit-route-select-315.md](gpt-independent-audit-route-select-315.md)
+- [gpt-independent-audit-signed-return-316.md](gpt-independent-audit-signed-return-316.md)
+- [gpt-prime-signed-negative-work-314.md](gpt-prime-signed-negative-work-314.md)
+- [gpt-route-select-315.md](gpt-route-select-315.md)
+- [gpt-signed-high-component-crossings-287.md](gpt-signed-high-component-crossings-287.md)
+- [gpt-signed-return-316.md](gpt-signed-return-316.md)
 
 ### Priorities recorded by the research session
 
-1. Accept the independently validated conditional block, marked-incidence and complete-source comparisons at h=b=4T with their stated energy hypotheses and the full price.
-2. Keep the actual genuine-prime marked signed estimate as the next unpaid input. The small-prime replay is finite and the subgroup experiment is outside this review.
-3. Close out the completed audit and keep the user pause on all new research and audit assignments.
+1. Record the frequency localization of the full-price return with its subcritical remainder as an audited diagnostic, with the two table corrections.
+2. Change route: test the positive part of the R314 bulk commutator next, as the independent auditor recommends, instead of the equivalent S_b cap.
 
 ## Acceptance record archive
 
@@ -29,6 +34,12 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 316 | [round-316-acceptance.json](round-316-acceptance.json) |
+| 315 | [round-315-acceptance.json](round-315-acceptance.json) |
+| 314 | [round-314-acceptance.json](round-314-acceptance.json) |
+| 313 | [round-313-acceptance.json](round-313-acceptance.json) |
+| 312 | [round-312-acceptance.json](round-312-acceptance.json) |
+| 311 | [round-311-acceptance.json](round-311-acceptance.json) |
 | 310 | [round-310-acceptance.json](round-310-acceptance.json) |
 | 309 | [round-309-acceptance.json](round-309-acceptance.json) |
 | 308 | [round-308-acceptance.json](round-308-acceptance.json) |

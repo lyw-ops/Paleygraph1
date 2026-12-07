@@ -1,0 +1,56 @@
+{
+  "round": 314,
+  "previous": "research/round-313-acceptance.json",
+  "previous_sha256": "a941c638e14ab30885832bcdbae765f3f76d1404473c0ee2a8c1d7fc824a770a",
+  "accepted_at_utc": "2026-12-05T13:03:04.486242+00:00",
+  "acceptance_authority": "Scoped agent closeout by Codex session 01a2461f-3c56-7200-a827-4c7846e92df4, based on independent review.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R314 bounds the temporal mark correction and the moving sign-crossing contribution, leaving the frozen bulk-boundary, leading mark and exact mean combination and the genuine-prime terminal estimate open.",
+  "proof_scope": [
+    "For the actual zero-floor cold orbit with unit soft mark and horizon b=4T, freeze D_b on the actual strictly negative off-root terminal sites. Its signed work is N_b plus the restricted squared movement sum V(D_b). The moving mask has the exact R311 negative-increment and positive-to-negative crossing losses. The latter crossing contribution summed over the full prefix is O(1) by the lag-one contraction. The established movement bound O(sqrt(T)) does not give a subcritical bound on V(D_b).",
+    "On any genuine admissible Paley field q=1 mod 4 (including qualifying primes and genuine squares in either orientation), the genuine pointwise column bound, lag-one angular loss and prefix speed bounds give O(b^(3/8)) for the temporal marked correction in the frozen commutator. The signed time-difference in the first term is summed by parts with its boundary retained. This is subcritical at the original horizon.",
+    "Equation (10) retains the genuine bulk boundary commutator, leading marked term and exact mean subtraction at the same terminal mask and gives 2[N_b+V(D_b)] up to O(b^(3/8)). A subcritical signed upper bound for their combined sum on the genuine ordinary prime family is equivalent to subcritical N_b and V(D_b) together. The proved temporal estimates themselves do not give a critical-scale square endpoint bound."
+  ],
+  "finite_evidence_scope": [
+    "The coordinator reproduced the 14 archived binary64 rows at four squares and three primes, with both orientations, byte for byte. The saved rows check the identities and selected scales in binary64; they are not interval certificates."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Still need a subcritical upper bound for the cumulative signed combination in (10) on all genuine ordinary primes p=1 mod 4, or a different proof of N_b=o(sqrt(T)). In the fixed-mask route a subcritical bound for V(D_b) alone would reduce the sufficient condition to an equivalent endpoint test.",
+    "The original delayed credited tail with a=floor(sqrt(T)), warm bulk floor 1/(nT), both endpoints, complete credit and each fixed eta>0 remains open. The R310 full-price marked alignment, critical square endpoint controls, R287 (7), ordered Jacobi and ordinary theta remain open."
+  ],
+  "main_ranked_closeout": [
+    "Record the proved frozen-work identity, bounded moving crossing cost and subcritical temporal mark correction.",
+    "Keep the signed bulk, leading-mark and mean combination as the precise unpaid part of (10). The user-authorized dispatch window is exhausted after R314."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+    "session": "/root/r314_audit",
+    "scope": "Separate independent audit of the frozen research report."
+  },
+  "proof_and_code_sha256": {
+    "research/astra-iterate-8.md": "1cb307d7a7050eac2f454239524f1df80143bc8702c5d138fe4b513950a1a89d",
+    "research/gpt-genuine-square-critical-comb-margin-312.md": "9648be5d8615d3a8d3ee49ab605c98902d527317a07e47b9fba0369f64d22bbb",
+    "research/gpt-independent-audit-271.md": "714e704dc9d6d14bbe9b44b92e99ec744ab9c08fd2a65802bce30eb13ef1dc39",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-one-sided-cold-energy-reduction-311.md": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/drafts/round-314-closeout-assessment.json": "66cd4e5e391b061f61ed2ac0ddf11cba34c8343369fa805b4b6833c999315122",
+    "coordination/drafts/round-314-dependency-assessment.json": "fc4164e88c9496cf25980f57929b2907887d71780a996f0e502370303107b386",
+    "coordination/missions/round-314/audit-314.brief.md": "2ee3cfd574cb26eecf44147a468aef3bff943f8d902965b5de6c9600123b775e",
+    "coordination/missions/round-314/prime-signed-negative-work.brief.md": "4e245e569e6716cff361d21dab8496d16a2716b50be909e10e82a17ffbe9aed3",
+    "coordination/missions/round-314/prime-signed-negative-work.md": "76f6cacb348a6899138d20d62f07258fcd260858008de75a9f8adffcd8a52251",
+    "coordination/round-314-inflight.json": "23f9e73e8fa82327cabf5f7d845a8b0cdd85019a4b5be98d0f2d89dfd4a913c2",
+    "coordination/shared-obligations/round-314-after.json": "d171f5851adceebbacf1dba89cee5b5d00d8b839f04e6744ad229c4bd3fbb669",
+    "coordination/shared-obligations/round-314-before.json": "a420df49f4cdf8fed256edd549ee1126a06ed9432f3f7c5ca7b4c8c6053444ad"
+  },
+  "finite_replay_sha256": {
+    "coordination/drafts/round-296-square-order-control-check.py": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71",
+    "coordination/drafts/round-314-replay-receipt.json": "134646b426f09aecf9c43792107025d58f5fb0ff98ccc5dcf462d74241339718",
+    "python/square_control.py": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122",
+    "research/paley-314-prime-signed-work-check.jsonl": "c729044a3af4aae9dcd93dd572e4670e38b719eccc6662f2aa4628e557f7e8c4",
+    "research/paley-314-prime-signed-work-check.py": "5a46816487ced0fee579e4e5ccf7bbc5c989ec1f1ac89753c6933349ad28b9e6"
+  }
+}

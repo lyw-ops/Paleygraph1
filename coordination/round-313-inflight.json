@@ -1,0 +1,78 @@
+{
+  "round": 313,
+  "dispatcher": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "59593e0cbf242bda96bfa3214680299f578471b8264a8b974f99840015ff28da"
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-312.json",
+    "sha256": "b9c936bfabf9853f9dfacc200f45d506cd179d882e39a37c05c05fe21a0d1750"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-313-before.json",
+    "sha256": "b6e5caff17a39fae59717f5c74cf45bb2a45106faeb265bac1f3da2cee0ec784"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-313-dependency-assessment.json",
+    "sha256": "fc4164e88c9496cf25980f57929b2907887d71780a996f0e502370303107b386"
+  },
+  "lanes": [
+    {
+      "call_id": "square-dyadic-comparator",
+      "session_id": "/root/r313_comparator",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796474197.622058,
+      "started_utc_epoch": 1796474197.622058,
+      "started_note": "Lower bound sampled immediately before dispatch; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796474211.591063
+    }
+  ],
+  "calls": {
+    "square-dyadic-comparator": {
+      "call_id": "square-dyadic-comparator",
+      "session_id": "/root/r313_comparator",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796474197.622058,
+      "started_utc_epoch": 1796474197.622058,
+      "started_note": "Lower bound sampled immediately before dispatch; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796474211.591063,
+      "status": "completed",
+      "report": "research/gpt-square-dyadic-comparator-313.md",
+      "mission": {
+        "path": "coordination/missions/round-313/square-dyadic-comparator.md",
+        "sha256": "9beb1b8fe1d7a08aea051a8f3cb255b337ebf580cd37175c5bad09a780137c0b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-313/square-dyadic-comparator.brief.md",
+        "sha256": "b0c6387578ca916794f3337a5484fb3f5e20f80688870e2877427c974dc5565d"
+      },
+      "report_sha256": "e497263fd1e21864f659efbe5bd3d0537037406f7812eb5eac1db7ca09d5e4db",
+      "completion_recorded_at_utc": "2026-12-05T12:39:49.823286+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-313": {
+      "report": "research/gpt-independent-audit-square-dyadic-comparator-313.md",
+      "brief": {
+        "path": "coordination/missions/round-313/audit-313.brief.md",
+        "sha256": "0d544195c703d136c81f6ad79d981e98214f955abe1e91e1a91a7a49334d5140"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-square-dyadic-comparator-313.md",
+        "sha256": "e497263fd1e21864f659efbe5bd3d0537037406f7812eb5eac1db7ca09d5e4db"
+      },
+      "status": "completed",
+      "session_id": "/root/r313_audit",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "requested_utc_epoch": 1796474389.902606,
+      "started_utc_epoch_upper_bound": 1796474400.736612,
+      "report_sha256": "104d24c941775cbd58ba9c5a2a3fc16170142881f5217429a2cde93cb96c7381",
+      "completion_recorded_at_utc": "2026-12-05T12:44:30.375006+00:00"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "round": 317,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
+  },
+  "dispatch_status": "independent audit running",
+  "coordinator": {
+    "path": "coordination/round-316.json",
+    "sha256": "ed4fed61e7f4f8f7db13a216dd78ea9c63d6c465976365b84c826cb3ae9583de"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-317-before.json",
+    "sha256": "23ebde12d3e85b5388a6f74b3eb50dc96ac50217a497d7dcbc73c7da3b1db2b4"
+  },
+  "lanes": [
+    {
+      "call_id": "bulk-commutator-317",
+      "session_id": "01a24fe9-8d1b-7bd1-9544-91edb4ff2e5d",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796637035.735966,
+      "started_utc_epoch": 1796637035.735966,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796637046.840369
+    }
+  ],
+  "calls": {
+    "bulk-commutator-317": {
+      "call_id": "bulk-commutator-317",
+      "session_id": "01a24fe9-8d1b-7bd1-9544-91edb4ff2e5d",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796637035.735966,
+      "started_utc_epoch": 1796637035.735966,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796637046.840369,
+      "status": "completed",
+      "report": "research/gpt-bulk-commutator-317.md",
+      "mission": {
+        "path": "coordination/missions/round-317/bulk-commutator-317.md",
+        "sha256": "03a26f0d4521c7df7ccf22042bdb6f4d15bbd54bc963548d3f4f248940d09c45"
+      },
+      "brief": {
+        "path": "coordination/missions/round-317/bulk-commutator-317.brief.md",
+        "sha256": "77fdc5c66672bed97b2298a55a3218ac23e24dd1addee909a96c57b1e125d46f"
+      },
+      "report_sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b",
+      "evidence": {
+        "research/paley-317-bulk-commutator-check.py": "851404f350ac0f022d04be94e15e6862fde47ad507e106f4e233269794e83ac0",
+        "research/paley-317-bulk-commutator-check.jsonl": "9bb6c22db133e97ba76daf944daedb32d2799daa6762bdf16713f41332cab08a"
+      },
+      "completion_recorded_at_utc": "2026-12-07T10:03:53.360065+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-317": {
+      "report": "research/gpt-independent-audit-bulk-commutator-317.md",
+      "brief": {
+        "path": "coordination/missions/round-317/audit-317.brief.md",
+        "sha256": "1d6142bf288be2a70e3574f8fa25c174c5d17888fa54d0e546ed0de1765bd147"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-bulk-commutator-317.md",
+        "sha256": "361d12116aee3346733dd066aabae71d263bf052bad4f286e0df0007246c4a4b"
+      },
+      "status": "running",
+      "session_id": "01a24ff5-b975-77a2-a7ce-097eb89fe1fe",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796637833.5254662,
+      "started_utc_epoch_upper_bound": 1796637871.183199
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "verified_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "verified_at_utc": "2026-12-05T12:20:13.985076+00:00",
+  "environment": "Python 3.12.11, numpy 2.3.5, scipy 1.16.3, python-flint 0.9.0, OPENBLAS_NUM_THREADS=1 and VECLIB_MAXIMUM_THREADS=1",
+  "proof_replay": {
+    "commands": [
+      ".venv/bin/python -B research/paley-311-one-sided-reduction-balance.py square=31 square=103 square=317 square=1009 prime=10009 prime=100049 prime=1032193",
+      ".venv/bin/python -B research/paley-311-one-sided-reduction-interval.py 31 103",
+      ".venv/bin/python -B research/paley-311-audit-reduction-exact.py 3 5 7 9 11 13 25 27 29 31 49 81 103"
+    ],
+    "result": "14 binary64 rows, 4 outward Arb rows and 13 exact field rows reproduced byte for byte.",
+    "sha256": {
+      "research/paley-311-audit-reduction-exact.jsonl": "3bec95d8bc4b72d471d7f6daffd458b056eb30fca49ebac505f32c3a1efb1607",
+      "research/paley-311-one-sided-reduction-balance.jsonl": "a0ece7edb368cba410ef44bab64ad21c736322b6ce9da09560bdeb9708909ff4",
+      "research/paley-311-one-sided-reduction-interval.jsonl": "d58342c9603d8edc0587914b6d48936acb2f90ea4876b136d089358409a8b7fc"
+    }
+  },
+  "screen_replay": {
+    "command": ".venv/bin/python -B research/paley-311-one-sided-controls-screen.py replay FILES --max-n N --every STEP",
+    "selfcheck": "Passed; zero exact prime-symbol mismatches and at most 4.65e-16 dense consistency error.",
+    "selection": [
+      {
+        "files": [
+          "table",
+          "planted"
+        ],
+        "max_n": 150000,
+        "rows": 43,
+        "max_abs_error": 0.0
+      },
+      {
+        "files": [
+          "threshold",
+          "shapes"
+        ],
+        "max_n": 100000,
+        "rows": 316,
+        "max_abs_error": 0.0
+      },
+      {
+        "files": [
+          "search"
+        ],
+        "max_n": 60000,
+        "every": 8,
+        "rows": 188,
+        "max_abs_error": 2.398081733190338e-14
+      }
+    ],
+    "result": "547 sampled rows replayed at tolerance 1e-9. The replay checks the three terminal energies for each selected spec. Search decisions, structure statistics, timings and the full large-order table are outside this replay.",
+    "saved_inputs": {
+      "research/paley-311-one-sided-controls-planted.jsonl": "740cbd71fcd96a9537d14587d4905a86d6b8d45b3595b280d3c3776fa4496296",
+      "research/paley-311-one-sided-controls-screen.py": "56f6f12022634e99808bb8c7fb899e2dc5aae56d0d7bb600cb01788e14720e9d",
+      "research/paley-311-one-sided-controls-search.jsonl": "bb434dbe2c11de9d244f72b8d35e4c08f670a75c444c62b5cabc716a0f189a5c",
+      "research/paley-311-one-sided-controls-shapes.jsonl": "2099ee3a784db973002a85c5d8f593cfbafa64483286c7a23a2dfc90a8aa7cc3",
+      "research/paley-311-one-sided-controls-structure-100801-batch.jsonl": "db5ad0098ff7387c1deaf94bf19c2138592334199d7e1e55b6e9a05f236ae667",
+      "research/paley-311-one-sided-controls-structure-30241-screened.jsonl": "72b16f7af80ed6b0a07769acface4d8fe3554201a70732acb50439f740193f08",
+      "research/paley-311-one-sided-controls-structure.jsonl": "af90763c0cdbb953feae55188a4a32227b80a6f8aafe13ad0958103daaac199e",
+      "research/paley-311-one-sided-controls-table.jsonl": "602f3df85909ff7f14cf7678b087a32e701892daeda465eab52a5228da73280f",
+      "research/paley-311-one-sided-controls-threshold.jsonl": "c89d24db14819376a17ee5893971f4b3a4a8b947ae6a7f6c7be13532d7258085"
+    }
+  }
+}

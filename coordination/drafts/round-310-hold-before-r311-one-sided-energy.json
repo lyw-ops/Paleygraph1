@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "round": 310,
+  "record_status": "ready",
+  "prepared_by": "Generation 51 Codex coordinator 01a2457c-fbec-7650-8751-f0a92f1cc71b. Scoped agent assessment after independent review.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-309-acceptance.json",
+      "sha256": "0539f73314a5bc742420b8b6eaa66f1fc32e92ee801875217f77bdfc29456a66"
+    },
+    "current": {
+      "path": "research/round-310-acceptance.json",
+      "sha256": "7ed786b7466c7eb5387fd2fb3f3ac3acfc5e02b612c0f25b6dc6905f8e358230"
+    }
+  },
+  "changes": [
+    {
+      "id": "r308-persistent-weak-receiver",
+      "route": "Marked actual persistent weak receivers for cand:delayed-window-negative-tail",
+      "effect": "reformulated",
+      "before": "R309 recovered the interrupted prime report and preserved a separate full-source comparison pending independent review.",
+      "after": "The independent audit verifies the two credited comparisons at h=b=4T and t=1/(2b), using actual cold endpoints, warm floor and every warm credit. It validates small effective support o(p^(1/3)) and the priced incidence test only at W^2=O(sqrt(T)), and verifies the complete-source equivalence and its conditional Cauchy bound ||e||_1 M=o(p^(1/6)) without that energy restriction.",
+      "remaining": "For every fixed eta>0, 0<gamma<=1/8 and integer ell=o(sqrt(T)), prove the original-price marked upper bound limsup (-<e,K r>-P)/sqrt(T)<=0 on all genuine primes p=1 mod 4 for the ordinary +K orbit, or the block-masked equivalent. If pursuing the critical incidence test, the actual weighted (11) at fixed alignment is unpaid, and larger energies and other receivers remain separate.",
+      "evidence": [
+        {
+          "path": "research/round-310-acceptance.json",
+          "sha256": "7ed786b7466c7eb5387fd2fb3f3ac3acfc5e02b612c0f25b6dc6905f8e358230"
+        },
+        {
+          "path": "research/gpt-review-prime-jacobi-exterior-interface-310.md",
+          "sha256": "d9c25c73993ec6a90481b920c212e8c8832656d31474138c07e701d90d03f28c"
+        },
+        {
+          "path": "research/gpt-prime-jacobi-exterior-interface-309.md",
+          "sha256": "61d3ce64e5e7d52d9a8b2ecab2d3de3e0877ce6a0ae014a70eda929bb5e64de2"
+        },
+        {
+          "path": "coordination/drafts/round-309-full-source-interface.md",
+          "sha256": "7a91ef1872785e4cfd24f77c9c38cc9790624f45246765da9c07da359d77290d"
+        }
+      ]
+    },
+    {
+      "id": "r309-two-column-replay",
+      "route": "Finite validation of the actual Jacobi column formula",
+      "effect": "evidence_only",
+      "before": "R309 had four finite binary64 rows on the Mellin products and unrestricted weighted columns.",
+      "after": "The independent reviewer and coordinator reproduced all four rows byte for byte. The replay covers 40512 Mellin pairs and 10128 unrestricted weighted column pairs at p=13,29,101,173.",
+      "remaining": "These rows do not test the nonzero persistent weak receiver with its own masks and price. The subgroup localization experiment remains a separate finite diagnostic outside this review.",
+      "evidence": [
+        {
+          "path": "research/round-310-acceptance.json",
+          "sha256": "7ed786b7466c7eb5387fd2fb3f3ac3acfc5e02b612c0f25b6dc6905f8e358230"
+        },
+        {
+          "path": "research/gpt-review-prime-jacobi-exterior-interface-310.md",
+          "sha256": "d9c25c73993ec6a90481b920c212e8c8832656d31474138c07e701d90d03f28c"
+        },
+        {
+          "path": "coordination/drafts/round-310-prime-replay-receipt.json",
+          "sha256": "8adb882d17a86ccaf00fd1429e995cf7fb69a843913632f8854b1ffe828b6d78"
+        }
+      ]
+    },
+    {
+      "id": "r306-remaining-main-bounds",
+      "route": "Original wider and later bounds and ordinary theta",
+      "effect": "unchanged",
+      "before": "R309 kept the first credited prime tail, R308 two-dual norm criterion, R306, R298, R303, R302, R287 (7), ordered Jacobi, and ordinary theta open.",
+      "after": "The conditional prime reduction resolves none of the estimates at their original quantifiers.",
+      "remaining": "Keep R306 prescribed width, R298 full-field scope, R303 original log width, both R302 prime estimates and implication, R287 (7) with the original crossings, signed quotient, complete price, exceptions and prime-before-M order, the later ordered Jacobi estimate, and ordinary theta.",
+      "evidence": [
+        {
+          "path": "research/round-309-acceptance.json",
+          "sha256": "0539f73314a5bc742420b8b6eaa66f1fc32e92ee801875217f77bdfc29456a66"
+        },
+        {
+          "path": "research/round-310-acceptance.json",
+          "sha256": "7ed786b7466c7eb5387fd2fb3f3ac3acfc5e02b612c0f25b6dc6905f8e358230"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The user instruction 'Pause once this round has finished.' (English rendering) remains in force and is enforced by coordination/user-hold.json. The coordinator wrongly inferred a release from the handoff. R310 already completed and is closed out. No further new research or audit call is proposed.",
+  "next_calls": []
+}

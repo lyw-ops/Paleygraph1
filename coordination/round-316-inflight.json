@@ -1,0 +1,79 @@
+{
+  "round": 316,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3"
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-315.json",
+    "sha256": "788d0e6e8bd6b8a46994c650220d0c9bc23d2640e67587cd403acd307a2b677e"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-316-before.json",
+    "sha256": "2c71e58c2986712a4c5b95ba6672b1d9d5c28aa5546871bd3a90433bbb79154c"
+  },
+  "lanes": [
+    {
+      "call_id": "signed-return-316",
+      "session_id": "01a24fdb-4d2b-70e3-9c66-775da02b3490",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796636101.863957,
+      "started_utc_epoch": 1796636101.863957,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796636113.053237
+    }
+  ],
+  "calls": {
+    "signed-return-316": {
+      "call_id": "signed-return-316",
+      "session_id": "01a24fdb-4d2b-70e3-9c66-775da02b3490",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796636101.863957,
+      "started_utc_epoch": 1796636101.863957,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796636113.053237,
+      "status": "completed",
+      "report": "research/gpt-signed-return-316.md",
+      "mission": {
+        "path": "coordination/missions/round-316/signed-return-316.md",
+        "sha256": "f4718198b826e80cad44818119d23c56feb13b76b2ea65c17ad889f2cef8a872"
+      },
+      "brief": {
+        "path": "coordination/missions/round-316/signed-return-316.brief.md",
+        "sha256": "641080a55e26c237cd774d399277245e5ef2e5d7cd754f9c3e917d7f280cc32c"
+      },
+      "report_sha256": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5",
+      "evidence": {
+        "research/paley-316-signed-return-check.py": "0a91221ef45dc1810881ffc5394ad697f102a07e32cdb0d990aee4aaa077e601",
+        "research/paley-316-signed-return-check.jsonl": "f97843995ee78921b361002ba35bdbb5435c16f7608e179dd4f7bde22a4f0f1a"
+      },
+      "completion_recorded_at_utc": "2026-12-07T09:45:28.758557+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-316": {
+      "report": "research/gpt-independent-audit-signed-return-316.md",
+      "brief": {
+        "path": "coordination/missions/round-316/audit-316.brief.md",
+        "sha256": "596f56d55e71043d0896a1253566192156a2d140e950cfb602dd8528f7b67fb9"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-signed-return-316.md",
+        "sha256": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5"
+      },
+      "status": "completed",
+      "session_id": "01a24fe4-fd83-7523-b312-2589717859bf",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, fresh thread",
+      "requested_utc_epoch": 1796636736.814636,
+      "started_utc_epoch_upper_bound": 1796636801.621613,
+      "report_sha256": "484820b07327733ff779f1d2c67df03ee51ac644a4b7e33034b2cd179ed25e93",
+      "completion_recorded_at_utc": "2026-12-07T09:49:43.223137+00:00"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "round": 311,
+  "dispatcher": "Claude Fable 5.2 review session ec0aeb29-246f-43bc-81f6-b68e6ab830e2",
+  "registered_codex_coordinator": "01a2457c-fbec-7650-8751-f0a92f1cc71b (generation 51; on hold, did not dispatch this round)",
+  "dispatch_status": "closed for limited acceptance: the proof and its independent audit completed; the numerical screen ended at the Claude quota limit with a saved interim report and partial rows",
+  "user_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "cfd1c46c899a2f94a01ce195038c5e353940d5032d2adf9eeb9abb4f04dfa1ff",
+    "note": "Field authorization lists rounds 311 to 314 for the dispatcher. The hold stays in force for every other session.",
+    "preserved_version": {
+      "path": "coordination/drafts/round-311-claude-dispatch-authorization.json",
+      "sha256": "cfd1c46c899a2f94a01ce195038c5e353940d5032d2adf9eeb9abb4f04dfa1ff"
+    }
+  },
+  "coordinator": {
+    "path": "coordination/round-310.json",
+    "sha256": "3e0552e2188d82cc8bfd90a83b1d9703009834d14cda4a49e6bf55d1ce2fa44f"
+  },
+  "prior_hold": {
+    "path": "coordination/drafts/round-310-hold-before-r311-one-sided-energy.json",
+    "sha256": "16de7dbd3b157ba0946eff7df945867c60de838c43c45fe4ff11c9d572e7af6f"
+  },
+  "prepared_coordinator_version": {
+    "path": "coordination/drafts/round-310-r311-one-sided-energy-dispatch-version.json",
+    "sha256": "3e0552e2188d82cc8bfd90a83b1d9703009834d14cda4a49e6bf55d1ce2fa44f"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-311-dependency-assessment.json",
+    "sha256": "70ba4e7a7424ccd70094a05d7ff3a1bd24d7d025bc3a71a0a32591c62b0063be"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-311-before.json",
+    "sha256": "9b1a36bb2d3f531560ff385c938bf4026a06da2c7bddb78e91ec5988a5d87040"
+  },
+  "quota_gate": {
+    "checked_by_hand": "scripts/brain_watchdog.py accepts only the registered Codex coordinator, so the dispatcher read the MacOps sample directly.",
+    "codex_weekly_percent": 69.0,
+    "codex_sampled_at": "2026-12-05T11:05:19.598Z",
+    "codex_limit_percent": 90,
+    "claude_five_hour_percent": 0,
+    "claude_weekly_percent": 7,
+    "claude_sampled_at": "2026-12-05T16:23:07+08:00"
+  },
+  "calls": {
+    "prove-one-sided-cold-energy-reduction": {
+      "status": "completed",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "workspace": "/Users/lyuyuwei/Paley (shared checkout, sandbox workspace-write)",
+      "report": "research/gpt-one-sided-cold-energy-reduction-311.md",
+      "mission": {
+        "path": "coordination/missions/round-311/prove-one-sided-cold-energy-reduction.md",
+        "sha256": "6f19bf4a9b9472015f1b161580b99655ba40b9edbb397993eaffe0d89571bcf9"
+      },
+      "brief": {
+        "path": "coordination/missions/round-311/prove-one-sided-cold-energy-reduction.brief.md",
+        "sha256": "b4599485ff9bc10149d3d6d4392479a8252a0cbee2722d6b960680f1f5b06d45"
+      },
+      "requested_utc_epoch": 1796469776.452262,
+      "started_utc_epoch": 1796469776.452262,
+      "session_id": "01a245f1-621d-71d2-aeda-adda3d82d747",
+      "rollout_local": "/Users/lyuyuwei/.codex/sessions/2026/12/05/rollout-2026-12-05T19-22-56-01a245f1-621d-71d2-aeda-adda3d82d747.jsonl",
+      "events_local": "/private/tmp/claude-501/s/977640861917/scratchpad/r311/prove-events.jsonl",
+      "exit_local": "/private/tmp/claude-501/s/977640861917/scratchpad/r311/prove-exit.json",
+      "exit_code": 0,
+      "cli_event_lines": 70,
+      "completed_utc_epoch_upper_bound": 1796470410.6592872,
+      "completed_note": "Upper bound from the modification time of the local exit file; the CLI event stream carries no timestamps.",
+      "report_sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354",
+      "outputs_sha256": {
+        "research/paley-311-one-sided-reduction-balance.py": "39dc22d89c87c44787b3cd710518eb2917424a00c45e81004630510be6abafb0",
+        "research/paley-311-one-sided-reduction-balance.jsonl": "a0ece7edb368cba410ef44bab64ad21c736322b6ce9da09560bdeb9708909ff4",
+        "research/paley-311-one-sided-reduction-interval.py": "0e1fc44b4ff8ed6c6e879633504d94f929862eeacbffb354689362f735900df0",
+        "research/paley-311-one-sided-reduction-interval.jsonl": "d58342c9603d8edc0587914b6d48936acb2f90ea4876b136d089358409a8b7fc"
+      }
+    },
+    "screen-one-sided-energy-controls": {
+      "status": "interrupted by provider quota; partial diagnostic preserved",
+      "provider": "Claude Code desktop session (start_session, fresh context, shared checkout)",
+      "model": "claude-fable-5-2 (inherited)",
+      "report": "research/native-claude-screen-one-sided-energy-controls-311.md",
+      "mission": {
+        "path": "coordination/missions/round-311/screen-one-sided-energy-controls.md",
+        "sha256": "40d32ab8a681f02a917604974c702145fc286d4cf9180c5caf2e9f9a1dc99286"
+      },
+      "brief": {
+        "path": "coordination/missions/round-311/screen-one-sided-energy-controls.brief.md",
+        "sha256": "329b67b6b5acd25ff88871fb54ca674b4552d37fafee4132bfe49280875384cb"
+      },
+      "requested_utc_epoch": 1796469811.253414,
+      "started_utc_epoch": 1796469811.2534149,
+      "started_note": "The session was started about 20 seconds before this manifest was written; the app does not report an exact start time, so the manifest write time is recorded.",
+      "session_id": "local_0559af27-c09c-4e76-aed7-b8413ffb1f10",
+      "cli_session_id": "33c49a3a-95be-437c-a958-7606bcd325c4",
+      "terminal_message_utc": "2026-12-05T12:15:58.555Z",
+      "terminal_note": "The assistant turn ended with an interim handoff. Original helper processes could still emit rows to Claude scratch; those later rows are outside this screen snapshot.",
+      "report_sha256": "371866e98555f622f3068a4ddfebfb8fd55294d240fb4f2a83edd379055ca183",
+      "outputs_sha256": {
+        "research/paley-311-one-sided-controls-planted.jsonl": "740cbd71fcd96a9537d14587d4905a86d6b8d45b3595b280d3c3776fa4496296",
+        "research/paley-311-one-sided-controls-screen.py": "56f6f12022634e99808bb8c7fb899e2dc5aae56d0d7bb600cb01788e14720e9d",
+        "research/paley-311-one-sided-controls-search.jsonl": "bb434dbe2c11de9d244f72b8d35e4c08f670a75c444c62b5cabc716a0f189a5c",
+        "research/paley-311-one-sided-controls-shapes.jsonl": "2099ee3a784db973002a85c5d8f593cfbafa64483286c7a23a2dfc90a8aa7cc3",
+        "research/paley-311-one-sided-controls-structure-100801-batch.jsonl": "db5ad0098ff7387c1deaf94bf19c2138592334199d7e1e55b6e9a05f236ae667",
+        "research/paley-311-one-sided-controls-structure-30241-screened.jsonl": "72b16f7af80ed6b0a07769acface4d8fe3554201a70732acb50439f740193f08",
+        "research/paley-311-one-sided-controls-structure.jsonl": "af90763c0cdbb953feae55188a4a32227b80a6f8aafe13ad0958103daaac199e",
+        "research/paley-311-one-sided-controls-table.jsonl": "602f3df85909ff7f14cf7678b087a32e701892daeda465eab52a5228da73280f",
+        "research/paley-311-one-sided-controls-threshold.jsonl": "c89d24db14819376a17ee5893971f4b3a4a8b947ae6a7f6c7be13532d7258085"
+      }
+    }
+  },
+  "lanes": [
+    {
+      "session_id": "01a245f1-621d-71d2-aeda-adda3d82d747",
+      "provider": "Codex CLI",
+      "model": "gpt-6.2-astra",
+      "started_utc_epoch": 1796469776.452262,
+      "requested_utc_epoch": 1796469776.452262,
+      "call_id": "prove-one-sided-cold-energy-reduction"
+    },
+    {
+      "session_id": "local_0559af27-c09c-4e76-aed7-b8413ffb1f10",
+      "provider": "Claude Code",
+      "model": "claude-fable-5-2",
+      "started_utc_epoch": 1796469811.2534149,
+      "requested_utc_epoch": 1796469811.2534149,
+      "call_id": "screen-one-sided-energy-controls"
+    }
+  ],
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-one-sided-cold-energy-reduction": {
+      "status": "completed",
+      "provider": "Claude Code subagent of the dispatcher session (Agent tool, general-purpose, fresh context, shared checkout)",
+      "model": "claude-fable-5-2 (inherited)",
+      "candidate": {
+        "path": "research/gpt-one-sided-cold-energy-reduction-311.md",
+        "sha256": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354"
+      },
+      "report": "research/native-claude-review-one-sided-cold-energy-reduction-311.md",
+      "brief": {
+        "path": "coordination/missions/round-311/audit-one-sided-cold-energy-reduction.brief.md",
+        "sha256": "712d8afb0ba4b82e57a0b9d900e7b9e12afbcefbf9eb322a7f2d760c99509fab"
+      },
+      "started_utc_epoch": 1796470710.540719,
+      "channel_note": "The desktop app refused start_session on a turn started by a background-task notification, so the audit runs as a subagent. It received the brief and a neutral prompt, not the dispatcher's reading of the candidate. The author of the candidate is a GPT session; the auditor is a Claude agent.",
+      "subagent_id": "a500513af2ddebfe8",
+      "completed_at_utc": "2026-12-05T12:10:53.755Z",
+      "terminal_note": "Subagent hand-back and completed task notification in the original dispatcher transcript. The author and reviewer were separate sessions using GPT and Claude, respectively. The first audit write was an outline from the mission before the candidate was opened.",
+      "report_sha256": "87a41d9e32a62ba9d79baacb104aef3686c3c3f0bf4c2fa2d1aec3e693572e53"
+    }
+  },
+  "pre_closeout_manifest": {
+    "path": "coordination/drafts/round-311-inflight-before-closeout.json",
+    "sha256": "b141f7576ab2b4405fbe50972837355ea02462246e0bc14119aca34af61860f0"
+  },
+  "closeout_coordinator_chat": "01a2461f-3c56-7200-a827-4c7846e92df4",
+  "replay": {
+    "path": "coordination/drafts/round-311-replay-receipt.json",
+    "sha256": "ce2af647426363e97b488f77eed06804e87d48a1391e0d32efac42905228b522"
+  }
+}

@@ -1,0 +1,5 @@
+# Independent audit for Paley R314
+
+Read AGENTS.md and docs/WORKFLOW.md, then the exported mission at `coordination/missions/round-314/prime-signed-negative-work.md`. From the mission alone, write an independent mathematical outline as your first write in `research/gpt-independent-audit-prime-signed-negative-work-314.md`. Preserve those opening bytes in the final report. Then read `research/gpt-prime-signed-negative-work-314.md` (SHA-256 `1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56`) and any source needed to check its claims.
+
+Check every substantive result, retaining the exact asymptotic family, scales and assumptions. Label each result supported, corrected or inconclusive and give the exact scope. Replay any saved computation to scratch as appropriate. Distinguish finite checks from proof. Report any actual omitted hypothesis or duplicated estimate. You own only the audit report and may use temporary scratch outside the repository. Do not edit the candidate, coordination files or acceptance, dispatch work, or commit. Write in English and give your actual agent role. You are independent of the candidate author.

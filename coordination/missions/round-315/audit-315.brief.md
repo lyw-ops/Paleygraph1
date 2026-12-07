@@ -1,0 +1,11 @@
+You are the R315 independent auditor (GPT). You did not write the candidate. Read AGENTS.md, docs/WORKFLOW.md, the mission coordination/missions/round-315/route-select-315.md and the frozen candidate research/gpt-route-select-315.md (sha256 59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3), with its checker research/paley-315-route-select-check.py and saved rows research/paley-315-route-select-check.jsonl. Context: research/round-314-acceptance.json and research/gpt-independent-audit-prime-signed-negative-work-314.md.
+
+Audit the candidate line by line at its stated scope. In particular:
+1. The sign identity s(u)s(-u)=s(u^2) off u=+-1 for the ordinary symbol s(u)=chi(1-u), and its claimed failure under reversal, including the claim about F_r^x inside a square field.
+2. The counting bound (1) M(v)/4 <= ||Pi v||^2: check the multiplicity count (each positive frequency appears at most once as u, once as -u and twice as u^2) and the use of the unitary transform from G to H.
+3. Pi delta_t = Pi A_t from Pi K = Pi with the cold midpoint update and the soft mark; the identity <f,h>=P on the support of f; the identity P+<f,Kh>-<f,Jh> = 2<Pi f,Pi h>; and identity (2).
+4. Whether the quantities match the original credited hinge at t=b (a=floor(sqrt(T)), warm floor 1/(nT), full credit, every fixed eta>0) as the candidate claims, and whether the R314 speed estimate ||delta_b||^2 = O(T^(-1/2)) is applied within its audited scope.
+5. Replay the checker and confirm the saved rows, and judge whether the control table supports only what it claims (binary64 screening, no certified crossing time).
+6. The classification: is this correctly a diagnostic, paying no fixed fraction of R287 (7) and closing no registered branch? Is the proposed next question well posed and does it target the first unpaid term?
+
+Give a verdict for each numbered item (confirmed, confirmed with correction, or rejected, with the exact reason) and an overall verdict. Write only research/gpt-independent-audit-route-select-315.md, plus research/paley-315-audit-*.py and matching .jsonl if you need your own checks. English only, no Chinese characters or fullwidth punctuation. Do not edit the candidate or any other file. Do not dispatch or commit. Save the report before returning.

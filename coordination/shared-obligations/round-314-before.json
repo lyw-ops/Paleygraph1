@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-05T12:44:31.413962Z",
+  "prepared_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "coordinator": "coordination/round-313.json#next_calls",
+  "coordinator_sha256": "3ae428c31063d0668e2454b75c28e1649fa59d856debab16d4f3096210abbf6f",
+  "call_ids": [
+    "prime-signed-negative-work"
+  ],
+  "routes": {
+    "r314/prime-signed-negative-work": {
+      "question": "Freeze the receiver mask D_b on the off-root sites where x_b<0. Derive exactly how the corresponding signed work compares with the moving negative mask (5) and the actual N_b. Can the resulting restricted movement sum sum_{t<b} ||D_b(x_{t+1}-x_t)||^2 be bounded by o(sqrt(T)) on the genuine ordinary prime orbit, or can the genuine ordinary kernel pay an explicit term of the frozen-mask signed commutator at that scale? Test any shortcut on both square orientations. If the estimate resists, isolate a smaller quantitative obstruction or refute a precise simplification.",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), b=4T, ordinary symmetric convolution K and actual x_0=0, x_(t+1)=(x_t+K Phi(x_t))/2 with unit soft mark and zero bulk floor. Off-root D_b follows its actual negative endpoint. Keep the mark in Phi and the mean term in K^2=I-J. For each t set H_t=K Phi(x_t); the frozen quadratic term is one half of sum D_b(i)(H_t(i)^2-x_t(i)^2). Keep sums signed, at the same horizon. The original delayed criterion uses a=floor(sqrt(T)), warm bulk floor 1/(nT), full credit and every fixed eta>0. Genuine squares with both orientations are controls. If using an abstract reflection, specify exactly which properties are lost and only refute the corresponding abstract shortcut. Do not use a running maximum as an endpoint lower bound. Exact proofs, conditional estimates and numerical evidence retain distinct scopes.",
+      "remaining": "For all p=1 mod 4 prime, n=(p-1)/2, T=ceil(n^(1/3)), b=4T, ordinary +K true zero-start orbit with unit soft mark, prove its bulk negative energy N_b=o(sqrt(T)). The original credited first tail keeps both endpoints, complete credit and fixed thresholds."
+    }
+  },
+  "candidate_ids_by_call": {
+    "prime-signed-negative-work": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research mission. The preceding formal round is closed. Related formulations under the same estimate are handled in this mission. Independent review will follow and is excluded from overlap counting."
+}

@@ -1,0 +1,60 @@
+{
+  "round": 316,
+  "previous": "research/round-315-acceptance.json",
+  "previous_sha256": "5e67c22b44a3997c622b9d3e377645098e8b267bb3798e5daa45ee8512251fb0",
+  "accepted_at_utc": "2026-12-07T09:49:43.294781+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user authorization for R315 to R320), based on independent review. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R316 localizes the full-price signed return to the dominant positive frequencies S_b with an O(T^(1/4) log(2+T)) remainder, but the remaining high-branch cap is equivalent to the R315 cap and reversed squares pass it. The R314 signed combination, N_b=o(sqrt(T)) and the original credited first tail remain open.",
+  "proof_scope": [
+    "On the genuine ordinary prime cold and warm orbits from zero with unit soft mark, warm floor 1/(nT), a=floor(sqrt(T)), b=4T, any eta>0, a<t<=b and any off-mark receiver subset R, with L=2T^(1/8), W_t(u)=max_{a<=j<=t}|hat A_j(u)|, V_t the sum of W_t(u)^2 over positive frequencies and S_t the positive frequencies with |hat f(u)|>L W_t(u): M(f)/4 <= L^2 V_t + E_t(S_t)/(2(1-1/L)), where E_t(U) is the signed return restricted to U and the full-price return E_ret is the signed sum of E_t over all positive modes.",
+    "Using the audited R314 speed bound ||delta_j||^2 << (1+j)^(-1/2) and the lag-one bound, a dyadic block maximal argument gives V_t << 1+log(t/a) uniformly. Hence |E_ret - E_b(S_b)| <= 2L(L+1)V_b = O(T^(1/4) log(2+T)) = o(sqrt(T)) uniformly in eta and R, and on the high branch M(f)>=||f||^2/2 the power of hat f on S_b is at least ||f||^2/8 - O(T^(1/4) log(2+T)).",
+    "Classification: audited diagnostic. The localization is genuine, but an upper cap ||f||^2/16 + o(sqrt(T)) on the S_b power is equivalent on the high branch to the R315 cap on E_ret. No fixed fraction of the signed main term of R287 (7) is paid and no registered branch closes."
+  ],
+  "finite_evidence_scope": [
+    "Twelve binary64 rows (three primes and three genuine squares, both orientations): inequality (1) first crosses only on the reversed squares, at steps 30, 45 and 72. All three reversed squares pass both the R315 full-return cap and the proposed S_b cap. The coordinator and the auditor reproduced the rows byte for byte. Audit corrections: the reversed prime 1032193 left-side entry should read 0.0000001908, not 0.0000001951, and one rounding correction; neither changes a crossing or branch classification."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Retired: the R315 upper cap on E_ret as a standalone discriminator (all three reversed-square controls pass it).",
+    "Retired as a next question: the cap on the S_b power, which is equivalent on the high branch to the retired cap and is also passed by the reversed squares.",
+    "Open, auditor-recommended next test: whether the positive part of the cumulative bulk cross-boundary commutator for the actual fixed terminal negative mask in R314 (7)-(10) is o(sqrt(T)) on genuine ordinary primes. Saved R314 readings divided by sqrt(T): 0.0478, -0.0083, 0.0020 on the ordinary primes and 1.6798, 1.8303, 1.8642 on the reversed squares.",
+    "Still open: the leading marked difference and exact mean in R314 (10); N_b=o(sqrt(T)); the original delayed credited first tail; R310 full-price marked estimate; genuine-square critical controls; R287 (7); ordered Jacobi; ordinary prime theta."
+  ],
+  "main_ranked_closeout": [
+    "Record the frequency localization of the full-price return with its subcritical remainder as an audited diagnostic, with the two table corrections.",
+    "Change route: test the positive part of the R314 bulk commutator next, as the independent auditor recommends, instead of the equivalent S_b cap."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-signed-return-316.md",
+    "session": "Codex CLI thread 01a24fe4-fd83-7523-b312-2589717859bf",
+    "scope": "Separate fresh-thread independent audit of the frozen candidate; items confirmed, two with corrections, with a route recommendation."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-signed-return-316.md": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5",
+    "research/gpt-independent-audit-signed-return-316.md": "484820b07327733ff779f1d2c67df03ee51ac644a4b7e33034b2cd179ed25e93",
+    "research/gpt-route-select-315.md": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3",
+    "research/gpt-independent-audit-route-select-315.md": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f",
+    "research/gpt-prime-signed-negative-work-314.md": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56",
+    "research/gpt-independent-audit-prime-signed-negative-work-314.md": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01",
+    "research/gpt-signed-high-component-crossings-287.md": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/user-hold.json": "0586a8e1167d6fbedec16e00b9afd365a5f754d7b1f17f36103e4045ad99dbf3",
+    "coordination/round-315.json": "788d0e6e8bd6b8a46994c650220d0c9bc23d2640e67587cd403acd307a2b677e",
+    "coordination/missions/round-316/signed-return-316.md": "f4718198b826e80cad44818119d23c56feb13b76b2ea65c17ad889f2cef8a872",
+    "coordination/missions/round-316/signed-return-316.brief.md": "641080a55e26c237cd774d399277245e5ef2e5d7cd754f9c3e917d7f280cc32c",
+    "coordination/missions/round-316/audit-316.brief.md": "596f56d55e71043d0896a1253566192156a2d140e950cfb602dd8528f7b67fb9",
+    "coordination/round-316-inflight.json": "fd1e8b9236460af2b9c449fbf7947c48a7129de9d1abdff7e3623fecbefa520c",
+    "coordination/shared-obligations/round-316-before.json": "2c71e58c2986712a4c5b95ba6672b1d9d5c28aa5546871bd3a90433bbb79154c",
+    "coordination/shared-obligations/round-316-after.json": "6b3b20c7608dcbcaa364f0f9d6c2d21bd8c7515d0875f95c49a2b3677860e66c",
+    "coordination/drafts/round-316-closeout-assessment.json": "92cfec67794e42267be578e7e6fb3a2dfb0bbfb35a8cea22820024e85fdf83ca"
+  },
+  "finite_replay_sha256": {
+    "research/paley-316-signed-return-check.py": "0a91221ef45dc1810881ffc5394ad697f102a07e32cdb0d990aee4aaa077e601",
+    "research/paley-316-signed-return-check.jsonl": "f97843995ee78921b361002ba35bdbb5435c16f7608e179dd4f7bde22a4f0f1a",
+    "research/paley-314-prime-signed-work-check.py": "5a46816487ced0fee579e4e5ccf7bbc5c989ec1f1ac89753c6933349ad28b9e6",
+    "research/paley-314-prime-signed-work-check.jsonl": "c729044a3af4aae9dcd93dd572e4670e38b719eccc6662f2aa4628e557f7e8c4",
+    "coordination/drafts/round-316-replay-receipt.json": "3c29c2735d23ff54ae53df9b84268874da2abb3af81facac0be46a55917c81ca"
+  }
+}

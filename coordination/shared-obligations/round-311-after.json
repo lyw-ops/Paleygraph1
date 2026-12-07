@@ -1,0 +1,25 @@
+{
+  "reviewed_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "comparison": "Both launched lanes concerned the same asymptotic one-sided cold endpoint candidate. The proof lane checked sufficiency and exact identities; the partial screen evaluated the same energy on genuine and synthetic controls using finite arithmetic. The common estimate was explicitly shared before launch. No earlier lane was active. The later proof audit is intentional independent replication and outside the overlap count.",
+  "groups": [
+    {
+      "id": "cand:one-sided-cold-energy",
+      "routes": [
+        "r311/prove-one-sided-cold-energy-reduction",
+        "r311/screen-one-sided-energy-controls"
+      ],
+      "classification": "recognized",
+      "math_evidence": "Both use N_b=sum_{i != 0}(x_b(i)_-)^2 at the same b=4T, unit mark and orientation. The screen also evaluates P_b on ordinary squares, exactly N_b after reversal by part (b) of the proof report.",
+      "prior_evidence": "The bound pre-dispatch snapshot records both calls under cand:one-sided-cold-energy and describes their complementary roles.",
+      "dispatch_effect": "same",
+      "effect_reason": "An exact proof and a finite control screen answer distinct questions. The screen was never an independent route to a prime theorem."
+    }
+  ],
+  "dispatch": "coordination/round-311-inflight.json",
+  "launched_at_utc": "2026-12-05T11:22:56.452262Z",
+  "launched_calls": [
+    "prove-one-sided-cold-energy-reduction",
+    "screen-one-sided-energy-controls"
+  ],
+  "before_sha256": "9b1a36bb2d3f531560ff385c938bf4026a06da2c7bddb78e91ec5988a5d87040"
+}

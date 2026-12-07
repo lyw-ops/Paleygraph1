@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "round": 316,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user authorization for R315 to R320. The R317 route is the one recommended by the R316 independent GPT auditor, adopted over the R316 worker's ranking because the auditor showed that ranking repeats the R315 cap. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-315-acceptance.json",
+      "sha256": "5e67c22b44a3997c622b9d3e377645098e8b267bb3798e5daa45ee8512251fb0"
+    },
+    "current": {
+      "path": "research/round-316-acceptance.json",
+      "sha256": "afb9d7cd12cf3991aed22ce499987c169fd119f3d1c44e4706e187cd5c14d29c"
+    }
+  },
+  "changes": [
+    {
+      "id": "r316-credited-receiver-localization",
+      "route": "cand:one-sided-cold-energy on the ordinary genuine-prime orbit, credited receiver form",
+      "effect": "evidence_only",
+      "before": "R315 reduced the high common-mass receiver branch to an upper bound on the full-price signed return E_ret.",
+      "after": "R316 localizes E_ret to the dominant positive frequencies S_b with an O(T^(1/4) log(2+T)) remainder, uniformly in eta and R. The remaining S_b power cap is equivalent on the high branch to the R315 cap, and the reversed squares pass both caps, so the cap does not discriminate. The receiver obligation is unchanged in strength.",
+      "remaining": "An upper estimate for the full-price return on the high common-mass branch that fails on reversed squares, and separate control of the low common-mass branch. Neither is targeted next.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-independent-audit-signed-return-316.md",
+          "sha256": "484820b07327733ff779f1d2c67df03ee51ac644a4b7e33034b2cd179ed25e93"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-signed-return-316.md",
+          "sha256": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5"
+        }
+      ]
+    },
+    {
+      "id": "r314-bulk-commutator",
+      "route": "cand:one-sided-cold-energy, R314 frozen-mask signed combination",
+      "effect": "unchanged",
+      "before": "R314 (10): 2[N_b+V(D_b)] equals the cumulative sum of C_t^bulk + a_t alpha_t - r_t beta_t - Q_t up to O(b^(3/8)); the combined signed sum is unpaid.",
+      "after": "Unchanged mathematically. Saved R314 binary64 readings of the cumulative bulk commutator divided by sqrt(T) are 0.0478, -0.0083, 0.0020 on the ordinary primes and 1.6798, 1.8303, 1.8642 on the reversed squares, so this single term separates the controls.",
+      "remaining": "Prove [sum_{t<b} C_t^bulk]_+ = o(sqrt(T)) on genuine ordinary primes for the actual fixed terminal negative mask, or show a critical positive subsequence. The leading marked difference and exact mean would remain to be estimated together.",
+      "evidence": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-independent-audit-signed-return-316.md",
+          "sha256": "484820b07327733ff779f1d2c67df03ee51ac644a4b7e33034b2cd179ed25e93"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-signed-return-316.md",
+          "sha256": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Two consecutive audited diagnostics on the receiver route did not shrink the obligation, and the independent auditor showed the worker's next cap repeats the R315 cap. Under the convergence rules the next single question should be one whose quantity separates the controls; the R314 bulk commutator does.",
+  "next_calls": [
+    {
+      "id": "bulk-commutator-317",
+      "priority": 1,
+      "change_id": "r314-bulk-commutator",
+      "question": "On every genuine ordinary prime p=1 mod 4, is the positive part of the cumulative bulk cross-boundary commutator sum_{t<b} C_t^bulk for the actual fixed terminal negative mask D_b of R314 (7)-(10) o(sqrt(T))? Before writing a proof, compute the cumulative sum and its earliest separating time on the four control combinations, and identify which structure of the ordinary prime kernel or mask makes it small there and large on reversed squares. You may replace the question with one better-placed single statement on the same route if you say why. Finish with a proof, a concrete reason it fails (for example a critical positive subsequence), or the strongest proved partial estimate with its first unpaid signed term.",
+      "why_now": "The receiver route of R315 and R316 has stalled: the remaining cap is equivalent to the R315 cap and the reversed squares pass it. The R316 independent auditor recommended this term because it is a single explicit quantity of R314 (10), its kernel and mask can be studied directly, and its saved readings separate the ordinary primes (at most 0.05 sqrt(T)) from the reversed squares (about 1.7-1.9 sqrt(T)).",
+      "scope": "All genuine p=1 mod 4 with n=(p-1)/2, T=ceil(n^(1/3)), b=4T, ordinary symmetric convolution K and actual x_0=0, x_(t+1)=(x_t+K Phi(x_t))/2 with unit soft mark and zero bulk floor. D=D_b is the fixed projection onto the actual off-root sites with x_b<0. H_t=K phi_t with phi_t=Phi(x_t), and C_t^bulk is the sum over i in D and j' off the mark and outside D of K_{ij'}(H_t(i)phi_t(j')-H_t(j')phi_t(i)), exactly as in research/gpt-prime-signed-negative-work-314.md (7). Keep the sum signed over t<b at the same horizon and the actual terminal mask; do not replace D_b by a moving mask or a running maximum. Genuine squares in both orientations and reversed primes are controls for retirement only. Exact proofs, conditional estimates and binary64 evidence keep distinct scopes. Output: exactly one report research/gpt-bulk-commutator-317.md in English, plus at most one script research/paley-317-bulk-commutator-check.py with saved output research/paley-317-bulk-commutator-check.jsonl. Do not edit any other file.",
+      "if_yes": "The positive bulk contribution to R314 (10) is paid; the remaining obligation becomes the leading marked difference a_t alpha_t - r_t beta_t together with the exact mean Q_t.",
+      "if_no": "A critical positive subsequence shows that the R314 criterion needs a joint cancellation between the bulk commutator and the marked and mean terms; the separate bulk route is retired with that reason.",
+      "if_inconclusive": "Record the strongest proved estimate for the cumulative bulk commutator with full quantifiers and the first unpaid signed term, and list control retirements.",
+      "inputs": [
+        {
+          "path": "research/gpt-independent-audit-prime-signed-negative-work-314.md",
+          "sha256": "22731df107630f64883ebaea2fd6204eafbba62053799c5ade421e49944c4d01"
+        },
+        {
+          "path": "research/gpt-independent-audit-route-select-315.md",
+          "sha256": "839cdc8ebb44585535475928192504a450f1ae2e8b47353e94059e98b9a37d4f"
+        },
+        {
+          "path": "research/gpt-independent-audit-signed-return-316.md",
+          "sha256": "484820b07327733ff779f1d2c67df03ee51ac644a4b7e33034b2cd179ed25e93"
+        },
+        {
+          "path": "research/gpt-prime-signed-negative-work-314.md",
+          "sha256": "1ad331e77119ada64541d59ae26bdc225bc4376711478d5ca54471834fd58c56"
+        },
+        {
+          "path": "research/gpt-route-select-315.md",
+          "sha256": "59e8c902d6a0b2e7dea47e81e630664bbd5abeaf67b55a6447b74bce9d1f21f3"
+        },
+        {
+          "path": "research/gpt-signed-high-component-crossings-287.md",
+          "sha256": "1eaf7324994f661c53023d06bf6ff7c60088831772dd4a5f67dcf1eb8ea47be4"
+        },
+        {
+          "path": "research/gpt-signed-return-316.md",
+          "sha256": "5f036d5c7e9a1831a4cb451f66907c5691d8aa9bfa28677af3ddcd4fe868ead5"
+        },
+        {
+          "path": "research/paley-314-prime-signed-work-check.py",
+          "sha256": "5a46816487ced0fee579e4e5ccf7bbc5c989ec1f1ac89753c6933349ad28b9e6"
+        },
+        {
+          "path": "research/paley-314-prime-signed-work-check.jsonl",
+          "sha256": "c729044a3af4aae9dcd93dd572e4670e38b719eccc6662f2aa4628e557f7e8c4"
+        }
+      ]
+    }
+  ]
+}

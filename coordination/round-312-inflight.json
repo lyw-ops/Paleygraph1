@@ -1,0 +1,78 @@
+{
+  "round": 312,
+  "dispatcher": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "59593e0cbf242bda96bfa3214680299f578471b8264a8b974f99840015ff28da"
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-311.json",
+    "sha256": "d2fc576c0698a6deedf53a211f7f08bb110c2ac91168bf89177823012f3561b9"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-312-before.json",
+    "sha256": "cfef2b9355b2b6d5eae55c7f7afeb7c8115b03036177cbe5d84f9195d181e42d"
+  },
+  "pre_dispatch_dependency_assessment": {
+    "path": "coordination/drafts/round-312-dependency-assessment.json",
+    "sha256": "cb3fe6907302b3f6e70abce8fc68cacaf87bca71e0ce4f93561c69cbb35a9cd3"
+  },
+  "lanes": [
+    {
+      "call_id": "genuine-square-critical-comb-margin",
+      "session_id": "/root/r312_square",
+      "session_id_kind": "canonical subagent path within the dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796473304.0454102,
+      "started_utc_epoch": 1796473304.0454102,
+      "started_note": "Lower bound sampled immediately before the dispatch request. The spawn succeeded before the manifest write. The tool exposes a canonical task path, without a separate worker UUID.",
+      "started_utc_epoch_upper_bound": 1796473335.49232
+    }
+  ],
+  "calls": {
+    "genuine-square-critical-comb-margin": {
+      "call_id": "genuine-square-critical-comb-margin",
+      "session_id": "/root/r312_square",
+      "session_id_kind": "canonical subagent path within the dispatcher chat",
+      "provider": "Codex collaboration subagent",
+      "requested_utc_epoch": 1796473304.0454102,
+      "started_utc_epoch": 1796473304.0454102,
+      "started_note": "Lower bound sampled immediately before the dispatch request. The spawn succeeded before the manifest write. The tool exposes a canonical task path, without a separate worker UUID.",
+      "started_utc_epoch_upper_bound": 1796473335.49232,
+      "status": "completed",
+      "mission": {
+        "path": "coordination/missions/round-312/genuine-square-critical-comb-margin.md",
+        "sha256": "5accd8a207f05af71a23b13e3557c0291b26fb2f4fb0281f74e2cd3a438e545e"
+      },
+      "brief": {
+        "path": "coordination/missions/round-312/genuine-square-critical-comb-margin.brief.md",
+        "sha256": "c68c135f7d724ab79b208078e7310a70fc99895bdcb2c560765b3293fc9f10aa"
+      },
+      "report": "research/gpt-genuine-square-critical-comb-margin-312.md",
+      "report_sha256": "9648be5d8615d3a8d3ee49ab605c98902d527317a07e47b9fba0369f64d22bbb",
+      "completion_recorded_at_utc": "2026-12-05T12:31:06.221270+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-312": {
+      "report": "research/gpt-independent-audit-square-critical-comb-margin-312.md",
+      "brief": {
+        "path": "coordination/missions/round-312/audit-312.brief.md",
+        "sha256": "024bd31b4ef3be82a7b19e6518f41d6b305e3a36459783c69eb451569248877a"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-genuine-square-critical-comb-margin-312.md",
+        "sha256": "9648be5d8615d3a8d3ee49ab605c98902d527317a07e47b9fba0369f64d22bbb"
+      },
+      "status": "completed",
+      "session_id": "/root/r312_audit",
+      "session_id_kind": "canonical path inside dispatcher chat",
+      "requested_utc_epoch": 1796473866.305196,
+      "started_utc_epoch_upper_bound": 1796473877.76944,
+      "report_sha256": "b9783cd9fc3e2256f285c61482d184e7febe7d1ccb0083bd052ea5a377c75775",
+      "completion_recorded_at_utc": "2026-12-05T12:36:36.476149+00:00"
+    }
+  }
+}

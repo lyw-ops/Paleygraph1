@@ -1,0 +1,29 @@
+{
+  "status": "hold",
+  "scope": "New research and audit assignments. Receiving, recording and closing out in-flight calls is not blocked.",
+  "user_words": "Pause once this round has finished.",
+  "user_words_note": "English rendering. The user wrote in Chinese; the original words are in the source session.",
+  "said_at": "2026-12-05T13:57+08:00",
+  "source": "Codex goal session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5, read from its rollout",
+  "recorded_by": "Claude Fable 5.2 review session, 2026-12-05 17:28 CST, after the user approved making the pause a tool-checked switch",
+  "in_flight_when_recorded": "R310 audit-prime-jacobi-exterior-interface, started 17:19 CST by coordinator generation 51 before this file existed. The user has not lifted the pause; whether R310 runs to completion is the user's call.",
+  "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
+  "authorization": {
+    "rounds": [
+      312,
+      313,
+      314
+    ],
+    "dispatcher": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+    "dispatcher_session_id": "01a2461f-3c56-7200-a827-4c7846e92df4",
+    "user_words": "Transfer dispatch authority for rounds 312 to 314. Keep dispatch paused after round 314.",
+    "user_words_note": "English rendering of the user selection in the named Codex chat.",
+    "said_at": "2026-12-05T20:15:30.980+08:00",
+    "source": "Codex chat 01a2461f-3c56-7200-a827-4c7846e92df4, response to the dispatch authorization question",
+    "scope": "Research and audit assignments for rounds 312 to 314 by this named session only. The hold remains in force for all other sessions and for rounds after 314.",
+    "previous_authorization": {
+      "path": "coordination/drafts/round-311-claude-dispatch-authorization.json",
+      "sha256": "cfd1c46c899a2f94a01ce195038c5e353940d5032d2adf9eeb9abb4f04dfa1ff"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "verified_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "verified_at_utc": "2026-12-05T12:55:52.819747+00:00",
+  "command": ".venv/bin/python -B research/paley-314-prime-signed-work-check.py square=31 square=103 square=317 square=1009 prime=10009 prime=100049 prime=1032193",
+  "environment": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1",
+  "result": "14 binary64 rows reproduced byte for byte using a scratch output. The saved rows were left intact.",
+  "inputs": [
+    {
+      "path": "research/paley-314-prime-signed-work-check.py",
+      "sha256": "5a46816487ced0fee579e4e5ccf7bbc5c989ec1f1ac89753c6933349ad28b9e6"
+    },
+    {
+      "path": "coordination/drafts/round-296-square-order-control-check.py",
+      "sha256": "94c69e8644f3fbd8da2d48f7521c2a111aad1485b136481b204b96a4a7b95e71"
+    },
+    {
+      "path": "python/square_control.py",
+      "sha256": "ce5f906833a054edc4943273c82fc20c7aed2217af7ec69cb327d5be72df3122"
+    }
+  ],
+  "archived_rows": {
+    "path": "research/paley-314-prime-signed-work-check.jsonl",
+    "sha256": "c729044a3af4aae9dcd93dd572e4670e38b719eccc6662f2aa4628e557f7e8c4"
+  }
+}

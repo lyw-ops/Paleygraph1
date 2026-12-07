@@ -1,0 +1,49 @@
+{
+  "round": 313,
+  "previous": "research/round-312-acceptance.json",
+  "previous_sha256": "5eecf6d07cae79aca9d5f5790cc9fe9d87ae2e30a17aa8c5e75d9155b3e33e9c",
+  "accepted_at_utc": "2026-12-05T12:44:30.442700+00:00",
+  "acceptance_authority": "Scoped agent closeout by Codex session 01a2461f-3c56-7200-a827-4c7846e92df4, based on independent review.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The genuine-square R306 strict-to-soft gap cannot give the uniform dyadic upper estimate by the proposed comparison. The actual square prefix budget, ordinary-prime credited first tail and ordinary theta remain open.",
+  "proof_scope": [
+    "For each fixed integer h>=2 and q=r^2, r tending to infinity through odd prime powers, use the R306 root-one hard-negative and soft problems at eta=1/h and t=1/(2h). Then H_-(1/h) tends to 2+2/h, M_-(1/(2h)) tends to 1, and G_-(h) tends to 1+2/h. The hard value is the exact R306 square formula. Fixed-coefficient zero-floor Picard uses the R197 parity argument at fixed iteration depth, then a contraction estimate uniform in the field gives the fixed-damping marked limit. The coefficients and h remain fixed in this step.",
+    "There is a growing dyadic sequence h_k=2^k at genuine squares with r_k a growing power of 3 and r_k>=h_k^3 such that G_-(h_k) tends to 1. At these widths the proposed uniform G_-(h)=O(h^(-delta)+h/r) bound fails for every delta>0. In the R312 field-before-cutoff order, summing the R306 upper-bound expression at arbitrarily many fixed dyadic widths diverges."
+  ],
+  "finite_evidence_scope": [
+    "Analytic proof only."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The gap failure does not bound the true cold prefix, or its normalized soft dual comparison, from below. The R312 threshold and both critical square terminal controls remain open.",
+    "The prime N_b little-oh, full-price marked signed estimate, original credited first tail, R287 (7), ordered Jacobi and ordinary theta remain open."
+  ],
+  "main_ranked_closeout": [
+    "Retire the R306 strict-to-soft gap candidate for the genuine-square R312 dyadic upper budget.",
+    "Test a distinct actual-endpoint signed-work decomposition on genuine primes. Treat square orientations as separate controls."
+  ],
+  "independent_review": {
+    "report": "research/gpt-independent-audit-square-dyadic-comparator-313.md",
+    "session": "/root/r313_audit",
+    "scope": "Separate independent audit of the frozen research report."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-independent-audit-square-dyadic-comparator-313.md": "104d24c941775cbd58ba9c5a2a3fc16170142881f5217429a2cde93cb96c7381",
+    "research/gpt-one-sided-cold-energy-reduction-311.md": "04c27ee9d7689e4c59ad224c5d429660d6ea53f75c8079faaa321696c2b55354",
+    "research/gpt-review-direct-optimizer-energy-308.md": "333fcba253fcd6bc4837c0df623aa3ab21f7edbedff0fdf1617cf7ff381a009f",
+    "research/gpt-review-wide-gap-transfer-square-306.md": "65dc073732dc6bd9cfdbd89abbbfb802fb2e109634d52b953fe6f6e09ecb4f88",
+    "research/gpt-square-dyadic-comparator-313.md": "e497263fd1e21864f659efbe5bd3d0537037406f7812eb5eac1db7ca09d5e4db",
+    "research/native-claude-review-iteration-parity-197.md": "64b958064a076f7ae07bc5733a8afe0e05b7ca09d36cfe1f99347fdadd93212b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/drafts/round-313-closeout-assessment.json": "d6d513df218071c69036a0a5b6f10ad87a4f2c0e2b25ca3d22f8585232096ab0",
+    "coordination/drafts/round-313-dependency-assessment.json": "fc4164e88c9496cf25980f57929b2907887d71780a996f0e502370303107b386",
+    "coordination/missions/round-313/audit-313.brief.md": "0d544195c703d136c81f6ad79d981e98214f955abe1e91e1a91a7a49334d5140",
+    "coordination/missions/round-313/square-dyadic-comparator.brief.md": "b0c6387578ca916794f3337a5484fb3f5e20f80688870e2877427c974dc5565d",
+    "coordination/missions/round-313/square-dyadic-comparator.md": "9beb1b8fe1d7a08aea051a8f3cb255b337ebf580cd37175c5bad09a780137c0b",
+    "coordination/round-313-inflight.json": "e7279a571e71b91b0b6bb507dad69f3159c888e042d6cd363b9873cc8df1d573",
+    "coordination/shared-obligations/round-313-after.json": "486d8453ec59c958f1ede54d67f9c8bbe3a5da85f429fd11c30d4c382b669902",
+    "coordination/shared-obligations/round-313-before.json": "b6e5caff17a39fae59717f5c74cf45bb2a45106faeb265bac1f3da2cee0ec784"
+  },
+  "finite_replay_sha256": {}
+}

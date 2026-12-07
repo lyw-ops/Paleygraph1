@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-05T12:21:43.961798Z",
+  "prepared_by": "Codex session 01a2461f-3c56-7200-a827-4c7846e92df4",
+  "coordinator": "coordination/round-311.json#next_calls",
+  "coordinator_sha256": "d2fc576c0698a6deedf53a211f7f08bb110c2ac91168bf89177823012f3561b9",
+  "call_ids": [
+    "genuine-square-critical-comb-margin"
+  ],
+  "routes": {
+    "r312/genuine-square-critical-comb-margin": {
+      "question": "Prove or refute that the genuine ordinary square bulk positive endpoint energy P_b is at least c sqrt(T) for an absolute c>0 as r tends to infinity through odd prime powers, equivalently reversed N_b. First seek an unconditional positive margin in the signed bulk comb sum at b, or a rigorous localized substitute. If inconclusive, isolate a new quantitative intermediate estimate or obstruction.",
+      "scope": "Genuine +K of F_(r^2), n=(r^2-1)/2, T=ceil(n^(1/3)), b=4T, true cold x_0=0, x_(t+1)=(x_t+K phi_t)/2 with phi_t(0)=sqrt(4+x_t(0)^2) and phi_t(i)=|x_t(i)| off the mark. Use C={0,r-1,...}, |C|=(r+1)/2 and the actual square witnesses. One sufficient target is a uniform positive lower bound on the average of cosh(arsinh(x_t(0)/2)-log(beta))-1 over 0<=t<b, beta=(r-1)/sqrt(n). Retain the endpoint rather than a running maximum. The exact drift and sign witnesses are available in R311. Do not assume a numerical mark bound and distinguish genuine-square arithmetic from abstract controls.",
+      "remaining": "For q=r^2 with r an odd prime power, prove or refute a uniform positive critical lower bound for P_b on the ordinary +K cold orbit, equivalently for N_b on reversal, at b=4 ceil(n^(1/3)). The independent ordinary-square N_b=o(sqrt(T)) upper control also remains open."
+    }
+  },
+  "candidate_ids_by_call": {
+    "genuine-square-critical-comb-margin": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "One research call on the genuine square critical endpoint. Its signed drift and witness routes are parts of the same assignment. R311 formal lanes are closed. Residual R311 scratch diagnostics do not estimate a uniform square endpoint lower bound; they are not a new assignment. Independent review will follow the report."
+}
