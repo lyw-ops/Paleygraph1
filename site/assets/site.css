@@ -1053,3 +1053,53 @@ main .article .paley-home figure figcaption :is(p, p:has(> .classic-runin)) {
   text-align: center;
   hyphens: manual;
 }
+
+/* Link rows: a quiet line of small capitals parted by middle dots,
+   in place of heavy underlined buttons with arrows. */
+main .paley-actions p,
+main .paley-home-current > p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0;
+}
+
+main .paley-actions p a,
+main .paley-actions p > :first-child a,
+main .paley-home-current > p:last-child a {
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: var(--paley-accent);
+  font-size: 1.05em;
+  font-weight: 500;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.06em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.32em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+main .paley-actions p a:hover,
+main .paley-home-current > p:last-child a:hover {
+  text-decoration-color: currentColor;
+}
+
+main .paley-actions p a::after,
+main .paley-home-current > p:last-child a::after {
+  content: none;
+}
+
+main .paley-actions p > span + span::before,
+main .paley-home-current > p:last-child > span + span::before {
+  content: "\00b7";
+  margin-inline: 0.85em;
+  color: var(--paley-muted);
+}
+
+main .paley-actions p {
+  padding-block-end: 0.9rem;
+}
