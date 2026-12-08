@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "round": 333,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-332-acceptance.json",
+      "sha256": "54dd52c814bdfd7a9c6aa99f9c40cc07ec07ea65ddf011ee1c0f73df9030c3c5"
+    },
+    "current": {
+      "path": "research/round-333-acceptance.json",
+      "sha256": "65dc6ee0d97215f1a5b95e11df67bb3912d3d68eef558fada25fe1eeb7304d71"
+    }
+  },
+  "changes": [
+    {
+      "id": "r333-r20-source-audit",
+      "route": "Source audit of R20 (research/parallel-rectangle-20.md)",
+      "effect": "evidence_only",
+      "before": "R20 had no acceptance record; R322 and R328 rested on it, and X1, X2 and the coset side claims were conditional on its cited theorems.",
+      "after": "R20 confirmed at source; X1 (explicit M(C) = ceil(16 C^2)), X2 (subgroup case of M1, qualitative), positive-density coset subsets and the Proposition N slice are audited and unconditional on project hypotheses.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain and free-completion routes.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/claude-independent-audit-route-status-332.md",
+          "sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa"
+        },
+        {
+          "path": "research/claude-r20-source-audit-333.md",
+          "sha256": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6"
+        },
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/parallel-rectangle-20.md",
+          "sha256": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "The user chose the R20 check and the code-gain route for the remaining rounds. R334 asks GPT Astra for the first decidable question on the open code-gain route (independent sets of (1/2 + eps) n words in H boxtimes H, R203 to R206), filtered against the R332 table; an independent audit follows before any proof round.",
+  "next_calls": [
+    {
+      "id": "gpt-code-gain-334",
+      "priority": 1,
+      "change_id": "r333-r20-source-audit",
+      "question": "On the open code-gain route (an independent set of (1/2 + eps) n words in the strong square of the Paley local graph gives a fixed coefficient below 1 for theta_+), what is the first decidable question, with full quantifiers, four-control predictions, a named prime-specific step, payoff and refutation meaning, that avoids every proved barrier in the R332 table (including the R204 low-degree curve cap, the R330 classification of restricted ambient codes and the R331 negatives)? Or show that no such question exists now.",
+      "why_now": "R332 found that R328 overlooked this open fixed-gain route; the user chose it for the remaining rounds.",
+      "scope": "Proposal only; single-shot GPT Astra call through the OpenAI Responses API with web search, with the R203 to R206 notes and audits, the R330 and R331 proposals and audits, the R332 route table and its audit, and the convergence rules inlined. Up to three ranked first questions. Output: research/gpt-code-gain-334.md saved verbatim with a provenance header; then an independent Claude Opus audit.",
+      "if_yes": "An audited first question becomes the R335 assignment, the last authorized round.",
+      "if_no": "The code-gain route is recorded as having no decidable entry now; the pause stands.",
+      "if_inconclusive": "The candidates and their failing filters are recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/claude-r20-source-audit-333.md",
+          "sha256": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/claude-independent-audit-route-status-332.md",
+          "sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa"
+        }
+      ]
+    }
+  ]
+}

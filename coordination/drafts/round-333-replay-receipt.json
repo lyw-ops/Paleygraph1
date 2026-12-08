@@ -1,0 +1,22 @@
+{
+  "round": 333,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R333 coordinator.",
+  "recorded_at_utc": "2026-12-08T12:43:23.579663+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-333-r20-source-audit-check.py | cmp - research/paley-333-r20-source-audit-check.jsonl",
+  "script": {
+    "path": "research/paley-333-r20-source-audit-check.py",
+    "sha256": "2f4afac84fc892691c940a115822f00f3fbaba2c8f50c0f1bd11f1c6eacef601"
+  },
+  "saved_output": {
+    "path": "research/paley-333-r20-source-audit-check.jsonl",
+    "sha256": "d9bd0ff2b4801adcaded7d0cdc2fd314813a8c2d6be7d4a0e49edc53f254f2dd"
+  },
+  "replay_output_sha256": "d9bd0ff2b4801adcaded7d0cdc2fd314813a8c2d6be7d4a0e49edc53f254f2dd",
+  "result": "byte-identical to the saved output (cmp)",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Exact replay of the 164 saved rows (binary64 and exact integer checks of identities). Reproducibility only; not a check of the proofs."
+}

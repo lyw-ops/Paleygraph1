@@ -1,0 +1,64 @@
+{
+  "round": 333,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+  },
+  "user_decision": {
+    "words": "R20 check and code gain",
+    "note": "English rendering of the user's Chinese button choice, 2026-12-08 about 20:28 +08:00, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, answering which items the remaining rounds should take; within the authorization for rounds 325 to 335."
+  },
+  "dispatch_status": "closed; R20 confirmed at source",
+  "coordinator": {
+    "path": "coordination/round-332.json",
+    "sha256": "5ef6926f7b9f213c78e47d0c85618ef7ee6cbc3e4bfda8fc5f1ca1bbd85996c0"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-333-before.json",
+    "sha256": "6705a8ca5f2e5a7abdaa0e0e739644195f415eed7654990296152d665aaa4a33"
+  },
+  "lanes": [
+    {
+      "call_id": "r20-source-audit-333",
+      "session_id": "Claude subagent a22a6d210842ada75 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "provider_note": "Source audit of an existing note; the audit is itself the independent review of R20.",
+      "requested_utc_epoch": 1796732992.142646,
+      "started_utc_epoch": 1796732992.142646
+    }
+  ],
+  "calls": {
+    "r20-source-audit-333": {
+      "call_id": "r20-source-audit-333",
+      "session_id": "Claude subagent a22a6d210842ada75 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "provider_note": "Source audit of an existing note; the audit is itself the independent review of R20.",
+      "requested_utc_epoch": 1796732992.142646,
+      "started_utc_epoch": 1796732992.142646,
+      "status": "completed",
+      "report": "research/claude-r20-source-audit-333.md",
+      "audited_note": {
+        "path": "research/parallel-rectangle-20.md",
+        "sha256": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+      },
+      "mission": {
+        "path": "coordination/missions/round-333/r20-source-audit-333.md",
+        "sha256": "10ef76439a2bc87cbbb31c924cf2f0543644ab39ae34fdee568ba4f9a189ebea"
+      },
+      "brief": {
+        "path": "coordination/missions/round-333/r20-source-audit-333.brief.md",
+        "sha256": "6e5688f0ef7b6fb6e71d3085824e76707c183d54ac405a62e365eca584600ef1"
+      },
+      "report_sha256": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6",
+      "completion_recorded_at_utc": "2026-12-08T12:43:23.579663+00:00",
+      "evidence": {
+        "research/paley-333-r20-source-audit-check.py": "2f4afac84fc892691c940a115822f00f3fbaba2c8f50c0f1bd11f1c6eacef601",
+        "research/paley-333-r20-source-audit-check.jsonl": "d9bd0ff2b4801adcaded7d0cdc2fd314813a8c2d6be7d4a0e49edc53f254f2dd"
+      }
+    }
+  },
+  "inflight_formal_remaining": 0
+}

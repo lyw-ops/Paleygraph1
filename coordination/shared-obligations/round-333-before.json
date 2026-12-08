@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T12:29:31.797719Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R333. Scoped agent assessment.",
+  "coordinator": "coordination/round-332.json#next_calls",
+  "coordinator_sha256": "5ef6926f7b9f213c78e47d0c85618ef7ee6cbc3e4bfda8fc5f1ca1bbd85996c0",
+  "call_ids": [
+    "r20-source-audit-333"
+  ],
+  "routes": {
+    "r333/r20-source-audit-333": {
+      "question": "Are the displays (1) and (3) to (7) of research/parallel-rectangle-20.md correct, with the cited theorems (Katz's hypergeometric bound as stated in Xi, arXiv:1809.04286, Lemma 2.2; Xi's interval discrepancy, Theorem 1.1; Mit'kin's bound as stated in Macourt-Shkredov-Shparlinski, arXiv:1701.06192, Lemma 2.1) read at source and applied within their hypotheses, so that the R328 reading X2 (the subgroup case of M1, b <= (1 - 1/M) sqrt(p) + 5) and the related side claims hold unconditionally?",
+      "scope": "Audit only. A fresh Claude Opus subagent checks R20 sections 1 to 3 line by line, reads the three cited theorems at source and checks their hypotheses against each application, and then states exactly which R328 consequences (X1, X2, positive-density coset subsets, Proposition N slice) become audited and unconditional. Output: research/claude-r20-source-audit-333.md, plus at most one checker script and saved output.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain and free-completion routes. Optional record work: R20 source check and acceptance; review of the growing-depth marked-window draft; repair of the stale ledger sections."
+    }
+  },
+  "candidate_ids_by_call": {
+    "r20-source-audit-333": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single source-audit call. R332 and its audit have reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user chose the R20 check and the code-gain route on 2026-12-08 evening."
+}

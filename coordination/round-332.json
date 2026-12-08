@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 332,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user chose the R20 source check and the code-gain route for the remaining rounds (\"R20 check and code gain\", English rendering of the user's button choice; original in this session); the hold version is kept at coordination/drafts/round-332-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-331-acceptance.json",
@@ -41,7 +41,29 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "R332 answers the user's question (the old routes are not dead as a whole) and supplies the filter table. No proof round is proposed; the four near-available inputs are source checks or reviews. Rounds 333 to 335 stay authorized but unused for the user's decision.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user chose two items from the R332 near-available list for the remaining authorized rounds: R333 audits research/parallel-rectangle-20.md (R20) at source, so that the conditional results resting on it (the subgroup case of M1 from R328, X1, the coset and Proposition N side claims) can be stated as audited or not; R334 will then assess the open code-gain route (R203 to R206). One question per round.",
+  "next_calls": [
+    {
+      "id": "r20-source-audit-333",
+      "priority": 1,
+      "change_id": "r332-route-status-audit",
+      "question": "Are the displays (1) and (3) to (7) of research/parallel-rectangle-20.md correct, with the cited theorems (Katz's hypergeometric bound as stated in Xi, arXiv:1809.04286, Lemma 2.2; Xi's interval discrepancy, Theorem 1.1; Mit'kin's bound as stated in Macourt-Shkredov-Shparlinski, arXiv:1701.06192, Lemma 2.1) read at source and applied within their hypotheses, so that the R328 reading X2 (the subgroup case of M1, b <= (1 - 1/M) sqrt(p) + 5) and the related side claims hold unconditionally?",
+      "why_now": "R322 and R328 rest on R20, which has no acceptance record; R332 named an R20 source check as the nearest available input, and the user chose it.",
+      "scope": "Audit only. A fresh Claude Opus subagent checks R20 sections 1 to 3 line by line, reads the three cited theorems at source and checks their hypotheses against each application, and then states exactly which R328 consequences (X1, X2, positive-density coset subsets, Proposition N slice) become audited and unconditional. Output: research/claude-r20-source-audit-333.md, plus at most one checker script and saved output.",
+      "if_yes": "X2 and the side claims are recorded as audited results; the subgroup case of M1 is closed qualitatively.",
+      "if_no": "The failing step is recorded and the consequences that depended on it are marked unsupported.",
+      "if_inconclusive": "The steps that could not be checked at source are listed.",
+      "inputs": [
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/claude-independent-audit-route-status-332.md",
+          "sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa"
+        }
+      ]
+    }
+  ]
 }

@@ -34,3 +34,4 @@ Why this target: R324 (audited) showed that U(c) implies the unrestricted disper
 - R330 (closed, audited): GPT Astra proposed one new route (restricted ambient strong-square codes); refuted at primes and a sub-case of R203 to R206. R331: five GPT routes at once, at the user's request.
 - R331 (closed, audited): five GPT routes, all deductions confirmed, none passes the filters (one diagnostic bound, three proved negatives, one capped M1 strengthening). R332: full-ledger route status audit, at the user's request.
 - R332 (closed, audited): full-ledger route status table, 46 routes (A 12, B 5, C 28, U 1 after corrections); the old routes are not dead as a whole. Rounds 333 to 335 are unused.
+- R333 (closed): R20 confirmed at source; the subgroup case of M1 and the other R328 readings are unconditional. R334: code-gain route via GPT Astra (user choice).

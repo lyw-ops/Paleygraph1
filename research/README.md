@@ -6,24 +6,26 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **332** — [round-332-acceptance.json](round-332-acceptance.json).
-- Target status reported by this record: `Open. Record audit: of 46 distinct routes on the ledger, after the audit's corrections, 12 are refuted or capped (all specific constructions, restricted certificate families or over-strong sufficient statements), 5 are barred only for the method they used, 28 are open and paused for lack of a prime-specific input or by a hold, and 1 is unclassified (27 and 2 if U2 stays unclassified). The old routes cannot be confirmed dead as a whole.`.
-- Acceptance timestamp in the record: `2026-12-08T12:27:29.285728+00:00`.
+- Round: **333** — [round-333-acceptance.json](round-333-acceptance.json).
+- Target status reported by this record: `Open. R20 (research/parallel-rectangle-20.md, unchanged bytes) is confirmed at source: displays (1), (3) to (9) are correct and the three cited published results (Katz via Xi Lemma 2.2, Xi Theorem 1.1, Mit'kin via Macourt-Shkredov-Shparlinski Lemma 2.1) say what R20 uses, with hypotheses met. The R328 consequences X1 and X2 and the side claims are now audited and unconditional on project hypotheses. M1 for general matchings, RNC, U(c) and the other open items are unchanged.`.
+- Acceptance timestamp in the record: `2026-12-08T12:43:23.661071+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [claude-independent-audit-five-routes-331.md](claude-independent-audit-five-routes-331.md)
+- [claude-independent-audit-route-select-328.md](claude-independent-audit-route-select-328.md)
 - [claude-independent-audit-route-status-332.md](claude-independent-audit-route-status-332.md)
+- [claude-r20-source-audit-333.md](claude-r20-source-audit-333.md)
+- [claude-route-select-328.md](claude-route-select-328.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
-- [gpt-five-routes-331.md](gpt-five-routes-331.md)
+- [parallel-rectangle-20.md](parallel-rectangle-20.md)
 
 ### Priorities recorded by the research session
 
-1. Adopt the corrected route table as the filter for future proposals.
-2. Keep the proof pause; rounds 333 to 335 stay unused for the user's decision.
+1. Record R20 as audited at source and X1, X2 and the side claims as unconditional.
+2. R334 assesses the open code-gain route (R203 to R206) through GPT Astra, as the user chose.
 
 ## Acceptance record archive
 
@@ -31,6 +33,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 333 | [round-333-acceptance.json](round-333-acceptance.json) |
 | 332 | [round-332-acceptance.json](round-332-acceptance.json) |
 | 331 | [round-331-acceptance.json](round-331-acceptance.json) |
 | 330 | [round-330-acceptance.json](round-330-acceptance.json) |
