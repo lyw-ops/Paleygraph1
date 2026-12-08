@@ -775,16 +775,92 @@ main .paley-reading-links .myst-card-title {
   text-decoration: none;
 }
 
-/* Roadmap nodes keep their status colours, with square corners. */
+/* Roadmap steps read as entries in a ruled list: no tinted boxes. The
+   status keeps its colour only in the small-capital word above the title. */
 main .paley-proof-roadmap .roadmap-node {
+  min-height: 0;
+  padding: 0.5rem 0 0.6rem;
+  border: 0;
+  border-bottom: 1px solid var(--paley-rule);
   border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--paley-ink);
+}
+
+main .paley-proof-roadmap .roadmap-current {
+  border-width: 0 0 1px;
+}
+
+main .paley-proof-roadmap .roadmap-node:hover {
+  outline: 0;
+}
+
+main .paley-proof-roadmap .roadmap-node:focus-visible {
+  outline: 2px solid var(--paley-accent);
 }
 
 main .paley-proof-roadmap .myst-card-header {
+  color: var(--node-ink);
+  font-size: 0.92rem;
+  font-weight: 600;
   font-variant-caps: all-small-caps;
-  font-size: 0.95rem;
-  text-transform: none;
   letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+main .paley-proof-roadmap .myst-card-title {
+  color: var(--paley-accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+main .paley-proof-roadmap .roadmap-current .myst-card-title {
+  font-weight: 600;
+}
+
+main .paley-proof-roadmap .roadmap-node:hover .myst-card-title {
+  text-decoration: underline;
+}
+
+main .roadmap-chain .roadmap-node::before {
+  inset-block-start: 1.05rem;
+  width: 0.45rem;
+  height: 0.45rem;
+}
+
+main .roadmap-lane {
+  padding: 0;
+  border-top: 0;
+  gap: 0;
+}
+
+main .roadmap-lane > p:first-child {
+  margin: 0;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--paley-ink);
+}
+
+main .roadmap-lane > p:first-child strong {
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.1em;
+}
+
+main .roadmap-lane > p:not(:first-child),
+main .roadmap-conclusion p {
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+
+main .roadmap-lane > p:not(:first-child) strong,
+main .roadmap-conclusion strong {
+  font-weight: 600;
+  font-style: italic;
+}
+
+main .roadmap-conclusion {
+  padding: 0.6rem 0;
 }
 
 main .paley-milestones li strong:first-child {
