@@ -574,60 +574,73 @@ main .katex-display {
 }
 
 
-/* Side results: a classical book page. Scoped to the page that carries
-   the .paley-classic-intro block. */
-main article:has(.paley-classic-intro) {
-  counter-reset: classic-section classic-result;
+/* ------------------------------------------------------------------
+   Classical edition. The rules below set the whole site as a book page:
+   serif type, centered small-caps section heads with section marks,
+   small-caps status words in place of chips, hairline rules in place of
+   tinted boxes, and booktabs tables. They come last so they override
+   the component styles above without changing any layout.
+   ------------------------------------------------------------------ */
+
+html {
+  --paley-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
-main article:has(.paley-classic-intro) :is(p, li, td, th) {
-  font-family: "Source Serif 4", Georgia, serif;
-  font-size: 1.04rem;
-  line-height: 1.7;
+body,
+main .article,
+main .paley-status,
+main .article .paley-home-current h2 {
+  font-family: var(--paley-serif);
   font-optical-sizing: auto;
 }
 
-main article:has(.paley-classic-intro) h1 {
+main .article {
+  font-size: 1.04rem;
+  line-height: 1.7;
+}
+
+main .article :is(code, pre) {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+main .article p code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 0.9em;
+}
+
+/* Title: centered on reading pages; the home page keeps its opening. */
+main article:not(:has(.paley-home)) .myst-fm-block h1 {
   text-align: center;
   font-weight: 400;
   letter-spacing: 0;
 }
 
-main .paley-classic-intro {
-  max-width: 36em;
-  margin: 1.2rem auto 0.5rem;
-  text-align: center;
-  color: var(--paley-muted);
+/* Section heads. */
+main .article {
+  counter-reset: paley-section paley-result;
 }
 
-main .paley-classic-intro p {
-  font-style: italic;
-  text-align: center;
-}
-
-main .paley-classic-intro p em {
-  font-style: normal;
-}
-
-main article:has(.paley-classic-intro) h2 {
-  counter-increment: classic-section;
+main .article > h2 {
+  counter-increment: paley-section;
   margin-top: 3rem;
   margin-bottom: 1.2rem;
   border-top: 0;
   padding-top: 0;
   text-align: center;
   font-size: 1.15rem;
+  font-weight: 500;
   font-variant-caps: all-small-caps;
   letter-spacing: 0.12em;
-  font-weight: 500;
 }
 
-main article:has(.paley-classic-intro) h2::before {
-  content: "\00a7\2009" counter(classic-section) ".\2002";
+main article:not(:has(.paley-home)) > h2::before {
+  content: "\00a7\2009" counter(paley-section) ".\2002";
   letter-spacing: 0;
 }
 
-main article:has(.paley-classic-intro) h2::after {
+main .article > h2::after {
   content: "";
   display: block;
   width: 2.5rem;
@@ -635,8 +648,213 @@ main article:has(.paley-classic-intro) h2::after {
   border-top: 1px solid var(--paley-rule);
 }
 
+main .article h3 {
+  margin-top: 2em;
+  font-size: 1.12em;
+  font-style: italic;
+  font-weight: 500;
+}
+
+main .article h3 .paley-status {
+  font-style: normal;
+}
+
+/* Status words: small capitals in the status colour, no chip. */
+main .paley-status {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.92em;
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  vertical-align: baseline;
+}
+
+main :is(h2, h3) .paley-status {
+  margin-inline-start: 0.5em;
+  font-size: 0.8em;
+  vertical-align: 0.05em;
+}
+
+main p > .paley-status:first-child {
+  margin-bottom: 0.15rem;
+}
+
+/* Source trails: a quiet line of small capitals. */
+main .paley-sources {
+  font-size: 0.84em;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
+/* Justified text where the measure is wide enough. */
+@media (min-width: 72rem) {
+  main .article > p,
+  main .article > ul > li,
+  main .classic-result > p:first-child,
+  main .article p:has(> .classic-runin) {
+    text-align: justify;
+    hyphens: auto;
+  }
+}
+
+/* Tinted panels become passages set off by hairlines. */
+main :is(.paley-home-current, .paley-gate-opening) {
+  border-inline-start: 0;
+  border-block: 1px solid var(--paley-rule);
+  background: transparent;
+  padding-inline: 0;
+}
+
+main .article .paley-home-current h2 {
+  color: var(--paley-ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+  text-transform: none;
+}
+
+main .article .paley-home-current h2::after {
+  content: none;
+}
+
+main .paley-home-current > p:last-child a {
+  color: var(--paley-accent);
+  font-weight: 600;
+}
+
+main .paley-home-lead > p:first-child {
+  font-size: 0.95rem;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+  text-transform: none;
+}
+
+main .paley-home figure,
+main figure img {
+  border-radius: 0;
+}
+
+/* Buttons become small-capital links. */
+main .paley-actions p a,
+main .paley-actions p > :first-child a {
+  padding: 0.3rem 0;
+  margin-inline-end: 1.1rem;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: var(--paley-accent);
+  font-variant-caps: all-small-caps;
+  font-size: 1.05em;
+  letter-spacing: 0.08em;
+  min-height: 0;
+}
+
+main .paley-actions p a::after {
+  content: "\2002\2192";
+}
+
+/* Cards: a hairline above, a small-capital title. */
+main .paley-reading-links .myst-card {
+  border: 0;
+  border-block-start: 1px solid var(--paley-ink);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+main .paley-reading-links .myst-card-title {
+  font-variant-caps: all-small-caps;
+  font-size: 1.1em;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+/* Roadmap nodes keep their status colours, with square corners. */
+main .paley-proof-roadmap .roadmap-node {
+  border-radius: 0;
+}
+
+main .paley-proof-roadmap .myst-card-header {
+  font-variant-caps: all-small-caps;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+main .paley-milestones li strong:first-child {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
+/* Admonitions read as a displayed statement between rules. */
+main .myst-admonition {
+  margin-block: 1.5rem;
+  border: 0;
+  border-block: 1px solid var(--paley-rule);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+main .myst-admonition-header {
+  padding-inline: 0;
+  background: transparent;
+  color: var(--paley-ink);
+  font-size: 1rem;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.04em;
+}
+
+main .myst-admonition-header svg {
+  display: none;
+}
+
+main .myst-admonition > div:not(.myst-admonition-header) {
+  padding-inline: 0;
+  font-style: italic;
+}
+
+/* Booktabs tables. */
+main .article table {
+  border-collapse: collapse;
+  border-top: 1.5px solid var(--paley-ink);
+  border-bottom: 1.5px solid var(--paley-ink);
+}
+
+main .article table :is(tr, th, td) {
+  border: 0;
+  background: transparent;
+}
+
+main .article table td {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+
+main .article table th {
+  border-bottom: 0.75px solid var(--paley-ink);
+  color: var(--paley-ink);
+  font-size: 1rem;
+  font-weight: 500;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+main .article table td a {
+  font-weight: 400;
+}
+
+/* Numbered results, as in a paper. */
 main .classic-result {
-  counter-increment: classic-result;
+  counter-increment: paley-result;
   margin: 0 0 1.35rem;
 }
 
@@ -657,7 +875,7 @@ main .classic-label {
 }
 
 main .classic-label::after {
-  content: "\2002" counter(classic-result);
+  content: "\2002" counter(paley-result);
 }
 
 main .classic-title {
@@ -673,60 +891,24 @@ main .classic-meta {
   letter-spacing: 0.03em;
 }
 
-main .classic-meta a {
-  font-variant-caps: small-caps;
-}
-
 main .classic-runin {
   font-variant-caps: small-caps;
   font-weight: 600;
   letter-spacing: 0.04em;
 }
 
-main article:has(.paley-classic-intro) p:has(> .classic-runin) {
-  hyphens: auto;
+/* An abstract-style opening paragraph. */
+main .paley-classic-intro {
+  max-width: 36em;
+  margin: 1.2rem auto 0.5rem;
+  color: var(--paley-muted);
 }
 
-/* Justify only where the measure is wide enough to avoid rivers. */
-@media (min-width: 72rem) {
-  main article:has(.paley-classic-intro) :is(.classic-result > p:first-child, p:has(> .classic-runin)) {
-    text-align: justify;
-  }
+main .paley-classic-intro p {
+  font-style: italic;
+  text-align: center;
 }
 
-main article:has(.paley-classic-intro) p code {
-  padding: 0;
-  background: transparent;
-  color: inherit;
-  font-size: 0.92em;
-}
-
-/* Booktabs-style table. */
-main article:has(.paley-classic-intro) table {
-  border-collapse: collapse;
-  border-top: 1.5px solid var(--paley-ink);
-  border-bottom: 1.5px solid var(--paley-ink);
-}
-
-main article:has(.paley-classic-intro) table :is(tr, th, td) {
-  border: 0;
-  background: transparent;
-}
-
-main article:has(.paley-classic-intro) table td {
-  padding-top: 0.3rem;
-  padding-bottom: 0.3rem;
-}
-
-main article:has(.paley-classic-intro) table td a {
-  font-weight: 400;
-}
-
-main article:has(.paley-classic-intro) table th {
-  border-bottom: 0.75px solid var(--paley-ink);
-  font-weight: 500;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
-  color: var(--paley-ink);
-  text-transform: none;
+main .paley-classic-intro p em {
+  font-style: normal;
 }
