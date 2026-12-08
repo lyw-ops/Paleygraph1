@@ -988,3 +988,68 @@ main .paley-classic-intro p {
 main .paley-classic-intro p em {
   font-style: normal;
 }
+
+/* Home figure: an engraved diagram on the page, not a panel. */
+main .paley-home figure {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: center;
+}
+
+main .paley-home figure img {
+  width: min(100%, 26rem);
+  margin-inline: auto;
+}
+
+main .paley-home figure figcaption {
+  max-width: 24rem;
+  margin: 0.4rem auto 0;
+  color: var(--paley-muted);
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.5;
+  text-align: center;
+}
+
+main .paley-home figure figcaption .classic-runin {
+  font-style: normal;
+  color: var(--paley-ink);
+}
+
+.dark main .paley-home figure img {
+  filter: invert(0.88) hue-rotate(180deg);
+}
+
+/* The second row of links matches the first. */
+main .paley-home-current > p:last-child a {
+  min-height: 0;
+  padding: 0.3rem 0;
+  margin-inline-end: 0.4rem;
+  border-bottom: 1px solid currentColor;
+  text-decoration: none;
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  font-size: 1.05em;
+  letter-spacing: 0.08em;
+}
+
+main .paley-home-current > p:last-child a::after {
+  content: "\2002\2192";
+}
+
+main .paley-home-current {
+  padding-block: 1rem 1.1rem;
+}
+
+@media (min-width: 64rem) {
+  main .paley-home figure {
+    display: block;
+    align-self: center;
+  }
+}
+
+main .article .paley-home figure figcaption :is(p, p:has(> .classic-runin)) {
+  text-align: center;
+  hyphens: manual;
+}
