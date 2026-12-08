@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 329,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user asked GPT Astra to propose a new route itself (\"Let Astra propose a new route itself.\", English rendering; original in this session); the hold version is kept at coordination/drafts/round-329-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-328-acceptance.json",
@@ -37,7 +37,37 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "Three independent reviews (Claude Fable, Claude Opus, GPT Astra) agree that no decidable question on either line passes the filters. The pause is kept; rounds 330 to 335 stay authorized but unused, and the route returns to the user.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "Three reviews agreed that no candidate on the two recorded lines passes the filters. The user asked GPT Astra to propose one new route of its own, within the authorized rounds 330 to 335. R330 is a route proposal, not a proof round; a proposal becomes an assignment only after an independent audit agrees.",
+  "next_calls": [
+    {
+      "id": "gpt-new-route-330",
+      "priority": 1,
+      "change_id": "r329-gpt-route-review",
+      "question": "Propose the single most promising new route toward theta_+/sqrt(n) -> 1 for the Paley local graph, or toward a recorded intermediate milestone (limsup theta_+/sqrt(p) < 1, or a fixed fraction of R287 (7)), that is not a restatement of an open obligation on record or a retired route, state its first decidable question with full quantifiers, and test it against the convergence-rule filters.",
+      "why_now": "R328 and R329 found no candidate on the two recorded lines; both name missing prime-specific inputs. The user asked GPT, which normally chooses routes, to propose a new route itself rather than review existing ones.",
+      "scope": "Route proposal only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with hosted web search enabled, and the recorded material (convergence rules, checkpoints R315 to R329, R287, R20, the R315 and R322 route reviews, the literature scan, the R327 and R328 audits and the R329 review) inlined in the prompt. Exactly one route, with its first decidable question, four-control predictions, the named prime-specific step, payoff and refutation meaning, and an honest statement of which filters it meets. Output: research/gpt-new-route-330.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "if_yes": "The proposal goes to an independent audit; only if the audit agrees does its first question become the R331 assignment.",
+      "if_no": "If Astra finds no route meeting the filters, the pause stands; rounds 331 to 335 stay unused for the user's decision.",
+      "if_inconclusive": "A proposal failing some filters is recorded with the failures named, for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-route-review-329.md",
+          "sha256": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07"
+        },
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/parallel-rectangle-20.md",
+          "sha256": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+        }
+      ]
+    }
+  ]
 }

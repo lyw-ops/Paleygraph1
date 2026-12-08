@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "round": 329,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-328-acceptance.json",
+      "sha256": "54c7abfa5d6704b2816b3fd1349726f99ae297aea30ecbefea61b896cf029277"
+    },
+    "current": {
+      "path": "research/round-329-acceptance.json",
+      "sha256": "f76f2ebb3c29bff5c8abfab878a46d4effb405f43ec052ec49ac28a1f8fd22b1"
+    }
+  },
+  "changes": [
+    {
+      "id": "r329-gpt-route-review",
+      "route": "GPT review of the R328 route-selection verdict (both open lines L1 and L2)",
+      "effect": "evidence_only",
+      "before": "R328 (Claude Fable selector, Claude Opus auditor) found no candidate passing the filters and recommended the pause, without GPT input because the Codex quota was exhausted.",
+      "after": "GPT Astra, through the OpenAI API, independently confirms the pause, sharpens every rejection, refutes one further shortcut (no size dichotomy for strip laws, conditional on the reported arcsine input), and lists qualifications to the R328 record.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Missing inputs: for L1, an estimate for the priced product sums at critical energy that survives clipping; for L2, prime cancellation on D_- ruling out low dispersion for diffuse or spiked laws.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/gpt-route-review-329.md",
+          "sha256": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "Three independent reviews (Claude Fable, Claude Opus, GPT Astra) agree that no decidable question on either line passes the filters. The pause is kept; rounds 330 to 335 stay authorized but unused, and the route returns to the user.",
+  "next_calls": []
+}

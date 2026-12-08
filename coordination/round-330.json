@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "round": 330,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-329-acceptance.json",
+      "sha256": "f76f2ebb3c29bff5c8abfab878a46d4effb405f43ec052ec49ac28a1f8fd22b1"
+    },
+    "current": {
+      "path": "research/round-330-acceptance.json",
+      "sha256": "ab159ac3197479605770ecee13bb94d4f66bbc10c8f2e698d59e526845d138c1"
+    }
+  },
+  "changes": [
+    {
+      "id": "r330-gpt-new-route",
+      "route": "GPT route proposal: restrict a maximum ambient strong-square code to Q^2",
+      "effect": "evidence_only",
+      "before": "R328 and R329 found no candidate on the two recorded lines; the user asked GPT Astra to propose a new route itself.",
+      "after": "The proposed route is refuted at primes (maximum ambient codes are nonsquare-slope lines, giving exactly (p-1)/4 restricted words) and is a sub-case of the R203 to R206 code route; the classification is audited and new to the record. The pause stands.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the unrestricted code-gain question of R203 to R206.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-new-route-330.md",
+          "sha256": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6"
+        },
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/gpt-new-route-330.md",
+          "sha256": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95"
+        },
+        {
+          "path": "research/gpt-route-review-329.md",
+          "sha256": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "At the user's request (\"Make it 600, then let it propose 5 possible routes at once.\", English rendering, 2026-12-08 about 19:33 +08:00, original in this session), R331 asks GPT Astra for five candidate routes in one call, with the full ledger inlined so that routes already on record are not re-proposed. R331 is a proposal round; a candidate becomes an assignment only after an independent audit agrees.",
+  "next_calls": [
+    {
+      "id": "gpt-five-routes-331",
+      "priority": 1,
+      "change_id": "r330-gpt-new-route",
+      "question": "Propose five mutually distinct candidate routes toward theta_+/sqrt(n) -> 1 for the Paley local graph, or toward a recorded milestone (limsup theta_+/sqrt(p) < 1, or a fixed fraction of R287 (7)), none a restatement of an open obligation or a retired route on the full ledger; for each give the first decidable question with full quantifiers, four-control predictions, the named prime-specific step, payoff and refutation meaning, and a filter table; rank them.",
+      "why_now": "R328 to R330 found no passing candidate, and the R330 proposal turned out to be a sub-case of R203 to R206 because the proposer saw only recent records. The user asked for five routes at once to widen the search.",
+      "scope": "Proposal only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with hosted web search, max_output_tokens 64000, a 600 s timeout, and the full research ledger plus the recent route records inlined. Output: research/gpt-five-routes-331.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "if_yes": "The candidates go to one independent audit; only a candidate the audit confirms becomes the R332 assignment.",
+      "if_no": "If no candidate survives the audit, the pause stands; rounds 332 to 335 stay unused for the user's decision.",
+      "if_inconclusive": "Candidates with named failing filters are recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-new-route-330.md",
+          "sha256": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95"
+        },
+        {
+          "path": "research/claude-independent-audit-new-route-330.md",
+          "sha256": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6"
+        },
+        {
+          "path": "research/gpt-route-review-329.md",
+          "sha256": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "round": 330,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R330 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T11:40:27.168292+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-330-new-route-check.py",
+  "script": {
+    "path": "research/paley-330-new-route-check.py",
+    "sha256": "f20c5f8bb7963ddd7761b0c0b38645ea1f24050398df1e8bfd63308c1c65ccc8"
+  },
+  "saved_output": {
+    "path": "research/paley-330-new-route-check.jsonl",
+    "sha256": "94fb7d24371d5115af25d9cff03c142bf6315d7f148e4ef6d04dbfb281bb0770"
+  },
+  "replay_output_sha256": "94fb7d24371d5115af25d9cff03c142bf6315d7f148e4ef6d04dbfb281bb0770",
+  "result": "byte-identical to the saved output. The script rewrites the saved JSONL itself and prints only a short summary to stdout (summary SHA-256 618730e8c840d6c6e1aa9869315d44da85b9a1300aef60c153dc135f58887d99); the saved file was copied aside, the script rerun, and the rewritten file compared with cmp.",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11"
+  },
+  "scope": "Exact replay of the 10 saved rows (exhaustive enumeration at q = 5, 9, 13, 17; witnesses at q = 25). Reproducibility only; not a check of the proofs."
+}

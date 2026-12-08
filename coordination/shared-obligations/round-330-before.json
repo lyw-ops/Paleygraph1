@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T11:24:56.830695Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R330. Scoped agent assessment.",
+  "coordinator": "coordination/round-329.json#next_calls",
+  "coordinator_sha256": "4dfa39500c5409ca7c258780233c0818d34f529c55d2ba1a4eef6bceeceb5eb3",
+  "call_ids": [
+    "gpt-new-route-330"
+  ],
+  "routes": {
+    "r330/gpt-new-route-330": {
+      "question": "Propose the single most promising new route toward theta_+/sqrt(n) -> 1 for the Paley local graph, or toward a recorded intermediate milestone (limsup theta_+/sqrt(p) < 1, or a fixed fraction of R287 (7)), that is not a restatement of an open obligation on record or a retired route, state its first decidable question with full quantifiers, and test it against the convergence-rule filters.",
+      "scope": "Route proposal only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with hosted web search enabled, and the recorded material (convergence rules, checkpoints R315 to R329, R287, R20, the R315 and R322 route reviews, the literature scan, the R327 and R328 audits and the R329 review) inlined in the prompt. Exactly one route, with its first decidable question, four-control predictions, the named prime-specific step, payoff and refutation meaning, and an honest statement of which filters it meets. Output: research/gpt-new-route-330.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Missing inputs: for L1, an estimate for the priced product sums at critical energy that survives clipping; for L2, prime cancellation on D_- ruling out low dispersion for diffuse or spiked laws."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-new-route-330": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single route-proposal call (GPT Astra via the OpenAI API). R329 has reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user asked on 2026-12-08 evening that Astra propose a new route itself."
+}

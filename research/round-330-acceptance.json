@@ -1,0 +1,56 @@
+{
+  "round": 330,
+  "previous": "research/round-329-acceptance.json",
+  "previous_sha256": "f76f2ebb3c29bff5c8abfab878a46d4effb405f43ec052ec49ac28a1f8fd22b1",
+  "accepted_at_utc": "2026-12-08T11:40:57.199421+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent audit. Proposer: OpenAI gpt-6.2-astra, one API call with web search, at the user's request; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. GPT's proposed route (restrict a maximum independent set of the ambient Paley strong square to Q^2) is refuted at primes, and the audit finds it is a sub-case of the R203 to R206 code route. The pause stands.",
+  "proof_scope": [
+    "Implication (audited proof): restricting an independent set C of P_q boxtimes P_q to Q^2 gives an independent set of H_q boxtimes H_q, so m(C) <= theta(H_q)^2 and, by theta_+ theta_- = n (vertex-transitivity; recorded in research/fourier.md), theta_+ <= n/sqrt(m(C)).",
+    "Classification (proposed by GPT, confirmed line by line by the audit, every prime p = 1 mod 4, both orientations): with K = I + 2A/(1+sqrt p), an independent set of size p in the strong square forces all nonconstant positive-eigenvalue modes to vanish; the cyclotomic step (prime field only) makes it a permutation graph with nonsquare secant slopes; by the direction theorem of Blokhuis, Ball, Brouwer, Storme and Szonyi (JCTA 1999, Theorem 1.1; GPT attributed it to Ball alone) it is a line y = ax + b with chi(a) = -1; so max m(C) = (p-1)/4. The classification appears new to the record; the literature was not checked."
+  ],
+  "finite_evidence_scope": [
+    "Audit checker, replayed byte for byte (10 rows): alpha of the strong square equals q at q = 5, 9, 13, 17, 25 in both orientations; exhaustive enumeration at p = 5, 13, 17 finds exactly p(p-1)/2 maximum codes, all nonsquare-slope lines, with maximum restricted count (p-1)/4; q = 9 (8784 maximum codes) gives 4 in both orientations; q = 25 witnesses attain the proved theta bounds 9 (ordinary) and 16 (reversed), not a full enumeration."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The restricted-ambient-code route is retired; it is a sub-case of the R203 to R206 route (codes of size (1/2+eps) n in H boxtimes H give a fixed coefficient), and R204 already beats it (n/2 + 1 words against n/2). No registered branch closes.",
+    "No variant passes the filters: the unrestricted code-gain question is already open on record without a prime-specific step; higher strong powers are a sub-case with no evidence.",
+    "Process note: the proposer saw only the record from R287 and R315 onward, which is why it missed R203 to R206; later prompts should include the full ledger.",
+    "Still open: M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the classification of maximum ambient codes at primes, the finite maxima, and that the route is a sub-case of R203 to R206.",
+    "At the user's request, R331 asks GPT Astra for five candidate routes at once, with the full ledger inlined."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-new-route-330.md",
+    "session": "Claude Opus 5.5 subagent af695e3160150bde6 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Implication and refutation confirmed line by line; direction theorem read at source; exact finite check; novelty against the full repository; no passing variant."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-new-route-330.md": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95",
+    "research/claude-independent-audit-new-route-330.md": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6",
+    "research/gpt-route-review-329.md": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07",
+    "research/claude-route-select-328.md": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032",
+    "research/claude-independent-audit-route-select-328.md": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-329.json": "4dfa39500c5409ca7c258780233c0818d34f529c55d2ba1a4eef6bceeceb5eb3",
+    "coordination/drafts/round-329-coordinator-hold-version.json": "b80c37c406143bcdd5aced18ee8cbf09c78312168c185f887b3aa5b0cce8fe8a",
+    "coordination/missions/round-330/gpt-new-route-330.md": "cd0e9214a1c9a432632c2e44ccaeec9ba01a08c92e2b74540290bb7197c80e70",
+    "coordination/missions/round-330/gpt-new-route-330.brief.md": "e5c2938268e7c3c233ed241dc6cfe706e354b904a0839c034a69807e76a50cde",
+    "coordination/missions/round-330/audit-330.brief.md": "93690b28da17d36b9c421dfde0e35b1c3503088b7c2f3cd399d53d1077088fd6",
+    "coordination/round-330-inflight.json": "d5992c17f5cafcd0cf1c299ed215476a840b8bb5f77d1a424e3496f9ea8e7192",
+    "coordination/shared-obligations/round-330-before.json": "7625fc354d2e0746179a6b5a27dc3f598c8c22fac50a64baab51ec25cd20a4f9",
+    "coordination/shared-obligations/round-330-after.json": "ea76aa42c53e1cc3d95adae298b8d993cf5b47a790ae7055497f4223af37fc98",
+    "coordination/drafts/round-330-closeout-assessment.json": "81ea310ee6094717469203e5dbd1f67cc7bbe65a79da4eb23ed7e8db91efc890",
+    "coordination/drafts/round-330-gpt-raw-output.md": "f125ed56b7a8ca44b647d5e448db1b02c0accc2000470eaa317837a8857b0012"
+  },
+  "finite_replay_sha256": {
+    "research/paley-330-new-route-check.py": "f20c5f8bb7963ddd7761b0c0b38645ea1f24050398df1e8bfd63308c1c65ccc8",
+    "research/paley-330-new-route-check.jsonl": "94fb7d24371d5115af25d9cff03c142bf6315d7f148e4ef6d04dbfb281bb0770",
+    "coordination/drafts/round-330-replay-receipt.json": "5fd2af95648dca1b708c4462e0d48b05ce99527cb3c700b55fd37c9f321fde49"
+  }
+}

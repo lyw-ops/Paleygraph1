@@ -6,23 +6,25 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **329** — [round-329-acceptance.json](round-329-acceptance.json).
-- Target status reported by this record: `Open. GPT Astra independently confirms the R328 pause: no question to rank on L1 (credited first tail, R287 (7)) or L2 (static-LP dispersion route). The pause now rests on three reviews (Claude Fable selector, Claude Opus auditor, GPT Astra).`.
-- Acceptance timestamp in the record: `2026-12-08T11:22:17.701163+00:00`.
+- Round: **330** — [round-330-acceptance.json](round-330-acceptance.json).
+- Target status reported by this record: `Open. GPT's proposed route (restrict a maximum independent set of the ambient Paley strong square to Q^2) is refuted at primes, and the audit finds it is a sub-case of the R203 to R206 code route. The pause stands.`.
+- Acceptance timestamp in the record: `2026-12-08T11:40:57.199421+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [claude-independent-audit-new-route-330.md](claude-independent-audit-new-route-330.md)
 - [claude-independent-audit-route-select-328.md](claude-independent-audit-route-select-328.md)
 - [claude-route-select-328.md](claude-route-select-328.md)
+- [gpt-new-route-330.md](gpt-new-route-330.md)
 - [gpt-route-review-329.md](gpt-route-review-329.md)
 
 ### Priorities recorded by the research session
 
-1. Record GPT's confirmation of the pause and its qualifications to the R328 record.
-2. Keep the pause; rounds 330 to 335 stay unused for the user's decision.
+1. Record the classification of maximum ambient codes at primes, the finite maxima, and that the route is a sub-case of R203 to R206.
+2. At the user's request, R331 asks GPT Astra for five candidate routes at once, with the full ledger inlined.
 
 ## Acceptance record archive
 
@@ -30,6 +32,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 330 | [round-330-acceptance.json](round-330-acceptance.json) |
 | 329 | [round-329-acceptance.json](round-329-acceptance.json) |
 | 328 | [round-328-acceptance.json](round-328-acceptance.json) |
 | 327 | [round-327-acceptance.json](round-327-acceptance.json) |
