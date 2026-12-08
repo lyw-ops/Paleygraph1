@@ -1,0 +1,22 @@
+{
+  "round": 323,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R323 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T06:23:00.695131+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-323-unrestricted-dispersion-check.py",
+  "script": {
+    "path": "research/paley-323-unrestricted-dispersion-check.py",
+    "sha256": "6fd4a44be7796dec2df21e1937eb93f23bca3d898502fd8e5962b4ebf2858167"
+  },
+  "saved_output": {
+    "path": "research/paley-323-unrestricted-dispersion-check.jsonl",
+    "sha256": "8039ebf55731f6e4dd7a5ebc0ae15c810ce39caaa66c8272343f977cf1f4ca4b"
+  },
+  "replay_output_sha256": "8039ebf55731f6e4dd7a5ebc0ae15c810ce39caaa66c8272343f977cf1f4ca4b",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 replay of the 48 saved rows (about 21 minutes). Reproducibility only; not an interval certificate and not a check of the report. A first replay at about 02:00 +08:00 was lost when the scratchpad was cleared; this is the second."
+}

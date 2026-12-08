@@ -6,26 +6,24 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **322** — [round-322-acceptance.json](round-322-acceptance.json).
-- Target status reported by this record: `Open. R322 is a new-route review that leaves the delayed-window framework for the static Fourier LP of theta_+. Its restricted question (Q) is proved by the audit from R20, but the coset-packet restriction is structural and no inverse theorem places near-optimal rows in the class, so the audit rejected a proof round on (Q). The unrestricted fixed improvement limsup theta_+/sqrt(p) < 1 and both sharp bounds remain open.`.
-- Acceptance timestamp in the record: `2026-12-07T17:03:37.625648+00:00`.
+- Round: **323** — [round-323-acceptance.json](round-323-acceptance.json).
+- Target status reported by this record: `Open. R323 is a finite control. The unrestricted strip dispersion estimate (a sufficient condition from R322 for a fixed gain limsup theta_+/sqrt(p) < 1) shows no decay on ordinary primes up to 32009 and fails exactly on ordinary squares. It remains unproved.`.
+- Acceptance timestamp in the record: `2026-12-08T06:23:00.695131+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [gpt-hoffman-strictness-200.md](gpt-hoffman-strictness-200.md)
+- [claude-independent-audit-unrestricted-dispersion-control-323.md](claude-independent-audit-unrestricted-dispersion-control-323.md)
 - [gpt-independent-audit-new-route-review-322.md](gpt-independent-audit-new-route-review-322.md)
-- [gpt-neighbourhood-projectors-198.md](gpt-neighbourhood-projectors-198.md)
 - [gpt-new-route-review-322.md](gpt-new-route-review-322.md)
-- [parallel-rectangle-20.md](parallel-rectangle-20.md)
-- [square-order-control.md](square-order-control.md)
+- [gpt-unrestricted-dispersion-control-323.md](gpt-unrestricted-dispersion-control-323.md)
 
 ### Priorities recorded by the research session
 
-1. Record the static LP route review, the proved structural exclusion and the audit's rejection of a proof round on (Q).
-2. Next: a decisive finite control for the unrestricted dispersion estimate at larger primes, before any proof attempt on it.
+1. Record the finite control: no visible decay, squares fail exactly, minimizers diffuse.
+2. Next: a GPT route review of how to prove the unrestricted dispersion estimate, after the user renews dispatch (the overnight window ended while the session was stalled).
 
 ## Acceptance record archive
 
@@ -33,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 323 | [round-323-acceptance.json](round-323-acceptance.json) |
 | 322 | [round-322-acceptance.json](round-322-acceptance.json) |
 | 321 | [round-321-acceptance.json](round-321-acceptance.json) |
 | 320 | [round-320-acceptance.json](round-320-acceptance.json) |

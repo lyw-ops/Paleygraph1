@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-07T17:04:37.330434Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for the overnight window R322 to R332. Scoped agent assessment.",
+  "coordinator": "coordination/round-322.json#next_calls",
+  "coordinator_sha256": "e47274dc1ff137734d676f7e0154383f48d7fa7e027cc47ecdcd7e6c3dec8158",
+  "call_ids": [
+    "unrestricted-dispersion-control-323"
+  ],
+  "routes": {
+    "r323/unrestricted-dispersion-control-323": {
+      "question": "On ordinary primes p = 1 mod 4 of increasing size, does the unrestricted strip dispersion minimum V*(p,e), the least V over all conjugation-invariant probabilities on nonzero characters of the squares with B <= -1/2+e, stay bounded away from zero at e = 0.01 and e = 0.05, while it is exactly zero on ordinary squares?",
+      "scope": "Finite control only; no proof draft. Reuse or extend research/paley-322-new-route-review-check.py (unrestricted lower column, raw statistic on the ordinary side). Compute V*(p,e) at e = 0.01 and 0.05 on at least five ordinary primes spanning a factor of at least 20 in p, covering both classes modulo 8, up to the largest size the LP solver handles in reasonable time; on ordinary squares (at least three) and on the reversed orientation for comparison, stating which statistic (raw or cell-averaged) each reading is. Report the trend in p with a simple fit and say plainly whether the data support a fixed positive lower limit, a decay to zero, or neither. State the decision rule before looking at the largest sizes. Output: research/gpt-unrestricted-dispersion-control-323.md in English, one checker script and its saved output.",
+      "remaining": "An estimate controlling all near-Hoffman plus competitors: the unrestricted dispersion estimate (every conjugation-invariant probability on nonzero characters with B <= -1/2+e has V >= e, for some fixed e > 0 and all large primes), or a reduction of near-optimal rows to the excluded class; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+    }
+  },
+  "candidate_ids_by_call": {
+    "unrestricted-dispersion-control-323": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single review call, no proof draft. R322 and its audit have reached terminal state; no other Paley research or audit call is active. Finite control call under the overnight window authorized by the user on 2026-12-08."
+}

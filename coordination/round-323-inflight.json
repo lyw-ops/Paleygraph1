@@ -1,0 +1,79 @@
+{
+  "round": 323,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "228f2e596ce0d8631276becfafa01281dffcac42d52f9d62243501ec5c04096b"
+  },
+  "user_decision": {
+    "words": "Overnight window authorized by the user on 2026-12-08 00:35 +08:00 (see coordination/user-hold.json, authorization).",
+    "note": "Same authorization as R322."
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-322.json",
+    "sha256": "e47274dc1ff137734d676f7e0154383f48d7fa7e027cc47ecdcd7e6c3dec8158"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-323-before.json",
+    "sha256": "0b86a5b2dbfbd8c36af41278efe843cf0e5a56aa063d82f466495d498eba2835"
+  },
+  "lanes": [
+    {
+      "call_id": "unrestricted-dispersion-control-323",
+      "session_id": "01a25177-07a4-74e3-9029-f7036d27bf07",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796663084.89466,
+      "started_utc_epoch": 1796663084.89466,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796663104.005328
+    }
+  ],
+  "calls": {
+    "unrestricted-dispersion-control-323": {
+      "call_id": "unrestricted-dispersion-control-323",
+      "session_id": "01a25177-07a4-74e3-9029-f7036d27bf07",
+      "session_id_kind": "Codex CLI thread id from the first exec event",
+      "provider": "Codex CLI exec, gpt-6.2-astra, reasoning effort high, workspace-write sandbox",
+      "requested_utc_epoch": 1796663084.89466,
+      "started_utc_epoch": 1796663084.89466,
+      "started_note": "Sampled immediately before codex exec; the manifest write gives the upper bound.",
+      "started_utc_epoch_upper_bound": 1796663104.005328,
+      "status": "completed",
+      "report": "research/gpt-unrestricted-dispersion-control-323.md",
+      "mission": {
+        "path": "coordination/missions/round-323/unrestricted-dispersion-control-323.md",
+        "sha256": "b421ea21faf73c576994f8328667af3f1e467ca987c80f1eff79b7bd1b14fd16"
+      },
+      "brief": {
+        "path": "coordination/missions/round-323/unrestricted-dispersion-control-323.brief.md",
+        "sha256": "1f603007fe7abdf3f5ccf2a6c3fbdd0b32537e273d7cb6ca3abf5ea5926ea47b"
+      },
+      "report_sha256": "7e330aa45b11ddf409a537979ea3290a7ea542e8a9483cc25c0466e9e970d22a",
+      "evidence": {
+        "research/paley-323-unrestricted-dispersion-check.py": "6fd4a44be7796dec2df21e1937eb93f23bca3d898502fd8e5962b4ebf2858167",
+        "research/paley-323-unrestricted-dispersion-check.jsonl": "8039ebf55731f6e4dd7a5ebc0ae15c810ce39caaa66c8272343f977cf1f4ca4b"
+      },
+      "completion_recorded_at_utc": "2026-12-07T17:38:55.643437+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-323": {
+      "report": "research/claude-independent-audit-unrestricted-dispersion-control-323.md",
+      "frozen_candidate": {
+        "path": "research/gpt-unrestricted-dispersion-control-323.md",
+        "sha256": "7e330aa45b11ddf409a537979ea3290a7ea542e8a9483cc25c0466e9e970d22a"
+      },
+      "status": "completed",
+      "provider": "Claude Opus 5.5 subagent of the coordinator session, fresh context (Agent tool, general-purpose)",
+      "provider_note": "Claude auditor used instead of a fresh GPT thread to keep the Codex weekly quota below the 90 percent gate; route selection stays with GPT.",
+      "requested_at_utc": "2026-12-07T17:38:55.643437+00:00",
+      "report_sha256": "766f594654014d95a0887ec041b36bffb8e9ceb5c575c1d4694c593d524831de",
+      "report_file_mtime_utc": "2026-12-07T17:49:03.481504+00:00",
+      "completion_recorded_at_utc": "2026-12-08T06:01:06.458050+00:00",
+      "completion_note": "The auditor wrote its complete report (summary table included) and then terminated on an API network error (HTTP 403) before returning its hand-back message. The coordinator read the saved report in full and records it as the audit; the session was idle from about 01:50 to 14:00 +08:00 because of that failure."
+    }
+  }
+}
