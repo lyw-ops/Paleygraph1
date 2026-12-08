@@ -1,0 +1,57 @@
+{
+  "round": 328,
+  "previous": "research/round-327-acceptance.json",
+  "previous_sha256": "eb270e91a66976caa6370de12dca83eaec83c67855c7fa0b10b6ed50b020b4fa",
+  "accepted_at_utc": "2026-12-08T11:17:06.723865+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent audit. Route selector: Claude Fable subagent, at the user's request because the GPT quota is exhausted; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Route-selection review: no candidate on either open line (L1, the delayed credited first tail and R287 (7); L2, the static Fourier LP route through the unrestricted strip dispersion estimate) passes the convergence-rule filters. Selector and auditor both recommend keeping the pause.",
+  "proof_scope": [
+    "Proposition P (proved by the selector, confirmed by the audit; field-general): V(mu) >= V(mu_e) - (1/2) sqrt(n||mu||^2 - n||mu_e||^2), with mu_e the least-norm strip law, proportional to (k(j)-k_0)_+; the key step uses sqrt(d)/r < 1/2 for every odd q = 1 mod 4. Vacuous on the R323 near-extremal laws (n||mu||^2 about 1.25 to 1.4 times the least-norm value; slack -0.10 at p = 32009, e = .01, where n||mu||^2 = 9.37). Audit correction: (k-k_0)_+ is a convergent series of trace functions, not a fixed combination.",
+    "Reading X1 of research/parallel-rectangle-20.md (confirmed, conditional on R20 (1)): a multiplicative-ratio-energy companion to R326 Proposition A; it is the field-general L2 form of the R20 section 4 rich-ratio criterion specialized to near-cliques, new only to the R326 and R327 record.",
+    "Reading X2 (confirmed, conditional on R20 (7) and the theorems R20 cites: Katz's bound via Xi, Xi Theorem 1.1, Mit'kin's bound; not re-read at source): the subgroup case of M1 holds qualitatively, b <= (1 - 1/M) sqrt(p) + 5 with M the fixed non-explicit constant of R20; also positive-density subsets of a coset, and Proposition N of the R309 note in a thin top slice of its window. Record correction: the round-326 acceptance line giving a subgroup as an example of M1 with only n <= sqrt(p) + 3 known, and R326 sections 3 and 7, are superseded for subgroups at large p, conditionally. That acceptance keeps its bytes. General perfect matchings, R326 Theorem S, Proposition 2, Lemma 4 and R327 Theorem A are unaffected."
+  ],
+  "finite_evidence_scope": [
+    "167 checker rows replayed byte for byte (binary64 HiGHS primal values, no dual bound or interval certificate). Audit reproduced five capped-LP rows (p = 2017; 29^2, 43^2, 59^2) within 3.7e-9, the 8 least-norm rows within 3.7e-14, and all 34 r323_density rows exactly. Audit corrections: the density readings describe returned LP vertices, which need not be the unique minimizers; the capped minimum on squares is not monotone in r."
+  ],
+  "failed_paths_and_open_bounds": [
+    "L1-a (odd-shift correlation bound for the priced receiver): rejected; decisive reasons are no proof input and no reachable test case (prime receivers numerically empty). Audit: it is the R320 auditor's own sufficient form and stronger than high-branch small energy, so the restatement reason is overstated.",
+    "L2: U(c) forms, UNV and Lemma W are restatements of stopped questions; the multiplicative-ratio-energy route is as hard as RNC; L2-d (least-norm strip law lemma via Proposition P) is field-general and misses the prime minimizers; L2-e (extended capped control) is diagnostic only; outside routes retired (R195) or heuristic.",
+    "Audit's own search, all failing: a bounded-density dispersion bound over every field (filters 4 and 6); X1 combined with R326 Proposition A (needs an open sum-product bound at random-level energy); M1 for general matchings through anchored translates.",
+    "Still open: M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate (both halves); limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record that no route passes the filters, Proposition P as audited and vacuous on near-extremal laws, and X1, X2 as conditional diagnostics with the record correction to the round-326 subgroup example.",
+    "Keep the pause; rounds 329 to 335 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-route-select-328.md",
+    "session": "Claude Opus 5.5 subagent af60dd328f5731c53 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Proposition P checked line by line; X1 and X2 derived from R20 (5) and (7); finite rows reproduced; every rejection checked; three further candidates tried independently; pause recommended."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-route-select-328.md": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032",
+    "research/claude-independent-audit-route-select-328.md": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53",
+    "research/claude-matching-near-clique-327.md": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793",
+    "research/claude-independent-audit-matching-near-clique-327.md": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58",
+    "research/parallel-rectangle-20.md": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-327.json": "6b367abb984eaa581ac6bae0f99cbd7391a7f6a635c9517762558144f69b8301",
+    "coordination/drafts/round-327-coordinator-hold-version.json": "8ac8c3ffda8b22cfdb85de08854ab470a9f3a3d043cc0a433649f37cf8d07f6c",
+    "coordination/drafts/round-327-dispatch-authorization.json": "9c0aa2f4d58032b329d5c0004446956bea32dd10ef571b74a1b5e0d472da6f0a",
+    "coordination/missions/round-328/route-select-328.md": "3283a37a4f267d095fd22c0a73c96d8530bce878ad579f10ff20de8b87617d70",
+    "coordination/missions/round-328/route-select-328.brief.md": "fdb566474339e879efa4e344cb0c0f187b268c8fee36e7d723de2e8d98182e1f",
+    "coordination/missions/round-328/audit-328.brief.md": "0b446c411f7b54796a8f726ca2fd1c37a6bd1ba431a5447aca6415ec48f2979f",
+    "coordination/round-328-inflight.json": "c4984b3e92137193346530255519a07e43b18778ab10ea89bdfe7ae83df9273c",
+    "coordination/shared-obligations/round-328-before.json": "e4018d6d33534ec8278c693d8f5b4248cb62125ba470860312fda765951be357",
+    "coordination/shared-obligations/round-328-after.json": "26e2e2fc2991723394acfc203898f466a91e2c4572f49d0990c6d30bf812befc",
+    "coordination/drafts/round-328-closeout-assessment.json": "35849312a6f3a6ed525d8cd3a83ab00fbcf9aac55430fa9954d606a974720207"
+  },
+  "finite_replay_sha256": {
+    "research/paley-328-route-select-check.py": "f9dea071d522d0dad9ff668868797c48940cb88ed6a3a2439a48e69ef2345198",
+    "research/paley-328-route-select-check.jsonl": "a578f7cb56f9fff860d4a13dd3bcb77f0fad118fc49a93a764be0d25ec78a9b1",
+    "coordination/drafts/round-328-replay-receipt.json": "c554036614c05b0f4f8141f09e7db13dd5c96e06523154889752b2a3246aed52"
+  }
+}

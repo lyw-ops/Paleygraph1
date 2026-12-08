@@ -1,0 +1,23 @@
+{
+  "round": 328,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R328 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T11:09:44.231113+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-328-route-select-check.py",
+  "script": {
+    "path": "research/paley-328-route-select-check.py",
+    "sha256": "f9dea071d522d0dad9ff668868797c48940cb88ed6a3a2439a48e69ef2345198"
+  },
+  "saved_output": {
+    "path": "research/paley-328-route-select-check.jsonl",
+    "sha256": "a578f7cb56f9fff860d4a13dd3bcb77f0fad118fc49a93a764be0d25ec78a9b1"
+  },
+  "replay_output_sha256": "a578f7cb56f9fff860d4a13dd3bcb77f0fad118fc49a93a764be0d25ec78a9b1",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "scope": "Exact replay of the 167 saved rows (binary64 HiGHS primal values). Reproducibility only; not a check of the proofs."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 327,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-326-acceptance.json",
+      "sha256": "f9c33d3e3444d79f0e675fdfe08a442a1e851b72fcb23603943314813c3e108e"
+    },
+    "current": {
+      "path": "research/round-327-acceptance.json",
+      "sha256": "eb270e91a66976caa6370de12dca83eaec83c67855c7fa0b10b6ed50b020b4fa"
+    }
+  },
+  "changes": [
+    {
+      "id": "r327-matching-near-clique",
+      "route": "Campaign: a = 2 spectral edge U(c), minimal near-clique instance M1 (perfect-matching bad graph)",
+      "effect": "evidence_only",
+      "before": "R326 reduced RNC to the energy window (3-delta) n^2 < E_+ < n^3/K and named M1 as its smallest open instance; only n <= sqrt(p) + 3 was known there, and the Hanson-Petridis black box is vacuous up to sqrt(2p).",
+      "after": "M1 is not proved. In Stepanov-type schemes linear in the character values with vanishing chi-free part, each exceptional point costs its full multiplicity (Proposition R, Corollary R1, Lemma P). Theorem A gives n <= 4 + sqrt(2p-6) for perfect matchings (a mechanism, no improvement). Conditional on nonvanishing NV, regime III would give the 1/sqrt(2) constant (Proposition C, Lemma T); the remaining gap is one chi-free nonvanishing statement. The stop rule remains met.",
+      "remaining": "M1; the universal nonvanishing lemma UNV (audit section 5.3, not recommended); RNC in the low-energy window; U(c); the dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7).",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-matching-near-clique-327.md",
+          "sha256": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58"
+        },
+        {
+          "path": "research/claude-independent-audit-robust-near-clique-326.md",
+          "sha256": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8"
+        },
+        {
+          "path": "research/claude-matching-near-clique-327.md",
+          "sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+        },
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The R327 audit finds that nothing in R327 reverses the R325 stop rule: the only non-restatement lemma it can name (UNV) has no proof technique, no genuine test case reachable by finite search, and would give only M1 for perfect matchings, while RNC is strictly weaker than U(c). The campaign stops; rounds 328 to 335 stay authorized but unused, and the route returns to the user.",
+  "next_calls": []
+}

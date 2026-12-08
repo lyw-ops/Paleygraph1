@@ -1,0 +1,79 @@
+{
+  "round": 328,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+  },
+  "user_decision": {
+    "words": "Let Fable choose; my GPT has no quota left.",
+    "note": "English rendering of the user's Chinese words, 2026-12-08T18:38+08:00, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, within the authorization for rounds 325 to 335 (amendment recorded in coordination/user-hold.json)."
+  },
+  "dispatch_status": "closed after independent audit; pause recommended",
+  "coordinator": {
+    "path": "coordination/round-327.json",
+    "sha256": "6b367abb984eaa581ac6bae0f99cbd7391a7f6a635c9517762558144f69b8301"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-328-before.json",
+    "sha256": "e4018d6d33534ec8278c693d8f5b4248cb62125ba470860312fda765951be357"
+  },
+  "lanes": [
+    {
+      "call_id": "route-select-328",
+      "session_id": "Claude subagent a326b20e6d722a3e8 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Route selection delegated by the user to Claude Fable; the GPT (Codex) weekly quota is exhausted.",
+      "requested_utc_epoch": 1796726392.786498,
+      "started_utc_epoch": 1796726392.786498
+    }
+  ],
+  "calls": {
+    "route-select-328": {
+      "call_id": "route-select-328",
+      "session_id": "Claude subagent a326b20e6d722a3e8 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Route selection delegated by the user to Claude Fable; the GPT (Codex) weekly quota is exhausted.",
+      "requested_utc_epoch": 1796726392.786498,
+      "started_utc_epoch": 1796726392.786498,
+      "status": "completed",
+      "report": "research/claude-route-select-328.md",
+      "mission": {
+        "path": "coordination/missions/round-328/route-select-328.md",
+        "sha256": "3283a37a4f267d095fd22c0a73c96d8530bce878ad579f10ff20de8b87617d70"
+      },
+      "brief": {
+        "path": "coordination/missions/round-328/route-select-328.brief.md",
+        "sha256": "fdb566474339e879efa4e344cb0c0f187b268c8fee36e7d723de2e8d98182e1f"
+      },
+      "report_sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032",
+      "evidence": {
+        "research/paley-328-route-select-check.py": "f9dea071d522d0dad9ff668868797c48940cb88ed6a3a2439a48e69ef2345198",
+        "research/paley-328-route-select-check.jsonl": "a578f7cb56f9fff860d4a13dd3bcb77f0fad118fc49a93a764be0d25ec78a9b1"
+      },
+      "completion_recorded_at_utc": "2026-12-08T11:06:33.732211+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-328": {
+      "report": "research/claude-independent-audit-route-select-328.md",
+      "brief": {
+        "path": "coordination/missions/round-328/audit-328.brief.md",
+        "sha256": "0b446c411f7b54796a8f726ca2fd1c37a6bd1ba431a5447aca6415ec48f2979f"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-route-select-328.md",
+        "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+      },
+      "status": "completed",
+      "session_id": "Claude subagent af60dd328f5731c53 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "requested_at_utc": "2026-12-08T11:06:52.636208+00:00",
+      "report_sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53",
+      "completion_recorded_at_utc": "2026-12-08T11:16:36.123093+00:00"
+    }
+  }
+}

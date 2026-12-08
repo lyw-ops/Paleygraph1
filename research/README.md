@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **327** — [round-327-acceptance.json](round-327-acceptance.json).
-- Target status reported by this record: `Open. The minimal instance M1 (bad graph a perfect matching) is neither proved nor refuted. The obstruction is located: in schemes linear in the character values with vanishing chi-free part, each exceptional point costs its full multiplicity, and the remaining gap is one chi-free nonvanishing statement. The R325 stop rule for the U(c) campaign remains met.`.
-- Acceptance timestamp in the record: `2026-12-08T10:35:15.817861+00:00`.
+- Round: **328** — [round-328-acceptance.json](round-328-acceptance.json).
+- Target status reported by this record: `Open. Route-selection review: no candidate on either open line (L1, the delayed credited first tail and R287 (7); L2, the static Fourier LP route through the unrestricted strip dispersion estimate) passes the convergence-rule filters. Selector and auditor both recommend keeping the pause.`.
+- Acceptance timestamp in the record: `2026-12-08T11:17:06.723865+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,14 +16,15 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-independent-audit-matching-near-clique-327.md](claude-independent-audit-matching-near-clique-327.md)
-- [claude-independent-audit-robust-near-clique-326.md](claude-independent-audit-robust-near-clique-326.md)
+- [claude-independent-audit-route-select-328.md](claude-independent-audit-route-select-328.md)
 - [claude-matching-near-clique-327.md](claude-matching-near-clique-327.md)
-- [claude-robust-near-clique-326.md](claude-robust-near-clique-326.md)
+- [claude-route-select-328.md](claude-route-select-328.md)
+- [parallel-rectangle-20.md](parallel-rectangle-20.md)
 
 ### Priorities recorded by the research session
 
-1. Record the R327 partial results, the located obstruction and the audit's correction to the Theorem A remark.
-2. Stop the U(c) campaign; rounds 328 to 335 stay unused for the user's decision.
+1. Record that no route passes the filters, Proposition P as audited and vacuous on near-extremal laws, and X1, X2 as conditional diagnostics with the record correction to the round-326 subgroup example.
+2. Keep the pause; rounds 329 to 335 stay unused for the user's decision.
 
 ## Acceptance record archive
 
@@ -31,6 +32,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 328 | [round-328-acceptance.json](round-328-acceptance.json) |
 | 327 | [round-327-acceptance.json](round-327-acceptance.json) |
 | 326 | [round-326-acceptance.json](round-326-acceptance.json) |
 | 325 | [round-325-acceptance.json](round-325-acceptance.json) |

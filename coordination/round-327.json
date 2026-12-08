@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 327,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user asked for a route selection by Claude Fable because the GPT quota is exhausted (\"Let Fable choose; my GPT has no quota left.\", English rendering; original in this session); the hold version is kept at coordination/drafts/round-327-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-326-acceptance.json",
@@ -41,7 +41,33 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The R327 audit finds that nothing in R327 reverses the R325 stop rule: the only non-restatement lemma it can name (UNV) has no proof technique, no genuine test case reachable by finite search, and would give only M1 for perfect matchings, while RNC is strictly weaker than U(c). The campaign stops; rounds 328 to 335 stay authorized but unused, and the route returns to the user.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The U(c) campaign stopped at R327 (stop rule met). The user asked that the next route be chosen by Claude Fable instead of GPT, whose quota is exhausted, within the authorized rounds 328 to 335 (amendment recorded in coordination/user-hold.json). R328 is a route-selection review, not a proof round.",
+  "next_calls": [
+    {
+      "id": "route-select-328",
+      "priority": 1,
+      "change_id": "r327-matching-near-clique",
+      "question": "After the U(c) campaign stopped at R327, is there one decidable next question, on either open line of record (the delayed credited first tail and R287 (7), or the static-LP route to limsup theta_+/sqrt(p) < 1 through the unrestricted dispersion estimate), that passes the convergence-rule filters and is not a restatement of an open obligation or a retired route? Rank at most two, or say plainly that none does and recommend a pause.",
+      "why_now": "R325 to R327 located the static-LP obstruction (field-general trace bounds barred; polynomial schemes pay full multiplicity per exception; the remaining M1 gap is one chi-free nonvanishing statement) and met the campaign stop rule twice. The credited first-tail line has been paused since R321 for lack of a prime-specific input. Route choice normally goes to GPT; the user delegated it to Claude Fable while the GPT quota is exhausted.",
+      "scope": "Review only; no proof draft. Survey what is on record after R327 on both lines, including retired routes and the reasons they were retired, and the reopening conditions recorded in the R321 and R324 checkpoints. Filters, from the convergence rules: one decidable sentence with full quantifiers and the original hypotheses; predictions on ordinary prime, reversed prime, ordinary square and reversed square, with an explicitly named prime-specific step for any ingredient valid over every F_q; no coset, subgroup or progression assumption unless the route is a stated restricted case; what it pays if true and what a refutation decides; why it is not a restatement. Short exact or binary64 checks allowed. Output: research/claude-route-select-328.md in English, plus at most one checker script and saved output.",
+      "if_yes": "The top candidate becomes the R329 assignment after the independent audit agrees.",
+      "if_no": "The coordinator reports to the user that no route currently passes the filters and recommends keeping the pause; rounds 329 to 335 are not used without the user's word.",
+      "if_inconclusive": "The partial ranking and its stated gaps are recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/claude-independent-audit-matching-near-clique-327.md",
+          "sha256": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58"
+        },
+        {
+          "path": "research/claude-independent-audit-robust-near-clique-326.md",
+          "sha256": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8"
+        },
+        {
+          "path": "research/claude-independent-audit-a2-spectral-edge-325.md",
+          "sha256": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T10:39:28.187024Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R328. Scoped agent assessment.",
+  "coordinator": "coordination/round-327.json#next_calls",
+  "coordinator_sha256": "6b367abb984eaa581ac6bae0f99cbd7391a7f6a635c9517762558144f69b8301",
+  "call_ids": [
+    "route-select-328"
+  ],
+  "routes": {
+    "r328/route-select-328": {
+      "question": "After the U(c) campaign stopped at R327, is there one decidable next question, on either open line of record (the delayed credited first tail and R287 (7), or the static-LP route to limsup theta_+/sqrt(p) < 1 through the unrestricted dispersion estimate), that passes the convergence-rule filters and is not a restatement of an open obligation or a retired route? Rank at most two, or say plainly that none does and recommend a pause.",
+      "scope": "Review only; no proof draft. Survey what is on record after R327 on both lines, including retired routes and the reasons they were retired, and the reopening conditions recorded in the R321 and R324 checkpoints. Filters, from the convergence rules: one decidable sentence with full quantifiers and the original hypotheses; predictions on ordinary prime, reversed prime, ordinary square and reversed square, with an explicitly named prime-specific step for any ingredient valid over every F_q; no coset, subgroup or progression assumption unless the route is a stated restricted case; what it pays if true and what a refutation decides; why it is not a restatement. Short exact or binary64 checks allowed. Output: research/claude-route-select-328.md in English, plus at most one checker script and saved output.",
+      "remaining": "M1; the universal nonvanishing lemma UNV (audit section 5.3, not recommended); RNC in the low-energy window; U(c); the dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7)."
+    }
+  },
+  "candidate_ids_by_call": {
+    "route-select-328": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single route-selection review call. R327 and its audit have reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user asked on 2026-12-08 evening that Claude Fable choose the route because the GPT quota is exhausted."
+}
