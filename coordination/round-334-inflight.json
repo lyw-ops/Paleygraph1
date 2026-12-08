@@ -1,0 +1,117 @@
+{
+  "round": 334,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+  },
+  "user_decision": {
+    "words": "R20 check and code gain",
+    "note": "English rendering of the user's Chinese button choice, 2026-12-08 about 20:28 +08:00, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411; R334 is its second item, within the authorization for rounds 325 to 335."
+  },
+  "dispatch_status": "closed after independent audit; diagnostic negative, no R335 proof round",
+  "coordinator": {
+    "path": "coordination/round-333.json",
+    "sha256": "439eae85ddf7fb0bedb0691b6e5d42c6c90ecabe6b697add662a7d975ffa2d0c"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-334-before.json",
+    "sha256": "5277c16186c4e2bb4e704b1d7ae1fa39ed8bc427f2febecaf39fd3ce85ed9657"
+  },
+  "lanes": [
+    {
+      "call_id": "gpt-code-gain-334",
+      "session_id": "single OpenAI Responses API call (store=false)",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796733866.285752,
+      "started_utc_epoch": 1796733866.285752
+    }
+  ],
+  "calls": {
+    "gpt-code-gain-334": {
+      "call_id": "gpt-code-gain-334",
+      "session_id": "single OpenAI Responses API call (store=false)",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796733866.285752,
+      "started_utc_epoch": 1796733866.285752,
+      "status": "completed",
+      "report": "research/gpt-code-gain-334.md",
+      "mission": {
+        "path": "coordination/missions/round-334/gpt-code-gain-334.md",
+        "sha256": "61394f3aa05385f4c55075fafba31840f3ff4bbdb11ca01604811e0b4a58c0bd"
+      },
+      "brief": {
+        "path": "coordination/missions/round-334/gpt-code-gain-334.brief.md",
+        "sha256": "4480bdff7e9c00d3cead573bc2bc56d5050c15a70218aa081631cdb3786bcbad"
+      },
+      "prompt": {
+        "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order",
+        "sha256": "7c011aba18b412b975e81e2d6da93022c6f09ee551fc6e355a9fc4ff10403a6d",
+        "inlined_files": {
+          "coordination/missions/round-334/gpt-code-gain-334.md": "61394f3aa05385f4c55075fafba31840f3ff4bbdb11ca01604811e0b4a58c0bd",
+          "coordination/drafts/round-296-convergence-rules.md": "fb5d13ba9ad1382dee1a05c1fbf4f32a609e3fe3d300e32568dcf8ed7ae99f68",
+          "coordination/checkpoints/round-203.md": "91bdf99c3a5488faafa9a42196318a1c117dd5016bac71da739a8b5b3feeea00",
+          "coordination/checkpoints/round-204.md": "fa0c5935e0ca5c2295d1a554527e82b38bb9f2ca2cb9194cc7f8bc86f7f608a4",
+          "coordination/checkpoints/round-205.md": "2683fb5402c17b007e6d6ff697977600e5b699902f336538cb52026606ebff1c",
+          "coordination/checkpoints/round-206.md": "9fcc2a844e62d2d43c4378a8fac7d129220c9ae73fcb0738f18bb2ebd091f78f",
+          "research/gpt-local-strong-square-fibres-203.md": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce",
+          "research/native-claude-audit-203.md": "89995503b82ed92cec859bb1fd62b5016c448d3c6ff26266c603a1421c0a7a24",
+          "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+          "research/native-claude-audit-204.md": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75",
+          "research/gpt-matching-conflict-theta-205.md": "43c34185c3da63cc1a0b743d6a1e388f215f1006b474cb943fc4e8ba888ecfa4",
+          "research/native-claude-audit-205.md": "15a2654c26c1310aea22861f249ee9d89dcc349d72ec5e37a4a73ce2961b0ae4",
+          "research/gpt-isolated-audit-205.md": "da26e5da196886fcf6d4090d1f930b0f29292c6f03694b67233bef95fda96a09",
+          "research/gpt-matching-clique-profiles-206.md": "29cf9c6841a0bc2e7063ce8c6721713c3c4643887c22fd6ac34382c3fdf93751",
+          "research/gpt-isolated-audit-206.md": "13e4e5de16d1fecd2e4caae61d6457404d0ca19120d9b9d82c5ce57051074ba8",
+          "research/gpt-new-route-330.md": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95",
+          "research/claude-independent-audit-new-route-330.md": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6",
+          "research/gpt-five-routes-331.md": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768",
+          "research/claude-independent-audit-five-routes-331.md": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80",
+          "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+          "research/claude-independent-audit-route-status-332.md": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa",
+          "research/claude-r20-source-audit-333.md": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6"
+        }
+      },
+      "model_settings": {
+        "model": "gpt-6.2-astra",
+        "store": false,
+        "max_output_tokens": 64000,
+        "web_search": true
+      },
+      "report_sha256": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205",
+      "raw_output": {
+        "path": "coordination/drafts/round-334-gpt-raw-output.md",
+        "sha256": "8d9635692a6df4b2a79692c351a4d479f26cb8a2173dbeb227764a31c46ec5a0"
+      },
+      "completion_recorded_at_utc": "2026-12-08T12:47:58.617455+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-334": {
+      "report": "research/claude-independent-audit-code-gain-334.md",
+      "brief": {
+        "path": "coordination/missions/round-334/audit-334.brief.md",
+        "sha256": "cdf2d9593d32662c91328e16771427ea063549a8a46ea3a7e33adf32f46a7a92"
+      },
+      "frozen_candidate": {
+        "path": "research/gpt-code-gain-334.md",
+        "sha256": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205"
+      },
+      "status": "completed",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "requested_at_utc": "2026-12-08T12:47:58.617455+00:00",
+      "session_id": "Claude subagent a13ceb70999685dd0 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "report_sha256": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c",
+      "completion_recorded_at_utc": "2026-12-08T13:05:30.370944+00:00",
+      "evidence": {
+        "research/paley-334-code-gain-check.py": "707659852d4d21444e5656440cce8679f762ec82cf1dbf7383c2e5cac51d7e43",
+        "research/paley-334-code-gain-check.jsonl": "5bb4dd29901167d91c6e0e963ca68760111d7dac3e13842953389d60afa72a9c"
+      }
+    }
+  }
+}

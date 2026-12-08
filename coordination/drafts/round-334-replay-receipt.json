@@ -1,0 +1,21 @@
+{
+  "round": 334,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R334 coordinator.",
+  "recorded_at_utc": "2026-12-08T13:05:30.370944+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-334-code-gain-check.py | cmp - research/paley-334-code-gain-check.jsonl",
+  "script": {
+    "path": "research/paley-334-code-gain-check.py",
+    "sha256": "707659852d4d21444e5656440cce8679f762ec82cf1dbf7383c2e5cac51d7e43"
+  },
+  "saved_output": {
+    "path": "research/paley-334-code-gain-check.jsonl",
+    "sha256": "5bb4dd29901167d91c6e0e963ca68760111d7dac3e13842953389d60afa72a9c"
+  },
+  "replay_output_sha256": "5bb4dd29901167d91c6e0e963ca68760111d7dac3e13842953389d60afa72a9c",
+  "result": "byte-identical to the saved output (cmp)",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11"
+  },
+  "scope": "Exact replay of the 34 saved rows (exhaustive search with symmetry normalisation, witnesses re-verified). Reproducibility only; not a check of the proofs."
+}

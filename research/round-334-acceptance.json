@@ -1,0 +1,51 @@
+{
+  "round": 334,
+  "previous": "research/round-333-acceptance.json",
+  "previous_sha256": "65dc6ee0d97215f1a5b95e11df67bb3912d3d68eef558fada25fe1eeb7304d71",
+  "accepted_at_utc": "2026-12-08T13:06:04.033239+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent audit. Proposer: OpenAI gpt-6.2-astra, one API call with web search, at the user's choice; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. On the code-gain route (R332 row C18) GPT found one new decidable question and answered it negatively; the audit confirms it. No R335 proof round is assigned; C18 stays open and paused.",
+  "proof_scope": [
+    "Diagnostic negative (proposed by GPT, confirmed by the audit): for every eligible q >= 9, an independent set C of the ambient Paley strong square containing a matching of size at least q - h(q), h(q) = max{j : j(j+1) <= sqrt q}, satisfies |C intersect Q^2| <= n/2, in both orientations. Steps: the omitted-symbol defect identity B = binom(d,2) - e(U) - e(V); Szonyi's extension theorem as stated in Yip, arXiv:2302.00745, Theorem 2.6 (read at source; thresholds 1 <= deficiency <= sqrt(q)/2, or < (p+45)/20 at primes, direction set of size below (q+1)/2) giving a full sign-reversing permutation graph Gamma_f; an outsider count (q-1)/4 forcing C inside Gamma_f; and |Gamma_f intersect Q^2| = |Q intersect (f(0)+N)| in {0, n/2}. Audit correction: primality is not needed for the cap; it only widens the allowed deficiency and makes Gamma_f a line at primes. It fails at q = 5. New only as an exact statement (the R330 audit had expected an n/2 + O(1) stability version); closes no obligation."
+  ],
+  "finite_evidence_scope": [
+    "34 checker rows replayed byte for byte (exhaustive search with symmetry normalisation, witnesses re-verified): restricted maxima 3, 4, 6, 12 at q = 13, 17, 25, 49 in both orientations, and n/2 at q = 5, 9; every code found lies on a full sign-reversing permutation graph; unrestricted maxima 4 and 9 at q = 5, 13 (reversed 1 and 4); the cap holds up to deficiency 3 at q = 13 and 4 at q = 17, then fails."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No second decidable C18 candidate: without near-full extendability about 3q/4 symbols are omitted and the defect identity controls nothing; no prime-specific input bridges the gap. This is a search verdict, not a theorem that no entry exists.",
+    "Still open: the code-gain route C18 (independent sets of (1/2 + eps) n words in H boxtimes H); M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the near-full-matching cap as an audited diagnostic negative.",
+    "Assign no R335 proof round; round 335 stays authorized but unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-code-gain-334.md",
+    "session": "Claude Opus 5.5 subagent a13ceb70999685dd0 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Payoff, defect identity, extension theorem at source, outsider exclusion and square controls checked; exact finite search; novelty; no R335 round."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-code-gain-334.md": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205",
+    "research/claude-independent-audit-code-gain-334.md": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c",
+    "research/claude-r20-source-audit-333.md": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-333.json": "439eae85ddf7fb0bedb0691b6e5d42c6c90ecabe6b697add662a7d975ffa2d0c",
+    "coordination/missions/round-334/gpt-code-gain-334.md": "61394f3aa05385f4c55075fafba31840f3ff4bbdb11ca01604811e0b4a58c0bd",
+    "coordination/missions/round-334/gpt-code-gain-334.brief.md": "4480bdff7e9c00d3cead573bc2bc56d5050c15a70218aa081631cdb3786bcbad",
+    "coordination/missions/round-334/audit-334.brief.md": "cdf2d9593d32662c91328e16771427ea063549a8a46ea3a7e33adf32f46a7a92",
+    "coordination/round-334-inflight.json": "29b7bd4cd80cebcdfbf1dab7382fc46794e4d0838b071d051ca74e41b4280ce5",
+    "coordination/shared-obligations/round-334-before.json": "5277c16186c4e2bb4e704b1d7ae1fa39ed8bc427f2febecaf39fd3ce85ed9657",
+    "coordination/shared-obligations/round-334-after.json": "bca62358780f3f83b736caf316d851a0432ca150fbdae897488e1206a871a444",
+    "coordination/drafts/round-334-closeout-assessment.json": "b066aa6ddbf5543d1d2f8757551a7c04fd99f5f93bc5471f99824ec74088f927",
+    "coordination/drafts/round-334-gpt-raw-output.md": "8d9635692a6df4b2a79692c351a4d479f26cb8a2173dbeb227764a31c46ec5a0"
+  },
+  "finite_replay_sha256": {
+    "research/paley-334-code-gain-check.py": "707659852d4d21444e5656440cce8679f762ec82cf1dbf7383c2e5cac51d7e43",
+    "research/paley-334-code-gain-check.jsonl": "5bb4dd29901167d91c6e0e963ca68760111d7dac3e13842953389d60afa72a9c",
+    "coordination/drafts/round-334-replay-receipt.json": "408c8b58181e110d664dc051067b8642f624f2982d474bc094899e22fbf82653"
+  }
+}
