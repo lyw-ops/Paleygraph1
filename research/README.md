@@ -6,24 +6,24 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **334** — [round-334-acceptance.json](round-334-acceptance.json).
-- Target status reported by this record: `Open. On the code-gain route (R332 row C18) GPT found one new decidable question and answered it negatively; the audit confirms it. No R335 proof round is assigned; C18 stays open and paused.`.
-- Acceptance timestamp in the record: `2026-12-08T13:06:04.033239+00:00`.
+- Round: **335** — [round-335-acceptance.json](round-335-acceptance.json).
+- Target status reported by this record: `Open. Q1 of the Fable route selection is answered at agent-proof level: the reduction 'bounded spread plus the fixed-depth root statement implies Conjecture 26' holds, but it is already on record in the quadratic-path language (passes 9 and 13; R332 row C5). No R332 row changes class or missing input; bounded spread remains the open hypothesis.`.
+- Acceptance timestamp in the record: `2026-12-08T15:56:15.444780+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [claude-conjecture-26-reduction-335.md](claude-conjecture-26-reduction-335.md)
 - [claude-independent-audit-code-gain-334.md](claude-independent-audit-code-gain-334.md)
-- [claude-r20-source-audit-333.md](claude-r20-source-audit-333.md)
-- [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
+- [claude-independent-audit-conjecture-26-reduction-335.md](claude-independent-audit-conjecture-26-reduction-335.md)
 - [gpt-code-gain-334.md](gpt-code-gain-334.md)
 
 ### Priorities recorded by the research session
 
-1. Record the near-full-matching cap as an audited diagnostic negative.
-2. Assign no R335 proof round; round 335 stays authorized but unused for the user's decision.
+1. Record the reduction as audited and as a restatement of row C5, with the new orbit-form statements.
+2. The authorized rounds 325 to 335 are used up; the hold applies again to new assignments.
 
 ## Acceptance record archive
 
@@ -31,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 335 | [round-335-acceptance.json](round-335-acceptance.json) |
 | 334 | [round-334-acceptance.json](round-334-acceptance.json) |
 | 333 | [round-333-acceptance.json](round-333-acceptance.json) |
 | 332 | [round-332-acceptance.json](round-332-acceptance.json) |

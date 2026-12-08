@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T13:10:06.856474Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R335. Scoped agent assessment.",
+  "coordinator": "coordination/round-334.json#next_calls",
+  "coordinator_sha256": "c7cd1b55c53fb484e0af2a9fd2e777b3b7b2a433be1f8ce6e667a59502ab485f",
+  "call_ids": [
+    "conj26-reduction-335"
+  ],
+  "routes": {
+    "r335/conj26-reduction-335": {
+      "question": "Is the reduction 'bounded spread plus the fixed-depth root statement implies Conjecture 26' a theorem on the audited record? (a) Prove the fixed-depth statement (FD) for the cold orbit at zero floor: for each fixed N, rho_N -> 1 as the field order grows, on every field of order 1 mod 4 and both orientations, transferring the positive-floor draft research/iteration-parity.md; (b) state and prove the corollary with exact quantifiers from the R220 audited prefix interval: if D_p^2 = o(N_p) and rho_{N_p} -> 1 then kappa_p -> 1, with the one-sided forms. A proof, or a located gap in the transfer.",
+      "scope": "Proof attempt by a Claude Fable subagent with controls first: the interval and (FD) are predicted to hold on ordinary and reversed primes and squares; the bounded-norm premise holds only where the sharp constant holds (on squares the subfield row has squared norm of order sqrt q). No prime-specific step is expected; the prime input sits in the spread hypothesis, which Q1 does not attack. Inputs: the R220 audit (research/gpt-isolated-audit-220.md, section B), research/iteration-parity.md with its R197 review, the R219 audit, and the two unaudited Fable notes named in the round manifest. Output: research/claude-conjecture-26-reduction-335.md, plus at most one checker script and saved output.",
+      "remaining": "The code-gain route C18; M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7)."
+    }
+  },
+  "candidate_ids_by_call": {
+    "conj26-reduction-335": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single proof-attempt call. R334 and its audit have reached terminal state; no other Paley research or audit call is active from this dispatcher. The Fable route-selection session 7428201f-a4d0-4ec1-850e-c745db3323f7 stated that it exported no mission and started no research session. Round authorized by the user (rounds 325 to 335)."
+}

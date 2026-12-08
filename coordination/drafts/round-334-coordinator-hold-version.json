@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 334,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-333-acceptance.json",
+      "sha256": "65dc6ee0d97215f1a5b95e11df67bb3912d3d68eef558fada25fe1eeb7304d71"
+    },
+    "current": {
+      "path": "research/round-334-acceptance.json",
+      "sha256": "02d835c2f6e96dc30ce68cac06e7e19771c6a50c7edfba8d9d6504549794691e"
+    }
+  },
+  "changes": [
+    {
+      "id": "r334-gpt-code-gain",
+      "route": "Code-gain route (R332 row C18): first decidable question",
+      "effect": "evidence_only",
+      "before": "C18 was open and paused; R330 had shown that restricting a maximum ambient code gives (p-1)/4 at primes.",
+      "after": "An audited diagnostic negative: ambient codes containing a near-full matching (deficiency up to h(q)) restrict to at most n/2 words at every eligible q >= 9. No other decidable entry found; C18 stays open and paused.",
+      "remaining": "The code-gain route C18; M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7).",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-code-gain-334.md",
+          "sha256": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c"
+        },
+        {
+          "path": "research/claude-r20-source-audit-333.md",
+          "sha256": "6c02e655dc59447bf948671baba33dde0e90a10cb020bce07026c72700af56e6"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/gpt-code-gain-334.md",
+          "sha256": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "GPT and the audit agree that no decidable question on the code-gain route merits the last authorized proof round. The pause stands; round 335 stays authorized but unused for the user's decision.",
+  "next_calls": []
+}

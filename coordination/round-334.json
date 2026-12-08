@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 334,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user put the relayed question Q1 into R335 (\"Put it into R335\", English rendering, in this session); the hold version is kept at coordination/drafts/round-334-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-333-acceptance.json",
@@ -41,7 +41,33 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "GPT and the audit agree that no decidable question on the code-gain route merits the last authorized proof round. The pause stands; round 335 stays authorized but unused for the user's decision.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "A Claude Fable session (7428201f-a4d0-4ec1-850e-c745db3323f7) relayed the user's instruction to hand its route-selection question Q1 to this dispatcher; the user confirmed in this session that Q1 goes into R335, the last authorized round. R335 is a proof round on the Conjecture 26 reduction, with Fable as worker and an independent Opus audit.",
+  "next_calls": [
+    {
+      "id": "conj26-reduction-335",
+      "priority": 1,
+      "change_id": "r334-gpt-code-gain",
+      "question": "Is the reduction 'bounded spread plus the fixed-depth root statement implies Conjecture 26' a theorem on the audited record? (a) Prove the fixed-depth statement (FD) for the cold orbit at zero floor: for each fixed N, rho_N -> 1 as the field order grows, on every field of order 1 mod 4 and both orientations, transferring the positive-floor draft research/iteration-parity.md; (b) state and prove the corollary with exact quantifiers from the R220 audited prefix interval: if D_p^2 = o(N_p) and rho_{N_p} -> 1 then kappa_p -> 1, with the one-sided forms. A proof, or a located gap in the transfer.",
+      "why_now": "The user asked that proving the theorem have priority and that Fable may select routes; a Fable route selection (research/claude-fable-route-selection-2026-12-08.md, section 6) named Q1 as the first question, and the user put it into R335.",
+      "scope": "Proof attempt by a Claude Fable subagent with controls first: the interval and (FD) are predicted to hold on ordinary and reversed primes and squares; the bounded-norm premise holds only where the sharp constant holds (on squares the subfield row has squared norm of order sqrt q). No prime-specific step is expected; the prime input sits in the spread hypothesis, which Q1 does not attack. Inputs: the R220 audit (research/gpt-isolated-audit-220.md, section B), research/iteration-parity.md with its R197 review, the R219 audit, and the two unaudited Fable notes named in the round manifest. Output: research/claude-conjecture-26-reduction-335.md, plus at most one checker script and saved output.",
+      "if_yes": "The chain to Conjecture 26 is complete up to one open hypothesis (bounded spread), with the first-tail program off the critical path.",
+      "if_no": "If (FD) fails at zero floor, the chain returns to the positive-floor fixed point and its norm; the failure is recorded.",
+      "if_inconclusive": "The located gap in the transfer is recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/claude-independent-audit-code-gain-334.md",
+          "sha256": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/claude-independent-audit-route-status-332.md",
+          "sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa"
+        }
+      ]
+    }
+  ]
 }

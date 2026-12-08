@@ -1,0 +1,54 @@
+{
+  "round": 335,
+  "previous": "research/round-334-acceptance.json",
+  "previous_sha256": "02d835c2f6e96dc30ce68cac06e7e19771c6a50c7edfba8d9d6504549794691e",
+  "accepted_at_utc": "2026-12-08T15:56:15.444780+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent (second attempt; the first stopped on an HTTP 403 network error before writing anything). Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Q1 of the Fable route selection is answered at agent-proof level: the reduction 'bounded spread plus the fixed-depth root statement implies Conjecture 26' holds, but it is already on record in the quadratic-path language (passes 9 and 13; R332 row C5). No R332 row changes class or missing input; bounded spread remains the open hypothesis.",
+  "proof_scope": [
+    "Part (b) (audited): for any real symmetric K with K1 = 0, K^2 = I - J and any nonnegative cone row v of mass sqrt n, v(0) rho_N <= 1 + ||v - Jv||^2/N; with optimal rows (1 + D_+^2/N)^(-1) <= kappa rho_N <= 1 + D_-^2/N for every N >= 1, every field of order 1 mod 4, both orientations. Implies the R220 interval, the 2D^2/N variant and the selector's one-sided forms. Corollaries: if the least squared bulk norm on the larger-theta side is o(N_q) and rho_{N_q} -> 1 then kappa -> 1; with bounded spread C, limsup |kappa - 1| <= C/N for every fixed N. Audit wording corrections: 'fixed-N (FD) suffices only under bounded spread' holds for this method, not as a logical claim (a diagonal argument gives a non-explicit horizon); the square-field ceiling is proved for N >= c sqrt q with c > 1/(sqrt 2 - 1).",
+    "Part (a) (audited, given the R197-reviewed inputs): (FD) for the averaged cold orbit at zero floor, for each fixed depth, on every field of order 1 mod 4 and both orientations, via an exact recurrence, a stability inequality and an even polynomial approximation of |.| uniform in q. The passage to real parts comes from pass 13 section 2, not reviewed in R197; the R197 caveat about hidden characteristic restrictions inside the cited sheaf-theoretic proofs carries over.",
+    "Novelty (audited): B4 is the pass 9 one-sided criterion plus the pass 13 fixed-width theorem (row C5), translated by ||P b_0*||^2 = D_sigma^2 M_0. New as written: the orbit-form corollaries, the linear inequality for arbitrary cone rows, and FD for the averaged cold orbit."
+  ],
+  "finite_evidence_scope": [
+    "94 checker rows replayed byte for byte (binary64, primes 1009 to 4000037 and prime squares 31^2 to 1999^2, both orientations, depth 32); the audit's own code at 1009, 1013, 31^2, 43^2, N up to 1984, confirmed the identities and inequalities (smallest margin 0.0045)."
+  ],
+  "failed_paths_and_open_bounds": [
+    "The selected route's open hypothesis, bounded spread (row C5), has no named tool; for unbounded spread the unreviewed growing-depth marked-window draft (row U2) would be needed.",
+    "Unaudited selector notes used as inputs, uncommitted at closeout, hashes recorded in coordination/round-335-inflight.json under unaudited_inputs: research/claude-fable-route-selection-2026-12-08.md and research/conjecture-26-conditional-theorems.md.",
+    "Still open: Conjecture 26 (both halves); bounded spread; M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain route."
+  ],
+  "main_ranked_closeout": [
+    "Record the reduction as audited and as a restatement of row C5, with the new orbit-form statements.",
+    "The authorized rounds 325 to 335 are used up; the hold applies again to new assignments."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-conjecture-26-reduction-335.md",
+    "session": "Claude Opus 5.5 subagent aac76d6c2bdde33dc of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context, second attempt)",
+    "scope": "Parts (a) and (b) checked; inputs traced to R197 and pass 13; novelty against passes 9 and 13 and row C5; own spot-check code; no R332 row changes."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-conjecture-26-reduction-335.md": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134",
+    "research/claude-independent-audit-conjecture-26-reduction-335.md": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808",
+    "research/gpt-code-gain-334.md": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205",
+    "research/claude-independent-audit-code-gain-334.md": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-334.json": "c7cd1b55c53fb484e0af2a9fd2e777b3b7b2a433be1f8ce6e667a59502ab485f",
+    "coordination/drafts/round-334-coordinator-hold-version.json": "3a1b7bf434a9023a0350d0481448affa626a9ef4ce8285c796a16a55d7b599b6",
+    "coordination/missions/round-335/conj26-reduction-335.md": "1d240d7ddeaf6691ef73657a2c61f348a1423224a64ee4f2d6e938d11bbe97ac",
+    "coordination/missions/round-335/conj26-reduction-335.brief.md": "b84cef89f4989667c198cbaa53c704dbbb29ed32d142cc6fb62e1d5cef066ffa",
+    "coordination/missions/round-335/audit-335.brief.md": "fcda93f60ff300f616f9967910fd395ac540001402e58e03a9bff033b2601a25",
+    "coordination/round-335-inflight.json": "5f0eb9abf63474a33288d89958c02f52a3b31919f1ccc479ce23aef3913cd46a",
+    "coordination/shared-obligations/round-335-before.json": "881bbdf1b5d2dc75f84e630413514e13240af872a101c5e5301941be4d691b25",
+    "coordination/shared-obligations/round-335-after.json": "e4b2b1c54d12ae9b868a905f696037470494371cb64b607fed6e42b2b28858af",
+    "coordination/drafts/round-335-closeout-assessment.json": "e97967b2c199d2c5cb53bd982c3fe61a4c14c7e3b671da0f114f47fa33ec8bd9"
+  },
+  "finite_replay_sha256": {
+    "research/paley-335-conjecture-26-check.py": "2d7be58986b86f7954b7016e625553b7d1870f1a2b3ce96d0b63f10a0bf02d7b",
+    "research/paley-335-conjecture-26-check.jsonl": "a35b37a762e041989c2101228f2ae0eef79d6a8f2deb7f75b18b477a25ae1270",
+    "coordination/drafts/round-335-replay-receipt.json": "02efa8a467e18f02395a11e21d88e293aa69974717762ca240aac640410c0dc1"
+  }
+}

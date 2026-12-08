@@ -1,0 +1,91 @@
+{
+  "round": 335,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+  },
+  "user_decision": {
+    "words": "Put it into R335",
+    "note": "English rendering of the user's Chinese button choice, 2026-12-08 about 21:10 +08:00, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, confirming a relayed instruction. The relay: Claude Code session 7428201f-a4d0-4ec1-850e-c745db3323f7 reported the user's words 'Hand it to the dispatcher session' (English rendering), said about 21:04 +08:00 in that session, answering whether its Q1 should go to the dispatcher. Within the authorization for rounds 325 to 335; R335 is the last authorized round."
+  },
+  "dispatch_status": "closed after independent audit; reduction confirmed, a restatement of row C5",
+  "coordinator": {
+    "path": "coordination/round-334.json",
+    "sha256": "c7cd1b55c53fb484e0af2a9fd2e777b3b7b2a433be1f8ce6e667a59502ab485f"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-335-before.json",
+    "sha256": "881bbdf1b5d2dc75f84e630413514e13240af872a101c5e5301941be4d691b25"
+  },
+  "unaudited_inputs": {
+    "research/claude-fable-route-selection-2026-12-08.md": "1baf96155abc3453ca0c7e4a4683d21494b2fbbca0f7702c3b03a6e1f8c1b6bb",
+    "research/conjecture-26-conditional-theorems.md": "33b40f37ee46ffb421da985e5694ff14109af7ee2ad1b7b52bdaf9c51b0f024d"
+  },
+  "lanes": [
+    {
+      "call_id": "conj26-reduction-335",
+      "session_id": "Claude subagent aab406e8e0a394ff2 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Proof worker; independent Opus audit to follow.",
+      "requested_utc_epoch": 1796735437.610838,
+      "started_utc_epoch": 1796735437.610838
+    }
+  ],
+  "calls": {
+    "conj26-reduction-335": {
+      "call_id": "conj26-reduction-335",
+      "session_id": "Claude subagent aab406e8e0a394ff2 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Proof worker; independent Opus audit to follow.",
+      "requested_utc_epoch": 1796735437.610838,
+      "started_utc_epoch": 1796735437.610838,
+      "status": "completed",
+      "report": "research/claude-conjecture-26-reduction-335.md",
+      "mission": {
+        "path": "coordination/missions/round-335/conj26-reduction-335.md",
+        "sha256": "1d240d7ddeaf6691ef73657a2c61f348a1423224a64ee4f2d6e938d11bbe97ac"
+      },
+      "brief": {
+        "path": "coordination/missions/round-335/conj26-reduction-335.brief.md",
+        "sha256": "b84cef89f4989667c198cbaa53c704dbbb29ed32d142cc6fb62e1d5cef066ffa"
+      },
+      "report_sha256": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134",
+      "completion_recorded_at_utc": "2026-12-08T13:25:15.565972+00:00",
+      "evidence": {
+        "research/paley-335-conjecture-26-check.py": "2d7be58986b86f7954b7016e625553b7d1870f1a2b3ce96d0b63f10a0bf02d7b",
+        "research/paley-335-conjecture-26-check.jsonl": "a35b37a762e041989c2101228f2ae0eef79d6a8f2deb7f75b18b477a25ae1270"
+      }
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-335": {
+      "report": "research/claude-independent-audit-conjecture-26-reduction-335.md",
+      "brief": {
+        "path": "coordination/missions/round-335/audit-335.brief.md",
+        "sha256": "fcda93f60ff300f616f9967910fd395ac540001402e58e03a9bff033b2601a25"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-conjecture-26-reduction-335.md",
+        "sha256": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134"
+      },
+      "status": "completed",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "requested_at_utc": "2026-12-08T13:25:15.565972+00:00",
+      "attempts": [
+        {
+          "session_id": "Claude subagent a00bad8ef16a37bdc of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+          "status": "failed",
+          "reason": "API error HTTP 403 (request blocked before reaching the API) early in the audit; no report written",
+          "recorded_at_utc": "2026-12-08T14:13:22.128607+00:00"
+        }
+      ],
+      "session_id": "Claude subagent aac76d6c2bdde33dc of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (second attempt)",
+      "report_sha256": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808",
+      "completion_recorded_at_utc": "2026-12-08T15:56:15.369502+00:00"
+    }
+  }
+}

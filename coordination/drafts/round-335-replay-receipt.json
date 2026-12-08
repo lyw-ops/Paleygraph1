@@ -1,0 +1,22 @@
+{
+  "round": 335,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R335 coordinator.",
+  "recorded_at_utc": "2026-12-08T15:56:15.369502+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-335-conjecture-26-check.py | cmp - research/paley-335-conjecture-26-check.jsonl",
+  "script": {
+    "path": "research/paley-335-conjecture-26-check.py",
+    "sha256": "2d7be58986b86f7954b7016e625553b7d1870f1a2b3ce96d0b63f10a0bf02d7b"
+  },
+  "saved_output": {
+    "path": "research/paley-335-conjecture-26-check.jsonl",
+    "sha256": "a35b37a762e041989c2101228f2ae0eef79d6a8f2deb7f75b18b477a25ae1270"
+  },
+  "replay_output_sha256": "a35b37a762e041989c2101228f2ae0eef79d6a8f2deb7f75b18b477a25ae1270",
+  "result": "byte-identical to the saved output (cmp)",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Exact replay of the 94 saved rows (binary64). Reproducibility only; not a check of the proofs."
+}
