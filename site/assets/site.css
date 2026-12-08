@@ -1103,3 +1103,8 @@ main .paley-home-current > p:last-child > span + span::before {
 main .paley-actions p {
   padding-block-end: 0.9rem;
 }
+
+/* On the first-gate page the link row sits centered above section 2. */
+main .paley-gate-opening .paley-actions p {
+  justify-content: center;
+}
