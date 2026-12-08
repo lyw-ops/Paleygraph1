@@ -1,0 +1,79 @@
+{
+  "round": 324,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "915b147e967699f8e09a64e8c97f66c3902caa5ab2302c91d6ea5febd2fec81b"
+  },
+  "user_decision": {
+    "words": "Authorize R324-R326",
+    "note": "The user's own words, 2026-12-08 afternoon, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
+  },
+  "dispatch_status": "closed after independent audit; R325 and R326 unused because review and audit recommend pausing the route",
+  "coordinator": {
+    "path": "coordination/round-323.json",
+    "sha256": "dc11a7105ae93f63e0b53b9942598d7ee92b5ada60d6a62f366ddf1e694a66b4"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-324-before.json",
+    "sha256": "6de97d6a1e3fa80be80996e3cce5c7bc653242543af0c3d46c7d72c03e8caf4d"
+  },
+  "lanes": [
+    {
+      "call_id": "dispersion-proof-route-324",
+      "session_id": "Claude subagent a3c860c15ab192a00 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context)",
+      "provider_note": "Used in place of a GPT thread: the Codex weekly quota read 90 percent (macops summary, sampled 2026-12-08T06:38Z), the project's pause gate.",
+      "requested_utc_epoch": 1796712904.992298,
+      "started_utc_epoch": 1796712904.992299
+    }
+  ],
+  "calls": {
+    "dispersion-proof-route-324": {
+      "call_id": "dispersion-proof-route-324",
+      "session_id": "Claude subagent a3c860c15ab192a00 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context)",
+      "provider_note": "Used in place of a GPT thread: the Codex weekly quota read 90 percent (macops summary, sampled 2026-12-08T06:38Z), the project's pause gate.",
+      "requested_utc_epoch": 1796712904.992298,
+      "started_utc_epoch": 1796712904.992299,
+      "status": "completed",
+      "report": "research/claude-dispersion-proof-route-324.md",
+      "mission": {
+        "path": "coordination/missions/round-324/dispersion-proof-route-324.md",
+        "sha256": "73739ca7cb3d3715e844e22456a6aa4dae8810e107135a39eea121d75ca6e128"
+      },
+      "brief": {
+        "path": "coordination/missions/round-324/dispersion-proof-route-324.brief.md",
+        "sha256": "8675a8c1fb13f3131827b06b14286288548527d2b0cd17029e8bde84ba60668f"
+      },
+      "report_sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+      "evidence": {
+        "research/paley-324-dispersion-proof-route-check.py": "8297db51b6c234b50daf157e57478cb629fdc3d67a0a412522a293a539bec646",
+        "research/paley-324-dispersion-proof-route-check.jsonl": "b205cb2724c8b9d6611b527c4f4287d4eeb022c92b52a295342c61e0c4d8898a"
+      },
+      "completion_recorded_at_utc": "2026-12-08T07:36:52.881716+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-324": {
+      "report": "research/claude-independent-audit-dispersion-proof-route-324.md",
+      "brief": {
+        "path": "coordination/missions/round-324/audit-324.brief.md",
+        "sha256": "70ed8100ff0d1544efe88c07e03e239e473e2850c00412af8fd21266514d2214"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-dispersion-proof-route-324.md",
+        "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+      },
+      "status": "completed",
+      "session_id": "Claude subagent a8f1ccc04ae434232 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), in place of a GPT thread at the Codex quota gate",
+      "requested_at_utc": "2026-12-08T07:40:11.445694+00:00",
+      "report_sha256": "bcea5eaa2cd5916fa2e9ed5a49507943c36908484d629be09c29e365fa7b02da",
+      "completion_recorded_at_utc": "2026-12-08T07:49:04.597120+00:00"
+    }
+  }
+}

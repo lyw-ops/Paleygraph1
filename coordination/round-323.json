@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 323,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user's overnight authorization (rounds 322 to 332, window ended 2026-12-08 08:45 +08:00). Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator. Prepared under the overnight authorization and revised on 2026-12-08 under the user's authorization of R324 to R326; the hold version is kept at coordination/drafts/round-323-coordinator-hold-version.json. Scoped agent assessment, not mathematical certification.",
   "sources": {
     "baseline": {
       "path": "research/round-322-acceptance.json",
@@ -41,7 +41,41 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The overnight window authorized by the user ended at 08:45 +08:00 while the session was stalled by an auditor network failure, so no further round is dispatched without the user's word. The proposed next call is a GPT route review of how to prove the unrestricted dispersion estimate, using the dichotomy and dual-probe facts in the R323 audit, section 6.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user authorized R324 to R326. The Codex weekly quota reached the 90 percent gate at the time of authorization, so the R324 route review is run by a fresh Claude subagent instead of a GPT thread and audited by a separate fresh Claude subagent; the substitution is recorded in the inflight manifest.",
+  "next_calls": [
+    {
+      "id": "dispersion-proof-route-324",
+      "priority": 1,
+      "change_id": "r323-unrestricted-dispersion-control",
+      "question": "What is the best single decidable next statement toward proving the unrestricted dispersion estimate (for some fixed e>0 and all large primes p = 1 mod 4, every conjugation-invariant probability on the nonzero characters of the squares with B <= -1/2+e has V >= e), for either the diffuse half or the structured half of the R323 dichotomy, and does it fail on ordinary squares as it must? Rank at most two, or say none is ready.",
+      "why_now": "R323 found the estimate numerically stable up to p = 32009 with diffuse minimizers, and the audit named the two missing halves. A route review must pick one provable intermediate statement before any proof draft.",
+      "scope": "Review only; no proof draft. Candidate statements must have full quantifiers, be proved or refuted by a finite argument plan, state predicted readings on ordinary prime, reversed prime, ordinary square and reversed square (the ordinary square must fail), and say what they pay toward the unrestricted estimate. Short binary64 checks are allowed. Output: research/claude-dispersion-proof-route-324.md in English, plus at most one checker script and its saved output.",
+      "if_yes": "The audited top statement becomes the R325 assignment (proof attempt or decisive check).",
+      "if_no": "The coordinator records that no intermediate statement is ready and pauses the route for the user.",
+      "if_inconclusive": "The partial ranking is recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-unrestricted-dispersion-control-323.md",
+          "sha256": "7e330aa45b11ddf409a537979ea3290a7ea542e8a9483cc25c0466e9e970d22a"
+        },
+        {
+          "path": "research/claude-independent-audit-unrestricted-dispersion-control-323.md",
+          "sha256": "766f594654014d95a0887ec041b36bffb8e9ceb5c575c1d4694c593d524831de"
+        },
+        {
+          "path": "research/gpt-new-route-review-322.md",
+          "sha256": "f49eeb239f320909329bfd284670ba463bdba5b8c4aa742337298ee8d874ed1e"
+        },
+        {
+          "path": "research/gpt-independent-audit-new-route-review-322.md",
+          "sha256": "98f7776bd9e0618619af73133c1ef474b19410aa7dfbffabcfdad7d283389283"
+        },
+        {
+          "path": "research/paley-323-unrestricted-dispersion-check.py",
+          "sha256": "6fd4a44be7796dec2df21e1937eb93f23bca3d898502fd8e5962b4ebf2858167"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T06:54:29.993071Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R324 to R326. Scoped agent assessment.",
+  "coordinator": "coordination/round-323.json#next_calls",
+  "coordinator_sha256": "dc11a7105ae93f63e0b53b9942598d7ee92b5ada60d6a62f366ddf1e694a66b4",
+  "call_ids": [
+    "dispersion-proof-route-324"
+  ],
+  "routes": {
+    "r324/dispersion-proof-route-324": {
+      "question": "What is the best single decidable next statement toward proving the unrestricted dispersion estimate (for some fixed e>0 and all large primes p = 1 mod 4, every conjugation-invariant probability on the nonzero characters of the squares with B <= -1/2+e has V >= e), for either the diffuse half or the structured half of the R323 dichotomy, and does it fail on ordinary squares as it must? Rank at most two, or say none is ready.",
+      "scope": "Review only; no proof draft. Candidate statements must have full quantifiers, be proved or refuted by a finite argument plan, state predicted readings on ordinary prime, reversed prime, ordinary square and reversed square (the ordinary square must fail), and say what they pay toward the unrestricted estimate. Short binary64 checks are allowed. Output: research/claude-dispersion-proof-route-324.md in English, plus at most one checker script and its saved output.",
+      "remaining": "Proof of the unrestricted dispersion estimate: an analytic bound for diffuse laws (bilinear cancellation of the Jacobi kernel on the near-aligned set, or a sign-type dual probe with bounded multiplier) and an inverse step for structured laws (approximate-subgroup extension of R20); then limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+    }
+  },
+  "candidate_ids_by_call": {
+    "dispersion-proof-route-324": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single review call, no proof draft. R323 and its audit have reached terminal state; no other Paley research or audit call is active. The user authorized R324 to R326 on 2026-12-08."
+}

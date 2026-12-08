@@ -1,0 +1,15 @@
+You are the R324 route reviewer for the Paley project in /Users/lyuyuwei/Paley. You are a Claude subagent used in place of the usual GPT reviewer because the Codex weekly quota reached its 90 percent gate; say so in your report. This is a review, not a proof assignment.
+
+Read AGENTS.md, docs/WORKFLOW.md and the exported mission coordination/missions/round-324/dispersion-proof-route-324.md. Then read research/gpt-new-route-review-322.md, research/gpt-independent-audit-new-route-review-322.md, research/round-322-acceptance.json, research/gpt-unrestricted-dispersion-control-323.md, research/claude-independent-audit-unrestricted-dispersion-control-323.md (especially section 6, the dichotomy and dual-probe reformulation), research/round-323-acceptance.json, research/parallel-rectangle-20.md (R20), research/fourier.md, and the convergence rules coordination/drafts/round-296-convergence-rules.md (in Chinese; read for the rules). The literature scan coordination/drafts/round-320-literature-scan.md lists sources already checked.
+
+Target (unproved): for some fixed e>0 and all large primes p = 1 mod 4, every conjugation-invariant probability mu on the nonzero characters of Q=(F_p^x)^2 with B <= -1/2+e has V >= e, where g = sum_j mu_j Re j, B = r^{-1} sum_{D_-} g, V = r^{-1} min_m sum_{D_-} |g-m|, r = sqrt(p), D_- = {x in Q : chi(1-x) = -1}. It implies limsup theta_+/sqrt(p) < 1 through R322's feasible-row reduction. It fails on ordinary squares (subfield packet).
+
+Task. Rank at most two single decidable intermediate statements that are the best next step toward this target, one for the diffuse half (laws with large effective support, near-aligned characters) or the structured half (an inverse step extending R20 to approximate subgroups or to non-packet laws), or a reformulation that makes one of them tractable. For each:
+1. state it with full quantifiers and hypotheses;
+2. give a concrete proof plan with the known tools it needs (Weil, Katz, R20, large sieve, Cauchy-Schwarz, LP duality, and so on), and the step most likely to fail;
+3. predict readings on ordinary prime, reversed prime, ordinary square and reversed square; the ordinary square must fail; run short binary64 checks (use the repo's .venv/bin/python -B, deterministic output) where they test a prediction;
+4. say exactly what it pays toward the target (which half, under which effective-support range) and what a negative answer decides;
+5. explain why it is not a restatement of the target or of a retired route.
+If none is ready, say so and name the missing input.
+
+Write only research/claude-dispersion-proof-route-324.md, plus at most one script research/paley-324-dispersion-proof-route-check.py with saved output research/paley-324-dispersion-proof-route-check.jsonl (replay must reproduce it byte for byte in under ten minutes). English only, with no Chinese characters or fullwidth punctuation. Preserve all existing bytes. Do not dispatch, do not commit, do not edit coordination records. Keep proofs, conditional results and finite checks distinct. Save the report before returning, then return a short summary.

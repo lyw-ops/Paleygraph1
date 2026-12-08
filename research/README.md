@@ -6,24 +6,24 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **323** — [round-323-acceptance.json](round-323-acceptance.json).
-- Target status reported by this record: `Open. R323 is a finite control. The unrestricted strip dispersion estimate (a sufficient condition from R322 for a fixed gain limsup theta_+/sqrt(p) < 1) shows no decay on ordinary primes up to 32009 and fails exactly on ordinary squares. It remains unproved.`.
-- Acceptance timestamp in the record: `2026-12-08T06:23:00.695131+00:00`.
+- Round: **324** — [round-324-acceptance.json](round-324-acceptance.json).
+- Target status reported by this record: `Open. R324 is a route review toward the unrestricted dispersion estimate of R322 and R323. The structured half reduces to a spectral-edge statement U on the common neighbourhood D_+ of 0 and 1, which sits at an open problem adjacent to Kunisky's a = 2 conjecture and to a robust near-clique bound below sqrt(p); the diffuse half has no proof plan. Review and audit recommend pausing the route.`.
+- Acceptance timestamp in the record: `2026-12-08T07:49:04.862310+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
+- [claude-independent-audit-dispersion-proof-route-324.md](claude-independent-audit-dispersion-proof-route-324.md)
 - [claude-independent-audit-unrestricted-dispersion-control-323.md](claude-independent-audit-unrestricted-dispersion-control-323.md)
-- [gpt-independent-audit-new-route-review-322.md](gpt-independent-audit-new-route-review-322.md)
-- [gpt-new-route-review-322.md](gpt-new-route-review-322.md)
 - [gpt-unrestricted-dispersion-control-323.md](gpt-unrestricted-dispersion-control-323.md)
 
 ### Priorities recorded by the research session
 
-1. Record the finite control: no visible decay, squares fail exactly, minimizers diffuse.
-2. Next: a GPT route review of how to prove the unrestricted dispersion estimate, after the user renews dispatch (the overnight window ended while the session was stalled).
+1. Record the R324 reductions, the spectral-edge identification and the audit corrections.
+2. Pause the dispersion route; R325 and R326 stay unused for the user's decision.
 
 ## Acceptance record archive
 
@@ -31,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 324 | [round-324-acceptance.json](round-324-acceptance.json) |
 | 323 | [round-323-acceptance.json](round-323-acceptance.json) |
 | 322 | [round-322-acceptance.json](round-322-acceptance.json) |
 | 321 | [round-321-acceptance.json](round-321-acceptance.json) |

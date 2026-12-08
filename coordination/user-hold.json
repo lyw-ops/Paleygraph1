@@ -10,29 +10,20 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      322,
-      323,
       324,
       325,
-      326,
-      327,
-      328,
-      329,
-      330,
-      331,
-      332
+      326
     ],
     "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator), Paley checkout",
-    "user_words": "After this finishes, follow up on your own. If there are tasks, dispatch them. If a new route is needed, evaluate the new route and then carry it out. I am going to sleep. You can set up an eight-hour work session; during this period I authorize any related operation of yours. I will look tomorrow morning.",
-    "user_words_note": "English rendering. The user wrote in Chinese, mid-turn, while R321 was being closed. The words name no round count; the coordinator records rounds 322 to 332 as the ceiling, bounded in time by the eight-hour window and by the Codex weekly quota gate (pause at 90 percent). The original words are in the source session.",
-    "said_at": "2026-12-08T00:35+08:00",
-    "window_ends_at": "2026-12-08T08:45+08:00",
-    "source": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, Paley checkout, user message during the R321 closeout",
-    "scope": "Research and audit assignments of rounds 322 to 332, dispatched by the named session only, until the window ends or the quota gate is reached, whichever comes first. New route evaluation and its implementation are included, as the user asked. The hold stays in force for every other session, including the registered Codex coordinator, and for any round after 332 or after the window.",
-    "working_rules": "Dispatch follows coordination/drafts/round-296-convergence-rules.md (user-confirmed 2026-12-04): one decidable question per round, at most one open proof draft, square-order controls before a proof draft, independent audit before the next draft. Route selection is delegated to GPT, as the user asked.",
+    "user_words": "Authorize R324-R326",
+    "user_words_note": "The user's own words (English), answering the coordinator's question whether to authorize a GPT route review on proving the unrestricted dispersion estimate, after the R323 closeout.",
+    "said_at": "2026-12-08 afternoon, +08:00",
+    "source": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, Paley checkout, answer in the next-step box after R323",
+    "scope": "Research and audit assignments of rounds 324 to 326, dispatched by the named session only. The hold stays in force for every other session, including the registered Codex coordinator, and for any round after 326.",
+    "working_rules": "Dispatch follows coordination/drafts/round-296-convergence-rules.md (user-confirmed 2026-12-04): one decidable question per round, at most one open proof draft, square-order controls before a proof draft, independent audit before the next draft. Route selection is delegated to GPT. When the Codex weekly quota reaches the 90 percent gate, GPT work stops and the coordinator records that; audits may be done by a fresh Claude subagent, recorded as a substitution.",
     "previous_authorization": {
-      "path": "coordination/drafts/round-321-dispatch-authorization.json",
-      "sha256": "194846479993e0f444f17ff19a43e53361c9acd400f00b8bb9f64c435c9d7909"
+      "path": "coordination/drafts/round-323-dispatch-authorization.json",
+      "sha256": "228f2e596ce0d8631276becfafa01281dffcac42d52f9d62243501ec5c04096b"
     }
   }
 }

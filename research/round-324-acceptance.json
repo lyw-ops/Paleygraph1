@@ -1,0 +1,57 @@
+{
+  "round": 324,
+  "previous": "research/round-323-acceptance.json",
+  "previous_sha256": "11357bd115d89e243b043b12ac3ca01167f4534cbca0ca805988f02b861118c6",
+  "accepted_at_utc": "2026-12-08T07:49:04.862310+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator under the user's authorization of R324 to R326), based on an independent audit. Both the review and the audit were fresh Claude subagents used in place of GPT threads because the Codex weekly quota reached its 90 percent gate. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. R324 is a route review toward the unrestricted dispersion estimate of R322 and R323. The structured half reduces to a spectral-edge statement U on the common neighbourhood D_+ of 0 and 1, which sits at an open problem adjacent to Kunisky's a = 2 conjecture and to a robust near-clique bound below sqrt(p); the diffuse half has no proof plan. Review and audit recommend pausing the route.",
+  "proof_scope": [
+    "Audited reductions (candidate sections F1 to F4, Propositions A and D; Proposition B corrected): if U(c) holds, that is the top eigenvalue of chi(x-y)/sqrt(p) restricted to D_+ is at most 1-c, then every strip law with effective support at most K sqrt(p) has V >= e with e of order c^3/K. The literal implication U => S1(K) is not proved, because the atom bound used needs V < e.",
+    "The target implies the L2 statement only at K just above 1/2 (Proposition C corrected).",
+    "Source identification (Kunisky arXiv:2303.16475, read in full by the auditor): the map x -> nu x sends D_+ to his localization G_{p,{0,nu}} and T_{D_+} = -S/sqrt(p) with S = 2A - J + I. U(c) implies a non-sharp form of the hard half of his Conjecture 1.9 at a = 2; Conjecture 1.9 does not imply U because the rank-one J term can create a top outlier. U(c) implies theta(complement of G_{p,2}) <= (1-c) sqrt(p) + 1, comparable to Randomstrasse101 Conjecture 27 ((2/3) sqrt(p)); U does not reach theta_+ of the project because theta has no localization inequality."
+  ],
+  "finite_evidence_scope": [
+    "Binary64 eigenvalue readings (67 rows, replayed byte for byte by the coordinator; six sizes recomputed by the auditor with its own field tables): on ordinary primes from 4001 to 512009 the top eigenvalue on D_+ is 0.863 to 0.875 against the free-probability value sqrt(3)/2, with no outlier; reversed primes have bottom edge near -0.866 on D_-; ordinary squares have one isolated subfield outlier with r(1-lambda) between 0.46 and 0.56; reversed squares show no outlier.",
+    "Flatness ratios of the re-solved R323 minimizers 0.48 to 0.65, reproduced by the auditor at p = 1009; flatness is field-general (holds on squares), so it cannot alone separate the controls."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Paused: the dispersion proof route. Structured half needs U or an equivalent edge bound including the all-ones direction (open; adjacent to Kunisky Conjecture 1.9 at a = 2, whose bulk Conjecture 1.8 is also open). Diffuse half needs both an order-one L2 bound sum_{D_-}(g-gbar)^2 >= c_0, necessary for the target, failing exactly on squares and at the square-root barrier, and a flatness (L1 from L2) estimate.",
+    "No robust near-clique bound below sqrt(p) was found in the literature (auditor search; 'not found', not 'known open').",
+    "Reopening conditions named by the audit: a robust near-clique bound below sqrt(p); the a = 2 edge proved including the all-ones direction; a proof plan for the order-one L2 bound; or an inverse theorem at the core size.",
+    "Still open: the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the R324 reductions, the spectral-edge identification and the audit corrections.",
+    "Pause the dispersion route; R325 and R326 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-dispersion-proof-route-324.md",
+    "session": "Claude Opus 5.5 subagent a8f1ccc04ae434232 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Reductions confirmed except Propositions B and C, corrected; control table recomputed; Kunisky and Randomstrasse101 checked at source; route judgment: pause."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-independent-audit-dispersion-proof-route-324.md": "bcea5eaa2cd5916fa2e9ed5a49507943c36908484d629be09c29e365fa7b02da",
+    "research/gpt-unrestricted-dispersion-control-323.md": "7e330aa45b11ddf409a537979ea3290a7ea542e8a9483cc25c0466e9e970d22a",
+    "research/claude-independent-audit-unrestricted-dispersion-control-323.md": "766f594654014d95a0887ec041b36bffb8e9ceb5c575c1d4694c593d524831de"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-323.json": "dc11a7105ae93f63e0b53b9942598d7ee92b5ada60d6a62f366ddf1e694a66b4",
+    "coordination/drafts/round-323-coordinator-hold-version.json": "4958ad8280f294f18dfa4a874753633456a100407d3377baae8e8ca1854d4fcb",
+    "coordination/drafts/round-323-dispatch-authorization.json": "228f2e596ce0d8631276becfafa01281dffcac42d52f9d62243501ec5c04096b",
+    "coordination/missions/round-324/dispersion-proof-route-324.md": "73739ca7cb3d3715e844e22456a6aa4dae8810e107135a39eea121d75ca6e128",
+    "coordination/missions/round-324/dispersion-proof-route-324.brief.md": "8675a8c1fb13f3131827b06b14286288548527d2b0cd17029e8bde84ba60668f",
+    "coordination/missions/round-324/audit-324.brief.md": "70ed8100ff0d1544efe88c07e03e239e473e2850c00412af8fd21266514d2214",
+    "coordination/round-324-inflight.json": "a866ab86491e75138e25bca3fe61644ef07a045d6f74da3dbebc154c0a737038",
+    "coordination/shared-obligations/round-324-before.json": "6de97d6a1e3fa80be80996e3cce5c7bc653242543af0c3d46c7d72c03e8caf4d",
+    "coordination/shared-obligations/round-324-after.json": "c7f98d2c3dd30f446889b4f48e25e55fd49063e0800ff19e11e96f605712413f",
+    "coordination/drafts/round-324-closeout-assessment.json": "5e0b03db89f28e665dde509001ea4db2f39788e299da22066a7ebf29d188eef4"
+  },
+  "finite_replay_sha256": {
+    "research/paley-324-dispersion-proof-route-check.py": "8297db51b6c234b50daf157e57478cb629fdc3d67a0a412522a293a539bec646",
+    "research/paley-324-dispersion-proof-route-check.jsonl": "b205cb2724c8b9d6611b527c4f4287d4eeb022c92b52a295342c61e0c4d8898a",
+    "coordination/drafts/round-324-replay-receipt.json": "5079b8a847e02556257891e10f8a0a4b100406084ac78157403ce119efb6842d"
+  }
+}
