@@ -63,6 +63,12 @@ See what the static LP, damped optimizer, signed trajectory, Fourier and smoothi
 Find the public milestones, recent working results, and reproducible computations.
 :::
 
+:::{card} Side results
+:link: ./side-results.md
+
+Theorems on Paley cliques and character sums, certified theta computations, and tools for long multi-agent searches that stand apart from the main line.
+:::
+
 ::::
 
 :::{div}
