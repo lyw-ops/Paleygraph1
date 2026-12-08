@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 335,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification. Revised on 2026-12-09 by Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2), the dispatcher the user named for rounds 336 to 340 (\"Authorize the next 5 rounds; you judge.\", English rendering, in that session): the assessment under changes is unchanged, the decision and next_calls are new. The hold version is kept at coordination/drafts/round-335-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-334-acceptance.json",
@@ -41,7 +41,29 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "R335 was the last authorized round. The audited result records an unchanged proof plan. The hold applies again to new assignments until the user decides.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user authorized rounds 336 to 340 for a new dispatcher and left the choice of questions to it. R336 takes the second question of the Fable route selection, test K1, in its decidable form: whether the fixed-depth limit of the cold-orbit energy is bounded in the depth. It is the one test on record that can refute bounded spread (row C5) without arithmetic, and a proof would supply the limit object that any attack on bounded spread has to match. Worker: Claude Fable subagent; independent audit: fresh Claude Opus subagent. Later rounds are chosen from the audited result.",
+  "next_calls": [
+    {
+      "id": "k1-limit-energy-336",
+      "priority": 1,
+      "change_id": "r335-conjecture-26-reduction",
+      "question": "Test K1. For the cold orbit at zero floor put E_N(q) = ||z_N||^2 + sum_{t<N} ||delta_t||^2 = 2 sum_{t<N} (1 - g_t^2). Decide the sentence (K1): sup_N limsup_q E_N(q) < infinity, the limsup over all prime powers q = 1 mod 4 with N fixed. Wanted: a proof (for example a finite-norm fixed point of the limit recursion), a refutation (the limit energy is unbounded in N), or the strongest partial result with the exact missing step.",
+      "why_now": "R335 left bounded spread (row C5) as the one open hypothesis of the selected chain, with no tool. K1 is necessary for bounded spread along any infinite family of fields and contains no arithmetic, so it is the cheapest statement that can end the route; an unaudited reading of saved R219 orbits (research/claude-fable-k1-deficit-reading-2026-12-08.md) suggests it holds, with cumulative deficit about 3.71 and endpoint energy about 5.65 near 10^7. If it holds, the limit fixed point is the object whose uniform approximation at primes is the open hypothesis.",
+      "scope": "Field-general by design: every step must hold on ordinary and reversed primes and squares, and the worker says so explicitly. Controls first, binary64, elimination only: at fixed depth the four combinations must agree as q grows; the worker locates where squares depart (time, frequencies, size in l2 and in the bulk sup norm). To prove or cite precisely: (1) the identity for E_N and that bounded spread along any infinite family of fields implies K1 with an explicit constant, so that a failure of K1 forces D_q to infinity along every family; (2) existence of the limits of E_N, ||z_N||^2 and g_N at fixed N from the R197-reviewed package, or the exact extra input needed for even statistics; (3) the decision of K1. No statement about primes alone is attacked; uniformity in q at growing depth is outside the scope. Inputs: the R335 report and audit, research/iteration-parity.md with its R197 review and audit, research/parallel-fixed-width-13.md, the saved R219 step file, and the unaudited selector notes named in the round manifest. Output: research/claude-k1-limit-energy-336.md, plus at most one checker script and its saved output.",
+      "if_yes": "Bounded spread survives its only arithmetic-free test. The limit fixed point, with its norm, becomes the reference object, and R337 chooses the first statement on bounded spread that must fail on squares through the subfield frequencies.",
+      "if_no": "Bounded spread is false on every family of fields, primes included. Row C5 is closed as refuted in its bounded form and the chain needs the root statement at growing depth (row U2), so R337 turns to the review of that draft.",
+      "if_inconclusive": "The located missing step is recorded. If the finite reading and the controls agree with K1, R337 may proceed on bounded spread with K1 as a stated hypothesis; otherwise the user decides.",
+      "inputs": [
+        {
+          "path": "research/claude-conjecture-26-reduction-335.md",
+          "sha256": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134"
+        },
+        {
+          "path": "research/claude-independent-audit-conjecture-26-reduction-335.md",
+          "sha256": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808"
+        }
+      ]
+    }
+  ]
 }

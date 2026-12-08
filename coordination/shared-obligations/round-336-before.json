@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T16:21:03.339964Z",
+  "prepared_by": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2), coordinator for R336. Scoped agent assessment.",
+  "coordinator": "coordination/round-335.json#next_calls",
+  "coordinator_sha256": "0acd6e5cabea14c4ed922c0bfefe666ebba8d4685370d64cec80fe540502dd4d",
+  "call_ids": [
+    "k1-limit-energy-336"
+  ],
+  "routes": {
+    "r336/k1-limit-energy-336": {
+      "question": "Test K1. For the cold orbit at zero floor put E_N(q) = ||z_N||^2 + sum_{t<N} ||delta_t||^2 = 2 sum_{t<N} (1 - g_t^2). Decide the sentence (K1): sup_N limsup_q E_N(q) < infinity, the limsup over all prime powers q = 1 mod 4 with N fixed. Wanted: a proof (for example a finite-norm fixed point of the limit recursion), a refutation (the limit energy is unbounded in N), or the strongest partial result with the exact missing step.",
+      "scope": "Field-general by design: every step must hold on ordinary and reversed primes and squares, and the worker says so explicitly. Controls first, binary64, elimination only: at fixed depth the four combinations must agree as q grows; the worker locates where squares depart (time, frequencies, size in l2 and in the bulk sup norm). To prove or cite precisely: (1) the identity for E_N and that bounded spread along any infinite family of fields implies K1 with an explicit constant, so that a failure of K1 forces D_q to infinity along every family; (2) existence of the limits of E_N, ||z_N||^2 and g_N at fixed N from the R197-reviewed package, or the exact extra input needed for even statistics; (3) the decision of K1. No statement about primes alone is attacked; uniformity in q at growing depth is outside the scope. Inputs: the R335 report and audit, research/iteration-parity.md with its R197 review and audit, research/parallel-fixed-width-13.md, the saved R219 step file, and the unaudited selector notes named in the round manifest. Output: research/claude-k1-limit-energy-336.md, plus at most one checker script and its saved output.",
+      "remaining": "Bounded spread (C5) with no named tool; for unbounded spread the unreviewed growing-depth draft (U2); Conjecture 26; and the other R332 open items."
+    }
+  },
+  "candidate_ids_by_call": {
+    "k1-limit-energy-336": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single proof-attempt call. R335 and its audit have reached terminal state; no other Paley research or audit call is active (no codex or worker process found, and the earlier dispatcher 2591793e-72e9-4584-a3cb-453bc9111411 is out of authorized rounds). The Fable route-selection session 7428201f-a4d0-4ec1-850e-c745db3323f7 left an unaudited reading of K1 on saved orbits and stated that it dispatched nothing; that note is an input of this call, not a parallel route. Round authorized by the user (rounds 336 to 340)."
+}

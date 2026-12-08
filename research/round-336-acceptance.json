@@ -1,0 +1,63 @@
+{
+  "round": 336,
+  "previous": "research/round-335-acceptance.json",
+  "previous_sha256": "70142d3845eee97343cda52be80ae2871ed5697f5ae37c2bde3771bd0096b6c2",
+  "accepted_at_utc": "2026-12-08T17:45:37.991192+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (dispatcher of the authorized rounds 336 to 340), based on an independent audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Test K1 of the Fable route selection (sup_N limsup_q E_N(q) < infinity for the cold orbit at zero floor) is neither proved nor refuted. It is reduced, given R335 Theorem A, to an exact missing step (M). K1 is field-general: if it holds it holds on squares, where the spread is unbounded, so it is a necessary condition for bounded spread and not a lever for the prime-specific step. No R332 row changes class or missing input; row C5 stays open with no named tool.",
+  "proof_scope": [
+    "Frame (audited, agent level; any real symmetric K with K1 = 0, K^2 = I - J): the product inequality |1 - g_t^2| <= ||z_{t+1}|| ||delta_t||; F1, E_N <= 2<z_N, z*> <= 4 D^2 for a fixed point of norm D (the record had 5 D^2); Proposition F2, sup_N limsup_q E_N lies between B and 2B with B = sup_N limsup_q ||z_N||^2; Proposition F3, a one-sided energy bound from one approximate cone row.",
+    "Theorem F4 and Proposition F5 (audited; the row forms given R335 Theorem A, used at fixed depth only): along any infinite family of prime powers q = 1 mod 4, K1 holds iff bounded asymptotic fixed points exist iff bounded asymptotic cone rows of root value tending to one exist on the minus side iff the same on the plus side; closed form (M): vectors h_q bounded in normalized l2 with ||K h_q + h_q||_{2,n} -> 0, liminf h_q(0)/sqrt n >= 0 and ||(1 - x + h_q)_-||_{2,n} -> 0 off the root. Bounded two-sided spread along a family gives K1 along it with constant 4 D^2, bounded larger-side spread with constant 16 C.",
+    "Lemma 1.1 (audited): on ordinary squares q = r^2 the indicator of the subfield frequencies lies in the plus cone and its pairing with the orbit obeys an exact identity; the subfield mean of sqrt n z_N is bounded below by an explicit sum, with equality when z_t >= 0 on those frequencies. The statements that only these frequencies depart, that the sequence is field-free and that the l2 excess equals m_N^2/(r+1) are finite readings, not proved (audit correction).",
+    "Proposition T (audited): a Hilbert-space model with the same reflection frame, the arcsine law and exact parity has no fixed point and an unbounded cold orbit, so K1 does not follow from the frame identities alone. Audit corrections: the model already differs from the fields at depth 3; the product identity fails in the model, so 'every structural property used in the record holds' is overstated; K1 needs field-general information on even statistics, not prime-specific arithmetic.",
+    "Lower bound (audited, value given the arcsine law of the record): liminf D_q^2 >= 8/(1 + mean|x|), which tends to 4.2098.",
+    "Corrections to the dispatcher's brief (audited): a failure of K1 gives an unbounded limsup of D_q over all prime powers only; it passes to primes only if the fixed-depth limits exist. Corrections to the candidate's Section 3 and novelty list (audit): the level-one joint law of x and the fields K T_m(x) is on record (research/parallel-graph-shapes-23.md), so the fixed-depth limits exist on record up to depth 3 and the open boundary is depth 4; R219 Corollary 5.2 already has the fixed-field converse of F1; research/uniform-fixed-depth.md already records linear growth on squares in the field-first order."
+  ],
+  "finite_evidence_scope": [
+    "48 checker lines replayed byte for byte (binary64; primes to 4*10^7, prime squares to 3163^2, odd prime powers 5^7, 13^5, 101^3, 5^9; depth to 1024). The audit's own code reproduced E_N and ||z_N||^2 at 10141 and 127^2 to every printed digit to depth 1024, the subfield identity at 31^2 and 127^2, the toy values, the constants and the fit.",
+    "Readings, no asymptotic content: at primes E_N is flat from depth about 128 at 7.41 to 7.42; ||z_64||^2 extrapolates to 5.65697 +- 0.00060 under an assumed q^(-1/2) model, compatible with 4 sqrt 2 = 5.656854 and, under that model only, apart from the Gaussian closure value 5.648795; the bulk sup norm at fixed depth at least 4 grows over the computed range."
+  ],
+  "failed_paths_and_open_bounds": [
+    "K1 itself: no construction of the rows in (M) and no obstruction.",
+    "The candidate's proposed next question (the joint law of x and K T_{2j}(x)) is answered on record at level one; at any level it is field-general and cannot pay for the prime-specific step (audit).",
+    "Coordinator reading of 2026-12-09 (unaudited note research/claude-fable-orbit-repair-reading-2026-12-09.md, checked by the audit under addendum item 10): its two weak-duality inequalities are correct; it restates research/negative-pairing.md as a cruder special case and is one more equivalent form of Conjecture 26, not a lever. Audit corrections to that note, whose bytes are kept: the repaired primal row has root exp(-gamma_N) - (P_+ A_{-,N})(0) + mu, which can be below exp(-gamma_N) by at most ||delta_N||; the Hoffman-type cap for an entry is sqrt(q/n), not sqrt 2.",
+    "Audit route judgment: none of the candidates for R337 is a proof round for Conjecture 26 (two restate the record, two have no tool, the review of the growing-depth draft U2 is consolidation); recommendation: do not dispatch, ask the user.",
+    "Unaudited inputs, hashes in coordination/round-336-inflight.json under unaudited_inputs: the Fable route selection and its K1 reading of 2026-12-08, research/conjecture-26-conditional-theorems.md, and the coordinator reading of 2026-12-09.",
+    "Still open: Conjecture 26 (both halves); bounded spread (row C5); K1 and (M); the fixed-depth limits from depth 4; M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain route; the review of U2."
+  ],
+  "main_ranked_closeout": [
+    "Record K1 as open, with the audited equivalent forms and the missing step (M), and as blind to the difference between primes and squares.",
+    "Do not dispatch R337 on any candidate examined; report to the user. Rounds 337 to 340 remain authorized and unused."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-k1-limit-energy-336.md",
+    "session": "Claude Opus 5.5 subagent a946b9810f8432842 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (fresh context)",
+    "scope": "Sections 2.1 to 2.4, Theorem F4, Proposition F5, Lemma 1.1 and Proposition T rechecked line by line; Section 3 against pass 13 and R335; own spot-check code at small fields; novelty by keyword search; a route judgment for R337 under an addendum. Not checked: the full replay, fields above 16129, the odd prime powers, the sup-norm tables, Katz and Rojas-Leon, the R197 package."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-k1-limit-energy-336.md": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6",
+    "research/claude-independent-audit-k1-limit-energy-336.md": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d",
+    "research/claude-conjecture-26-reduction-335.md": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134",
+    "research/claude-independent-audit-conjecture-26-reduction-335.md": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-335.json": "0acd6e5cabea14c4ed922c0bfefe666ebba8d4685370d64cec80fe540502dd4d",
+    "coordination/drafts/round-335-coordinator-hold-version.json": "d046862fa5eb1a8743515ee631435fcc77d93a85fa02c56e7b80cea25bd20a87",
+    "coordination/drafts/round-335-dispatch-authorization.json": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d",
+    "coordination/missions/round-336/k1-limit-energy-336.md": "a5031fe1d3a2eaae0620d09ad49cc2a23d7ca889ecda18a6c439a23891c0e8fe",
+    "coordination/missions/round-336/k1-limit-energy-336.brief.md": "5ed948b7a30079f616cd32264bfae6bfad5a8f1b0bce2916c737951c557002ba",
+    "coordination/missions/round-336/audit-336.brief.md": "485d0e05de3241427617fc58b91ddf96afa018f509afec79e6806aacb5826f5b",
+    "coordination/missions/round-336/audit-336.addendum.md": "49877010287521ea38a9b2070264110b9f361eceb73d77db9c7fac5dc64db91a",
+    "coordination/round-336-inflight.json": "926edf0dc79ad5b8f7a06413b505dece0b96560025fade659dc532028eeff015",
+    "coordination/shared-obligations/round-336-before.json": "f993a2059dbbf4fb98a375645745fb7e02d472c9a432c4edf71e9f2a48c2fdc4",
+    "coordination/shared-obligations/round-336-after.json": "e440bd6cd80f52edf7066cb52066cc214a2b0dec0c96b5d6d65af3f62d4c0b32",
+    "coordination/drafts/round-336-closeout-assessment.json": "f9a230d6b16844141498f63c31bde4788434c0f3094605cc9865400dc06294ed"
+  },
+  "finite_replay_sha256": {
+    "research/paley-336-k1-limit-energy-check.py": "3cac00647dbcbbf6f7d5ec02332f288a92ab473c67dec7730cfe7ebf553017ea",
+    "research/paley-336-k1-limit-energy-check.jsonl": "a54bbb3bbb5d662d5fbb1e2ff32b52a3be8619fae613cf872a2edbd3aa5abe96",
+    "coordination/drafts/round-336-replay-receipt.json": "48179744e556f66ee91178ee7d537cd13f6399752e79c8c01e51f1b9c9b1c1cc"
+  }
+}

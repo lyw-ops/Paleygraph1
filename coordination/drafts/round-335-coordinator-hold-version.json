@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 335,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-334-acceptance.json",
+      "sha256": "02d835c2f6e96dc30ce68cac06e7e19771c6a50c7edfba8d9d6504549794691e"
+    },
+    "current": {
+      "path": "research/round-335-acceptance.json",
+      "sha256": "70142d3845eee97343cda52be80ae2871ed5697f5ae37c2bde3771bd0096b6c2"
+    }
+  },
+  "changes": [
+    {
+      "id": "r335-conjecture-26-reduction",
+      "route": "Conjecture 26 reduction (Fable route selection Q1; R332 row C5)",
+      "effect": "unchanged",
+      "before": "A Fable route selection claimed that bounded spread plus the fixed-depth root statement implies Conjecture 26, leaving one open hypothesis.",
+      "after": "The reduction is confirmed at agent-proof level with sharper orbit-form statements, but it is the existing row C5 (passes 9 and 13). No row changes class; the proof plan is unchanged.",
+      "remaining": "Bounded spread (C5) with no named tool; for unbounded spread the unreviewed growing-depth draft (U2); Conjecture 26; and the other R332 open items.",
+      "evidence": [
+        {
+          "path": "research/claude-conjecture-26-reduction-335.md",
+          "sha256": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134"
+        },
+        {
+          "path": "research/claude-independent-audit-code-gain-334.md",
+          "sha256": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c"
+        },
+        {
+          "path": "research/claude-independent-audit-conjecture-26-reduction-335.md",
+          "sha256": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808"
+        },
+        {
+          "path": "research/gpt-code-gain-334.md",
+          "sha256": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "R335 was the last authorized round. The audited result records an unchanged proof plan. The hold applies again to new assignments until the user decides.",
+  "next_calls": []
+}

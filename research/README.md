@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **335** — [round-335-acceptance.json](round-335-acceptance.json).
-- Target status reported by this record: `Open. Q1 of the Fable route selection is answered at agent-proof level: the reduction 'bounded spread plus the fixed-depth root statement implies Conjecture 26' holds, but it is already on record in the quadratic-path language (passes 9 and 13; R332 row C5). No R332 row changes class or missing input; bounded spread remains the open hypothesis.`.
-- Acceptance timestamp in the record: `2026-12-08T15:56:15.444780+00:00`.
+- Round: **336** — [round-336-acceptance.json](round-336-acceptance.json).
+- Target status reported by this record: `Open. Test K1 of the Fable route selection (sup_N limsup_q E_N(q) < infinity for the cold orbit at zero floor) is neither proved nor refuted. It is reduced, given R335 Theorem A, to an exact missing step (M). K1 is field-general: if it holds it holds on squares, where the spread is unbounded, so it is a necessary condition for bounded spread and not a lever for the prime-specific step. No R332 row changes class or missing input; row C5 stays open with no named tool.`.
+- Acceptance timestamp in the record: `2026-12-08T17:45:37.991192+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,14 +16,14 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-conjecture-26-reduction-335.md](claude-conjecture-26-reduction-335.md)
-- [claude-independent-audit-code-gain-334.md](claude-independent-audit-code-gain-334.md)
 - [claude-independent-audit-conjecture-26-reduction-335.md](claude-independent-audit-conjecture-26-reduction-335.md)
-- [gpt-code-gain-334.md](gpt-code-gain-334.md)
+- [claude-independent-audit-k1-limit-energy-336.md](claude-independent-audit-k1-limit-energy-336.md)
+- [claude-k1-limit-energy-336.md](claude-k1-limit-energy-336.md)
 
 ### Priorities recorded by the research session
 
-1. Record the reduction as audited and as a restatement of row C5, with the new orbit-form statements.
-2. The authorized rounds 325 to 335 are used up; the hold applies again to new assignments.
+1. Record K1 as open, with the audited equivalent forms and the missing step (M), and as blind to the difference between primes and squares.
+2. Do not dispatch R337 on any candidate examined; report to the user. Rounds 337 to 340 remain authorized and unused.
 
 ## Acceptance record archive
 
@@ -31,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 336 | [round-336-acceptance.json](round-336-acceptance.json) |
 | 335 | [round-335-acceptance.json](round-335-acceptance.json) |
 | 334 | [round-334-acceptance.json](round-334-acceptance.json) |
 | 333 | [round-333-acceptance.json](round-333-acceptance.json) |

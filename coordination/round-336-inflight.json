@@ -1,0 +1,97 @@
+{
+ "round": 336,
+ "dispatcher": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2 coordinator)",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
+ },
+ "user_decision": {
+  "words": "Authorize the next 5 rounds; you judge.",
+  "note": "English rendering of the user's Chinese words, 2026-12-09 about 00:08 +08:00, in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, answering whether this session may dispatch R336 for test K1. Rounds 336 to 340; the choice of questions is left to the dispatcher."
+ },
+ "dispatch_status": "closed after independent audit; K1 neither proved nor refuted, reduced to the missing step (M); no route changes status",
+ "coordinator": {
+  "path": "coordination/round-335.json",
+  "sha256": "0acd6e5cabea14c4ed922c0bfefe666ebba8d4685370d64cec80fe540502dd4d"
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-336-before.json",
+  "sha256": "f993a2059dbbf4fb98a375645745fb7e02d472c9a432c4edf71e9f2a48c2fdc4"
+ },
+ "unaudited_inputs": {
+  "research/claude-fable-route-selection-2026-12-08.md": "1baf96155abc3453ca0c7e4a4683d21494b2fbbca0f7702c3b03a6e1f8c1b6bb",
+  "research/conjecture-26-conditional-theorems.md": "33b40f37ee46ffb421da985e5694ff14109af7ee2ad1b7b52bdaf9c51b0f024d",
+  "research/claude-fable-k1-deficit-reading-2026-12-08.md": "037c8175161a64d55ab50e7d39c2691b615da9033bd9a0038e86fb6ba506d25c",
+  "research/claude-fable-k1-deficit-reading-2026-12-08.py": "fc17a4e843cf81ed69636ac467a367fa26d21cf3a164d2269e958cc2890072c9",
+  "research/claude-fable-orbit-repair-reading-2026-12-09.md": "75ac50e8bd7fe9d3de0e25e669d6af03896f5e0673d1238de5a644f65fea4ebc",
+  "research/claude-fable-orbit-repair-reading-2026-12-09.py": "4442efda89425f309f58853982e5dad4b1b9f0ac8d8b11e775b769c70ef0e9d4"
+ },
+ "lanes": [
+  {
+   "call_id": "k1-limit-energy-336",
+   "session_id": "Claude subagent aed1f1e8ba2ea8b5a of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+   "session_id_kind": "Agent tool subagent id",
+   "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+   "provider_note": "Proof worker; independent Opus audit to follow.",
+   "requested_utc_epoch": 1796746882.124083,
+   "started_utc_epoch": 1796746882.124083
+  }
+ ],
+ "calls": {
+  "k1-limit-energy-336": {
+   "call_id": "k1-limit-energy-336",
+   "session_id": "Claude subagent aed1f1e8ba2ea8b5a of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+   "session_id_kind": "Agent tool subagent id",
+   "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+   "provider_note": "Proof worker; independent Opus audit to follow.",
+   "requested_utc_epoch": 1796746882.124083,
+   "started_utc_epoch": 1796746882.124083,
+   "status": "completed",
+   "mission": {
+    "path": "coordination/missions/round-336/k1-limit-energy-336.md",
+    "sha256": "a5031fe1d3a2eaae0620d09ad49cc2a23d7ca889ecda18a6c439a23891c0e8fe"
+   },
+   "brief": {
+    "path": "coordination/missions/round-336/k1-limit-energy-336.brief.md",
+    "sha256": "5ed948b7a30079f616cd32264bfae6bfad5a8f1b0bce2916c737951c557002ba"
+   },
+   "report": "research/claude-k1-limit-energy-336.md",
+   "report_sha256": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6",
+   "completion_recorded_at_utc": "2026-12-08T17:28:41.474615+00:00",
+   "evidence": {
+    "research/paley-336-k1-limit-energy-check.py": "3cac00647dbcbbf6f7d5ec02332f288a92ab473c67dec7730cfe7ebf553017ea",
+    "research/paley-336-k1-limit-energy-check.jsonl": "a54bbb3bbb5d662d5fbb1e2ff32b52a3be8619fae613cf872a2edbd3aa5abe96"
+   }
+  }
+ },
+ "inflight_formal_remaining": 0,
+ "audits": {
+  "audit-336": {
+   "report": "research/claude-independent-audit-k1-limit-energy-336.md",
+   "brief": {
+    "path": "coordination/missions/round-336/audit-336.brief.md",
+    "sha256": "485d0e05de3241427617fc58b91ddf96afa018f509afec79e6806aacb5826f5b"
+   },
+   "frozen_candidate": {
+    "path": "research/claude-k1-limit-energy-336.md",
+    "sha256": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6"
+   },
+   "status": "completed",
+   "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+   "requested_at_utc": "2026-12-08T17:28:41.474615+00:00",
+   "attempts": [],
+   "session_id": "Claude subagent a946b9810f8432842 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+   "addendum": {
+    "path": "coordination/missions/round-336/audit-336.addendum.md",
+    "sha256": "49877010287521ea38a9b2070264110b9f361eceb73d77db9c7fac5dc64db91a",
+    "note": "Sent to the running auditor: adds item 10, a route judgment for R337, and a check of the coordinator reading."
+   },
+   "report_sha256": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d",
+   "completion_recorded_at_utc": "2026-12-08T17:45:04.494108+00:00"
+  }
+ },
+ "replay_receipt": {
+  "path": "coordination/drafts/round-336-replay-receipt.json",
+  "sha256": "48179744e556f66ee91178ee7d537cd13f6399752e79c8c01e51f1b9c9b1c1cc"
+ }
+}
