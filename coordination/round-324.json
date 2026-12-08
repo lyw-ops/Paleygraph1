@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 324,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user's authorization of R324 to R326. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator under the user's authorization of R324 to R326. Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user chose to use R325 on the a = 2 spectral edge, assigned by difficulty to Fable (worker) and Opus (audit); the hold version is kept at coordination/drafts/round-324-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-323-acceptance.json",
@@ -41,7 +41,37 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The R324 review and its independent audit recommend pausing the dispersion route: both halves sit at open problems and no finite check would change the plan. R325 and R326 stay unused for the user's decision. The Codex weekly quota is at its 90 percent gate.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user chose to use the remaining authorized rounds on the a = 2 spectral edge U named by the R324 audit as a reopening condition, with work assigned by difficulty: the proof attempt to a Claude Fable subagent, the audit to a fresh Claude Opus subagent (Codex weekly quota at its 90 percent gate).",
+  "next_calls": [
+    {
+      "id": "a2-spectral-edge-325",
+      "priority": 1,
+      "change_id": "r324-dispersion-proof-route",
+      "question": "Is there a fixed c>0 such that for all large primes p = 1 mod 4 the top eigenvalue of the matrix chi(x-y)/sqrt(p), x != y, restricted to the common neighbourhood D_+ = {x in Q : chi(1-x) = +1} of 0 and 1, is at most 1-c (statement U(c)), including the all-ones direction? Prove U(c), or prove a weaker but genuine edge bound (for example lambda_2 <= 1-c, or U(c) on a positive-density subfamily of primes), or identify the precise obstruction.",
+      "why_now": "R324 reduced the structured half of the dispersion estimate to U(c) and the audit listed a proof of the a = 2 edge including the all-ones direction as a reopening condition. Kunisky proved both edge and bulk at a = 1 (arXiv:2303.16475); the question is whether his method extends to a = 2.",
+      "scope": "Proof attempt with controls first. Start from Kunisky's a = 1 proof and his a = 2 conjectures (1.8, 1.9), read at source. Moment or trace method, character sums with Weil or Katz bounds, and the rank-one J term must be handled explicitly. Predict and check ordinary prime (pass), reversed prime (bottom edge), ordinary square (must fail by the subfield outlier) and reversed square. Output: research/claude-a2-spectral-edge-325.md in English, with proofs, conditional results and finite checks kept distinct, plus at most one checker script and its saved output.",
+      "if_yes": "U(c) proved reopens the structured half of the dispersion route and gives theta(complement of G_{p,2}) <= (1-c) sqrt(p) + 1.",
+      "if_no": "A precise obstruction is recorded; the dispersion route stays paused.",
+      "if_inconclusive": "Partial results (for example a lambda_2 bound or a moment bound up to a stated degree) are recorded for audit.",
+      "inputs": [
+        {
+          "path": "research/claude-dispersion-proof-route-324.md",
+          "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+        },
+        {
+          "path": "research/claude-independent-audit-dispersion-proof-route-324.md",
+          "sha256": "bcea5eaa2cd5916fa2e9ed5a49507943c36908484d629be09c29e365fa7b02da"
+        },
+        {
+          "path": "research/paley-324-dispersion-proof-route-check.py",
+          "sha256": "8297db51b6c234b50daf157e57478cb629fdc3d67a0a412522a293a539bec646"
+        },
+        {
+          "path": "research/paley-324-dispersion-proof-route-check.jsonl",
+          "sha256": "b205cb2724c8b9d6611b527c4f4287d4eeb022c92b52a295342c61e0c4d8898a"
+        }
+      ]
+    }
+  ]
 }

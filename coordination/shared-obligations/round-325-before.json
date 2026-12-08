@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T08:06:27.817342Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R325. Scoped agent assessment.",
+  "coordinator": "coordination/round-324.json#next_calls",
+  "coordinator_sha256": "e3167dbcaa47de0e803affe216f966d11dca7137afc0012bc3a1665ffd5dd350",
+  "call_ids": [
+    "a2-spectral-edge-325"
+  ],
+  "routes": {
+    "r325/a2-spectral-edge-325": {
+      "question": "Is there a fixed c>0 such that for all large primes p = 1 mod 4 the top eigenvalue of the matrix chi(x-y)/sqrt(p), x != y, restricted to the common neighbourhood D_+ = {x in Q : chi(1-x) = +1} of 0 and 1, is at most 1-c (statement U(c)), including the all-ones direction? Prove U(c), or prove a weaker but genuine edge bound (for example lambda_2 <= 1-c, or U(c) on a positive-density subfamily of primes), or identify the precise obstruction.",
+      "scope": "Proof attempt with controls first. Start from Kunisky's a = 1 proof and his a = 2 conjectures (1.8, 1.9), read at source. Moment or trace method, character sums with Weil or Katz bounds, and the rank-one J term must be handled explicitly. Predict and check ordinary prime (pass), reversed prime (bottom edge), ordinary square (must fail by the subfield outlier) and reversed square. Output: research/claude-a2-spectral-edge-325.md in English, with proofs, conditional results and finite checks kept distinct, plus at most one checker script and its saved output.",
+      "remaining": "U or an equivalent edge bound including the all-ones direction; an order-one L2 bound on D_- failing exactly on squares; a flatness estimate; or an inverse theorem at the core size. Then the unrestricted dispersion estimate, limsup theta_+/sqrt(p) < 1, the sharp bounds; separately the credited first tail and R287 (7)."
+    }
+  },
+  "candidate_ids_by_call": {
+    "a2-spectral-edge-325": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single review call, no proof draft. R324 and its audit have reached terminal state; no other Paley research or audit call is active. The user chose on 2026-12-08 to use R325 on the a = 2 spectral edge."
+}

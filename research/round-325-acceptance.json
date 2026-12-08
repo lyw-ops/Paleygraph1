@@ -1,0 +1,59 @@
+{
+  "round": 325,
+  "previous": "research/round-324-acceptance.json",
+  "previous_sha256": "83fbfcd85fba4e5d130fd409d35364bdbea17f20194601cf7e89b2ad03985f9f",
+  "accepted_at_utc": "2026-12-08T08:45:46.849385+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator of the a = 2 spectral-edge campaign, rounds 325 to 335), based on an independent audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent (Codex weekly quota at its gate). Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. U(c) is not proved. R325 proves that the all-ones direction never creates an outlier, so U(c) is equivalent to the centred edge bound and to a uniform quantitative Chebotarev-type statement for the Fourier minor with rows (nonsquares and 0) and columns D_+; it proves the strict inequality at every prime and a conditional-free bound limsup lambda_1 <= 0.9330 given Kunisky Conjecture 1.9 at a = 2; trace methods with field-general term bounds cannot prove U.",
+  "proof_scope": [
+    "Theorem A (audited): for every unit f supported on D_+, <f,Tf> <= 1 - (3/2)|sum f|^2/q; the same for -T on D_-.",
+    "Theorem B (audited): mu <= lambda_0 <= lambda_1 <= 1 - (1-mu)/(1+4a), a = (8/3)q/(q-5), 1+4a -> 35/3. Hence U(c) for some c is equivalent to the centred edge bound; Kunisky's Conjecture 1.9 at a = 2 implies U(c) for every c < 3(1-sqrt(3)/2)/35 = 0.01148 (corrects R324 audit section 3.1 item 2). Corollary B2 sign slip corrected to lambda_0 <= 1 - c_0 - 1/r.",
+    "Theorem D and Proposition D1 (audited): lambda_max(M_p) < 1 at every prime p = 1 mod 4 by Tao's uncertainty principle (|supp f| + |supp f^| >= p+1); sigma^2 <= 1 - lambda_1 <= 2 sigma^2 with sigma the least singular value of the Fourier minor (rows nonsquares and 0, columns D_+). On squares the statement fails; correct witness f = 1_{L_1^perp} - 1_{L_2^perp} (audit).",
+    "Identity (1.1) (audited): on q = r^2, S 1_H = r 1_H - 1 for H the subfield.",
+    "Theorem C (audited as proved, resting on Weil II and the SL_2 monodromy of the Legendre family): (lambda_1 - e)(lambda_1 - mu) <= m^2 with |e| <= 4/r, m^2 <= 1/16 + 2/r; with Kunisky Conjecture 1.9 at a = 2 this gives limsup lambda_1 <= (sqrt(3)/2+1)/2 = 0.9330.",
+    "Free fact (audit): exact cliques inside D_+ have Rayleigh quotient at most about 0.707 at primes by Hanson-Petridis."
+  ],
+  "finite_evidence_scope": [
+    "Binary64 and exact-integer readings, 78 rows, replayed byte for byte: ordinary primes from 4001 to 256021 have lambda_1 between 0.8635 and 0.8753 with lambda_1 - mu <= 0.0009; reversed primes no outlier; ordinary squares r = 11 to 307 fail with lambda_1 0.9514 to 0.9983 surviving centring; reversed squares no outlier. Audit controls: odd prime powers 5^3 and 13^3 have no outlier (0.810, 0.857); W = 4A^2 - 2p exactly on all 1124 primes below 20000."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Proposition E (audited as a method barrier, not a theorem about U): a trace proof needs degree k >= log|D|/log 4; on squares tr M^{2k} >= 1 - 6k/r while every necklace sum obeys the same Weil-Deligne-Katz bounds, so no field-general term-by-term bound can prove U. The subfield contribution is cut out by Frobenius, not by bounded-degree degeneracy.",
+    "Kunisky's a = 1 edge upper bound is the trivial compression (interlacing) bound and is not a template for a = 2.",
+    "Next campaign lemma (audit recommendation): the robust near-clique bound RNC, strictly weaker than U. Stop rule: if R326 neither proves RNC nor finds a mechanism tolerating exceptions, stop the U campaign.",
+    "Still open: U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record Theorems A to D, Theorem C and the Chebotarev reformulation of U(c).",
+    "Next: R326 on the robust near-clique bound (RNC), with the audit's stop rule."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-a2-spectral-edge-325.md",
+    "session": "Claude Opus 5.5 subagent a46e12c8067c01e5d of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Theorems A, B, D, D1, identity (1.1) and Theorem C confirmed with minor corrections; Proposition E confirmed as a method barrier; campaign judgment: RNC as the R326 lemma with a stop rule."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/claude-independent-audit-a2-spectral-edge-325.md": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1",
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-independent-audit-dispersion-proof-route-324.md": "bcea5eaa2cd5916fa2e9ed5a49507943c36908484d629be09c29e365fa7b02da"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-324.json": "e3167dbcaa47de0e803affe216f966d11dca7137afc0012bc3a1665ffd5dd350",
+    "coordination/drafts/round-324-coordinator-hold-version.json": "461e1fa03e1e27c988219ffca2571630e34517c3940794709504030d38a680de",
+    "coordination/drafts/round-325-dispatch-authorization.json": "915b147e967699f8e09a64e8c97f66c3902caa5ab2302c91d6ea5febd2fec81b",
+    "coordination/missions/round-325/a2-spectral-edge-325.md": "8fdcfebf0b516834d0c2333b4140babcf1477a1549665fe661c6ab7cda631292",
+    "coordination/missions/round-325/a2-spectral-edge-325.brief.md": "00e1dd9ba0b2ee2998f50ef6f5ec0618173391a1ecaa11655d3363c9aad46aa0",
+    "coordination/missions/round-325/audit-325.brief.md": "30723d8ade33c17c6314c66a76a5c4cf0d2d1de5b375d52f61c0d559837e9b28",
+    "coordination/round-325-inflight.json": "1911ed8a234cce0375ed967675126b13652d7c71a73456a9d1bbc991560e4949",
+    "coordination/shared-obligations/round-325-before.json": "5c867cd2c531bfd62e528c2260e99917f481a481814d9695c99c42bbdb12909f",
+    "coordination/shared-obligations/round-325-after.json": "fec9994de6bdfe5e05b19005581c74786a1141b80c7e3256baf4dd81032c5403",
+    "coordination/drafts/round-325-closeout-assessment.json": "34926225377bab1e3651c32c30aa6917e037d04f8dae82ec490c278eef090a19"
+  },
+  "finite_replay_sha256": {
+    "research/paley-325-a2-spectral-edge-check.py": "fb072dbc8aecc517581ca72dea2b3ec2d99df92905651c8c0b03265ec15cdbe2",
+    "research/paley-325-a2-spectral-edge-check.jsonl": "f520a83db3ec01277d027da2ea9a345681e3009ea804e907f68f2272dce9786d",
+    "coordination/drafts/round-325-replay-receipt.json": "ebf1c3539ce04b002d82b9dab016050dc4ab295714cf7d271c249fe25b4d7c37"
+  }
+}

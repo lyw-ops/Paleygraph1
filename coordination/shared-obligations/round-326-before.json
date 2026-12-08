@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T08:46:19.669000Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R326. Scoped agent assessment.",
+  "coordinator": "coordination/round-325.json#next_calls",
+  "coordinator_sha256": "955dc63eeff8dde2a318603d8db10f2c31f5358e36f1956006336c2674b8bc5d",
+  "call_ids": [
+    "robust-near-clique-326"
+  ],
+  "routes": {
+    "r326/robust-near-clique-326": {
+      "question": "Are there eps_0, c_0 > 0 such that for all large primes p = 1 mod 4, every set A in F_p with at most eps_0 |A|^2 ordered pairs (a,b), a != b, with a-b a nonsquare satisfies |A| <= (1-c_0) sqrt(p)? Prove it, or find a mechanism (or an obstruction) for Stepanov-type or Hanson-Petridis-type arguments with a positive proportion of exceptional pairs.",
+      "scope": "Proof attempt with controls first: ordinary prime and reversed prime predicted to pass, ordinary and reversed square to fail through the subfield and its nonsquare dilates, odd prime powers predicted to pass. Partial results allowed: RNC with eps_0 depending on p (for example eps_0 = p^{-delta}), RNC for A of special shape, or a weighted version. Output: research/claude-robust-near-clique-326.md in English, plus at most one checker script and saved output.",
+      "remaining": "U(c); next lemma the robust near-clique bound RNC (strictly weaker than U), with the audit's stop rule; then the dispersion estimate and limsup theta_+/sqrt(p) < 1."
+    }
+  },
+  "candidate_ids_by_call": {
+    "robust-near-clique-326": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single review call, no proof draft. R325 and its audit have reached terminal state; no other Paley research or audit call is active. Campaign round authorized by the user on 2026-12-08 (rounds 325 to 335)."
+}

@@ -1,0 +1,79 @@
+{
+  "round": 325,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "915b147e967699f8e09a64e8c97f66c3902caa5ab2302c91d6ea5febd2fec81b"
+  },
+  "user_decision": {
+    "words": "OK. Assign it by difficulty to Fable or Opus first.",
+    "note": "English rendering of the user's Chinese reply, 2026-12-08, choosing to use R325 on the a = 2 spectral edge, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
+  },
+  "dispatch_status": "closed after independent audit",
+  "coordinator": {
+    "path": "coordination/round-324.json",
+    "sha256": "e3167dbcaa47de0e803affe216f966d11dca7137afc0012bc3a1665ffd5dd350"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-325-before.json",
+    "sha256": "5c867cd2c531bfd62e528c2260e99917f481a481814d9695c99c42bbdb12909f"
+  },
+  "lanes": [
+    {
+      "call_id": "a2-spectral-edge-325",
+      "session_id": "Claude subagent af9d1e894b6cba727 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Assigned to Fable by difficulty at the user's instruction of 2026-12-08 (Fable weekly 4 percent used); the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796717221.1205828,
+      "started_utc_epoch": 1796717221.1205828
+    }
+  ],
+  "calls": {
+    "a2-spectral-edge-325": {
+      "call_id": "a2-spectral-edge-325",
+      "session_id": "Claude subagent af9d1e894b6cba727 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Assigned to Fable by difficulty at the user's instruction of 2026-12-08 (Fable weekly 4 percent used); the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796717221.1205828,
+      "started_utc_epoch": 1796717221.1205828,
+      "status": "completed",
+      "report": "research/claude-a2-spectral-edge-325.md",
+      "mission": {
+        "path": "coordination/missions/round-325/a2-spectral-edge-325.md",
+        "sha256": "8fdcfebf0b516834d0c2333b4140babcf1477a1549665fe661c6ab7cda631292"
+      },
+      "brief": {
+        "path": "coordination/missions/round-325/a2-spectral-edge-325.brief.md",
+        "sha256": "00e1dd9ba0b2ee2998f50ef6f5ec0618173391a1ecaa11655d3363c9aad46aa0"
+      },
+      "report_sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+      "evidence": {
+        "research/paley-325-a2-spectral-edge-check.py": "fb072dbc8aecc517581ca72dea2b3ec2d99df92905651c8c0b03265ec15cdbe2",
+        "research/paley-325-a2-spectral-edge-check.jsonl": "f520a83db3ec01277d027da2ea9a345681e3009ea804e907f68f2272dce9786d"
+      },
+      "completion_recorded_at_utc": "2026-12-08T08:29:11.367053+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-325": {
+      "report": "research/claude-independent-audit-a2-spectral-edge-325.md",
+      "brief": {
+        "path": "coordination/missions/round-325/audit-325.brief.md",
+        "sha256": "30723d8ade33c17c6314c66a76a5c4cf0d2d1de5b375d52f61c0d559837e9b28"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-a2-spectral-edge-325.md",
+        "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+      },
+      "status": "completed",
+      "session_id": "Claude subagent a46e12c8067c01e5d of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), campaign audit role",
+      "requested_at_utc": "2026-12-08T08:33:39.453644+00:00",
+      "report_sha256": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1",
+      "completion_recorded_at_utc": "2026-12-08T08:45:46.685719+00:00"
+    }
+  }
+}

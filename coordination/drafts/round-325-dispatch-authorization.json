@@ -1,0 +1,29 @@
+{
+  "status": "hold",
+  "scope": "New research and audit assignments. Receiving, recording and closing out in-flight calls is not blocked.",
+  "user_words": "Pause once this round has finished.",
+  "user_words_note": "English rendering. The user wrote in Chinese; the original words are in the source session.",
+  "said_at": "2026-12-05T13:57+08:00",
+  "source": "Codex goal session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5, read from its rollout",
+  "recorded_by": "Claude Fable 5.2 review session, 2026-12-05 17:28 CST, after the user approved making the pause a tool-checked switch",
+  "in_flight_when_recorded": "R310 audit-prime-jacobi-exterior-interface, started 17:19 CST by coordinator generation 51 before this file existed. The user has not lifted the pause; whether R310 runs to completion is the user's call.",
+  "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
+  "authorization": {
+    "rounds": [
+      324,
+      325,
+      326
+    ],
+    "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator), Paley checkout",
+    "user_words": "Authorize R324-R326",
+    "user_words_note": "The user's own words (English), answering the coordinator's question whether to authorize a GPT route review on proving the unrestricted dispersion estimate, after the R323 closeout.",
+    "said_at": "2026-12-08 afternoon, +08:00",
+    "source": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, Paley checkout, answer in the next-step box after R323",
+    "scope": "Research and audit assignments of rounds 324 to 326, dispatched by the named session only. The hold stays in force for every other session, including the registered Codex coordinator, and for any round after 326.",
+    "working_rules": "Dispatch follows coordination/drafts/round-296-convergence-rules.md (user-confirmed 2026-12-04): one decidable question per round, at most one open proof draft, square-order controls before a proof draft, independent audit before the next draft. Route selection is delegated to GPT. When the Codex weekly quota reaches the 90 percent gate, GPT work stops and the coordinator records that; audits may be done by a fresh Claude subagent, recorded as a substitution.",
+    "previous_authorization": {
+      "path": "coordination/drafts/round-323-dispatch-authorization.json",
+      "sha256": "228f2e596ce0d8631276becfafa01281dffcac42d52f9d62243501ec5c04096b"
+    }
+  }
+}

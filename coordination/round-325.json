@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "round": 325,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-324-acceptance.json",
+      "sha256": "83fbfcd85fba4e5d130fd409d35364bdbea17f20194601cf7e89b2ad03985f9f"
+    },
+    "current": {
+      "path": "research/round-325-acceptance.json",
+      "sha256": "b393eec97f309ccede714171e72950c9dadffc062770df3cc82e082fb4652b7b"
+    }
+  },
+  "changes": [
+    {
+      "id": "r325-a2-spectral-edge",
+      "route": "Campaign: a = 2 spectral edge U(c)",
+      "effect": "evidence_only",
+      "before": "R324 reduced the structured half of the dispersion estimate to U(c), an open spectral-edge bound on the common neighbourhood D_+ of 0 and 1.",
+      "after": "R325 (audited) proves that the all-ones direction never creates an outlier, so U(c) is equivalent to the centred edge bound and to a uniform quantitative Chebotarev statement for the Fourier minor (nonsquares and 0) x D_+; proves lambda < 1 at every prime; proves Theorem C; and shows trace methods with field-general term bounds cannot prove U.",
+      "remaining": "U(c); next lemma the robust near-clique bound RNC (strictly weaker than U), with the audit's stop rule; then the dispersion estimate and limsup theta_+/sqrt(p) < 1.",
+      "evidence": [
+        {
+          "path": "research/claude-a2-spectral-edge-325.md",
+          "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+        },
+        {
+          "path": "research/claude-dispersion-proof-route-324.md",
+          "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+        },
+        {
+          "path": "research/claude-independent-audit-a2-spectral-edge-325.md",
+          "sha256": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1"
+        },
+        {
+          "path": "research/claude-independent-audit-dispersion-proof-route-324.md",
+          "sha256": "bcea5eaa2cd5916fa2e9ed5a49507943c36908484d629be09c29e365fa7b02da"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "Campaign round as authorized. The R325 audit recommends the robust near-clique bound RNC as the R326 lemma, with a stop rule: if R326 neither proves RNC nor finds a mechanism tolerating exceptions, the U campaign stops and the route returns to the user.",
+  "next_calls": [
+    {
+      "id": "robust-near-clique-326",
+      "priority": 1,
+      "change_id": "r325-a2-spectral-edge",
+      "question": "Are there eps_0, c_0 > 0 such that for all large primes p = 1 mod 4, every set A in F_p with at most eps_0 |A|^2 ordered pairs (a,b), a != b, with a-b a nonsquare satisfies |A| <= (1-c_0) sqrt(p)? Prove it, or find a mechanism (or an obstruction) for Stepanov-type or Hanson-Petridis-type arguments with a positive proportion of exceptional pairs.",
+      "why_now": "The R325 audit identified RNC as the strongest statement strictly weaker than U(c) that still fails on squares, and the one place where a prime-specific tool (Stepanov's method, Hanson-Petridis) is known to act; exact cliques are already handled.",
+      "scope": "Proof attempt with controls first: ordinary prime and reversed prime predicted to pass, ordinary and reversed square to fail through the subfield and its nonsquare dilates, odd prime powers predicted to pass. Partial results allowed: RNC with eps_0 depending on p (for example eps_0 = p^{-delta}), RNC for A of special shape, or a weighted version. Output: research/claude-robust-near-clique-326.md in English, plus at most one checker script and saved output.",
+      "if_yes": "RNC proved is a new robust clique bound below sqrt(p) for Paley graphs and a step toward U(c).",
+      "if_no": "Per the R325 audit stop rule, the U campaign stops and the route returns to the user.",
+      "if_inconclusive": "A partial result with a mechanism tolerating exceptions continues the campaign; otherwise the stop rule applies.",
+      "inputs": [
+        {
+          "path": "research/claude-a2-spectral-edge-325.md",
+          "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+        },
+        {
+          "path": "research/claude-independent-audit-a2-spectral-edge-325.md",
+          "sha256": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1"
+        },
+        {
+          "path": "research/paley-325-a2-spectral-edge-check.py",
+          "sha256": "fb072dbc8aecc517581ca72dea2b3ec2d99df92905651c8c0b03265ec15cdbe2"
+        }
+      ]
+    }
+  ]
+}

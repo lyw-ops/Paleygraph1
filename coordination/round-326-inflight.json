@@ -1,0 +1,54 @@
+{
+  "round": 326,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "9c0aa2f4d58032b329d5c0004446956bea32dd10ef571b74a1b5e0d472da6f0a"
+  },
+  "user_decision": {
+    "words": "OK, authorize R326 to R335 for this campaign.",
+    "note": "English rendering of the user's Chinese words, 2026-12-08, Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
+  },
+  "dispatch_status": "running",
+  "coordinator": {
+    "path": "coordination/round-325.json",
+    "sha256": "955dc63eeff8dde2a318603d8db10f2c31f5358e36f1956006336c2674b8bc5d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-326-before.json",
+    "sha256": "fcd267453ebe48fb1c4c0951e7c4a38a157b3a5ade2e1de7f0665ad799636187"
+  },
+  "lanes": [
+    {
+      "call_id": "robust-near-clique-326",
+      "session_id": "Claude subagent aa9fd9e36783612a6 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Campaign worker role, assigned by difficulty; the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796719630.2924511,
+      "started_utc_epoch": 1796719630.292452
+    }
+  ],
+  "calls": {
+    "robust-near-clique-326": {
+      "call_id": "robust-near-clique-326",
+      "session_id": "Claude subagent aa9fd9e36783612a6 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Campaign worker role, assigned by difficulty; the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796719630.2924511,
+      "started_utc_epoch": 1796719630.292452,
+      "status": "running",
+      "report": "research/claude-robust-near-clique-326.md",
+      "mission": {
+        "path": "coordination/missions/round-326/robust-near-clique-326.md",
+        "sha256": "cb59a0d119fac9c17f7d24de256d095cb71bb8b58fba1e61c1287fa951bf7f73"
+      },
+      "brief": {
+        "path": "coordination/missions/round-326/robust-near-clique-326.brief.md",
+        "sha256": "ecf94097e058025c7b22caf97663bdd2bb31053ad891cee25195c5bbcc955cd7"
+      }
+    }
+  },
+  "inflight_formal_remaining": 1
+}

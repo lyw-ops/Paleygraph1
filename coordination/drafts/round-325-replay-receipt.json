@@ -1,0 +1,22 @@
+{
+  "round": 325,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R325 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T08:33:39.453644+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-325-a2-spectral-edge-check.py",
+  "script": {
+    "path": "research/paley-325-a2-spectral-edge-check.py",
+    "sha256": "fb072dbc8aecc517581ca72dea2b3ec2d99df92905651c8c0b03265ec15cdbe2"
+  },
+  "saved_output": {
+    "path": "research/paley-325-a2-spectral-edge-check.jsonl",
+    "sha256": "f520a83db3ec01277d027da2ea9a345681e3009ea804e907f68f2272dce9786d"
+  },
+  "replay_output_sha256": "f520a83db3ec01277d027da2ea9a345681e3009ea804e907f68f2272dce9786d",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Binary64 and exact-integer replay of the 78 saved rows. Reproducibility only; not an interval certificate and not a check of the proofs."
+}
