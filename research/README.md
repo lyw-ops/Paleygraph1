@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **325** — [round-325-acceptance.json](round-325-acceptance.json).
-- Target status reported by this record: `Open. U(c) is not proved. R325 proves that the all-ones direction never creates an outlier, so U(c) is equivalent to the centred edge bound and to a uniform quantitative Chebotarev-type statement for the Fourier minor with rows (nonsquares and 0) and columns D_+; it proves the strict inequality at every prime and a conditional-free bound limsup lambda_1 <= 0.9330 given Kunisky Conjecture 1.9 at a = 2; trace methods with field-general term bounds cannot prove U.`.
-- Acceptance timestamp in the record: `2026-12-08T08:45:46.849385+00:00`.
+- Round: **326** — [round-326-acceptance.json](round-326-acceptance.json).
+- Target status reported by this record: `Open. The robust near-clique bound RNC is neither proved nor refuted. No Stepanov or Hanson-Petridis mechanism tolerating a positive proportion of exceptional pairs was found; the R325 audit's stop rule for the U(c) campaign is met.`.
+- Acceptance timestamp in the record: `2026-12-08T09:27:56.567502+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,14 +16,14 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
-- [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
 - [claude-independent-audit-a2-spectral-edge-325.md](claude-independent-audit-a2-spectral-edge-325.md)
-- [claude-independent-audit-dispersion-proof-route-324.md](claude-independent-audit-dispersion-proof-route-324.md)
+- [claude-independent-audit-robust-near-clique-326.md](claude-independent-audit-robust-near-clique-326.md)
+- [claude-robust-near-clique-326.md](claude-robust-near-clique-326.md)
 
 ### Priorities recorded by the research session
 
-1. Record Theorems A to D, Theorem C and the Chebotarev reformulation of U(c).
-2. Next: R326 on the robust near-clique bound (RNC), with the audit's stop rule.
+1. Record the R326 partial results and the audit's corrections.
+2. Stop the U(c) campaign per the R325 stop rule; rounds 327 to 335 stay unused for the user's decision.
 
 ## Acceptance record archive
 
@@ -31,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 326 | [round-326-acceptance.json](round-326-acceptance.json) |
 | 325 | [round-325-acceptance.json](round-325-acceptance.json) |
 | 324 | [round-324-acceptance.json](round-324-acceptance.json) |
 | 323 | [round-323-acceptance.json](round-323-acceptance.json) |

@@ -27,4 +27,4 @@ Why this target: R324 (audited) showed that U(c) implies the unrestricted disper
 ## Progress log
 
 - R325 (closed, audited): all-ones direction harmless (Theorem B); U(c) equivalent to a uniform quantitative Chebotarev statement for (nonsquares and 0) x D_+ (Theorem D, Proposition D1); Theorem C proved; trace methods with field-general term bounds cannot prove U (Proposition E), so queue items 2, 3 and 5 are retired as stated.
-- R326: robust near-clique bound RNC (strictly weaker than U, fails on squares), worker Fable. Stop rule from the R325 audit: if R326 neither proves RNC nor finds a mechanism tolerating exceptions, the campaign stops and returns to the user.
+- R326 (closed, audited): RNC not proved. Exceptions are tolerated only at the trivial exponent, for additively structured sets (Theorem S) and below energy (3-delta) n^2 (Proposition A). The stop rule is met: **the campaign stopped after R326**. Rounds 327 to 335 are unused.

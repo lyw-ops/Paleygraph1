@@ -9,7 +9,7 @@
     "words": "OK, authorize R326 to R335 for this campaign.",
     "note": "English rendering of the user's Chinese words, 2026-12-08, Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411."
   },
-  "dispatch_status": "running",
+  "dispatch_status": "closed after independent audit; campaign stop rule met",
   "coordinator": {
     "path": "coordination/round-325.json",
     "sha256": "955dc63eeff8dde2a318603d8db10f2c31f5358e36f1956006336c2674b8bc5d"
@@ -38,7 +38,7 @@
       "provider_note": "Campaign worker role, assigned by difficulty; the Codex weekly quota is at its 90 percent gate.",
       "requested_utc_epoch": 1796719630.2924511,
       "started_utc_epoch": 1796719630.292452,
-      "status": "running",
+      "status": "completed",
       "report": "research/claude-robust-near-clique-326.md",
       "mission": {
         "path": "coordination/missions/round-326/robust-near-clique-326.md",
@@ -47,8 +47,34 @@
       "brief": {
         "path": "coordination/missions/round-326/robust-near-clique-326.brief.md",
         "sha256": "ecf94097e058025c7b22caf97663bdd2bb31053ad891cee25195c5bbcc955cd7"
-      }
+      },
+      "report_sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+      "evidence": {
+        "research/paley-326-robust-near-clique-check.py": "2201c4618bd4120b23a5618191f7a9db0558d204d89d7d5e8f983730d4028b25",
+        "research/paley-326-robust-near-clique-check.jsonl": "4c88f726b3e307700ba9851e52ea35d3c012dfe99ec49408956a6f9efe42eded"
+      },
+      "completion_recorded_at_utc": "2026-12-08T09:11:06.261496+00:00",
+      "completion_note": "The worker was interrupted when the coordinator process restarted (about 17:05 +08:00) and was resumed from its saved transcript with SendMessage."
     }
   },
-  "inflight_formal_remaining": 1
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-326": {
+      "report": "research/claude-independent-audit-robust-near-clique-326.md",
+      "brief": {
+        "path": "coordination/missions/round-326/audit-326.brief.md",
+        "sha256": "dcfbd8c5d1637d9a31c8efcc6cab5f31c489df8e8896220b55483091b5be1414"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-robust-near-clique-326.md",
+        "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+      },
+      "status": "completed",
+      "session_id": "Claude subagent a3b1322056cd7816b of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), campaign audit role",
+      "requested_at_utc": "2026-12-08T09:11:25.296245+00:00",
+      "report_sha256": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8",
+      "completion_recorded_at_utc": "2026-12-08T09:27:56.474284+00:00"
+    }
+  }
 }

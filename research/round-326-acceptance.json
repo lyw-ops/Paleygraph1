@@ -1,0 +1,55 @@
+{
+  "round": 326,
+  "previous": "research/round-325-acceptance.json",
+  "previous_sha256": "b393eec97f309ccede714171e72950c9dadffc062770df3cc82e082fb4652b7b",
+  "accepted_at_utc": "2026-12-08T09:27:56.567502+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator of the a = 2 spectral-edge campaign, rounds 325 to 335), based on an independent audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent (Codex weekly quota at its gate). Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The robust near-clique bound RNC is neither proved nor refuted. No Stepanov or Hanson-Petridis mechanism tolerating a positive proportion of exceptional pairs was found; the R325 audit's stop rule for the U(c) campaign is met.",
+  "proof_scope": [
+    "Theorem 1, corrected as Theorem 1' in the audit: with E bad ordered pairs, n <= K_p + E/2 and n^2/(n+E) <= K_p, K_p = (1+sqrt(2p-1))/2; RNC holds with eps_0 = delta/sqrt(p) for every delta < 2 - sqrt(2) (the audit supplies the averaging step the worker omitted). Trivial exponent 1/2; not a scalable mechanism.",
+    "Proposition 2 (audited, scope narrowed to Hanson-Petridis applied to subsets of A): a perfect-matching bad graph makes it vacuous up to n about sqrt(2p). Lemmas 3 to 5 (audited): the span lemma uses primality exactly through N <= p and fails on F_r in F_{r^2}, where the Hanson-Petridis auxiliary polynomial vanishes identically; the ansatz tolerates no exception; forced vanishing costs full multiplicity per bad pair.",
+    "Theorem S (audited; Chang 2008 Theorem 6 read in the author's preprint, plus Balog-Szemeredi-Gowers): RNC is equivalent to RNC for sets of additive energy below |A|^3/K (eps_0 strictly below eps_K).",
+    "Proposition A (audit, every field): RNC holds for sets with E_+ <= (3-delta) n^2. The open window is (3-delta) n^2 < E_+ < n^3/K, with random-like sets at its lower edge."
+  ],
+  "finite_evidence_scope": [
+    "37 checker rows replayed byte for byte (exact ranks over F_p for the forced-vanishing scheme at p = 197, 401; greedy near-cliques at eps = 0.05, heuristic lower bounds only; the square subfield has 0 bad pairs). Audit annealing search (scratchpad, script in the audit appendix): with energy capped below the subfield's, squares r = 11 to 19 look like primes, best bad-pair fraction 0.12 to 0.17."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Stop rule met: Theorem S tolerates exceptions only for additively structured sets; the low-energy window, where Chang calls the sqrt(p) case open, is untouched. The U(c) campaign stops after R326.",
+    "Minimal open instance M1: bad graph a perfect matching (for example a subgroup whose only defect is u = -1); only n <= sqrt(p) + 3 is known.",
+    "Optional, not recommended by the audit: Lemma W (push Proposition A past energy 3 n^2 over every field); it would not prove RNC.",
+    "Still open: RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the R326 partial results and the audit's corrections.",
+    "Stop the U(c) campaign per the R325 stop rule; rounds 327 to 335 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-robust-near-clique-326.md",
+    "session": "Claude Opus 5.5 subagent a3b1322056cd7816b of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Theorem 1 corrected; Proposition 2 and Lemmas 3 to 5 confirmed; Theorem S confirmed at source; checker replayed; worker's low-energy suggestion tested finitely; stop rule judged met."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+    "research/claude-independent-audit-robust-near-clique-326.md": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8",
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/claude-independent-audit-a2-spectral-edge-325.md": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-325.json": "955dc63eeff8dde2a318603d8db10f2c31f5358e36f1956006336c2674b8bc5d",
+    "coordination/missions/round-326/robust-near-clique-326.md": "cb59a0d119fac9c17f7d24de256d095cb71bb8b58fba1e61c1287fa951bf7f73",
+    "coordination/missions/round-326/robust-near-clique-326.brief.md": "ecf94097e058025c7b22caf97663bdd2bb31053ad891cee25195c5bbcc955cd7",
+    "coordination/missions/round-326/audit-326.brief.md": "dcfbd8c5d1637d9a31c8efcc6cab5f31c489df8e8896220b55483091b5be1414",
+    "coordination/round-326-inflight.json": "82b60dede37ec593bc54e7a2fdcb013431368f845b7f6fff4fe3cf95987c8e04",
+    "coordination/shared-obligations/round-326-before.json": "fcd267453ebe48fb1c4c0951e7c4a38a157b3a5ade2e1de7f0665ad799636187",
+    "coordination/shared-obligations/round-326-after.json": "ea7d55bf7a0555aa77c012b166f22d6e37a6d75572a1bad53c03c6eafce58af0",
+    "coordination/drafts/round-326-closeout-assessment.json": "9f66fd9a92ec7fc42092b387fdb680e41cc68852b1dc87b8138ae5bf7136c59e"
+  },
+  "finite_replay_sha256": {
+    "research/paley-326-robust-near-clique-check.py": "2201c4618bd4120b23a5618191f7a9db0558d204d89d7d5e8f983730d4028b25",
+    "research/paley-326-robust-near-clique-check.jsonl": "4c88f726b3e307700ba9851e52ea35d3c012dfe99ec49408956a6f9efe42eded",
+    "coordination/drafts/round-326-replay-receipt.json": "56fa8a2688ec6adbad025c707d22320501adfea314ca5c6816cea74e785e2c32"
+  }
+}

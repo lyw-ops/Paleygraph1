@@ -1,0 +1,13 @@
+You are the independent auditor for round R326 of the Paley project in /Users/lyuyuwei/Paley (a = 2 spectral-edge campaign). You did not write the candidate. You are a fresh Claude Opus subagent in the campaign's audit role (Codex weekly quota at its gate). Say so.
+
+Read AGENTS.md, docs/WORKFLOW.md, the mission coordination/missions/round-326/robust-near-clique-326.md and brief coordination/missions/round-326/robust-near-clique-326.brief.md, the campaign plan coordination/roadmaps/a2-spectral-edge-campaign.md, research/claude-independent-audit-a2-spectral-edge-325.md (section 6: RNC and the stop rule), and the frozen candidate research/claude-robust-near-clique-326.md with its checker research/paley-326-robust-near-clique-check.py and saved output research/paley-326-robust-near-clique-check.jsonl. You may run the checker (about 5 seconds) and your own scripts in /private/tmp/claude-501/s/847047562944/scratchpad/ with /Users/lyuyuwei/Paley/.venv/bin/python -I. You may use web search and fetch; download PDFs only into a new empty scratchpad directory and never execute them.
+
+Verdict (confirmed / corrected / refuted, with reasons) on:
+1. Theorem 1 (cleaning with Hanson-Petridis as a black box) and the constant 2 - sqrt(2).
+2. Proposition 2 (black-box limit with a perfect matching) and Lemmas 3, 4, 5 (span lemma and where primality enters; failure on F_r in F_{r^2}).
+3. Theorem S: check Chang's 2008 theorem at source (the statement used, its hypotheses including the size range p^{0.49}, and the constants), and the Balog-Szemeredi-Gowers step. Is "RNC is equivalent to RNC for sets of additive energy below |A|^3/K" proved?
+4. The finite computations and controls; replay the checker and report.
+5. The worker's suggestion: the square obstruction lies on the structured side of Theorem S, so the low-energy half might hold over every field. Assess it and, if useful, run a small search in F_{r^2} (r = 11, 13, 17, 19) for low-energy near-cliques of size near r, as a finite test only.
+6. Campaign judgment under the R325 audit's stop rule ("if R326 neither proves RNC nor finds a mechanism tolerating exceptions, stop the U campaign"): is the stop condition met? If Theorem S counts as a mechanism tolerating exceptions, name one decidable R327 lemma with full quantifiers and predicted controls, and explain why it is not a restatement; otherwise recommend stopping and say what is left on record.
+
+Write only research/claude-independent-audit-robust-near-clique-326.md. English only, with no Chinese characters or fullwidth punctuation. Do not edit any other file, do not commit. Keep proofs, conditional results and finite checks distinct. Save the report before returning, then return a short summary.

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 326,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-325-acceptance.json",
+      "sha256": "b393eec97f309ccede714171e72950c9dadffc062770df3cc82e082fb4652b7b"
+    },
+    "current": {
+      "path": "research/round-326-acceptance.json",
+      "sha256": "f9c33d3e3444d79f0e675fdfe08a442a1e851b72fcb23603943314813c3e108e"
+    }
+  },
+  "changes": [
+    {
+      "id": "r326-robust-near-clique",
+      "route": "Campaign: a = 2 spectral edge U(c), robust near-clique lemma",
+      "effect": "evidence_only",
+      "before": "R325 reformulated U(c) as a quantitative Chebotarev statement and named RNC, strictly weaker than U, as the next lemma with a stop rule.",
+      "after": "RNC is not proved. Exceptions are tolerated only at the trivial exponent (eps_0 of order 1/sqrt(p)), for additively structured sets (Theorem S, via Chang) and below energy (3-delta) n^2 (Proposition A); the low-energy window is untouched and Hanson-Petridis-type ansatzes tolerate no exception. The stop rule is met.",
+      "remaining": "RNC in the window (3-delta) n^2 < E_+ < n^3/K, minimal instance M1 (perfect-matching bad graph); U(c); the dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7).",
+      "evidence": [
+        {
+          "path": "research/claude-a2-spectral-edge-325.md",
+          "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+        },
+        {
+          "path": "research/claude-independent-audit-a2-spectral-edge-325.md",
+          "sha256": "7d1e33eda7c66e0df3aecfdc08e43388437885b3f2c4f238696a20e82c0c2bc1"
+        },
+        {
+          "path": "research/claude-independent-audit-robust-near-clique-326.md",
+          "sha256": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8"
+        },
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The R325 audit's stop rule for the U(c) campaign is met (R326 audit). The campaign stops; rounds 327 to 335 stay authorized but unused, and the route returns to the user.",
+  "next_calls": []
+}

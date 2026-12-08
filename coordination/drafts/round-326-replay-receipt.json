@@ -1,0 +1,22 @@
+{
+  "round": 326,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R326 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T09:11:25.296245+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-326-robust-near-clique-check.py",
+  "script": {
+    "path": "research/paley-326-robust-near-clique-check.py",
+    "sha256": "2201c4618bd4120b23a5618191f7a9db0558d204d89d7d5e8f983730d4028b25"
+  },
+  "saved_output": {
+    "path": "research/paley-326-robust-near-clique-check.jsonl",
+    "sha256": "4c88f726b3e307700ba9851e52ea35d3c012dfe99ec49408956a6f9efe42eded"
+  },
+  "replay_output_sha256": "4c88f726b3e307700ba9851e52ea35d3c012dfe99ec49408956a6f9efe42eded",
+  "result": "byte-identical to the saved output",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Exact and heuristic replay of the 37 saved rows. Reproducibility only; not a check of the proofs."
+}
