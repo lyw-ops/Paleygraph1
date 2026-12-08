@@ -572,3 +572,161 @@ main .katex-display {
     align-self: center;
   }
 }
+
+
+/* Side results: a classical book page. Scoped to the page that carries
+   the .paley-classic-intro block. */
+main article:has(.paley-classic-intro) {
+  counter-reset: classic-section classic-result;
+}
+
+main article:has(.paley-classic-intro) :is(p, li, td, th) {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  font-optical-sizing: auto;
+}
+
+main article:has(.paley-classic-intro) h1 {
+  text-align: center;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+main .paley-classic-intro {
+  max-width: 36em;
+  margin: 1.2rem auto 0.5rem;
+  text-align: center;
+  color: var(--paley-muted);
+}
+
+main .paley-classic-intro p {
+  font-style: italic;
+  text-align: center;
+}
+
+main .paley-classic-intro p em {
+  font-style: normal;
+}
+
+main article:has(.paley-classic-intro) h2 {
+  counter-increment: classic-section;
+  margin-top: 3rem;
+  margin-bottom: 1.2rem;
+  border-top: 0;
+  padding-top: 0;
+  text-align: center;
+  font-size: 1.15rem;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+  font-weight: 500;
+}
+
+main article:has(.paley-classic-intro) h2::before {
+  content: "\00a7\2009" counter(classic-section) ".\2002";
+  letter-spacing: 0;
+}
+
+main article:has(.paley-classic-intro) h2::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  margin: 0.55rem auto 0;
+  border-top: 1px solid var(--paley-rule);
+}
+
+main .classic-result {
+  counter-increment: classic-result;
+  margin: 0 0 1.35rem;
+}
+
+main .classic-result > p {
+  margin: 0;
+  hyphens: auto;
+}
+
+main .classic-result > p:first-child {
+  font-style: italic;
+}
+
+main .classic-label {
+  font-style: normal;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.04em;
+}
+
+main .classic-label::after {
+  content: "\2002" counter(classic-result);
+}
+
+main .classic-title {
+  font-style: normal;
+}
+
+main .classic-meta {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--paley-muted);
+  font-size: 0.82em;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
+main .classic-meta a {
+  font-variant-caps: small-caps;
+}
+
+main .classic-runin {
+  font-variant-caps: small-caps;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+main article:has(.paley-classic-intro) p:has(> .classic-runin) {
+  hyphens: auto;
+}
+
+/* Justify only where the measure is wide enough to avoid rivers. */
+@media (min-width: 72rem) {
+  main article:has(.paley-classic-intro) :is(.classic-result > p:first-child, p:has(> .classic-runin)) {
+    text-align: justify;
+  }
+}
+
+main article:has(.paley-classic-intro) p code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 0.92em;
+}
+
+/* Booktabs-style table. */
+main article:has(.paley-classic-intro) table {
+  border-collapse: collapse;
+  border-top: 1.5px solid var(--paley-ink);
+  border-bottom: 1.5px solid var(--paley-ink);
+}
+
+main article:has(.paley-classic-intro) table :is(tr, th, td) {
+  border: 0;
+  background: transparent;
+}
+
+main article:has(.paley-classic-intro) table td {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+
+main article:has(.paley-classic-intro) table td a {
+  font-weight: 400;
+}
+
+main article:has(.paley-classic-intro) table th {
+  border-bottom: 0.75px solid var(--paley-ink);
+  font-weight: 500;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  color: var(--paley-ink);
+  text-transform: none;
+}
