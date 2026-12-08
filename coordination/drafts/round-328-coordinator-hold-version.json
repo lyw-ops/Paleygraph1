@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "round": 328,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-327-acceptance.json",
+      "sha256": "eb270e91a66976caa6370de12dca83eaec83c67855c7fa0b10b6ed50b020b4fa"
+    },
+    "current": {
+      "path": "research/round-328-acceptance.json",
+      "sha256": "54c7abfa5d6704b2816b3fd1349726f99ae297aea30ecbefea61b896cf029277"
+    }
+  },
+  "changes": [
+    {
+      "id": "r328-route-select",
+      "route": "Route selection after the U(c) campaign stopped (both open lines L1 and L2)",
+      "effect": "evidence_only",
+      "before": "After R327 the U(c) campaign had stopped; L1 had been paused since R321 for lack of a prime-specific input; the user asked Claude Fable to choose the next route because the GPT quota is exhausted.",
+      "after": "No candidate on either line passes the convergence-rule filters; selector and auditor both recommend the pause. New audited items: Proposition P (field-general, vacuous on near-extremal laws); X1 and X2 from R20, conditional, with X2 settling the subgroup case of M1 qualitatively and superseding the round-326 subgroup example.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate (both halves); limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Optional record work, not a research round: check Katz's bound via Xi, Xi Theorem 1.1 and Mit'kin's bound at source to make X2 unconditional on R20's citations.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-matching-near-clique-327.md",
+          "sha256": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58"
+        },
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/claude-matching-near-clique-327.md",
+          "sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+        },
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/parallel-rectangle-20.md",
+          "sha256": "5a2bab72af7de9f1b9abdae5091172ce1375f93e6a3a7480633ea142a612d333"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The R328 route selection and its independent audit agree that no decidable question on either line passes the filters. The pause is kept; rounds 329 to 335 stay authorized but unused, and the route returns to the user.",
+  "next_calls": []
+}

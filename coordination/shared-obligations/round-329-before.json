@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T11:18:50.483886Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R329. Scoped agent assessment.",
+  "coordinator": "coordination/round-328.json#next_calls",
+  "coordinator_sha256": "b8071409797ec443e619bfd7f367dbf7b95a7217e31aefa37a915ad37dbb3647",
+  "call_ids": [
+    "gpt-route-review-329"
+  ],
+  "routes": {
+    "r329/gpt-route-review-329": {
+      "question": "Is the R328 pause verdict right, or is there one decidable next question on either open line (L1, the delayed credited first tail and R287 (7); L2, the static Fourier LP route through the unrestricted strip dispersion estimate) that passes the convergence-rule filters and that the Claude selector and auditor missed or wrongly rejected? Confirm the pause, or rank at most two candidates.",
+      "scope": "Review only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with the R328 report and audit, the R327 audit judgment, the convergence rules and the checkpoints R315 to R328 inlined in the prompt (the model cannot read the repository). Filters as in R328. Output: research/gpt-route-review-329.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate (both halves); limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Optional record work, not a research round: check Katz's bound via Xi, Xi Theorem 1.1 and Mit'kin's bound at source to make X2 unconditional on R20's citations."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-route-review-329": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single review call (GPT Astra via the OpenAI API). R328 and its audit have reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user asked on 2026-12-08 evening for a GPT Astra review of the R328 verdict."
+}

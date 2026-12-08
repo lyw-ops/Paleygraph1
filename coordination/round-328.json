@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 328,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user asked for a GPT Astra review of the R328 verdict through the OpenAI API (\"We have an API now ... let its Astra review it first?\", English rendering; original in this session); the hold version is kept at coordination/drafts/round-328-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-327-acceptance.json",
@@ -45,7 +45,33 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The R328 route selection and its independent audit agree that no decidable question on either line passes the filters. The pause is kept; rounds 329 to 335 stay authorized but unused, and the route returns to the user.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The R328 pause verdict was reached by Claude agents only (Fable selector, Opus auditor) while the GPT quota was exhausted. The user now has OpenAI API access and asked GPT Astra to review the verdict first, within the authorized rounds 329 to 335. R329 is a review, not a proof round; the pause stands unless the review names a candidate that an independent audit then confirms.",
+  "next_calls": [
+    {
+      "id": "gpt-route-review-329",
+      "priority": 1,
+      "change_id": "r328-route-select",
+      "question": "Is the R328 pause verdict right, or is there one decidable next question on either open line (L1, the delayed credited first tail and R287 (7); L2, the static Fourier LP route through the unrestricted strip dispersion estimate) that passes the convergence-rule filters and that the Claude selector and auditor missed or wrongly rejected? Confirm the pause, or rank at most two candidates.",
+      "why_now": "Route choice is normally delegated to GPT. R328 was decided by Claude agents only because the GPT quota was exhausted; the user now has OpenAI API access and asked for a GPT review before anything else.",
+      "scope": "Review only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with the R328 report and audit, the R327 audit judgment, the convergence rules and the checkpoints R315 to R328 inlined in the prompt (the model cannot read the repository). Filters as in R328. Output: research/gpt-route-review-329.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "if_yes": "A named candidate goes to an independent audit; only if the audit agrees does it become the R330 assignment.",
+      "if_no": "The pause is confirmed by GPT as well; rounds 330 to 335 stay unused for the user's decision.",
+      "if_inconclusive": "The partial view is recorded for the user's decision.",
+      "inputs": [
+        {
+          "path": "research/claude-route-select-328.md",
+          "sha256": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032"
+        },
+        {
+          "path": "research/claude-independent-audit-route-select-328.md",
+          "sha256": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+        },
+        {
+          "path": "research/claude-independent-audit-matching-near-clique-327.md",
+          "sha256": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58"
+        }
+      ]
+    }
+  ]
 }

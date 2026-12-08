@@ -1,0 +1,48 @@
+{
+  "round": 329,
+  "previous": "research/round-328-acceptance.json",
+  "previous_sha256": "54c7abfa5d6704b2816b3fd1349726f99ae297aea30ecbefea61b896cf029277",
+  "accepted_at_utc": "2026-12-08T11:22:17.701163+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335). Reviewer: OpenAI gpt-6.2-astra, one API call at the user's request. No separate audit: the review confirms an audited pause and opens no round. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. GPT Astra independently confirms the R328 pause: no question to rank on L1 (credited first tail, R287 (7)) or L2 (static-LP dispersion route). The pause now rests on three reviews (Claude Fable selector, Claude Opus auditor, GPT Astra).",
+  "proof_scope": [
+    "No new proof. GPT agrees that Proposition P is proved and that X1 and X2 are conditional on R20 (1) and R20 (7), and that the round-326 subgroup example is superseded only to that conditional extent.",
+    "Unaudited GPT observation (conditional on the arcsine discrepancy input reported in the R20 audit): a strip-mixing construction mu = (1 - n^{-1/3}) nu + n^{-1/3} sigma shows the strip constraint does not force a dichotomy between bounded density (n max mu_j <= L) and small effective support (N_eff <= K sqrt(p)); so capped dispersion plus the structured half cannot exhaust the strip on size grounds alone. It constructs no low-dispersion law."
+  ],
+  "finite_evidence_scope": [
+    "None new. GPT did not replay the LPs or read the cited theorems at source."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Every R328 rejection confirmed, with reasons sharpened: L1-a is not a literal restatement but lacks an estimate for the priced product sum f_i f_{i+h} that survives clipping; UNV's quantifiers require defeating all admissible (m,D), and there is no demonstrated square discriminator; Lemma W does not meet the high-energy end; the multiplicative-ratio-energy route gives no anchor for arbitrary near-cliques; L2-d fails on the p = 32009 minimizer (0.604 - (1/2) sqrt(9.37 - 7.40) < 0); L2-e is uninformative either way.",
+    "The auditor's three extra candidates rejected: bounded-density dispersion leaves unbounded-density laws; X1 and Proposition A are necessary conditions in the same direction; anchored translates do not control coincidences for general matchings.",
+    "Record qualifications (GPT section 4): the L1 numerical emptiness does not refute an eventual statement; Kunisky's sharp conjecture is sufficient for, not equivalent to, the non-sharp centred gap; U(c) implies RNC with no return route; the reversed-square rule of the L1 first gate is not a universal orientation rule for L2.",
+    "Still open: M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record GPT's confirmation of the pause and its qualifications to the R328 record.",
+    "Keep the pause; rounds 330 to 335 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/gpt-route-review-329.md",
+    "session": "OpenAI gpt-6.2-astra, single Responses API call (store=false)",
+    "scope": "Independent GPT review of the R328 verdict: every rejection checked, one further candidate tested and refuted, record qualifications listed. Not separately audited."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-route-review-329.md": "cd416a0d8ca481916fa498e5d3db4411ab0e66aef105b3d25b8697f721479d07",
+    "research/claude-route-select-328.md": "f88c6175268c4e27cfb0ad31d976adebde15fc456be66c52d06d7355a1e39032",
+    "research/claude-independent-audit-route-select-328.md": "1f0d4e4941ab0598d7abc42c00d95811bd6bfe7765861920f2ad803614cfdf53"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-328.json": "b8071409797ec443e619bfd7f367dbf7b95a7217e31aefa37a915ad37dbb3647",
+    "coordination/drafts/round-328-coordinator-hold-version.json": "1ad059bdac53f346276d4fff1dfea8d3f7d3acc4f41ac58f3b2ca6c73a11dd6a",
+    "coordination/missions/round-329/gpt-route-review-329.md": "f35b90616db4d381f62ed4ef5f1f02c4a8e2f2eff6c235981f739402c7e8eda3",
+    "coordination/missions/round-329/gpt-route-review-329.brief.md": "6a62c705f916b2bb0403f00f3fc915c839915051d8ff87e9700627b95b5db5e7",
+    "coordination/round-329-inflight.json": "a50ecb70c36053a67c36de2f8d06c3f4e45c28c4b2bc88751579805c3abd9b8c",
+    "coordination/shared-obligations/round-329-before.json": "71b27f1f75554802472d2872d8faa913f77cb57a495bc49bd68b3a1b953aa53f",
+    "coordination/shared-obligations/round-329-after.json": "26d4bd0825ba2ccac639309798f8a94cc0a62f247388e5995265989887e8edbb",
+    "coordination/drafts/round-329-closeout-assessment.json": "88d3026199a3cfbba9fbe32f164af3ee17ddb6ad32e8fa5076503788c0fc0708",
+    "coordination/drafts/round-329-gpt-raw-output.md": "081ce65cd1c18569474fedb10c94e2d7fd96878a3d69eb90cf970a2f003ef6be"
+  }
+}

@@ -6,25 +6,23 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **328** — [round-328-acceptance.json](round-328-acceptance.json).
-- Target status reported by this record: `Open. Route-selection review: no candidate on either open line (L1, the delayed credited first tail and R287 (7); L2, the static Fourier LP route through the unrestricted strip dispersion estimate) passes the convergence-rule filters. Selector and auditor both recommend keeping the pause.`.
-- Acceptance timestamp in the record: `2026-12-08T11:17:06.723865+00:00`.
+- Round: **329** — [round-329-acceptance.json](round-329-acceptance.json).
+- Target status reported by this record: `Open. GPT Astra independently confirms the R328 pause: no question to rank on L1 (credited first tail, R287 (7)) or L2 (static-LP dispersion route). The pause now rests on three reviews (Claude Fable selector, Claude Opus auditor, GPT Astra).`.
+- Acceptance timestamp in the record: `2026-12-08T11:22:17.701163+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [claude-independent-audit-matching-near-clique-327.md](claude-independent-audit-matching-near-clique-327.md)
 - [claude-independent-audit-route-select-328.md](claude-independent-audit-route-select-328.md)
-- [claude-matching-near-clique-327.md](claude-matching-near-clique-327.md)
 - [claude-route-select-328.md](claude-route-select-328.md)
-- [parallel-rectangle-20.md](parallel-rectangle-20.md)
+- [gpt-route-review-329.md](gpt-route-review-329.md)
 
 ### Priorities recorded by the research session
 
-1. Record that no route passes the filters, Proposition P as audited and vacuous on near-extremal laws, and X1, X2 as conditional diagnostics with the record correction to the round-326 subgroup example.
-2. Keep the pause; rounds 329 to 335 stay unused for the user's decision.
+1. Record GPT's confirmation of the pause and its qualifications to the R328 record.
+2. Keep the pause; rounds 330 to 335 stay unused for the user's decision.
 
 ## Acceptance record archive
 
@@ -32,6 +30,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 329 | [round-329-acceptance.json](round-329-acceptance.json) |
 | 328 | [round-328-acceptance.json](round-328-acceptance.json) |
 | 327 | [round-327-acceptance.json](round-327-acceptance.json) |
 | 326 | [round-326-acceptance.json](round-326-acceptance.json) |
