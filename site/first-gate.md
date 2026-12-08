@@ -230,16 +230,17 @@ Run the Paley iteration from zero twice, with the same marked coordinate. The co
 
 More precisely, put $n=(p-1)/2$, $T=\lceil n^{1/3}\rceil$, $a=\lfloor\sqrt T\rfloor$ and $b=4T$. The warm orbit $y$ uses weights $w_0=1$ and $w_i=1/(nT)$ for $i\ne0$. With coordinatewise squares and roots, set
 $$
-\phi_w(y)=\sqrt{y^2+4w},\qquad
-y_{t+1}=\tfrac12(y_t+K\phi_w(y_t)),\qquad
+\begin{gathered}
+\phi_w(y)=\sqrt{y^2+4w},\\
+y_{t+1}=\tfrac12(y_t+K\phi_w(y_t)),\\
 A_{+,t}=\tfrac12(\phi_w(y_t)+y_t).
+\end{gathered}
 $$
 Here $K$ is the genuine centered, real symmetric Paley convolution of the Fourier formulation, with $K^2=I-J$ for the constant projection $J$. Let $Q_+=(I-J+K)/2$, and let $\bar A_+$ be the average over $a\le t<b$. Define $R_+=\sqrt n\,(J+Q_+)\bar A_+$. The unresolved bound is
 $$
 \sum_i(-R_+(i)-\eta)_+^2=o(\sqrt n)
-\quad\text{for every fixed }\eta>0,
 $$
-through primes $p\equiv1\pmod4$. The credited endpoint form is equivalent by a transfer with an error smaller than the target norm scale. {span .paley-sources}`[R220 independent audit, sections A and E](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
+for every fixed $\eta>0$, through primes $p\equiv1\pmod4$. The credited endpoint form is equivalent by a transfer with an error smaller than the target norm scale. {span .paley-sources}`[R220 independent audit, sections A and E](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)`
 
 (credited-endpoint-proof)=
 ### Credited endpoint equivalence
