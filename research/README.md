@@ -6,25 +6,24 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **330** — [round-330-acceptance.json](round-330-acceptance.json).
-- Target status reported by this record: `Open. GPT's proposed route (restrict a maximum independent set of the ambient Paley strong square to Q^2) is refuted at primes, and the audit finds it is a sub-case of the R203 to R206 code route. The pause stands.`.
-- Acceptance timestamp in the record: `2026-12-08T11:40:57.199421+00:00`.
+- Round: **331** — [round-331-acceptance.json](round-331-acceptance.json).
+- Target status reported by this record: `Open. Five GPT routes; all key deductions confirmed by the audit, none passes the convergence-rule filters as one decidable question with a useful payoff. GPT and the audit both recommend keeping the proof pause.`.
+- Acceptance timestamp in the record: `2026-12-08T12:08:39.444241+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [claude-independent-audit-five-routes-331.md](claude-independent-audit-five-routes-331.md)
 - [claude-independent-audit-new-route-330.md](claude-independent-audit-new-route-330.md)
-- [claude-independent-audit-route-select-328.md](claude-independent-audit-route-select-328.md)
-- [claude-route-select-328.md](claude-route-select-328.md)
+- [gpt-five-routes-331.md](gpt-five-routes-331.md)
 - [gpt-new-route-330.md](gpt-new-route-330.md)
-- [gpt-route-review-329.md](gpt-route-review-329.md)
 
 ### Priorities recorded by the research session
 
-1. Record the classification of maximum ambient codes at primes, the finite maxima, and that the route is a sub-case of R203 to R206.
-2. At the user's request, R331 asks GPT Astra for five candidate routes at once, with the full ledger inlined.
+1. Record the route 1 diagnostic, the three proved negatives and the capped form of the M1 question.
+2. At the user's request, R332 is a full-ledger route status audit.
 
 ## Acceptance record archive
 
@@ -32,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 331 | [round-331-acceptance.json](round-331-acceptance.json) |
 | 330 | [round-330-acceptance.json](round-330-acceptance.json) |
 | 329 | [round-329-acceptance.json](round-329-acceptance.json) |
 | 328 | [round-328-acceptance.json](round-328-acceptance.json) |

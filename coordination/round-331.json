@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "round": 331,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-330-acceptance.json",
+      "sha256": "ab159ac3197479605770ecee13bb94d4f66bbc10c8f2e698d59e526845d138c1"
+    },
+    "current": {
+      "path": "research/round-331-acceptance.json",
+      "sha256": "4e075f5b60d658a36d042e01ed6beabffafe30d5026662ffee9bc7169ed807b6"
+    }
+  },
+  "changes": [
+    {
+      "id": "r331-gpt-five-routes",
+      "route": "Five GPT route proposals with the full ledger",
+      "effect": "evidence_only",
+      "before": "R328 to R330 found no passing candidate; the R330 proposal was a sub-case of R203 to R206.",
+      "after": "Five routes, all key deductions confirmed: one diagnostic restricted bound (progression compression), three proved negatives (unique ambient optimizer, smaller-field homomorphisms, stabilizer packings), and a capped strengthening of M1 not decidable in one round. None passes the filters.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Also: no systematic classification exists of which recorded routes are refuted, method-barred, or merely paused.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-five-routes-331.md",
+          "sha256": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80"
+        },
+        {
+          "path": "research/claude-independent-audit-new-route-330.md",
+          "sha256": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6"
+        },
+        {
+          "path": "research/gpt-five-routes-331.md",
+          "sha256": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768"
+        },
+        {
+          "path": "research/gpt-new-route-330.md",
+          "sha256": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95"
+        }
+      ]
+    }
+  ],
+  "decision": "continue",
+  "decision_reason": "At the user's request (\"Do the audit after R331.\", English rendering, 2026-12-08 about 19:55 +08:00, original in this session), R332 classifies every route on the ledger as refuted, method-barred, or open and paused, with evidence, so that later proposals can be filtered against it. It is a record audit, not a proof round.",
+  "next_calls": [
+    {
+      "id": "route-status-audit-332",
+      "priority": 1,
+      "change_id": "r331-gpt-five-routes",
+      "question": "For every route recorded in the research ledger and its linked notes, is it (A) refuted (a counterexample, or a proved cap on what it can give), (B) barred for a stated method class by a proved barrier, or (C) open and paused for lack of a method or input, and what is the evidence (round, file, result) and, for (C), the missing input?",
+      "why_now": "R328 to R331 confirmed the pause but judged only whether a next decidable step exists, not whether routes are dead. The user asked whether the old routes can be confirmed dead and requested a full-ledger audit after R331.",
+      "scope": "Record audit; no new proofs beyond checking that a cited barrier says what the record claims. Worker: Claude Fable reading the ledger, checkpoints, acceptance records and linked notes; output research/claude-route-status-audit-332.md, a table of routes with class, evidence and missing input, plus a short list of the proved barriers that filter future proposals. An independent Opus audit spot-checks the classification.",
+      "if_yes": "The table becomes the filter for future route proposals.",
+      "if_no": "Where the record does not settle a route's status, it is listed as unclassified with the reason.",
+      "if_inconclusive": "The partial table is recorded with its unclassified rows.",
+      "inputs": [
+        {
+          "path": "research/gpt-five-routes-331.md",
+          "sha256": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768"
+        },
+        {
+          "path": "research/claude-independent-audit-five-routes-331.md",
+          "sha256": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80"
+        },
+        {
+          "path": "research/claude-independent-audit-new-route-330.md",
+          "sha256": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6"
+        }
+      ]
+    }
+  ]
+}

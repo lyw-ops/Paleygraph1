@@ -1,0 +1,55 @@
+{
+  "round": 331,
+  "previous": "research/round-330-acceptance.json",
+  "previous_sha256": "ab159ac3197479605770ecee13bb94d4f66bbc10c8f2e698d59e526845d138c1",
+  "accepted_at_utc": "2026-12-08T12:08:39.444241+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent audit. Proposer: OpenAI gpt-6.2-astra, one API call with web search and the full ledger, at the user's request; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Five GPT routes; all key deductions confirmed by the audit, none passes the convergence-rule filters as one decidable question with a useful payoff. GPT and the audit both recommend keeping the proof pause.",
+  "proof_scope": [
+    "Route 1 (audited proof, Burgess (1.2) read at source): for every additive progression I of length up to p^{3/4-eps}, the compression of chi(x-y)/sqrt p to I has norm O(p^{-1/168} log p) at length p^{2/3}; hence every A with |A| of order sqrt p and o(p) bad pairs, M1 sets included, has o(sqrt p) points in each progression of length p^{2/3}. Fails on both square controls through the subfield line. A diagnostic: it excludes concentrated near-cliques only.",
+    "Route 2 (audited proof): the ambient Paley theta optimizer is unique at every prime p = 1 mod 4 (prime support theorem); its local readout (sqrt p + 1)/2 returns exactly the recorded Hoffman benchmark (R198, R200). Proved negative.",
+    "Route 3 (audited proof; the Burgess bound for conductor ps recalled, not read): no affine reduction of integer representatives is a homomorphism from H_p into P_s for primes s in [p/3, 2p/3]. Proved negative for this encoding family.",
+    "Route 4 (audited proof, Gross Lemma 9 and Theorem 6 read at source): for every graph, odd-prime stabilizer projective packings never exceed the independence number. Proved negative; no prime-specific step.",
+    "Route 5 (audited): sum over nonsquare u of C_A(u) = 2B(m(m-1)-B); the capped inequality would imply M1 with c_0 = 0.01; Di Benedetto-Solymosi-White gives only order p against the needed p^{3/2}. The question is strictly stronger than M1 and not decidable in one round; the collision count and the direction-theorem limitation were already in R326 section 6, only the cap is new."
+  ],
+  "finite_evidence_scope": [
+    "Audit checker replayed byte for byte (71 rows): route 2 nullity 1 at p = 5, 13, 17 and nullities 2 and 3 at q = 9, 25; route 3: no homomorphism among all tested maps at 101, 401, 121, 361; route 4 exact one-qutrit check; route 5 capped statistic fails at p = 101 (consistent with R327 M(101) = 10) and holds on every tested set at 401 and 1009, smallest values 4.76 m^3 and 4.41 m^3 against 2 m^3 (heuristic search, upper bounds on the minimum)."
+  ],
+  "failed_paths_and_open_bounds": [
+    "No R331 route passes the filters; routes 2, 3 and 4 are retired as proved negatives; route 1 is a diagnostic; route 5 is a sharper form of an open question.",
+    "Still open: M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the route 1 diagnostic, the three proved negatives and the capped form of the M1 question.",
+    "At the user's request, R332 is a full-ledger route status audit."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-five-routes-331.md",
+    "session": "Claude Opus 5.5 subagent a86e0ab0a660c9c5b of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "All five key deductions checked; sources read where reachable; novelty against the repository; exact finite checks; no route passes."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-five-routes-331.md": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768",
+    "research/claude-independent-audit-five-routes-331.md": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80",
+    "research/gpt-new-route-330.md": "91efac020040cdfd2d672bab7309ae3c8544985c3fd285d8f407355f162fbe95",
+    "research/claude-independent-audit-new-route-330.md": "29255852601cfa910edb7fd696746f075a2f967360d06b8ce75f483f8812e4c6"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-330.json": "e4b88e351241d2f20d5f04a73344344ceba374124d4b2f13fb590277b939fb71",
+    "coordination/missions/round-331/gpt-five-routes-331.md": "937ed6524894362414343bac6576981a5007c7b77549054718ed7dfd8772ffba",
+    "coordination/missions/round-331/gpt-five-routes-331.brief.md": "66457ac4d5ac8786a60e34520f25e6db81e29b951dd965039dbd55a56e533012",
+    "coordination/missions/round-331/audit-331.brief.md": "10ffc7e5f0627eccd860ed914eb375da9b69034407bcc3bc675523b6bba6f24f",
+    "coordination/round-331-inflight.json": "5f0fd60a0d817b08a1e0e052a37c6b8496dc73341e62772ccc0c406383b66adc",
+    "coordination/shared-obligations/round-331-before.json": "66c34616c7a7c075208ee8f27940d4ec2f1872bc6118ec78a690fd89e98307d1",
+    "coordination/shared-obligations/round-331-after.json": "b084b6c1ee1420529f2f67f459d1c4a3fb3cfeaa81e393eb1947fd77cbb92804",
+    "coordination/drafts/round-331-closeout-assessment.json": "c50a1cb47d560c5b56500e0cf9bcc7fcf938f763ef4ec9b66129780e7a18ab46",
+    "coordination/drafts/round-331-gpt-raw-output.md": "c0d9d32b60995c875d94bf757144992efc8efaf8823871e609ba20fbccb9c165"
+  },
+  "finite_replay_sha256": {
+    "research/paley-331-five-routes-check.py": "e8cd43005892baf77bb6a44bade131367f32ca3a681a85f4b56cf12310ed2b23",
+    "research/paley-331-five-routes-check.jsonl": "08b4643078a790a85f26df4a8d4e9b231a6dc6ea8ea3da1706aef2c2d6df829d",
+    "coordination/drafts/round-331-replay-receipt.json": "c407e0a92d7f2183f3f470979a42372a35454e64b7fa687fc7624924ba1376f4"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T11:41:44.610759Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R331. Scoped agent assessment.",
+  "coordinator": "coordination/round-330.json#next_calls",
+  "coordinator_sha256": "e4b88e351241d2f20d5f04a73344344ceba374124d4b2f13fb590277b939fb71",
+  "call_ids": [
+    "gpt-five-routes-331"
+  ],
+  "routes": {
+    "r331/gpt-five-routes-331": {
+      "question": "Propose five mutually distinct candidate routes toward theta_+/sqrt(n) -> 1 for the Paley local graph, or toward a recorded milestone (limsup theta_+/sqrt(p) < 1, or a fixed fraction of R287 (7)), none a restatement of an open obligation or a retired route on the full ledger; for each give the first decidable question with full quantifiers, four-control predictions, the named prime-specific step, payoff and refutation meaning, and a filter table; rank them.",
+      "scope": "Proposal only; no proof draft. Single-shot GPT Astra call through the OpenAI Responses API with hosted web search, max_output_tokens 64000, a 600 s timeout, and the full research ledger plus the recent route records inlined. Output: research/gpt-five-routes-331.md, the model's answer saved verbatim by the coordinator with a provenance header.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the unrestricted code-gain question of R203 to R206."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-five-routes-331": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single five-route proposal call (GPT Astra via the OpenAI API). R330 and its audit have reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user asked on 2026-12-08 evening for five routes at once."
+}

@@ -1,0 +1,22 @@
+{
+  "round": 331,
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, R331 coordinator. Not part of the independent audit.",
+  "recorded_at_utc": "2026-12-08T12:08:07.860331+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/paley-331-five-routes-check.py | cmp - research/paley-331-five-routes-check.jsonl",
+  "script": {
+    "path": "research/paley-331-five-routes-check.py",
+    "sha256": "e8cd43005892baf77bb6a44bade131367f32ca3a681a85f4b56cf12310ed2b23"
+  },
+  "saved_output": {
+    "path": "research/paley-331-five-routes-check.jsonl",
+    "sha256": "08b4643078a790a85f26df4a8d4e9b231a6dc6ea8ea3da1706aef2c2d6df829d"
+  },
+  "replay_output_sha256": "08b4643078a790a85f26df4a8d4e9b231a6dc6ea8ea3da1706aef2c2d6df829d",
+  "result": "byte-identical to the saved output (cmp)",
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.11",
+    "numpy": "2.3.5"
+  },
+  "scope": "Exact replay of the 71 saved rows (exact checks and floating-point diagnostics as labelled in the audit). Reproducibility only; not a check of the proofs."
+}
