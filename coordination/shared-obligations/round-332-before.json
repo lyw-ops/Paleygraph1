@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-08T12:09:05.296643Z",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator for R332. Scoped agent assessment.",
+  "coordinator": "coordination/round-331.json#next_calls",
+  "coordinator_sha256": "adf8f431488cf8e4cf3319501cf6d0aca7e604e036661dcb12567e444f5ac836",
+  "call_ids": [
+    "route-status-audit-332"
+  ],
+  "routes": {
+    "r332/route-status-audit-332": {
+      "question": "For every route recorded in the research ledger and its linked notes, is it (A) refuted (a counterexample, or a proved cap on what it can give), (B) barred for a stated method class by a proved barrier, or (C) open and paused for lack of a method or input, and what is the evidence (round, file, result) and, for (C), the missing input?",
+      "scope": "Record audit; no new proofs beyond checking that a cited barrier says what the record claims. Worker: Claude Fable reading the ledger, checkpoints, acceptance records and linked notes; output research/claude-route-status-audit-332.md, a table of routes with class, evidence and missing input, plus a short list of the proved barriers that filter future proposals. An independent Opus audit spot-checks the classification.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7). Also: no systematic classification exists of which recorded routes are refuted, method-barred, or merely paused."
+    }
+  },
+  "candidate_ids_by_call": {
+    "route-status-audit-332": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single record-audit call. R331 and its audit have reached terminal state; no other Paley research or audit call is active. Round authorized by the user (rounds 325 to 335); the user asked on 2026-12-08 evening for a full-ledger route status audit after R331."
+}

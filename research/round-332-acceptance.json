@@ -1,0 +1,49 @@
+{
+  "round": 332,
+  "previous": "research/round-331-acceptance.json",
+  "previous_sha256": "4e075f5b60d658a36d042e01ed6beabffafe30d5026662ffee9bc7169ed807b6",
+  "accepted_at_utc": "2026-12-08T12:27:29.285728+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (dispatcher of the authorized rounds 325 to 335), based on an independent spot-check audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Record audit: of 46 distinct routes on the ledger, after the audit's corrections, 12 are refuted or capped (all specific constructions, restricted certificate families or over-strong sufficient statements), 5 are barred only for the method they used, 28 are open and paused for lack of a prime-specific input or by a hold, and 1 is unclassified (27 and 2 if U2 stays unclassified). The old routes cannot be confirmed dead as a whole.",
+  "proof_scope": [
+    "No new proof. The route table in research/claude-route-status-audit-332.md, with the corrections in research/claude-independent-audit-route-status-332.md, is adopted as the filter for future route proposals."
+  ],
+  "finite_evidence_scope": [
+    "None new."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Audit corrections to apply when using the table: A1 scope includes R68 growing degree o(p^{1/6}) and absorbs the degree-eight Chebyshev basis with the opposite-point feature (pass 23 cap); A5 cites R200 as context, not a cap; A11 rests on one agent check; B1's barrier depends on the fixed-depth draft accepted at R197 after agent review only, and the fixed-depth statement is not open; C19 and filter 8 must cite the audited R220 Walsh-comparison result, not the unreviewed spatial-cutoff roadmap note; C16 must include the R202 partial cap (sparse free modifications capped at 1/8); U1 is C (R218 on hold); U2 may be C (unreviewed draft); U3 narrows to the mixed and absolute-value libraries, whose cap is conditional; filter 7 needs the recalled-Burgess caveat; filter 12's p/192 bound is from an outside public entry not reproduced here.",
+    "Coordinator wording corrected: the field-general square-order obstruction applies to the upper half and the full limit only (non-squareness, not primality, is what the control shows is needed); the 1/sqrt 2 cap is in units of sqrt n, equals the Hoffman benchmark, and covers more than three columns.",
+    "Record correction to R328: the claim that every upper-bound route passes through L1 or L2 overlooks the open code-gain route (R203 to R206); for free completion (R201 to R217) it holds only in part.",
+    "Stale records found (not repaired here): ledger entries missing for R181 to R219 and R296 to R302; the route table frozen at 2026-11-18; about 128 unlabeled paragraphs below the R220 entry; no failed-paths field in acceptance records R28 to R88; R20 has no acceptance record although R322 and R328 rest on it; the R329 negative is unaudited.",
+    "Near-available inputs (source checks or reviews, not proof rounds): an R20 source check and acceptance record (would make the subgroup case of M1 unconditional); a review of the growing-depth marked-window draft on which R30, R38, R44, R140 to R150 and R153 are conditional; an asymptotic evaluation of the mixed and absolute-value witness libraries; a source check of the Burgess conductor bound behind R331 route 3.",
+    "Still open: M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain and free-completion fixed-gain routes."
+  ],
+  "main_ranked_closeout": [
+    "Adopt the corrected route table as the filter for future proposals.",
+    "Keep the proof pause; rounds 333 to 335 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-route-status-332.md",
+    "session": "Claude Opus 5.5 subagent ac75465f2bc344bfa of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "All A and B rows and 18 C rows checked against the record; U rows settled where possible; scope corrections, filters, near-available inputs and stale-record claims checked."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/claude-independent-audit-route-status-332.md": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa",
+    "research/gpt-five-routes-331.md": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768",
+    "research/claude-independent-audit-five-routes-331.md": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-331.json": "adf8f431488cf8e4cf3319501cf6d0aca7e604e036661dcb12567e444f5ac836",
+    "coordination/missions/round-332/route-status-audit-332.md": "d8e5976e2b12adc9c9eedc99b9d8da77ff1995ea1ce8fa53561fbf7ffcfca030",
+    "coordination/missions/round-332/route-status-audit-332.brief.md": "1c0e82e4d6c12bcbae1ecbb78c965b50ea8fefb6b216aafaebd8d565a8038da0",
+    "coordination/missions/round-332/audit-332.brief.md": "6f24b6922473e1083bb8af776673a14b3419429563959e03c637723ab8a287f0",
+    "coordination/round-332-inflight.json": "920bcc010df780f3cf42d1aa7f5842332c703fec8002f7141b06378b20dccd93",
+    "coordination/shared-obligations/round-332-before.json": "1bd804829a4dece41c5018f5316fe31a19e35f74358f957dc7ca8ee2fd09d1b4",
+    "coordination/shared-obligations/round-332-after.json": "fe38ae5d60c0ff1f42453b7a29a1a24add82f6d2cbdf9ad2b468e4402619ee40",
+    "coordination/drafts/round-332-closeout-assessment.json": "6008ca8df745093fc6c81136674f37df1665bb6e07fcdee29e42b5c36c193135"
+  }
+}

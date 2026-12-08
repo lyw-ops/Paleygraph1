@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 332,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, dispatcher of the authorized rounds 325 to 335. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-331-acceptance.json",
+      "sha256": "4e075f5b60d658a36d042e01ed6beabffafe30d5026662ffee9bc7169ed807b6"
+    },
+    "current": {
+      "path": "research/round-332-acceptance.json",
+      "sha256": "54dd52c814bdfd7a9c6aa99f9c40cc07ec07ea65ddf011ee1c0f73df9030c3c5"
+    }
+  },
+  "changes": [
+    {
+      "id": "r332-route-status-audit",
+      "route": "Full-ledger route status audit",
+      "effect": "evidence_only",
+      "before": "No systematic classification existed of which recorded routes are refuted, method-barred or merely paused; the coordinator's provisional answer was that most are paused.",
+      "after": "46 routes classified with evidence: 12 refuted or capped (scoped), 5 method-barred, 28 open and paused, 1 unclassified (after audit corrections). The old routes cannot be confirmed dead as a whole. The corrected table is the filter for future proposals; the open fixed-gain routes (code gain R203 to R206; free completion R201 to R217, in part) were overlooked by R328.",
+      "remaining": "M1 for general perfect matchings; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the credited first tail; R287 (7); the code-gain and free-completion routes. Optional record work: R20 source check and acceptance; review of the growing-depth marked-window draft; repair of the stale ledger sections.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-five-routes-331.md",
+          "sha256": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80"
+        },
+        {
+          "path": "research/claude-independent-audit-route-status-332.md",
+          "sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/gpt-five-routes-331.md",
+          "sha256": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "R332 answers the user's question (the old routes are not dead as a whole) and supplies the filter table. No proof round is proposed; the four near-available inputs are source checks or reviews. Rounds 333 to 335 stay authorized but unused for the user's decision.",
+  "next_calls": []
+}

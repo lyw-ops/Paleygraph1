@@ -1,0 +1,75 @@
+{
+  "round": 332,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+  },
+  "user_decision": {
+    "words": "Do the audit after R331.",
+    "note": "English rendering of the user's Chinese words, 2026-12-08 about 19:55 +08:00, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, answering the coordinator's offer of a full-ledger route status audit; within the authorization for rounds 325 to 335."
+  },
+  "dispatch_status": "closed after independent audit; table adopted with corrections",
+  "coordinator": {
+    "path": "coordination/round-331.json",
+    "sha256": "adf8f431488cf8e4cf3319501cf6d0aca7e604e036661dcb12567e444f5ac836"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-332-before.json",
+    "sha256": "1bd804829a4dece41c5018f5316fe31a19e35f74358f957dc7ca8ee2fd09d1b4"
+  },
+  "lanes": [
+    {
+      "call_id": "route-status-audit-332",
+      "session_id": "Claude subagent a952a644c0fc2d159 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Record audit across the full ledger; Fable for the volume of reading and judgment, Opus for the spot-check audit.",
+      "requested_utc_epoch": 1796731767.482702,
+      "started_utc_epoch": 1796731767.482702
+    }
+  ],
+  "calls": {
+    "route-status-audit-332": {
+      "call_id": "route-status-audit-332",
+      "session_id": "Claude subagent a952a644c0fc2d159 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Record audit across the full ledger; Fable for the volume of reading and judgment, Opus for the spot-check audit.",
+      "requested_utc_epoch": 1796731767.482702,
+      "started_utc_epoch": 1796731767.482702,
+      "status": "completed",
+      "report": "research/claude-route-status-audit-332.md",
+      "mission": {
+        "path": "coordination/missions/round-332/route-status-audit-332.md",
+        "sha256": "d8e5976e2b12adc9c9eedc99b9d8da77ff1995ea1ce8fa53561fbf7ffcfca030"
+      },
+      "brief": {
+        "path": "coordination/missions/round-332/route-status-audit-332.brief.md",
+        "sha256": "1c0e82e4d6c12bcbae1ecbb78c965b50ea8fefb6b216aafaebd8d565a8038da0"
+      },
+      "report_sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+      "completion_recorded_at_utc": "2026-12-08T12:18:25.186848+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-332": {
+      "report": "research/claude-independent-audit-route-status-332.md",
+      "brief": {
+        "path": "coordination/missions/round-332/audit-332.brief.md",
+        "sha256": "6f24b6922473e1083bb8af776673a14b3419429563959e03c637723ab8a287f0"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-route-status-audit-332.md",
+        "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+      },
+      "status": "completed",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), audit role",
+      "requested_at_utc": "2026-12-08T12:18:25.186848+00:00",
+      "session_id": "Claude subagent ac75465f2bc344bfa of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "report_sha256": "024b55670fb0cbc66e8c9176cefc71b1fd709bd11163e13f108615721d992afa",
+      "completion_recorded_at_utc": "2026-12-08T12:27:29.120355+00:00"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+You are the R332 independent auditor (a fresh Claude Opus subagent). You did not write the candidate. This is an agent audit, not human acceptance or mathematical certification. Read AGENTS.md, docs/WORKFLOW.md, the mission coordination/missions/round-332/route-status-audit-332.md and its brief route-status-audit-332.brief.md, then the frozen candidate research/claude-route-status-audit-332.md (SHA-256 9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0), a full-ledger route status table by a Claude Fable subagent: 46 routes, 12 refuted or capped (A), 5 method-barred (B), 26 open and paused (C), 3 unclassified (U).
+
+Audit by spot check, not by redoing the table:
+1. Every A row: confirm against the cited acceptance record, ledger entry or note that the result is a counterexample or a proved cap with the stated scope, and that it is not conditional or finite-only. List any A row that should be B, C or U.
+2. Every B row: confirm the barrier is proved and bars the method class stated.
+3. At least eight C rows chosen across eras (early 2026-11 routes, R200 to R290, R315 to R331): confirm the recorded reason and missing input, and look for any proved barrier or refutation the candidate missed that would move the row to A or B.
+4. The 3 U rows: settle them if the record allows.
+5. The candidate's two scope corrections to the coordinator's wording (the field-general obstruction holds for the U half and the full limit only; the 1/sqrt 2 cap is in units of sqrt n, equals the Hoffman benchmark and covers more than three columns), its 13 filters in section 3, its four near-available inputs in section 4, and the 14 stale records in section 5: check each claim you can, especially the claim that the R328 statement about all upper-bound routes overlooks open fixed-gain lines (R201 to R217, R203 to R206).
+6. Verdict: is the table reliable enough to serve as the filter for future route proposals, with which corrections?
+
+Write only research/claude-independent-audit-route-status-332.md. English only, ASCII, no Chinese characters or fullwidth punctuation. Preserve all existing bytes. Do not dispatch, do not commit, do not edit coordination records, and leave no background jobs running. Save the report before returning, with a verdict table and a list of row corrections, and return a short summary.

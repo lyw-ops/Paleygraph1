@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **331** — [round-331-acceptance.json](round-331-acceptance.json).
-- Target status reported by this record: `Open. Five GPT routes; all key deductions confirmed by the audit, none passes the convergence-rule filters as one decidable question with a useful payoff. GPT and the audit both recommend keeping the proof pause.`.
-- Acceptance timestamp in the record: `2026-12-08T12:08:39.444241+00:00`.
+- Round: **332** — [round-332-acceptance.json](round-332-acceptance.json).
+- Target status reported by this record: `Open. Record audit: of 46 distinct routes on the ledger, after the audit's corrections, 12 are refuted or capped (all specific constructions, restricted certificate families or over-strong sufficient statements), 5 are barred only for the method they used, 28 are open and paused for lack of a prime-specific input or by a hold, and 1 is unclassified (27 and 2 if U2 stays unclassified). The old routes cannot be confirmed dead as a whole.`.
+- Acceptance timestamp in the record: `2026-12-08T12:27:29.285728+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,14 +16,14 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-independent-audit-five-routes-331.md](claude-independent-audit-five-routes-331.md)
-- [claude-independent-audit-new-route-330.md](claude-independent-audit-new-route-330.md)
+- [claude-independent-audit-route-status-332.md](claude-independent-audit-route-status-332.md)
+- [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
 - [gpt-five-routes-331.md](gpt-five-routes-331.md)
-- [gpt-new-route-330.md](gpt-new-route-330.md)
 
 ### Priorities recorded by the research session
 
-1. Record the route 1 diagnostic, the three proved negatives and the capped form of the M1 question.
-2. At the user's request, R332 is a full-ledger route status audit.
+1. Adopt the corrected route table as the filter for future proposals.
+2. Keep the proof pause; rounds 333 to 335 stay unused for the user's decision.
 
 ## Acceptance record archive
 
@@ -31,6 +31,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 332 | [round-332-acceptance.json](round-332-acceptance.json) |
 | 331 | [round-331-acceptance.json](round-331-acceptance.json) |
 | 330 | [round-330-acceptance.json](round-330-acceptance.json) |
 | 329 | [round-329-acceptance.json](round-329-acceptance.json) |
