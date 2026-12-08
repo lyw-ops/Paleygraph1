@@ -1,0 +1,79 @@
+{
+  "round": 327,
+  "dispatcher": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (Opus 5.5 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "9c0aa2f4d58032b329d5c0004446956bea32dd10ef571b74a1b5e0d472da6f0a"
+  },
+  "user_decision": {
+    "words": "Attack low-energy RNC",
+    "note": "The user's own words, 2026-12-08 evening, in Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, within the campaign authorization for rounds 325 to 335."
+  },
+  "dispatch_status": "closed after independent audit; campaign stop rule remains met",
+  "coordinator": {
+    "path": "coordination/round-326.json",
+    "sha256": "289f97daa085da4e3bc620f305186c4eb2aac0c5d5e5154319bea63fc105f32d"
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-327-before.json",
+    "sha256": "db5d02f966b23fca8dbe39d5104a6a903efbb16f2bbb98c3e6244f810da49cc2"
+  },
+  "lanes": [
+    {
+      "call_id": "matching-near-clique-327",
+      "session_id": "Claude subagent ace06cfdb0286fe98 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Campaign worker role, assigned by difficulty; the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796722192.5354419,
+      "started_utc_epoch": 1796722192.5354419
+    }
+  ],
+  "calls": {
+    "matching-near-clique-327": {
+      "call_id": "matching-near-clique-327",
+      "session_id": "Claude subagent ace06cfdb0286fe98 of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Fable 5.2 subagent (general-purpose, fresh context)",
+      "provider_note": "Campaign worker role, assigned by difficulty; the Codex weekly quota is at its 90 percent gate.",
+      "requested_utc_epoch": 1796722192.5354419,
+      "started_utc_epoch": 1796722192.5354419,
+      "status": "completed",
+      "report": "research/claude-matching-near-clique-327.md",
+      "mission": {
+        "path": "coordination/missions/round-327/matching-near-clique-327.md",
+        "sha256": "4eb73a725c0cbdd9caf2ef80119f4f2207a00f96337388ea788bca97666b400f"
+      },
+      "brief": {
+        "path": "coordination/missions/round-327/matching-near-clique-327.brief.md",
+        "sha256": "480c200ed3d32dc5a7e27a2dd6f81847885f89ba23ce7d6283b6261cffadec02"
+      },
+      "report_sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793",
+      "evidence": {
+        "research/paley-327-matching-near-clique-check.py": "717054ef40379e4b9739fc276f5df61f2609ff3eaba8b8ce4ad6d09cc30a1a4b",
+        "research/paley-327-matching-near-clique-check.jsonl": "cc8568f2912e8ace7dd665e5906ab95bec59c2fbb85e0820c269cd9c5619be4a"
+      },
+      "completion_recorded_at_utc": "2026-12-08T10:09:23.853445+00:00"
+    }
+  },
+  "inflight_formal_remaining": 0,
+  "audits": {
+    "audit-327": {
+      "report": "research/claude-independent-audit-matching-near-clique-327.md",
+      "brief": {
+        "path": "coordination/missions/round-327/audit-327.brief.md",
+        "sha256": "957512353a85a0a56f1129d8c27dfbfd3c42104e2e623d33f301264a98c62578"
+      },
+      "frozen_candidate": {
+        "path": "research/claude-matching-near-clique-327.md",
+        "sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+      },
+      "status": "completed",
+      "session_id": "Claude subagent afa0e4d6a82ec1e9a of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411",
+      "provider": "Claude Opus 5.5 subagent (general-purpose, fresh context), campaign audit role",
+      "requested_at_utc": "2026-12-08T10:11:06.217757+00:00",
+      "report_sha256": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58",
+      "completion_recorded_at_utc": "2026-12-08T10:34:44.013585+00:00"
+    }
+  }
+}

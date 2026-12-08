@@ -1,0 +1,55 @@
+{
+  "round": 327,
+  "previous": "research/round-326-acceptance.json",
+  "previous_sha256": "f9c33d3e3444d79f0e675fdfe08a442a1e851b72fcb23603943314813c3e108e",
+  "accepted_at_utc": "2026-12-08T10:35:15.817861+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411 (coordinator of the a = 2 spectral-edge campaign, rounds 325 to 335), based on an independent audit. Worker: Claude Fable subagent; auditor: fresh Claude Opus subagent (Codex weekly quota at its gate). Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The minimal instance M1 (bad graph a perfect matching) is neither proved nor refuted. The obstruction is located: in schemes linear in the character values with vanishing chi-free part, each exceptional point costs its full multiplicity, and the remaining gap is one chi-free nonvanishing statement. The R325 stop rule for the U(c) campaign remains met.",
+  "proof_scope": [
+    "Proposition R and Corollary R1 (audited): for auxiliary polynomials F = sum_a G_a (t-a)^d + H with (t-a)^kappa dividing G_a and chi-free companion vanishing at the points to order kappa, F is congruent to 2 G_{b'} (t-b')^d mod (t-b)^kappa at a point b with one bad neighbour b'; so ord_b F >= m iff (t-b)^m divides G_{b'}. Each exceptional point costs its full multiplicity. Covers Hanson-Petridis, Yip Propositions 3.1 and 3.2, R326 Lemmas 4 and 5, Theorem A; does not cover paired schemes, products of characters, or non-polynomial methods.",
+    "Theorem A (audited; explicit form n <= 4 + sqrt(2p-6)): every A in F_p whose bad graph is a perfect matching has n < sqrt(2p-2) + 4, via Yip's nonvanishing device for an arbitrary matching. A mechanism, not an improvement on the black box or the second moment. Audit correction: effectively prime-field, since 2(m+D) <= characteristic makes it vacuous on squares and odd prime powers.",
+    "Lemma P (audited, equal degrees only), Proposition C (a), (b), (c) (audited), and Lemma T (audit addition, proved): the top coefficients of F are level-wise forms in the span of the identities. Conditional on nonvanishing NV, regime III gives n <= (1/sqrt(2) + o(1)) sqrt(p) for perfect matchings.",
+    "Audit refinement (a parameter count, not a theorem): conditional on NV for bounded-degree-fraction forced-vanishing schemes, the count reaches RNC with c_0 near 1 - 1/sqrt(2); the multiplicity cost alone is not fatal at the level of counts."
+  ],
+  "finite_evidence_scope": [
+    "67 checker rows replayed byte for byte. Complete search M(p) for all 24 primes p <= 241 confirmed by an independent audit algorithm; rank attainment at generic positions (7 instances), with a Yip-type rank drop at reflection matchings (p = 197: 272 instead of 279); no configuration with S contained in K among 32 configuration-prime pairs; for every p <= 241 the smallest regime III admissible size exceeds M(p), so no genuine set can be tested; on squares r <= 13 perfect-matching sets stay below r."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Stop rule remains met: the only non-restatement lemma the audit can name, UNV (universal chi-free nonvanishing for perfect matchings), has no proof technique, no reachable genuine test case, and gives only M1 for perfect matchings; RNC is strictly weaker than U(c).",
+    "Optional, not recommended by the audit: Lemma UNV as stated in the audit section 5.3.",
+    "Still open: M1; RNC; U(c); the unrestricted dispersion estimate; limsup theta_+/sqrt(p) < 1; the sharp bounds; the credited first tail; R287 (7)."
+  ],
+  "main_ranked_closeout": [
+    "Record the R327 partial results, the located obstruction and the audit's correction to the Theorem A remark.",
+    "Stop the U(c) campaign; rounds 328 to 335 stay unused for the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-matching-near-clique-327.md",
+    "session": "Claude Opus 5.5 subagent afa0e4d6a82ec1e9a of coordinator session 2591793e-72e9-4584-a3cb-453bc9111411 (fresh context)",
+    "scope": "Proposition R, Corollary R1, Theorem A, Lemma P and Proposition C confirmed; Yip's device checked at source; M(p) independently confirmed for p <= 241; NV tests extended; stop recommended."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-matching-near-clique-327.md": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793",
+    "research/claude-independent-audit-matching-near-clique-327.md": "00efbf6f0cdd589857fd7ecd4a0ea80519131d7a6f30a62f0c158e0493998a58",
+    "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+    "research/claude-independent-audit-robust-near-clique-326.md": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-326.json": "289f97daa085da4e3bc620f305186c4eb2aac0c5d5e5154319bea63fc105f32d",
+    "coordination/drafts/round-326-coordinator-hold-version.json": "4e143219f556287ac967fabecb3948ef61e89779b349077f2aa4ede4d26fbf30",
+    "coordination/missions/round-327/matching-near-clique-327.md": "4eb73a725c0cbdd9caf2ef80119f4f2207a00f96337388ea788bca97666b400f",
+    "coordination/missions/round-327/matching-near-clique-327.brief.md": "480c200ed3d32dc5a7e27a2dd6f81847885f89ba23ce7d6283b6261cffadec02",
+    "coordination/missions/round-327/audit-327.brief.md": "957512353a85a0a56f1129d8c27dfbfd3c42104e2e623d33f301264a98c62578",
+    "coordination/round-327-inflight.json": "6bf2cacf937130ff0c4dad72c5c5d4278f1b3f10ae8b6f668701a6922e093c3c",
+    "coordination/shared-obligations/round-327-before.json": "db5d02f966b23fca8dbe39d5104a6a903efbb16f2bbb98c3e6244f810da49cc2",
+    "coordination/shared-obligations/round-327-after.json": "4dec98684e8d3b5a6bd4fdd7cbb46c2d0b2d18b24696755ddadeaecd1e66c4ca",
+    "coordination/drafts/round-327-closeout-assessment.json": "3d3669f3117d544ae414ab6bfaa42329093f7b1a7bb5a85eb057b95bd9bf4b20"
+  },
+  "finite_replay_sha256": {
+    "research/paley-327-matching-near-clique-check.py": "717054ef40379e4b9739fc276f5df61f2609ff3eaba8b8ce4ad6d09cc30a1a4b",
+    "research/paley-327-matching-near-clique-check.jsonl": "cc8568f2912e8ace7dd665e5906ab95bec59c2fbb85e0820c269cd9c5619be4a",
+    "coordination/drafts/round-327-replay-receipt.json": "9fe007e7692bcd34a802325240a86d8ca0924ec0b11fa80870355fd20ada3db5"
+  }
+}

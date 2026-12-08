@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 326,
   "record_status": "ready",
-  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Claude Code session 2591793e-72e9-4584-a3cb-453bc9111411, coordinator of the a = 2 spectral-edge campaign (rounds 325 to 335). Scoped agent assessment, not mathematical certification. Revised on 2026-12-08 after the user chose to continue on the low-energy window of RNC (\"Attack low-energy RNC\"); the hold version is kept at coordination/drafts/round-326-coordinator-hold-version.json.",
   "sources": {
     "baseline": {
       "path": "research/round-325-acceptance.json",
@@ -41,7 +41,33 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The R325 audit's stop rule for the U(c) campaign is met (R326 audit). The campaign stops; rounds 327 to 335 stay authorized but unused, and the route returns to the user.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "The user chose to continue the campaign on the open core left by R326, the low-energy window of the robust near-clique bound, within the authorized rounds 327 to 335. R327 starts from the minimal open instance M1 (perfect-matching bad graph), where Hanson-Petridis as a black box is vacuous up to sqrt(2p).",
+  "next_calls": [
+    {
+      "id": "matching-near-clique-327",
+      "priority": 1,
+      "change_id": "r326-robust-near-clique",
+      "question": "Is there c_0 > 0 such that for all large primes p = 1 mod 4, every A in F_p whose bad graph (pairs with nonsquare difference) is a matching, that is every a in A has at most one b in A with a-b a nonsquare, satisfies |A| <= (1-c_0) sqrt(p)? Prove it, or prove it for bad graphs of bounded maximum degree, or identify the obstruction.",
+      "why_now": "R326 and its audit reduced RNC to the energy window (3-delta) n^2 < E_+ < n^3/K and named the perfect-matching bad graph M1 as its smallest open instance: Hanson-Petridis as a black box is vacuous up to sqrt(2p) there and only n <= sqrt(p) + 3 is known.",
+      "scope": "Proof attempt with controls first (prime and reversed prime predicted pass; ordinary and reversed square fail through the subfield, which has an empty bad graph; odd prime powers predicted pass). Natural routes: a Stepanov-type auxiliary polynomial that uses the matching partner structure (paired vanishing conditions) instead of forcing coefficients to zero; a Hanson-Petridis inequality for A+B in squares with B a perturbation of A; or a counting argument on the matching. Partial results allowed: a constant c_0 below the trivial bound for degree-1 bad graphs at special shapes, or a bound n <= (1-c_0) sqrt(2p) improving the black box. Output: research/claude-matching-near-clique-327.md in English, plus at most one checker script and saved output.",
+      "if_yes": "M1 proved is the first case of RNC beyond structured and low-energy sets, and a template for bounded-degree bad graphs.",
+      "if_no": "The obstruction is recorded; the coordinator reports to the user whether the low-energy window has any tractable entry point.",
+      "if_inconclusive": "Partial results are audited; the next lemma is chosen from the audit.",
+      "inputs": [
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        },
+        {
+          "path": "research/claude-independent-audit-robust-near-clique-326.md",
+          "sha256": "505a66c61c31a71910976fe9e7355dc61db83494a3be065e327c74d1d9ccddc8"
+        },
+        {
+          "path": "research/paley-326-robust-near-clique-check.py",
+          "sha256": "2201c4618bd4120b23a5618191f7a9db0558d204d89d7d5e8f983730d4028b25"
+        }
+      ]
+    }
+  ]
 }
