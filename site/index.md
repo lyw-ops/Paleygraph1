@@ -16,7 +16,7 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{div}
 :class: paley-actions
 
-[Read Problem 26](./problem-26.md) [Follow the proof roadmap](./first-gate.md#proof-roadmap)
+[Read Problem 26](./problem-26.md) [See the current campaign](./campaign.md)
 :::
 ::::
 
@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-The conjecture is open. R309 is the latest round with recorded independent agent review. The search now approaches the first gate through a squared-norm estimate on two dual rows of a static optimizer, required at every eligible prime. Square-order fields and an abstract matrix family show that the estimate needs arithmetic specific to primes.
+The conjecture is open. R324 is the latest round with recorded independent agent review. The search now aims first at a fixed gain over the Hoffman coefficient through the static Fourier linear program of $\vartheta_+$. Its structured half reduces to a spectral-edge bound U(c) on the common neighbourhood of $0$ and $1$. Rounds R325 to R335 form a campaign on that bound, one lemma per round. The bound fails on square-order fields, as it must, so a proof needs arithmetic specific to primes.
 
-[See the latest results](./progress.md#recent-results) [Read the open estimate](./first-gate.md#r308-two-dual-norm)
+[See the campaign](./campaign.md#campaign-target) [See the latest results](./progress.md#recent-results)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -45,10 +45,16 @@ The six neighbors of $0$ in $G_{13}$ form the outer cycle $H_{13}$. The theta va
 ::::{grid} 1
 :class: paley-reading-links
 
+:::{card} Current campaign
+:link: ./campaign.md
+
+See the target U(c), the controls it must pass, the lemma queue, and the decisions that led to it.
+:::
+
 :::{card} Routes explored
 :link: ./routes.md
 
-See what the Fourier, smoothing, static pair, and signed trajectory approaches establish and where each stops.
+See what the static LP, damped optimizer, signed trajectory, Fourier and smoothing approaches establish and where each stops.
 :::
 
 :::{card} Progress and evidence
@@ -62,5 +68,5 @@ Find the public milestones, recent working results, and reproducible computation
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **5 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **8 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::
