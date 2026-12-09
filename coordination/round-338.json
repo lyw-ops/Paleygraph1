@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "round": 338,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2), dispatcher of the authorized rounds 336 to 340. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-337-acceptance.json",
+      "sha256": "5b35b5e7ef3633de3109bd60cd70bc7b447ba303b3d22b377dc174d131e8f2b5"
+    },
+    "current": {
+      "path": "research/round-338-acceptance.json",
+      "sha256": "f319203975eedd88340a0d0340081133996038d5147bf8aa17a648a33deb7d68"
+    }
+  },
+  "changes": [
+    {
+      "id": "r338-level-two-first-case",
+      "route": "Bounded spread (Fable route selection, test K1; R332 row C5)",
+      "effect": "unchanged",
+      "before": "K1 and (M) open. Level one excluded with root ceiling 1/sqrt 2, conditional on the round-23 law. Every further case of K1, in the form eps_L(B) -> 0, needs joint laws of nested fields that are on record for one family only.",
+      "after": "K1 and (M) still open. Audited at agent level and conditional on four unrechecked inputs (round-23 symplectic product, round-31/32 group, witness-6 fixed-word uniformity, Katz 8.1): the combined law of (x, Y_2, ..., Y_M, K(x K(x^2))) is determined, and the first level-two class has the same root ceiling 1/sqrt 2 with a positive defect floor. The general level-two law is open and judged a program, not a lemma. The proof plan is unchanged: a second expected cap, field-general, no statement about primes.",
+      "remaining": "(M) itself, which needs eps_L(B) -> 0 uniformly in the level, hence joint laws at every depth with control of the separator norm. The general level-two classification (report Section 4 with audit C7). The four conditional inputs have never been rechecked. The prime-specific step of Conjecture 26 is untouched.",
+      "evidence": [
+        {
+          "path": "research/astra-nested-moment-31.md",
+          "sha256": "be116c085ab42fc0ef34da867be68278d5a18e886a6bd72d33fc3be6bd41e277"
+        },
+        {
+          "path": "research/astra-prime-phase-32.md",
+          "sha256": "f6d3f5ca83538d8fc51fd2187a180d11d6ba5b47cb50f46c1605738c3e6319b7"
+        },
+        {
+          "path": "research/claude-independent-audit-k1-limit-certificate-337.md",
+          "sha256": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475"
+        },
+        {
+          "path": "research/claude-independent-audit-level-two-joint-law-338.md",
+          "sha256": "9b2c241e5fed8d4514a389b347d5e9ef5f8aef5e1228e3ebaba1a52a4b8e0b82"
+        },
+        {
+          "path": "research/gpt-k1-limit-certificate-337.md",
+          "sha256": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4"
+        },
+        {
+          "path": "research/gpt-level-two-joint-law-338.md",
+          "sha256": "57def19cedc8d22c4f54d682f866922112231cc38c3f476065e96698bb994a88"
+        },
+        {
+          "path": "research/joint-law-32.md",
+          "sha256": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd"
+        },
+        {
+          "path": "research/mixed-shape-witness-23.md",
+          "sha256": "bd10c50e666a04ec78cd933c9d5180d662e8b419b1bed8ffc4866f093d6dbba5"
+        },
+        {
+          "path": "research/nested-lift-31.md",
+          "sha256": "cf20da7bedf2dd1f6acf4ec06c4e09c2b1ac65ce4f09cb6add09b03925813705"
+        },
+        {
+          "path": "research/parallel-fixed-width-13.md",
+          "sha256": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341"
+        },
+        {
+          "path": "research/parallel-graph-shapes-23.md",
+          "sha256": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236"
+        },
+        {
+          "path": "research/parallel-witness-6.md",
+          "sha256": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independent audit judges that the fixed-level K1 campaign is not paying and recommends stopping it; it sees no one-round question on record that would move K1. R336, R337 and R338 are three rounds without payment toward Conjecture 26, which meets the stop rule of the convergence discipline. The coordinator does not dispatch R339 and reports to the user. Rounds 339 and 340 remain authorized for this dispatcher and unused.",
+  "next_calls": []
+}

@@ -1,0 +1,104 @@
+{
+  "round": 338,
+  "dispatcher": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
+  },
+  "user_decision": "English rendering: after the R337 closeout the user chose the attack on the level-two joint law, through GPT Astra and the script openai_research.py as in R337. The original words are in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, 2026-12-09.",
+  "dispatch_status": "closed",
+  "coordinator": {
+    "path": "coordination/round-337.json",
+    "sha256": "8fb31d0a7f47dc71fe78744429d60bf1590e3cd82358e90035feedbefd1a3129",
+    "previous_version": {
+      "path": "coordination/drafts/round-337-coordinator-hold-version.json",
+      "sha256": "5c9a1a9f98a0de2d1b8d74077cda5f3dff97e60c3b4ed57fa632c61228fc7e68"
+    }
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-338-before.json",
+    "sha256": "cf84bc6d895c0de6f36183c057ea41556cd67eebc590979044beb57a95c32ff9"
+  },
+  "lanes": [
+    {
+      "call_id": "gpt-level-two-joint-law-338",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796803514.308755,
+      "started_utc_epoch": 1796803514.308755
+    }
+  ],
+  "calls": {
+    "gpt-level-two-joint-law-338": {
+      "call_id": "gpt-level-two-joint-law-338",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796803514.308755,
+      "started_utc_epoch": 1796803514.308755,
+      "status": "completed",
+      "report": "research/gpt-level-two-joint-law-338.md",
+      "mission": {
+        "path": "coordination/missions/round-338/gpt-level-two-joint-law-338.md",
+        "sha256": "bd0c3501de230e06702e8409f94bd1d618cc2bef4c7a45670988a10845aff719"
+      },
+      "brief": {
+        "path": "coordination/missions/round-338/gpt-level-two-joint-law-338.brief.md",
+        "sha256": "7cff22ac0f895348a0b8dcb3d5950f3df878e0c80651b215452061a05853f634"
+      },
+      "prompt": {
+        "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order",
+        "sha256": "09b927e8821172032ae8a7954cd058a320fc442da2f2aa750454de15e0fb8f9a",
+        "inlined_files": {
+          "coordination/missions/round-338/gpt-level-two-joint-law-338.brief.md": "7cff22ac0f895348a0b8dcb3d5950f3df878e0c80651b215452061a05853f634",
+          "research/gpt-k1-limit-certificate-337.md": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4",
+          "research/claude-independent-audit-k1-limit-certificate-337.md": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475",
+          "research/joint-law-32.md": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd",
+          "research/astra-prime-phase-32.md": "f6d3f5ca83538d8fc51fd2187a180d11d6ba5b47cb50f46c1605738c3e6319b7",
+          "research/astra-nested-moment-31.md": "be116c085ab42fc0ef34da867be68278d5a18e886a6bd72d33fc3be6bd41e277",
+          "research/nested-lift-31.md": "cf20da7bedf2dd1f6acf4ec06c4e09c2b1ac65ce4f09cb6add09b03925813705",
+          "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+          "research/mixed-shape-witness-23.md": "bd10c50e666a04ec78cd933c9d5180d662e8b419b1bed8ffc4866f093d6dbba5",
+          "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+          "research/parallel-fixed-width-13.md": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341",
+          "research/claude-k1-limit-energy-336.md": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6"
+        }
+      },
+      "model_settings": {
+        "model": "gpt-6.2-astra",
+        "max_output_tokens": 64000,
+        "web_search": true
+      },
+      "report_sha256": "57def19cedc8d22c4f54d682f866922112231cc38c3f476065e96698bb994a88",
+      "raw_output": {
+        "path": "coordination/drafts/round-338-gpt-raw-output.md",
+        "sha256": "f1c5e05db38f8f23bca65cce1a6dad267e80231daa945568c80072df7f94f621"
+      },
+      "completion_recorded_at_utc": "2026-12-09T08:08:49.891324+00:00",
+      "worker_verdict": "(J2a) and (C2) claimed proved given the round-23 and round-32 group identifications (ceiling stays 1/sqrt 2); (J2) open. Unaudited."
+    }
+  },
+  "inflight_formal_remaining": [
+    "Receive and save the raw output",
+    "Independent audit by a fresh Claude Opus subagent",
+    "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff"
+  ],
+  "audits": {
+    "audit-338": {
+      "call_id": "audit-338",
+      "session_id": "Claude subagent a00fec6331409ee00 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus subagent (general-purpose, fresh context)",
+      "status": "completed",
+      "requested_utc_epoch": 1796803758.4737558,
+      "brief": {
+        "path": "coordination/missions/round-338/audit-338.brief.md",
+        "sha256": "d5c2e25a716dcac3682215dcd9e1f5d90fd8b2732440090723b8c50e1e8cb58b"
+      },
+      "report": "research/claude-independent-audit-level-two-joint-law-338.md"
+    }
+  }
+}

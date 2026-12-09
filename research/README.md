@@ -6,28 +6,33 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **337** — [round-337-acceptance.json](round-337-acceptance.json).
-- Target status reported by this record: `Open. Statement (M) of R336 Proposition F5, equivalent to K1 given R335 Theorem A, is neither proved nor refuted. Its level-one case is decided negatively, given the round-23 even-mode joint law, which no audit has rechecked. K1 is field-general; nothing here concerns primes alone, and nothing here is a proof of Conjecture 26.`.
-- Acceptance timestamp in the record: `2026-12-09T07:11:55.352073+00:00`.
+- Round: **338** — [round-338-acceptance.json](round-338-acceptance.json).
+- Target status reported by this record: `Open. K1 and statement (M) are neither proved nor refuted. The first level-two class obeys the same root ceiling 1/sqrt 2 as level one, conditional on four inputs that no audit has rechecked. The general level-two joint law (J2) is open. Everything here is field-general; nothing concerns primes alone and nothing is a proof of Conjecture 26.`.
+- Acceptance timestamp in the record: `2026-12-09T08:21:45.861723+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [astra-nested-moment-31.md](astra-nested-moment-31.md)
+- [astra-prime-phase-32.md](astra-prime-phase-32.md)
 - [claude-independent-audit-k1-limit-certificate-337.md](claude-independent-audit-k1-limit-certificate-337.md)
-- [claude-independent-audit-k1-limit-energy-336.md](claude-independent-audit-k1-limit-energy-336.md)
-- [claude-k1-limit-energy-336.md](claude-k1-limit-energy-336.md)
+- [claude-independent-audit-level-two-joint-law-338.md](claude-independent-audit-level-two-joint-law-338.md)
 - [gpt-k1-limit-certificate-337.md](gpt-k1-limit-certificate-337.md)
+- [gpt-level-two-joint-law-338.md](gpt-level-two-joint-law-338.md)
 - [joint-law-32.md](joint-law-32.md)
+- [mixed-shape-witness-23.md](mixed-shape-witness-23.md)
+- [nested-lift-31.md](nested-lift-31.md)
 - [parallel-fixed-width-13.md](parallel-fixed-width-13.md)
 - [parallel-graph-shapes-23.md](parallel-graph-shapes-23.md)
+- [parallel-witness-6.md](parallel-witness-6.md)
 
 ### Priorities recorded by the research session
 
-1. Record the level-one exclusion and the ceiling 1/sqrt 2 as audited at agent level, conditional on the round-23 law.
-2. The quantitative form of K1 named by the audit: eps_L(B), the least defect ||K h + h|| of level-L rows with root at least 1 and norm at most B; given Theorem A, K1 holds iff eps_L(B) -> 0 for some fixed B. eps_1 > 0 is decided; the next case needs level-two joint laws that are not on record.
-3. The auditor names no round-338 question that is decidable with recorded inputs and advances (M), and recommends asking the user. The coordinator does not dispatch R338 before reporting to the user. Rounds 338 to 340 remain authorized and unused.
+1. Record (J2a) and the level-two cap (C2) as audited at agent level, conditional on the four unrechecked inputs.
+2. Audit judgment: the K1 campaign is not paying. R337 and R338 each produced a correct but expected cap; the decisive quantity (growth of the least separator norm with the level) needs joint laws at every depth. The auditor recommends stopping the fixed-level K1 campaign.
+3. Stop rule: R336, R337 and R338 are three rounds without payment toward Conjecture 26. The coordinator does not dispatch R339 and reports to the user. Rounds 339 and 340 remain authorized and unused.
 
 ## Acceptance record archive
 
@@ -35,6 +40,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 338 | [round-338-acceptance.json](round-338-acceptance.json) |
 | 337 | [round-337-acceptance.json](round-337-acceptance.json) |
 | 336 | [round-336-acceptance.json](round-336-acceptance.json) |
 | 335 | [round-335-acceptance.json](round-335-acceptance.json) |

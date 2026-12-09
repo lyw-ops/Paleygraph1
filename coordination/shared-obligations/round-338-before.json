@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-09T08:05:14.283657Z",
+  "prepared_by": "Automatic dispatch capture",
+  "coordinator": "coordination/round-337.json#next_calls",
+  "coordinator_sha256": "8fb31d0a7f47dc71fe78744429d60bf1590e3cd82358e90035feedbefd1a3129",
+  "call_ids": [
+    "gpt-level-two-joint-law-338"
+  ],
+  "routes": {
+    "r338/gpt-level-two-joint-law-338": {
+      "question": "Determine the level-two joint law. With Y_m = K T_m(x) the level-one fields of round 23, put W_{a,b} = K(T_a(x) Y_b) for fixed a >= 1, b >= 2. As q runs over all prime powers q = 1 mod 4 and for every fixed M, determine the joint limit law over the frequencies of (x, Y_2, ..., Y_M, W_{a,b} : a, b <= M): the monodromy groups, the marginal law of each W_{a,b}, and which independences or couplings hold with the level-one fields and among the W. Round 32 did this for one family, (x, K(x^2), K(x K(x^2))). First decidable case: the combined law of (x, Y_2, ..., Y_M, K(x K(x^2))), which joins the round-23 symplectic factors to the round-32 rank-three factors. Then decide the audit's question: does the class closure{D(f(x) + gamma x K(x^2))} obey the root ceiling 1/sqrt 2 under conditions 1, 2 and 4 of (M)?",
+      "scope": "A proof attempt on one stated problem, not a route review. Field-general: all prime powers q = 1 mod 4, both orientations, squares included; any characteristic restriction in a cited theorem is stated. Allowed inputs: the R337 report and audit, the round-23, round-31 and round-32 notes, the pass 13 package, the R336 report for notation, and published theorems cited precisely (Katz, Convolution and Equidistribution; Goursat-Kolchin-Ribet; Deligne). The worker has no repository access; files are inlined and their hashes are in the round manifest. Every step is labelled proved, cited or conjectural. Minimum acceptable result if the full law is out of reach: the exact sheaf-theoretic description of W_{a,b} (which convolution word, rank, weights, local monodromy), the list of low mixed moments that follow rigorously from K^2 = I - J and the level-one law, and the single group-theoretic statement that is missing. Products of two or more level-one fields inside K are outside the scope unless the single-product case is finished. Output: research/gpt-level-two-joint-law-338.md from the raw API output saved under coordination/drafts/.",
+      "remaining": "(M) itself. In the quantitative form named by the audit: eps_L(B) -> 0 as L -> infinity for some fixed B, where eps_L(B) is the least defect of level-L rows with root at least 1 and norm at most B. The next case needs level-two joint laws that are not on record. Independently, the round-23 and round-32 laws have never been rechecked."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-level-two-joint-law-338": []
+  },
+  "known_shared": [],
+  "comparison_status": "unassessed",
+  "comparison": "Route questions and scope captured automatically. The dependency comparison is unassessed."
+}

@@ -1,0 +1,61 @@
+{
+  "round": 338,
+  "previous": "research/round-337-acceptance.json",
+  "previous_sha256": "5b35b5e7ef3633de3109bd60cd70bc7b447ba303b3d22b377dc174d131e8f2b5",
+  "accepted_at_utc": "2026-12-09T08:21:45.861723+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (dispatcher of the authorized rounds 336 to 340), based on an independent audit. Worker: GPT Astra through one OpenAI API call, chosen by the user; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. K1 and statement (M) are neither proved nor refuted. The first level-two class obeys the same root ceiling 1/sqrt 2 as level one, conditional on four inputs that no audit has rechecked. The general level-two joint law (J2) is open. Everything here is field-general; nothing concerns primes alone and nothing is a proof of Conjecture 26.",
+  "proof_scope": [
+    "Audited at agent level, conditional on: the round-23 symplectic product (stated before the [2]_* pushforward), the round-31 and round-32 group H, the fixed-word uniformity of research/parallel-witness-6.md, and Katz Theorem 8.1. (J2a): the joint group of (x, Y_2, ..., Y_M, z), z = K(x K(x^2)), is H x prod_{m=3}^M Sp(d_m)^2; the law holds on all nonzero frequencies and on each parity class; (Y_3, ..., Y_M) is independent of (x, Y_2, z); E[Z | J, Y_2, ..., Y_M] = 0.",
+    "The m = 2 pair of round 23 is the round-32 Legendre pair (audit: equal trace functions at p = 13, 29, 37, 53 on squares and non-squares; y = (s^2/2) Y_2 exactly), so nothing is counted twice.",
+    "(C2), given (J2a): every sequence in the closure of {D(f(x) + gamma x K(x^2))} satisfying conditions 1, 2 and 4 of (M) has root at most 1/sqrt 2, attained by (1 - 1/sqrt 2) D x. Conditional centering of z is not enough; an extra bounded density on the determinant cosets gives the cancellation. This extends R337 audit C5 from a finite span to arbitrary continuous f.",
+    "Audit corollary C5: the level-two defect floor liminf ||K h + h|| >= (sqrt 2 t - 1)/(sup ||w|| + sqrt 2 t), about 0.006 with the unoptimized separator.",
+    "For (J2), rechecked given (J2a): the four-term trace word and the listed low moments (mean 0, pairings with f(x) and with Y_c tending to 0, Gram tending to delta/4), and W_{1,2} = 2 z / s^3."
+  ],
+  "finite_evidence_scope": [
+    "Audit spot checks in binary64 at 1000033, 10001881, 1249^2, 3163^2 and reversed orientation, evidence only: mixed moments of z with Y_3, Y_4 match the product model within 1e-3 at primes on all, even and odd modes; on squares the excess sits on the even class and shrinks with r; separator sums below 5e-3 at 10001881 with the new density and 0.527 on D(xy) without it; Gram and pairings within 6e-4; E[U W12^3] = 0.03125 against 1/32, E[U W23^3] = 0.0310, E[T2 W13^4] = 0.0076 against 1/128, E[W22^3] = 0.0630 against 1/16; no second-order coupling between generators with powers of J up to 6. Scripts were kept outside the repository and are not replayable from it."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(J2), the general level-two joint law: open. The missing classification (report Section 4) is judged by the audit to be a program, not a lemma; audit C7 adds that several generators share Mellin dimension 3, so twists between them by a dimension-one object must also be excluded.",
+    "Not rechecked by the audit (Katz and Rojas-Leon were not reread): the local monodromy table, det C_{a,b} = L^{star (b-a)_+}, and GL for a < b. They pass the consistency tests made; report Section 2.4 should be labelled cited, not proved (C6). A characteristic restriction could hide in Katz 17.1 and 18.1.",
+    "Audit corrections to the report (its bytes are kept): C1, round 23 excludes within-dimension diagonals by \"different generic ranks\", which is not sufficient as stated; the audit supplies an argument. C2, the m = 2 identification was asserted without proof; the audit supplies the check. C3, the parity-class law involving z is new and depends on Katz 8.1 applied to [2]_*(R + R'). C4, the threshold sqrt 2 gives a poor constant (sup w about 3000); any threshold strictly between c and 3/sqrt 2 works.",
+    "A cap at every fixed level: not within reach; it needs a new classification at each level. A fixed-level cap cannot decide K1, which is equivalent to eps_L(B) -> 0 uniformly in the level."
+  ],
+  "main_ranked_closeout": [
+    "Record (J2a) and the level-two cap (C2) as audited at agent level, conditional on the four unrechecked inputs.",
+    "Audit judgment: the K1 campaign is not paying. R337 and R338 each produced a correct but expected cap; the decisive quantity (growth of the least separator norm with the level) needs joint laws at every depth. The auditor recommends stopping the fixed-level K1 campaign.",
+    "Stop rule: R336, R337 and R338 are three rounds without payment toward Conjecture 26. The coordinator does not dispatch R339 and reports to the user. Rounds 339 and 340 remain authorized and unused."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-level-two-joint-law-338.md",
+    "session": "Claude Opus subagent a00fec6331409ee00 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (fresh context)",
+    "scope": "All three claims, the joining argument, the separator, the low moments, binary64 spot checks at primes and squares, and a judgment on the campaign.",
+    "verdict": "(J2a) confirmed with corrections C1 to C3; (C2) confirmed given (J2a), with C4 and C5; (J2) open status confirmed, with C6 and C7."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-level-two-joint-law-338.md": "57def19cedc8d22c4f54d682f866922112231cc38c3f476065e96698bb994a88",
+    "research/claude-independent-audit-level-two-joint-law-338.md": "9b2c241e5fed8d4514a389b347d5e9ef5f8aef5e1228e3ebaba1a52a4b8e0b82",
+    "research/gpt-k1-limit-certificate-337.md": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4",
+    "research/claude-independent-audit-k1-limit-certificate-337.md": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475",
+    "research/joint-law-32.md": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd",
+    "research/astra-prime-phase-32.md": "f6d3f5ca83538d8fc51fd2187a180d11d6ba5b47cb50f46c1605738c3e6319b7",
+    "research/astra-nested-moment-31.md": "be116c085ab42fc0ef34da867be68278d5a18e886a6bd72d33fc3be6bd41e277",
+    "research/nested-lift-31.md": "cf20da7bedf2dd1f6acf4ec06c4e09c2b1ac65ce4f09cb6add09b03925813705",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/mixed-shape-witness-23.md": "bd10c50e666a04ec78cd933c9d5180d662e8b419b1bed8ffc4866f093d6dbba5",
+    "research/parallel-witness-6.md": "0e2fddc736e4f3e63ec5f526a104114faf82fc6fd8d789f7d5d0daaf69b58a80",
+    "research/parallel-fixed-width-13.md": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-337.json": "8fb31d0a7f47dc71fe78744429d60bf1590e3cd82358e90035feedbefd1a3129",
+    "coordination/drafts/round-337-coordinator-hold-version.json": "5c9a1a9f98a0de2d1b8d74077cda5f3dff97e60c3b4ed57fa632c61228fc7e68",
+    "coordination/missions/round-338/gpt-level-two-joint-law-338.md": "bd0c3501de230e06702e8409f94bd1d618cc2bef4c7a45670988a10845aff719",
+    "coordination/missions/round-338/gpt-level-two-joint-law-338.brief.md": "7cff22ac0f895348a0b8dcb3d5950f3df878e0c80651b215452061a05853f634",
+    "coordination/missions/round-338/audit-338.brief.md": "d5c2e25a716dcac3682215dcd9e1f5d90fd8b2732440090723b8c50e1e8cb58b",
+    "coordination/drafts/round-338-gpt-raw-output.md": "f1c5e05db38f8f23bca65cce1a6dad267e80231daa945568c80072df7f94f621",
+    "coordination/shared-obligations/round-338-before.json": "cf84bc6d895c0de6f36183c057ea41556cd67eebc590979044beb57a95c32ff9"
+  },
+  "finite_replay_sha256": {}
+}

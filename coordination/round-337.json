@@ -53,7 +53,41 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The independent audit names no round-338 question that is decidable with recorded inputs and advances (M), judges a level-by-level search unable to prove or refute (M), and recommends asking the user. The coordinator agrees and reports to the user before using another round. Rounds 338 to 340 remain authorized for this dispatcher and unused.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "Revised on 2026-12-09 after the hold version (kept byte for byte as coordination/drafts/round-337-coordinator-hold-version.json). The coordinator reported the R337 closeout to the user with two options. The user chose the attack on the level-two joint law, again through GPT Astra and the script .paley-local/openai_research.py (English rendering; the original words are in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, 2026-12-09). The independent audit had named this law as the input missing for the next case of K1 and had rated the expected payment as low; the user decided with that stated. The mathematical assessment of R337 is unchanged. The result will be field-general and is not a statement about primes alone.",
+  "next_calls": [
+    {
+      "id": "gpt-level-two-joint-law-338",
+      "priority": 1,
+      "change_id": "r337-k1-level-one-exclusion",
+      "question": "Determine the level-two joint law. With Y_m = K T_m(x) the level-one fields of round 23, put W_{a,b} = K(T_a(x) Y_b) for fixed a >= 1, b >= 2. As q runs over all prime powers q = 1 mod 4 and for every fixed M, determine the joint limit law over the frequencies of (x, Y_2, ..., Y_M, W_{a,b} : a, b <= M): the monodromy groups, the marginal law of each W_{a,b}, and which independences or couplings hold with the level-one fields and among the W. Round 32 did this for one family, (x, K(x^2), K(x K(x^2))). First decidable case: the combined law of (x, Y_2, ..., Y_M, K(x K(x^2))), which joins the round-23 symplectic factors to the round-32 rank-three factors. Then decide the audit's question: does the class closure{D(f(x) + gamma x K(x^2))} obey the root ceiling 1/sqrt 2 under conditions 1, 2 and 4 of (M)?",
+      "why_now": "R337 excluded level one and its audit showed that every further case of K1, in the form eps_L(B) -> 0, needs joint laws of nested fields that are not on record beyond one family. The level-two law is the first of these and is also the input for the existence of the fixed-depth limit at depth 4. The user chose this attack.",
+      "scope": "A proof attempt on one stated problem, not a route review. Field-general: all prime powers q = 1 mod 4, both orientations, squares included; any characteristic restriction in a cited theorem is stated. Allowed inputs: the R337 report and audit, the round-23, round-31 and round-32 notes, the pass 13 package, the R336 report for notation, and published theorems cited precisely (Katz, Convolution and Equidistribution; Goursat-Kolchin-Ribet; Deligne). The worker has no repository access; files are inlined and their hashes are in the round manifest. Every step is labelled proved, cited or conjectural. Minimum acceptable result if the full law is out of reach: the exact sheaf-theoretic description of W_{a,b} (which convolution word, rank, weights, local monodromy), the list of low mixed moments that follow rigorously from K^2 = I - J and the level-one law, and the single group-theoretic statement that is missing. Products of two or more level-one fields inside K are outside the scope unless the single-product case is finished. Output: research/gpt-level-two-joint-law-338.md from the raw API output saved under coordination/drafts/.",
+      "if_yes": "With the law proved and audited, R339 decides the level-two cap (the separator of R337 extended to level two) or, if the fields beat the cap, records the first positive step toward (M). The depth-4 limit of the orbit becomes a stated corollary to check.",
+      "if_no": "If the law is shown to depend on the family of fields (primes against squares, or on the characteristic), the fixed-depth limits of R336 do not exist as stated beyond depth 3, the K1 formulation must be restricted to subfamilies, and the user decides.",
+      "if_inconclusive": "The missing group-theoretic statement is recorded. The coordinator reports to the user before using another round: three diagnostics without payment is the stop rule.",
+      "inputs": [
+        {
+          "path": "research/gpt-k1-limit-certificate-337.md",
+          "sha256": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4"
+        },
+        {
+          "path": "research/claude-independent-audit-k1-limit-certificate-337.md",
+          "sha256": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475"
+        },
+        {
+          "path": "research/joint-law-32.md",
+          "sha256": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd"
+        },
+        {
+          "path": "research/parallel-graph-shapes-23.md",
+          "sha256": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236"
+        },
+        {
+          "path": "research/parallel-fixed-width-13.md",
+          "sha256": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341"
+        }
+      ]
+    }
+  ]
 }

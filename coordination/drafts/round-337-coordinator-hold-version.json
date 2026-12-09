@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "round": 337,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2), dispatcher of the authorized rounds 336 to 340. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-336-acceptance.json",
+      "sha256": "897071b373450a78b4b6888dd80486a266581e86271bb4c855dc2e7397f5ee7a"
+    },
+    "current": {
+      "path": "research/round-337-acceptance.json",
+      "sha256": "5b35b5e7ef3633de3109bd60cd70bc7b447ba303b3d22b377dc174d131e8f2b5"
+    }
+  },
+  "changes": [
+    {
+      "id": "r337-k1-level-one-exclusion",
+      "route": "Bounded spread (Fable route selection, test K1; R332 row C5)",
+      "effect": "unchanged",
+      "before": "K1 open and reduced, given R335 Theorem A, to statement (M) of R336 Proposition F5: asymptotic minus-cone rows of root value one and bounded normalized norm. No construction and no obstruction at any level.",
+      "after": "K1 and (M) still open. Audited at agent level and conditional on the round-23 even-mode joint law (not rechecked by any audit): the level-one class and its l2 closure contain no such rows; its root ceiling is exactly 1/sqrt 2; a level-one row with root at least 1 has defect ||K h + h|| bounded below. Given the round-32 law, the first nested span has the same ceiling. The proof plan is unchanged: the result is a proved negative inside the K1 campaign, field-general, and says nothing about primes alone.",
+      "remaining": "(M) itself. In the quantitative form named by the audit: eps_L(B) -> 0 as L -> infinity for some fixed B, where eps_L(B) is the least defect of level-L rows with root at least 1 and norm at most B. The next case needs level-two joint laws that are not on record. Independently, the round-23 and round-32 laws have never been rechecked.",
+      "evidence": [
+        {
+          "path": "research/claude-independent-audit-k1-limit-certificate-337.md",
+          "sha256": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475"
+        },
+        {
+          "path": "research/claude-independent-audit-k1-limit-energy-336.md",
+          "sha256": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d"
+        },
+        {
+          "path": "research/claude-k1-limit-energy-336.md",
+          "sha256": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6"
+        },
+        {
+          "path": "research/gpt-k1-limit-certificate-337.md",
+          "sha256": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4"
+        },
+        {
+          "path": "research/joint-law-32.md",
+          "sha256": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd"
+        },
+        {
+          "path": "research/parallel-fixed-width-13.md",
+          "sha256": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341"
+        },
+        {
+          "path": "research/parallel-graph-shapes-23.md",
+          "sha256": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independent audit names no round-338 question that is decidable with recorded inputs and advances (M), judges a level-by-level search unable to prove or refute (M), and recommends asking the user. The coordinator agrees and reports to the user before using another round. Rounds 338 to 340 remain authorized for this dispatcher and unused.",
+  "next_calls": []
+}
