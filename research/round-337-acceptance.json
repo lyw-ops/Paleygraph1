@@ -1,0 +1,57 @@
+{
+  "round": 337,
+  "previous": "research/round-336-acceptance.json",
+  "previous_sha256": "897071b373450a78b4b6888dd80486a266581e86271bb4c855dc2e7397f5ee7a",
+  "accepted_at_utc": "2026-12-09T07:11:55.352073+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (dispatcher of the authorized rounds 336 to 340), based on an independent audit. Worker: GPT Astra through one OpenAI API call, named by the user; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. Statement (M) of R336 Proposition F5, equivalent to K1 given R335 Theorem A, is neither proved nor refuted. Its level-one case is decided negatively, given the round-23 even-mode joint law, which no audit has rechecked. K1 is field-general; nothing here concerns primes alone, and nothing here is a proof of Conjecture 26.",
+  "proof_scope": [
+    "Audited at agent level, given the round-23 law (research/parallel-graph-shapes-23.md: the all-frequency arcsine law of x; on even-indexed frequencies the joint law of x and the level-one fields Y_2, ..., Y_{L-1}; conditional centering of Y_m for m >= L; symmetric Y_m with support [-d_m, d_m], d_m >= 2; uniform bounds): no sequence in the level-one class h = a(x) + K b(x), or in its closure in normalized l2, satisfies (M). A bounded nonnegative separator w_q (a Fejer tilt of the arcsine law times tilts of the fields) pairs to 1 - sqrt 2 t (1 + h(0)/sqrt n) + o(1) with the bulk row; t = 1 - 1/L, L >= 4.",
+    "The root ceiling of the level-one class under conditions 1, 2 and 4 is exactly 1/sqrt 2, attained by h = (1 - 1/sqrt 2) D x, D = I - J - K.",
+    "Audit corollary C2: a level-one row with root at least 1 has liminf ||K h + h||_{2,n} >= (sqrt 2 t - 1)/(||w|| + sqrt 2 t) > 0 (about 0.0116 with the L = 4 separator).",
+    "Given the round-32 joint law (research/joint-law-32.md): the span D(alpha x + beta x^2 + gamma x y), y = K(x^2), contains no certificate, and its ceiling is also 1/sqrt 2 (audit C5); the support point is (sqrt 2, 1, sqrt 2).",
+    "All steps are field-general and hold in both orientations and on squares."
+  ],
+  "finite_evidence_scope": [
+    "Audit spot checks in binary64, evidence only: at q = 10001881 every separator pairing is below 1.7e-3 in absolute value, <w,1> = 1.0006, <w,x> = 1.0609 against 1.0607; without the field tilts the pairings are 0.50 and 0.25; on squares 127^2 to 3163^2 the deviations (0.52 down to 0.03) sit on the subfield frequencies and shrink like q^(-1/2); the ceiling example reads 0.707107 with zero negative part. Scripts were kept outside the repository and are not replayable from it."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(M) and K1: open. No construction and no obstruction beyond level one and the round-32 span.",
+    "A level-by-level search for the certificate: the audit judges that each fixed level is expected to cap at 1/sqrt 2, so it cannot prove (M); it cannot refute (M) either, since a separator on the whole space would be a bounded plus row with root above 1, excluded by R336 Theorem F4.",
+    "The worker's level-two support inequality is a correct necessary condition but is decidable from the record only on the round-32 span, where it is already answered.",
+    "Audit corrections to the report (its bytes are kept): C1, round 23 writes U for the half-frequency variable X_l and the worker's U_q is round 23's X_k; C3, missed antecedents: the ceiling 1/sqrt 2 for exact rows of fixed degree is in research/parallel-graph-shapes-23.md (\"A fixed number of path columns gives no leading gain\"), the finite LP dual and shrinking certified mixed-library values are in research/mixed-shape-witness-23.md, and R336 Proposition T(v) gives the same ceiling in the toy model; C4, claim 1 must carry the label \"given the R23 even-mode law\". New here: the result for rows whose negative part is only small in normalized l2, and uniformity in the degree.",
+    "The round-23 and round-32 laws are early-pass records; their proofs were not rechecked in R336 or R337."
+  ],
+  "main_ranked_closeout": [
+    "Record the level-one exclusion and the ceiling 1/sqrt 2 as audited at agent level, conditional on the round-23 law.",
+    "The quantitative form of K1 named by the audit: eps_L(B), the least defect ||K h + h|| of level-L rows with root at least 1 and norm at most B; given Theorem A, K1 holds iff eps_L(B) -> 0 for some fixed B. eps_1 > 0 is decided; the next case needs level-two joint laws that are not on record.",
+    "The auditor names no round-338 question that is decidable with recorded inputs and advances (M), and recommends asking the user. The coordinator does not dispatch R338 before reporting to the user. Rounds 338 to 340 remain authorized and unused."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-k1-limit-certificate-337.md",
+    "session": "Claude Opus subagent a3b524f47e999e674 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (fresh context)",
+    "scope": "All three claims of the report, the dependence on the round-23 and round-32 records, binary64 spot checks at primes and squares, and a judgment on the next lemma.",
+    "verdict": "Claim 1 confirmed with corrections C1 to C4; claim 2 confirmed given the round-32 law, with addition C5; claim 3 confirmed."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-k1-limit-certificate-337.md": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4",
+    "research/claude-independent-audit-k1-limit-certificate-337.md": "90613c8bfe40f6c4121ceab8902ec8a7587bf6e3da75e85a6d28bb615c1f1475",
+    "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+    "research/joint-law-32.md": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd",
+    "research/parallel-fixed-width-13.md": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341",
+    "research/claude-k1-limit-energy-336.md": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6",
+    "research/claude-independent-audit-k1-limit-energy-336.md": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-336.json": "de90e491b412445e0eb618ccd5b1d39018483469203b2e760c8fe540f1e6c4c8",
+    "coordination/drafts/round-336-coordinator-hold-version.json": "bb1b34ec8407e2d6c39c67c460d218f894e3d25e34fbab7a54c5d4d80aec841a",
+    "coordination/missions/round-337/gpt-k1-limit-certificate-337.md": "b2281d541ee2d6f6aaaa574f2d6307662222d829ed568dcdad16b7d8b291479a",
+    "coordination/missions/round-337/gpt-k1-limit-certificate-337.brief.md": "6fb957971ded141478bbe179ce9eeb20d9bae8635dbd1ca684eede05db927267",
+    "coordination/missions/round-337/audit-337.brief.md": "164d4be11b6a8e3bfb76c6738cb2364602d308a0482cf8b271ddbb21afbcd2cf",
+    "coordination/drafts/round-337-gpt-raw-output.md": "9e32cd1882f09522863e0bb84bf857b954b10562ff5323e3bad789e51c23c268",
+    "coordination/shared-obligations/round-337-before.json": "bc018c25f626b7d11ec3b7131ba08fa89c957d3dff41d82885bcfbb5ef1f5be9"
+  },
+  "finite_replay_sha256": {}
+}

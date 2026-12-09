@@ -1,0 +1,98 @@
+{
+  "round": 337,
+  "dispatcher": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2 coordinator)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
+  },
+  "user_decision": "English rendering: the user chose to attack the K1 limit certificate and asked that the Astra API do it, naming the script openai_research.py. The original words are in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, 2026-12-09.",
+  "dispatch_status": "closed",
+  "coordinator": {
+    "path": "coordination/round-336.json",
+    "sha256": "de90e491b412445e0eb618ccd5b1d39018483469203b2e760c8fe540f1e6c4c8",
+    "previous_version": {
+      "path": "coordination/drafts/round-336-coordinator-hold-version.json",
+      "sha256": "bb1b34ec8407e2d6c39c67c460d218f894e3d25e34fbab7a54c5d4d80aec841a"
+    }
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-337-before.json",
+    "sha256": "bc018c25f626b7d11ec3b7131ba08fa89c957d3dff41d82885bcfbb5ef1f5be9"
+  },
+  "calls": {
+    "gpt-k1-limit-certificate-337": {
+      "call_id": "gpt-k1-limit-certificate-337",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796799221.32655,
+      "status": "completed",
+      "report": "research/gpt-k1-limit-certificate-337.md",
+      "mission": {
+        "path": "coordination/missions/round-337/gpt-k1-limit-certificate-337.md",
+        "sha256": "b2281d541ee2d6f6aaaa574f2d6307662222d829ed568dcdad16b7d8b291479a"
+      },
+      "brief": {
+        "path": "coordination/missions/round-337/gpt-k1-limit-certificate-337.brief.md",
+        "sha256": "6fb957971ded141478bbe179ce9eeb20d9bae8635dbd1ca684eede05db927267"
+      },
+      "prompt": {
+        "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order",
+        "sha256": "dc04337b674718112769aabd25a6c9df65e2127f43d9be35314ac36c66d858fa",
+        "inlined_files": {
+          "coordination/missions/round-337/gpt-k1-limit-certificate-337.brief.md": "6fb957971ded141478bbe179ce9eeb20d9bae8635dbd1ca684eede05db927267",
+          "research/claude-k1-limit-energy-336.md": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6",
+          "research/claude-independent-audit-k1-limit-energy-336.md": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d",
+          "research/parallel-graph-shapes-23.md": "53e5a612bb2b00e14de44bb9d0a332de14ffed6ffa2e560c39b114add7cf0236",
+          "research/parallel-fixed-width-13.md": "25ee751e775efb98f699d0273f2148ab1dde1caea45426da4d03d4e070ac7341",
+          "research/joint-law-32.md": "b9aae9238545ad13d174732cf2bfed8c0bf2d5446c1843119dd1ec5796681dfd"
+        }
+      },
+      "model_settings": {
+        "model": "gpt-6.2-astra",
+        "max_output_tokens": 64000,
+        "web_search": true
+      },
+      "report_sha256": "982b64d173f7c2594c0d7a3629bc494a260b04226dcc9de65c54adf2e5f309c4",
+      "raw_output": {
+        "path": "coordination/drafts/round-337-gpt-raw-output.md",
+        "sha256": "9e32cd1882f09522863e0bb84bf857b954b10562ff5323e3bad789e51c23c268"
+      },
+      "completion_recorded_at_utc": "2026-12-09T06:56:49.213785+00:00",
+      "worker_verdict": "(M1) decided no (level-one class excluded, root ceiling 1/sqrt 2); the first nested span of round 32 excluded; (M) and K1 open. Unaudited.",
+      "started_utc_epoch": 1796799221.32655
+    }
+  },
+  "inflight_formal_remaining": [
+    "Receive and save the raw output",
+    "Independent audit by a fresh Claude Opus subagent, with an explicit request for a judgment on the next lemma",
+    "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff"
+  ],
+  "audits": {
+    "audit-337": {
+      "call_id": "audit-337",
+      "session_id": "Claude subagent a3b524f47e999e674 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus subagent (general-purpose, fresh context)",
+      "status": "completed",
+      "requested_utc_epoch": 1796799439.085067,
+      "brief": {
+        "path": "coordination/missions/round-337/audit-337.brief.md",
+        "sha256": "164d4be11b6a8e3bfb76c6738cb2364602d308a0482cf8b271ddbb21afbcd2cf"
+      },
+      "report": "research/claude-independent-audit-k1-limit-certificate-337.md"
+    }
+  },
+  "lanes": [
+    {
+      "call_id": "gpt-k1-limit-certificate-337",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796799221.32655,
+      "started_utc_epoch": 1796799221.32655
+    }
+  ]
+}

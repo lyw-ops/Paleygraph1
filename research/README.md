@@ -6,24 +6,28 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **336** — [round-336-acceptance.json](round-336-acceptance.json).
-- Target status reported by this record: `Open. Test K1 of the Fable route selection (sup_N limsup_q E_N(q) < infinity for the cold orbit at zero floor) is neither proved nor refuted. It is reduced, given R335 Theorem A, to an exact missing step (M). K1 is field-general: if it holds it holds on squares, where the spread is unbounded, so it is a necessary condition for bounded spread and not a lever for the prime-specific step. No R332 row changes class or missing input; row C5 stays open with no named tool.`.
-- Acceptance timestamp in the record: `2026-12-08T17:45:37.991192+00:00`.
+- Round: **337** — [round-337-acceptance.json](round-337-acceptance.json).
+- Target status reported by this record: `Open. Statement (M) of R336 Proposition F5, equivalent to K1 given R335 Theorem A, is neither proved nor refuted. Its level-one case is decided negatively, given the round-23 even-mode joint law, which no audit has rechecked. K1 is field-general; nothing here concerns primes alone, and nothing here is a proof of Conjecture 26.`.
+- Acceptance timestamp in the record: `2026-12-09T07:11:55.352073+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [claude-conjecture-26-reduction-335.md](claude-conjecture-26-reduction-335.md)
-- [claude-independent-audit-conjecture-26-reduction-335.md](claude-independent-audit-conjecture-26-reduction-335.md)
+- [claude-independent-audit-k1-limit-certificate-337.md](claude-independent-audit-k1-limit-certificate-337.md)
 - [claude-independent-audit-k1-limit-energy-336.md](claude-independent-audit-k1-limit-energy-336.md)
 - [claude-k1-limit-energy-336.md](claude-k1-limit-energy-336.md)
+- [gpt-k1-limit-certificate-337.md](gpt-k1-limit-certificate-337.md)
+- [joint-law-32.md](joint-law-32.md)
+- [parallel-fixed-width-13.md](parallel-fixed-width-13.md)
+- [parallel-graph-shapes-23.md](parallel-graph-shapes-23.md)
 
 ### Priorities recorded by the research session
 
-1. Record K1 as open, with the audited equivalent forms and the missing step (M), and as blind to the difference between primes and squares.
-2. Do not dispatch R337 on any candidate examined; report to the user. Rounds 337 to 340 remain authorized and unused.
+1. Record the level-one exclusion and the ceiling 1/sqrt 2 as audited at agent level, conditional on the round-23 law.
+2. The quantitative form of K1 named by the audit: eps_L(B), the least defect ||K h + h|| of level-L rows with root at least 1 and norm at most B; given Theorem A, K1 holds iff eps_L(B) -> 0 for some fixed B. eps_1 > 0 is decided; the next case needs level-two joint laws that are not on record.
+3. The auditor names no round-338 question that is decidable with recorded inputs and advances (M), and recommends asking the user. The coordinator does not dispatch R338 before reporting to the user. Rounds 338 to 340 remain authorized and unused.
 
 ## Acceptance record archive
 
@@ -31,6 +35,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 337 | [round-337-acceptance.json](round-337-acceptance.json) |
 | 336 | [round-336-acceptance.json](round-336-acceptance.json) |
 | 335 | [round-335-acceptance.json](round-335-acceptance.json) |
 | 334 | [round-334-acceptance.json](round-334-acceptance.json) |

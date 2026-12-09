@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "round": 336,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2), dispatcher of the authorized rounds 336 to 340. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-335-acceptance.json",
+      "sha256": "70142d3845eee97343cda52be80ae2871ed5697f5ae37c2bde3771bd0096b6c2"
+    },
+    "current": {
+      "path": "research/round-336-acceptance.json",
+      "sha256": "897071b373450a78b4b6888dd80486a266581e86271bb4c855dc2e7397f5ee7a"
+    }
+  },
+  "changes": [
+    {
+      "id": "r336-k1-limit-energy",
+      "route": "Bounded spread (Fable route selection, test K1; R332 row C5)",
+      "effect": "unchanged",
+      "before": "The Fable route selection named K1 (bounded fixed-depth energy of the cold orbit, field limit first) as a test that could kill the bounded-spread route, and called it decidable in a limit model without arithmetic. An unaudited reading of saved orbits was consistent with K1.",
+      "after": "K1 is neither proved nor refuted. Audited at agent level: K1 along a family is equivalent, given R335 Theorem A, to bounded asymptotic cone rows of root value one on either side, in closed form the missing step (M); bounded spread implies K1 with explicit constants; the frame identities alone do not give K1 (a Hilbert-space model has unbounded energy). K1 is field-general, so it holds on squares if it holds at all and is not a lever for the prime-specific step. The proof plan is unchanged; no R332 row changes class.",
+      "remaining": "Bounded spread at primes (row C5), with no named tool; K1 and (M); the fixed-depth limits from depth 4; Conjecture 26; and the other R332 open items.",
+      "evidence": [
+        {
+          "path": "research/claude-conjecture-26-reduction-335.md",
+          "sha256": "be905196a43dc136bd5643941b2501b450e3a835fa4120a1f6a07109de6a5134"
+        },
+        {
+          "path": "research/claude-independent-audit-conjecture-26-reduction-335.md",
+          "sha256": "9ccd99db6fae4ffa7cba21e267638644d4f1cbad80f9699ab2961bbccbc56808"
+        },
+        {
+          "path": "research/claude-independent-audit-k1-limit-energy-336.md",
+          "sha256": "9e62dbbc6262573377777eadf65f9b47bde314c4353be9e19159e2c597d6f60d"
+        },
+        {
+          "path": "research/claude-k1-limit-energy-336.md",
+          "sha256": "56ac745544818329c2231ea14128552f5b9659d6e0f7f7355b527d95bba156a6"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The independent audit and the coordinator agree that no candidate examined for R337 is a proof round for Conjecture 26: the worker's next question restates the record at level one and is field-general, the coordinator's repair reading restates research/negative-pairing.md, a first attack on bounded spread has no tool, and a review of the growing-depth draft U2 is consolidation. Under the convergence rules the coordinator does not dispatch a restatement and asks the user instead. Rounds 337 to 340 remain authorized for this dispatcher and unused; the hold applies to every other session.",
+  "next_calls": []
+}
