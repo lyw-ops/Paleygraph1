@@ -6,29 +6,38 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **340** — [round-340-acceptance.json](round-340-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. RNC, M1, U(c) and C24 are exactly as open as before.`.
-- Acceptance timestamp in the record: `2026-12-10T10:32:00.350500+00:00`.
+- Round: **341** — [round-341-acceptance.json](round-341-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. RNC (B4), M1 (B5) and C25 are proved at primes subject to this agent acceptance; U(c), an inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.`.
+- Acceptance timestamp in the record: `2026-12-10T12:56:05.405675+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
+- [claude-burgess-free-completion-341.md](claude-burgess-free-completion-341.md)
 - [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
-- [claude-independent-audit-campaign-target-340.md](claude-independent-audit-campaign-target-340.md)
+- [claude-independent-audit-burgess-free-completion-341.md](claude-independent-audit-burgess-free-completion-341.md)
+- [claude-independent-audit-crossratio-slice-341.md](claude-independent-audit-crossratio-slice-341.md)
+- [claude-independent-audit-direction-theorems-341.md](claude-independent-audit-direction-theorems-341.md)
+- [claude-independent-audit-weighted-stepanov-341.md](claude-independent-audit-weighted-stepanov-341.md)
 - [claude-matching-near-clique-327.md](claude-matching-near-clique-327.md)
 - [claude-robust-near-clique-326.md](claude-robust-near-clique-326.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
+- [claude-second-audit-direction-theorems-341.md](claude-second-audit-direction-theorems-341.md)
+- [claude-weighted-stepanov-341.md](claude-weighted-stepanov-341.md)
 - [fourier.md](fourier.md)
-- [gpt-campaign-target-340.md](gpt-campaign-target-340.md)
+- [gpt-crossratio-slice-341.md](gpt-crossratio-slice-341.md)
+- [gpt-direction-theorems-341.md](gpt-direction-theorems-341.md)
+- [gpt-free-nonedge-support-202.md](gpt-free-nonedge-support-202.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the campaign target with the audit corrections, Theorem (3), Lemma P and Proposition Q as the state of the Moebius-overlap line.
-2. The round removes or weakens no recorded obligation (effect reformulated for the RNC line): the 23rd consecutive round without progress.
-3. The audit recommends stopping the campaign now; if the user wants one more round, the only question it would dispatch is the prove-or-barrier lemma for the slice just below Bourgain's range (2 eta < eta' < 2/7, target m^(6-epsilon), known m^(6+eta')), with a stop rule requiring o(m^6) on a fixed power-width slice. The user decides; no round is authorized.
+1. Record RNC (B4) and M1 (B5) as proved at primes (line A, one audit; line B, two audits; independent methods agree), and C25 as proved at primes (line B, two audits). This ends the run of 23 rounds without progress.
+2. Before any outside use: a human reading of lines A and B, and a check of the second B auditor's additions (1'), the explicit thresholds and the refined RNC constants.
+3. Stop line C. Do not spend a round on line D's S1 until the inverse step S3 is stated as an inequality. Correct the C24 row of the R332 route table per audit C4 when the table is next revised.
+4. Next target for the user's decision: U(c) or the inverse step, starting from a weighted form of the line B minor or line A's Wronskian. No round after 341 is authorized for generation 7.
 
 ## Acceptance record archive
 
@@ -36,6 +45,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 341 | [round-341-acceptance.json](round-341-acceptance.json) |
 | 340 | [round-340-acceptance.json](round-340-acceptance.json) |
 | 339 | [round-339-acceptance.json](round-339-acceptance.json) |
 | 338 | [round-338-acceptance.json](round-338-acceptance.json) |

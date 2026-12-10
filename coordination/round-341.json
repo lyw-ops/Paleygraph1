@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "round": 341,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc), appointed brain generation 7, Claude Opus 5.5. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-340-acceptance.json",
+      "sha256": "585512862d6b2927b3d38dc76773fb148342f5fe7b7b72558b21670401657725"
+    },
+    "current": {
+      "path": "research/round-341-acceptance.json",
+      "sha256": "a3012cdaa948996ae2b441541b484d3f27fdab0d4c172df12a59279db748e127"
+    }
+  },
+  "changes": [
+    {
+      "id": "r341-rnc-m1-at-primes",
+      "route": "RNC (B4) and its minimal instance M1 (B5), the near-clique obligations of R326 and R327",
+      "effect": "removed",
+      "before": "RNC and M1 open (R326 Section 0, R327); no prime-specific technique named; R340 reformulated RNC through a Moebius-overlap moment with an open intermediate range.",
+      "after": "Proved at primes by two independent methods: line A Theorem W (Wronskian Stepanov; M1 with n <= sqrt(d) + d^(1/4) + 2, RNC for every eps_0 < (2 - sqrt 3)/4), one audit; line B Redei-remainder minor (M1 with c_0 = 0.01, RNC with eps_0 = 1/40, c_0 = 1/100 for p >= 2700; with (1') the same constant as line A), two audits. Both fail at squares through a degree-below-characteristic step.",
+      "remaining": "U(c) (weighted form; indicator case proved), an inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24; RNC does not discharge the structured half of C24 (line A audit C4). Human reading of lines A and B before outside use; second check of the B2 auditor's additions (1') and thresholds.",
+      "evidence": [
+        {
+          "path": "research/claude-weighted-stepanov-341.md",
+          "sha256": "a651a2a9968fe4c916b8ff4eac0bbd6964439b32ebaff5903fc6e3f9fcfa3043"
+        },
+        {
+          "path": "research/claude-independent-audit-weighted-stepanov-341.md",
+          "sha256": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c"
+        },
+        {
+          "path": "research/gpt-direction-theorems-341.md",
+          "sha256": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f"
+        },
+        {
+          "path": "research/claude-independent-audit-direction-theorems-341.md",
+          "sha256": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a"
+        },
+        {
+          "path": "research/claude-second-audit-direction-theorems-341.md",
+          "sha256": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453"
+        },
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        },
+        {
+          "path": "research/claude-matching-near-clique-327.md",
+          "sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+        }
+      ]
+    },
+    {
+      "id": "r341-c25-at-primes",
+      "route": "C25, the capped direction-multiplicity inequality for near-cliques",
+      "effect": "removed",
+      "before": "C25 open: order p known against the needed p^(3/2) with the cap (R332 route table).",
+      "after": "Proved for all primes p = 1 mod 4 with p > 1709 (p > 577 via (1')) by line B inequality (1); two audits confirm. Line A does not touch C25.",
+      "remaining": "C18 (codes with (1/2 + eps) n words) unchanged.",
+      "evidence": [
+        {
+          "path": "research/gpt-direction-theorems-341.md",
+          "sha256": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f"
+        },
+        {
+          "path": "research/claude-independent-audit-direction-theorems-341.md",
+          "sha256": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a"
+        },
+        {
+          "path": "research/claude-second-audit-direction-theorems-341.md",
+          "sha256": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        }
+      ]
+    },
+    {
+      "id": "r341-moebius-slice",
+      "route": "R340 Moebius-overlap moment, estimate (4)",
+      "effect": "weakened",
+      "before": "Estimate (4) open on 7 <= h_g < m^(1-eta), with eta ineffective from Bourgain.",
+      "after": "Slice lemma proved on published inputs with eta' = 21/1000, epsilon = 1/2000 (no Bourgain); estimate (4) narrowed to [7, m^0.979). eta' = 1/30 conditional on an unrefereed preprint. One audit, corrections F1 to F5.",
+      "remaining": "The line is superseded for RNC by lines A and B; the audit recommends stopping it.",
+      "evidence": [
+        {
+          "path": "research/gpt-crossratio-slice-341.md",
+          "sha256": "7e62b00e14f0878b500e51806027c82e0996b0bc66903e330130fe3e16aab96b"
+        },
+        {
+          "path": "research/claude-independent-audit-crossratio-slice-341.md",
+          "sha256": "b7414fa79d91ce89aa5bbd5c179b7cce88aad22ce1760f48d2cb29eae1869d07"
+        }
+      ]
+    },
+    {
+      "id": "r341-c16-subgroup-s1",
+      "route": "C16 free codegree PSD completion, structured half",
+      "effect": "reformulated",
+      "before": "C16 open; missing a strict limsup saving at primes; Burgess-type inputs used only on clique duals (R213, R214).",
+      "after": "New first step S1 (shifted-subgroup Legendre-trace sums over subgroups of size sqrt(p)/2 to 4 sqrt(p)), false at squares; proved for |G| <= (1/2 - kappa) sqrt p with O(1) exceptional characters in the window; Lemma 1 and a localization (Lemma 2); a barrier only for single uniform sup-bound arguments. Audit: S1 does not pay without an unstated inverse step S3; stop clause (ii) unsound.",
+      "remaining": "S1 in its window (Bourgain's shifted-subgroup problem, open); S3 to be stated as an inequality; C16, A10, C17 unchanged.",
+      "evidence": [
+        {
+          "path": "research/claude-burgess-free-completion-341.md",
+          "sha256": "8186e0c64cfacad5f96625c2f36a98c1ee02401856f3437192689c7bf8912c70"
+        },
+        {
+          "path": "research/claude-independent-audit-burgess-free-completion-341.md",
+          "sha256": "14b5d9c2211f28541339795752b1326d8c3981589514690064d16ef0860a6521"
+        },
+        {
+          "path": "research/gpt-free-nonedge-support-202.md",
+          "sha256": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "R341 removes RNC, M1 and C25 at primes, subject to this agent acceptance, and ends the run of rounds without progress. The round authorization for R342 and R343 is bound to the generation-6 session and did not pass to generation 7, so no further round is authorized. The user decides the next target; the coordinator's recommendation is U(c) or the inverse step, starting from a weighted form of the line B minor or of line A's Wronskian, with line C stopped and line D's S1 held until S3 is stated. A human reading of lines A and B is advised before any outside use.",
+  "next_calls": []
+}

@@ -10,7 +10,7 @@
   "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
  },
  "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
- "dispatch_status": "all four lines returned; A confirmed by its audit; B confirmed by both audits; C confirmed by its audit; D (Opus re-run) under audit",
+ "dispatch_status": "closed; all four lines returned and audited (A: one audit completed after a quota stop; B: two audits; C: one audit; D: Opus re-run and one audit)",
  "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
  "coordinator": {
   "path": "coordination/round-340.json",
@@ -317,14 +317,17 @@
    "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, fresh context)",
-   "status": "running",
+   "status": "completed",
    "quota_check": "get_usage before dispatch: five-hour 7 percent, weekly all models 73 percent, weekly Fable 100 percent.",
    "requested_utc_epoch": 1796906413.7519271,
    "brief": {
     "path": "coordination/missions/round-341/audit-d-341.brief.md",
     "sha256": "cdaf4ca7b7a113f29536f55f1201953352758c1e44777bfe53aafec559528d20"
    },
-   "report": "research/claude-independent-audit-burgess-free-completion-341.md"
+   "report": "research/claude-independent-audit-burgess-free-completion-341.md",
+   "report_sha256": "14b5d9c2211f28541339795752b1326d8c3981589514690064d16ef0860a6521",
+   "verdict": "Mathematics correct; outcome (C) with a narrow (B) confirmed. S1 stated correctly, equal to its coset-average form, false at squares, passes filters 1 to 12, but: N1 the psi = 1 clique case and identity (5.1) are already in R209; P1 S1 does not pay by itself (S3, an inverse theorem for C16, is never stated as an inequality); R1 stop clause (ii) has no lower bound on p and is met by small-prime data. Lemmas 1 to 3 and Proposition 4 proved; Lemma 2 only a localization equivalent to C16. Barrier (Proposition 5) proved for its exact class, which covers only single uniform sup-bound arguments (B1), not the Burgess or sum-product family; Proposition 6(ii) only for P = 2x^2 - 1 (B2). D1: window maximum over all primes up to 10^4 is 0.9136 (p = 2953), not 0.893. H1: R331 route 1 is in the RNC line, not C16. Bourgain's shifted-subgroup problem at |H| about sqrt p is open. No obligation removed or weakened; C16, A10, C17 unchanged. Recommends no further round on S1 until S3 is stated precisely.",
+   "completion_recorded_at_utc": "2026-12-10T12:55:27.559275+00:00"
   }
  },
  "coordinator_rotation": {
