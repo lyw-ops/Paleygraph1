@@ -10,7 +10,7 @@
   "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
  },
  "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
- "dispatch_status": "dispatched; lines A, B and C returned; B confirmed by both audits; C confirmed by its audit; line A audit stopped on quota and resumed by generation 7; line D failed on quota with no report",
+ "dispatch_status": "dispatched; lines A, B and C returned; B confirmed by both audits; C confirmed by its audit; line A audit resumed by generation 7; line D re-run on Opus after the Fable run failed on quota",
  "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
  "coordinator": {
   "path": "coordination/round-340.json",
@@ -202,10 +202,34 @@
     "sha256": "7a711172ee0adc5064296a57500b7d5b7d48ecded448249a0bdb432f3bc8be2c"
    },
    "failure_note": "The Fable subagent terminated at 2026-12-10 19:55 CST on an API rate limit (five-hour limit of the generation-6 account, HTTP 429). No report was written; it left scripts research/paley-341-burgess-cfree-scan.py, research/paley-341-burgess-edge-compression.py and research/paley-341-burgess-window-search.py."
+  },
+  "opus-burgess-free-completion-341-redispatch": {
+   "call_id": "opus-burgess-free-completion-341-redispatch",
+   "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context, shared checkout); re-run of fable-burgess-free-completion-341 on the same brief and mission",
+   "user_decision": "English rendering: the user chose 'Opus, run it now' when asked which model should re-run line D, since the Fable weekly quota of this account is used up. Original words in Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a, 2026-12-10.",
+   "quota_check": "get_usage before dispatch: five-hour 12 percent, weekly all models 72 percent, weekly Fable 100 percent (gates 90 and 80).",
+   "requested_utc_epoch": 1796904489.51169,
+   "started_utc_epoch": 1796904489.51169,
+   "status": "running",
+   "report": "research/claude-burgess-free-completion-341.md",
+   "mission": {
+    "path": "coordination/missions/round-341/fable-burgess-free-completion-341.md",
+    "sha256": "44a74fca547c29df5fc3e403672a9b203f496d87c67909849911670c4a32a668"
+   },
+   "brief": {
+    "path": "coordination/missions/round-341/fable-burgess-free-completion-341.brief.md",
+    "sha256": "7a711172ee0adc5064296a57500b7d5b7d48ecded448249a0bdb432f3bc8be2c"
+   },
+   "redispatch_note": {
+    "path": "coordination/missions/round-341/fable-burgess-free-completion-341-redispatch.note.md",
+    "sha256": "c72d07755db279438d83c9821e31ff92dd37fc56ae12aabc7c84911234613d17"
+   }
   }
  },
  "inflight_formal_remaining": [
-  "fable-burgess-free-completion-341"
+  "opus-burgess-free-completion-341-redispatch"
  ],
  "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds.",
  "audits": {
