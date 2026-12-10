@@ -61,14 +61,43 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The round brings no payment toward (G) or Conjecture 26, and the auditor sees no one-round question that would pay and supports pausing. Before this round the coordinator proposed, and the user accepted, that dispatch pauses if the round brings no payment. Round 340 remains authorized for this dispatcher and unused; it is not used without the user's decision.",
-  "next_calls": [],
+  "decision": "continue",
+  "decision_reason": "The user decided (stall_decision, 2026-12-10) to use round 340 for a focused campaign on one barrier lemma with a multi-round budget and a stop rule, the target chosen by GPT Astra, instead of another one-round question. Rounds 318 to 339 removed or weakened no obligation, so this round must both fix the campaign target and attack its first step; a route verdict alone is not an acceptable outcome. The hold version of this record is kept at coordination/drafts/round-339-coordinator-hold-version.json.",
+  "next_calls": [
+    {
+      "id": "gpt-campaign-target-340",
+      "priority": 1,
+      "change_id": "r339-prime-step-line-augmentation",
+      "question": "Choose the target of a focused campaign toward the fixed-gain milestone (G), limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4 (theta_+ = theta of the complement of the Paley local graph H on the nonzero squares), and attack its first step in this call. The target is one barrier lemma: an inequality with explicit exponents or constants whose proof would pay toward (G) through a stated chain of implications on record, which needs an input known to fail at squares q = r^2 (where (G) is false), and which passes filters 1 to 13 of the R332 route table, in particular the square control and restatement filter 13. Give the campaign plan (target, implication chain, first step, next two steps, a budget of at most four further rounds, a stop rule), then push the first step to a proof, a refutation, or the strongest partial estimate with the exact failing inequality.",
+      "why_now": "Twenty-two rounds (R318 to R339) removed or weakened no obligation, and the R339 audit found no paying one-round question. The user chose a campaign with a GPT-chosen target. The R339 audit names inputs known to fail at squares that the record has not exhausted: Redei and direction theorems at primes, the Stohr-Voloch range in Szonyi's extension, Burgess-type short sums, sum-product and energy bounds in F_p, and an exception-tolerant or weighted Hanson-Petridis method. The route table records C25 (direction multiplicity, order p known against p^(3/2) needed) as one such gap.",
+      "scope": "A target choice plus a proof attempt, not a survey: at most 25 lines for the campaign plan, then the attack. The worker has no repository access; the barrier dossier (route table, square control, Fourier conventions, C16, C18, C24, RNC and M1 records, the R339 report and audit, checkpoints 337 to 339) is inlined and hashed in the manifest. Every step says where it fails on squares; statements labelled proved, cited or numerical. Output: research/gpt-campaign-target-340.md from the raw API output saved under coordination/drafts/. Proof rounds of the campaign may go to Claude Fable or GPT; each needs the user's authorization of its rounds.",
+      "if_yes": "The first step is proved: after an independent audit the campaign plan and its next step go to the user with a proposed round budget for authorization.",
+      "if_no": "The first step is refuted: the target is recorded with its barrier and method class; the coordinator reports to the user, who decides whether GPT picks a second target or the campaign stops.",
+      "if_inconclusive": "The exact failing inequality is recorded as the campaign's open lemma; after the audit the user decides whether to authorize rounds on it under the stated stop rule.",
+      "inputs": [
+        {
+          "path": "research/gpt-prime-step-339.md",
+          "sha256": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec"
+        },
+        {
+          "path": "research/claude-independent-audit-prime-step-339.md",
+          "sha256": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        }
+      ]
+    }
+  ],
   "stall_decision": {
     "user_words": "Switch to a campaign; GPT picks the target.",
     "user_words_note": "English rendering. The user wrote in Chinese. They had been shown that rounds 318 to 339 record no removed or weakened obligation, and asked how to use round 340: switch now to a campaign on one named barrier lemma with a multi-round budget and a stop rule, the target chosen by GPT Astra; wait for Claude Fable quota; or stop. The user chose the first. Read as: round 340 opens a focused campaign rather than another one-round question, and GPT Astra chooses the campaign target. The user then added that a new Max plan makes Claude Fable available again. The original words are in the source session.",
     "said_at": "2026-12-10T17:55+08:00",
     "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
-    "rounds_without_progress": [318, 339]
+    "rounds_without_progress": [
+      318,
+      339
+    ]
   }
 }

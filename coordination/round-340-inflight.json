@@ -1,0 +1,93 @@
+{
+ "round": 340,
+ "dispatcher": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384), appointed brain generation 5 (coordination/brain/appointment.json), Claude Opus 5.5",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "ce7cb0fff9fbb4b1e4d1c7d742f3ff954b3345c0baca74a20f30b566eda45cf5"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "742cf9fe1bc90c7a0b0cb0950af99d31e225c645da6703b3558adeed56ffb37a"
+ },
+ "user_decision": "English rendering: the user chose to use round 340 for a focused campaign on one barrier lemma, the target chosen by GPT Astra (stall_decision in coordination/round-339.json), then appointed this session as brain to dispatch it, and noted that a new Max plan makes Claude Fable available. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425, 2026-12-10.",
+ "dispatch_status": "in flight",
+ "coordinator": {
+  "path": "coordination/round-339.json",
+  "sha256": "aadd3c82c4df0fec27f6a0004e3f9764b4120ca9299ebffbe035a21da1d99372",
+  "previous_version": {
+   "path": "coordination/drafts/round-339-coordinator-hold-version.json",
+   "sha256": "2720dc623e6977574e6daf9ac678014cdc87a7e265099fe843f1aa2655179e69"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-340-before.json",
+  "sha256": "efc8c11d9c3b3bbd353a1cc3f16bb8143f5cbcfa7d9fcc83217fbfc8d3c97d77"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-campaign-target-340",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+   "requested_utc_epoch": 1796896778.50679,
+   "started_utc_epoch": 1796896778.50679
+  }
+ ],
+ "calls": {
+  "gpt-campaign-target-340": {
+   "call_id": "gpt-campaign-target-340",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+   "requested_utc_epoch": 1796896778.50679,
+   "started_utc_epoch": 1796896778.50679,
+   "status": "running",
+   "report": "research/gpt-campaign-target-340.md",
+   "mission": {
+    "path": "coordination/missions/round-340/gpt-campaign-target-340.md",
+    "sha256": "dddb2b393214c6457945ed49f5de7e7679dbe22729927c974f8bc190265e870c"
+   },
+   "brief": {
+    "path": "coordination/missions/round-340/gpt-campaign-target-340.brief.md",
+    "sha256": "335a7577488f3cd43915270dafd24c074f7ba2615c36f48bc501b45feff40f8a"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order, parts joined by blank lines",
+    "sha256": "4c1775f288aef6049d3509c48b4e75d7436047e9c983a47ccb7a1f95af3e4df6",
+    "inlined_files": {
+     "coordination/missions/round-340/gpt-campaign-target-340.brief.md": "335a7577488f3cd43915270dafd24c074f7ba2615c36f48bc501b45feff40f8a",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "coordination/checkpoints/round-337.md": "1dce34f084efcd5dc5098296381cd4fa4ab682d6143f1ab3eb99175f54a86491",
+     "coordination/checkpoints/round-338.md": "19f702bdd987e25c52e85b3706e6515705925b69004b8ebecabb7345bb1599d8",
+     "coordination/checkpoints/round-339.md": "7d2ce79b139a9c77aefcffafc2959eedefd35ad8c28943da4c8d4c77173d9ff2",
+     "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+     "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+     "coordination/roadmaps/psd-fourier-reassessment-after-r217.md": "da0be8f2062ea0881abc0738eb4804952a70deb33ba09b80d5f32acc00dd7b82",
+     "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+     "research/claude-matching-near-clique-327.md": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793",
+     "research/gpt-prime-step-339.md": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec",
+     "research/claude-independent-audit-prime-step-339.md": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d"
+    }
+   },
+   "model_settings": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "raw_output_planned": "coordination/drafts/round-340-gpt-raw-output.md"
+  }
+ },
+ "context_note": "The dispatcher was at 57 percent context at launch, above the 50 percent brain limit. The user had just appointed it to dispatch R340, so it launched the prepared call and wrote the handoff in the same turn; receiving, audit and closeout may be done by its rotated successor.",
+ "inflight_formal_remaining": [
+  "Receive and save the raw output",
+  "Independent audit by a fresh Claude subagent",
+  "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff",
+  "Report the campaign plan to the user; later campaign rounds need the user's authorization"
+ ]
+}
