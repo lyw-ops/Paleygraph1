@@ -1,0 +1,55 @@
+{
+  "round": 339,
+  "previous": "research/round-338-acceptance.json",
+  "previous_sha256": "f319203975eedd88340a0d0340081133996038d5147bf8aa17a648a33deb7d68",
+  "accepted_at_utc": "2026-12-10T08:22:02.148526+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (dispatcher of the authorized rounds 336 to 340; model switched by the user from Claude Fable 5.2 to Claude Opus 5.5 on 2026-12-10), based on an independent audit. Worker: GPT Astra through one OpenAI API call, chosen by the user; auditor: fresh Claude Opus subagent. Not human acceptance or mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. The fixed-gain milestone (G), limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4, is neither proved nor refuted, and no published proof of it was found. Conjecture 26 is open.",
+  "proof_scope": [
+    "Audited at agent level, field-general (every q = 1 mod 4, squares included): for a nonsquare a and the normalized line L = {(x, a x + 1)}, the largest independent code in H boxtimes H that keeps at least 8192 sqrt q words of L has exactly n/2 + alpha(H) words, for all sufficiently large q (the family is nonempty only for r >= 32768, audit C6). Tools: the Gram matrix qI - J, Weil bounds for two- and four-root products, |I|^2 <= q for independent sets of H, and a four-root conflict count. By symmetry it covers every line of nonsquare slope and nonzero intercept (C7).",
+    "Consequence: a code with (1/2 + eps) n words, which by R204 would give (G), must keep fewer than 8192 sqrt q words of every such line. This extends the R204 line rigidity from matchings to arbitrary codes (optimum n/2 + alpha(H) instead of n/2 + 1); it passes filter 13. It is a barrier only for codes concentrated near a line (C8), not for C18 as a whole."
+  ],
+  "finite_evidence_scope": [
+    "Exact integer tests by the audit: at p = 4001, a = 3 the minimum conflict count is 216 (above 200 and above D(4001) = 202.2), at 12 pairs; maximum 283, mean 249.69; a = 6 gives the same numbers. Below 1200 the minimum is 0 only at p = 5, 13, 17, 29, 37, 41, 53. At q = 61^2 the minimum is 200 (D = 186.25) and at q = 67^2 it is 245 (D = 230.13), so the count behaves as at primes. At q = 13, 17, 29, codes keeping the whole line reach 8, 10, 13 words, above n/2 + alpha(H), so the asymptotic range is needed. Floating LP values of 1 + theta_+ below the Hanson-Petridis bound: 11.902 against 12.343 at p = 281, 13.723 against 14.147 at p = 373, 31.998 against 32.253 at p = 2017. Scripts were kept outside the repository; their hashes are in the audit."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(G) itself: no proof, no published proof found (literature search by the worker, references checked by the audit).",
+    "Line-augmentation constructions for C18: excluded for codes keeping at least 8192 sqrt q words of a normalized line. C18 in general position is untouched.",
+    "Audit corrections to the report (its bytes are kept): C1, the ordinary bound 1 + theta_+, not only the Schrijver-strengthened one, falls below the Hanson-Petridis floor at some primes; C2, Conjecture 26 is in \"Randomstrasse101: Open Problems of 2025\", entry by A. S. Bandeira; C3, the cited Wang-Shen-Kobzar title and the Gaar-Pucher volume and pages could not be confirmed; C4, the p = 13 example adds nothing beyond Hoffman; C5, constants are loose (error 4, not 8, in (4); 2, not 4, in (5); any threshold above 512 works).",
+    "The coordinator working view that every route to (G) needs an exception-tolerant Hanson-Petridis method is not proved necessary; the audit rates it the most concrete candidate. Other inputs that fail at squares exist on the record or in the literature: direction theorems at primes, the Stohr-Voloch range in Szonyi's extension, Burgess-type bounds, sum-product bounds in F_p."
+  ],
+  "main_ranked_closeout": [
+    "Record the line-augmentation obstruction as audited at agent level and field-general, and the literature finding that (G) is not known.",
+    "The round brings no payment toward (G) or Conjecture 26; the auditor sees no one-round question that would pay and supports pausing.",
+    "Dispatch pauses as agreed with the user before this round. Round 340 remains authorized for this dispatcher and unused; it is not used without the user's decision."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-prime-step-339.md",
+    "session": "Claude Opus subagent a0c56c3930595f528 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (fresh context)",
+    "scope": "Literature references (public arXiv pages), Section 3 in full, novelty against R203 to R206 and R334, exact tests at p = 4001 and two square orders, the p = 13 example, and a judgment.",
+    "verdict": "Literature confirmed with corrections C1 to C3; p = 13 confirmed (C4); formula (1) and outcome (C) confirmed with C5 to C7; the consequence confirmed with scope note C8; extension of R204, not a restatement."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-prime-step-339.md": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec",
+    "research/claude-independent-audit-prime-step-339.md": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+    "research/native-claude-audit-204.md": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75",
+    "research/gpt-code-gain-334.md": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205",
+    "research/claude-independent-audit-code-gain-334.md": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-338.json": "9ab0a1bf5908f604712e6f17fa5726ac584994483bfb87734ce748abff594ef3",
+    "coordination/drafts/round-338-coordinator-hold-version.json": "3f1443d64350b1ff52607b7ce317ab472f3b5beccaa852e902c706c2402d5269",
+    "coordination/missions/round-339/gpt-prime-step-339.md": "814c6409cfa5eb74cdb67b2475ef160f80280e29bbb50958d9b098fe7b58e93b",
+    "coordination/missions/round-339/gpt-prime-step-339.brief.md": "ddc81586374aaf4adef0711624ace0784560750436313fea38e634622e9cf6c1",
+    "coordination/missions/round-339/audit-339.brief.md": "b4a4c0f7d1829d40e5b3496683f3af22c7834eb0cccc09662ce0bedff9a1a749",
+    "coordination/drafts/round-339-gpt-raw-output.md": "dcc4d92f30447bafd324d60fbf373ad3a84feba26f3bb2adfb305bd98dcb4b88",
+    "coordination/shared-obligations/round-339-before.json": "33bf4a55e3ae1b6acfa72f155379276060e9dc871abc31ee843c9e2ce6a3d1d3"
+  },
+  "finite_replay_sha256": {}
+}

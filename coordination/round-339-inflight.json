@@ -1,0 +1,105 @@
+{
+  "round": 339,
+  "dispatcher": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (coordinator; model switched by the user from Claude Fable 5.2 to Claude Opus 5.5 on 2026-12-10)",
+  "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
+  },
+  "user_decision": "English rendering: after the R338 closeout the user chose to spend one round attacking the prime-specific step, through GPT Astra as in R337 and R338. The original words are in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, 2026-12-10.",
+  "dispatch_status": "closed",
+  "coordinator": {
+    "path": "coordination/round-338.json",
+    "sha256": "9ab0a1bf5908f604712e6f17fa5726ac584994483bfb87734ce748abff594ef3",
+    "previous_version": {
+      "path": "coordination/drafts/round-338-coordinator-hold-version.json",
+      "sha256": "3f1443d64350b1ff52607b7ce317ab472f3b5beccaa852e902c706c2402d5269"
+    }
+  },
+  "shared_obligations_before": {
+    "path": "coordination/shared-obligations/round-339-before.json",
+    "sha256": "33bf4a55e3ae1b6acfa72f155379276060e9dc871abc31ee843c9e2ce6a3d1d3"
+  },
+  "lanes": [
+    {
+      "call_id": "gpt-prime-step-339",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796890081.227154,
+      "started_utc_epoch": 1796890081.227154
+    }
+  ],
+  "calls": {
+    "gpt-prime-step-339": {
+      "call_id": "gpt-prime-step-339",
+      "session_id": "single OpenAI Responses API call",
+      "session_id_kind": "API call",
+      "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+      "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
+      "requested_utc_epoch": 1796890081.227154,
+      "started_utc_epoch": 1796890081.227154,
+      "status": "completed",
+      "report": "research/gpt-prime-step-339.md",
+      "mission": {
+        "path": "coordination/missions/round-339/gpt-prime-step-339.md",
+        "sha256": "814c6409cfa5eb74cdb67b2475ef160f80280e29bbb50958d9b098fe7b58e93b"
+      },
+      "brief": {
+        "path": "coordination/missions/round-339/gpt-prime-step-339.brief.md",
+        "sha256": "ddc81586374aaf4adef0711624ace0784560750436313fea38e634622e9cf6c1"
+      },
+      "prompt": {
+        "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order",
+        "sha256": "5fe401eea9eb718a7a2bbf7241d417b124e60382380a679af636e0b63d8be269",
+        "inlined_files": {
+          "coordination/missions/round-339/gpt-prime-step-339.brief.md": "ddc81586374aaf4adef0711624ace0784560750436313fea38e634622e9cf6c1",
+          "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+          "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+          "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+          "coordination/checkpoints/round-337.md": "1dce34f084efcd5dc5098296381cd4fa4ab682d6143f1ab3eb99175f54a86491",
+          "coordination/checkpoints/round-338.md": "19f702bdd987e25c52e85b3706e6515705925b69004b8ebecabb7345bb1599d8",
+          "research/gpt-free-nonedge-support-202.md": "8914c03b56d5029742fd060124af3269088a6682015e7396adf5aa26ec6d923b",
+          "research/native-claude-audit-202.md": "7f45d7652a6b41ab96e10a2a257083464fb37f705930c0d34f5e7ba8d02dee93",
+          "coordination/roadmaps/psd-fourier-reassessment-after-r217.md": "da0be8f2062ea0881abc0738eb4804952a70deb33ba09b80d5f32acc00dd7b82",
+          "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+          "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+          "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+          "research/claude-matching-near-clique-327.md": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+        }
+      },
+      "model_settings": {
+        "model": "gpt-6.2-astra",
+        "max_output_tokens": 64000,
+        "web_search": true
+      },
+      "report_sha256": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec",
+      "raw_output": {
+        "path": "coordination/drafts/round-339-gpt-raw-output.md",
+        "sha256": "dcc4d92f30447bafd324d60fbf373ad3a84feba26f3bb2adfb305bd98dcb4b88"
+      },
+      "completion_recorded_at_utc": "2026-12-10T08:12:42.670135+00:00",
+      "worker_verdict": "Outcome (C): no proof of (G); no published proof found; line C18 chosen; field-general obstruction: codes keeping at least 8192 sqrt p words of a normalized line have optimum n/2 + alpha(H). Unaudited."
+    }
+  },
+  "inflight_formal_remaining": [
+    "Receive and save the raw output",
+    "Independent audit by a fresh Claude Opus subagent",
+    "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff"
+  ],
+  "audits": {
+    "audit-339": {
+      "call_id": "audit-339",
+      "session_id": "Claude subagent a0c56c3930595f528 of coordinator session 23d23cae-22bf-49b2-85ec-51fceccfc2b9",
+      "session_id_kind": "Agent tool subagent id",
+      "provider": "Claude Opus subagent (general-purpose, fresh context)",
+      "status": "completed",
+      "requested_utc_epoch": 1796890388.7431302,
+      "brief": {
+        "path": "coordination/missions/round-339/audit-339.brief.md",
+        "sha256": "b4a4c0f7d1829d40e5b3496683f3af22c7834eb0cccc09662ce0bedff9a1a749"
+      },
+      "report": "research/claude-independent-audit-prime-step-339.md"
+    }
+  }
+}

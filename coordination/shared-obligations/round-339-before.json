@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-10T08:08:01.142901Z",
+  "prepared_by": "Automatic dispatch capture",
+  "coordinator": "coordination/round-338.json#next_calls",
+  "coordinator_sha256": "9ab0a1bf5908f604712e6f17fa5726ac584994483bfb87734ce748abff594ef3",
+  "call_ids": [
+    "gpt-prime-step-339"
+  ],
+  "routes": {
+    "r339/gpt-prime-step-339": {
+      "question": "Prove the fixed-gain milestone (G): limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4, equivalently liminf theta_-(p)/sqrt n > 1/sqrt 2, where theta_+ = theta(complement of H), theta_- = theta(H), H the Paley local graph on the nonzero squares, n = (p-1)/2. (G) fails on squares q = r^2, where theta_+ = r - 1 attains the Hoffman bound sqrt q - 1, so any proof must use that p is prime. First check the literature for any theta, SDP or LP certificate below sqrt p for the Paley local graph or the Paley clique number. Then commit to one line of attack and push it to a proof, a proof conditional on one precisely stated prime-specific hypothesis that is not a restatement of an obligation on record, or the exact inequality that fails.",
+      "scope": "A proof attempt, not a route review: the worker may name at most five lines of reasons for its choice of line and must then attack it. Any method; the barrier dossier (R332 route status table and filters 1 to 13, the square-order control, the C16 free-completion, C18 matching, C24 dispersion, RNC and M1 records) is inlined. Every step must say where it fails on squares. Labels proved, cited, conjectural. Prime-specific tools allowed: Hanson-Petridis and Stepanov-type polynomial methods, Yip's refinements, Burgess, additive-energy and sum-product bounds, reduction of Jacobi sums modulo p, and any published theorem cited precisely. The worker has no repository access; files are inlined and their hashes are in the round manifest. Output: research/gpt-prime-step-339.md from the raw API output saved under coordination/drafts/.",
+      "remaining": "(M) itself, which needs eps_L(B) -> 0 uniformly in the level, hence joint laws at every depth with control of the separator norm. The general level-two classification (report Section 4 with audit C7). The four conditional inputs have never been rechecked. The prime-specific step of Conjecture 26 is untouched."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-prime-step-339": []
+  },
+  "known_shared": [],
+  "comparison_status": "unassessed",
+  "comparison": "Route questions and scope captured automatically. The dependency comparison is unassessed."
+}

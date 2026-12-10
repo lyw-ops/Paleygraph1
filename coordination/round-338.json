@@ -73,7 +73,29 @@
       ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The independent audit judges that the fixed-level K1 campaign is not paying and recommends stopping it; it sees no one-round question on record that would move K1. R336, R337 and R338 are three rounds without payment toward Conjecture 26, which meets the stop rule of the convergence discipline. The coordinator does not dispatch R339 and reports to the user. Rounds 339 and 340 remain authorized for this dispatcher and unused.",
-  "next_calls": []
+  "decision": "continue",
+  "decision_reason": "Revised on 2026-12-10 after the hold version (kept byte for byte as coordination/drafts/round-338-coordinator-hold-version.json). The coordinator reported the R338 closeout to the user: the K1 campaign stopped under the stop rule, with two options for the remaining rounds. The user chose to spend one round on the prime-specific step, through GPT Astra and the script .paley-local/openai_research.py as in R337 and R338 (English rendering; the original words are in Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, 2026-12-10). The coordinator had stated that no technique is on record for this step and that the chance of success is low; the coordinator's proposal, which the user accepted, is to pause dispatch if this round brings no payment. The mathematical assessment of R338 is unchanged.",
+  "next_calls": [
+    {
+      "id": "gpt-prime-step-339",
+      "priority": 1,
+      "change_id": "r338-level-two-first-case",
+      "question": "Prove the fixed-gain milestone (G): limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4, equivalently liminf theta_-(p)/sqrt n > 1/sqrt 2, where theta_+ = theta(complement of H), theta_- = theta(H), H the Paley local graph on the nonzero squares, n = (p-1)/2. (G) fails on squares q = r^2, where theta_+ = r - 1 attains the Hoffman bound sqrt q - 1, so any proof must use that p is prime. First check the literature for any theta, SDP or LP certificate below sqrt p for the Paley local graph or the Paley clique number. Then commit to one line of attack and push it to a proof, a proof conditional on one precisely stated prime-specific hypothesis that is not a restatement of an obligation on record, or the exact inequality that fails.",
+      "why_now": "The K1 campaign (R336 to R338) stopped under the stop rule: it is field-general, and R337 and R338 proved that field-general fixed-level constructions cap at the Hoffman level 1/sqrt 2. The cap confirms that the prime-specific step is where the problem lies. The user chose to spend one round on it. (G) is the smallest statement on record that separates primes from squares in theta terms.",
+      "scope": "A proof attempt, not a route review: the worker may name at most five lines of reasons for its choice of line and must then attack it. Any method; the barrier dossier (R332 route status table and filters 1 to 13, the square-order control, the C16 free-completion, C18 matching, C24 dispersion, RNC and M1 records) is inlined. Every step must say where it fails on squares. Labels proved, cited, conjectural. Prime-specific tools allowed: Hanson-Petridis and Stepanov-type polynomial methods, Yip's refinements, Burgess, additive-energy and sum-product bounds, reduction of Jacobi sums modulo p, and any published theorem cited precisely. The worker has no repository access; files are inlined and their hashes are in the round manifest. Output: research/gpt-prime-step-339.md from the raw API output saved under coordination/drafts/.",
+      "if_yes": "The first unconditional improvement of the Hoffman bound for the Paley local graph at primes. An independent audit first; then the user decides how to use round 340.",
+      "if_no": "If the worker proves a barrier for its line, it is recorded with its method class. Dispatch pauses; round 340 is not used without the user's decision.",
+      "if_inconclusive": "The exact failing inequality or the conditional hypothesis is recorded. Dispatch pauses; round 340 is not used without the user's decision.",
+      "inputs": [
+        {
+          "path": "research/gpt-level-two-joint-law-338.md",
+          "sha256": "57def19cedc8d22c4f54d682f866922112231cc38c3f476065e96698bb994a88"
+        },
+        {
+          "path": "research/claude-independent-audit-level-two-joint-law-338.md",
+          "sha256": "9b2c241e5fed8d4514a389b347d5e9ef5f8aef5e1228e3ebaba1a52a4b8e0b82"
+        }
+      ]
+    }
+  ]
 }
