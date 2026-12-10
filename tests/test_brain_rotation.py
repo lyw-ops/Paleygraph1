@@ -68,6 +68,26 @@ class BrainRotationTest(unittest.TestCase):
         self.assertEqual(state["activeWorkers"], ["in-flight"])
         self.assertEqual(self.command("reserve")["action"], "idle")
 
+    def test_claim_carries_the_appointment(self):
+        brain = self.home / "coordination" / "brain" / "appointment.json"
+        brain.parent.mkdir(parents=True)
+        brain.write_text(json.dumps({"brain": {"tool": "codex", "session_id": self.root_id, "generation": 1},
+            "user_appointment": {"user_words": "Use this chat.", "said_at": "2026-12-10", "source": "chat"}}))
+        hold = self.home / "coordination" / "user-hold.json"
+        hold.write_text(json.dumps({"user_words": "pause", "authorization": {
+            "rounds": [9], "dispatcher_session_id": self.root_id, "through_rotation": True}}))
+        self.sample(50)
+        ticket = self.command("reserve")["ticket"]
+        successor = str(uuid4())
+        self.command("receipt", ticket, successor)
+        result = self.command("claim", ticket, session=successor)
+        self.assertIn("moved with it", result["appointment"])
+        data = json.loads(brain.read_text())
+        self.assertEqual((data["brain"]["session_id"], data["brain"]["generation"]), (successor, 2))
+        self.assertEqual(data["history"][0]["session_id"], self.root_id)
+        self.assertEqual(json.loads(hold.read_text())["authorization"]["dispatcher_session_id"], successor)
+        self.assertNotIn("appointment", self.command("claim", ticket, session=successor))
+
     def test_compaction_after_macops_sample(self):
         signal = self.snapshots / "paley-rotation-due.json"
         signal.write_text(json.dumps({"root": str(uuid4())}))

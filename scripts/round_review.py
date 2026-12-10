@@ -16,6 +16,62 @@ from source_paths import resolve_source
 ROOT = Path(__file__).resolve().parents[1]
 EFFECTS = {'removed', 'weakened', 'new_obstruction', 'reformulated', 'evidence_only', 'unchanged'}
 USER_HOLD = ROOT / 'coordination' / 'user-hold.json'
+APPOINTMENT = ROOT / 'coordination' / 'brain' / 'appointment.json'
+BRAIN_TOOLS = {'claude', 'codex'}
+
+
+def caller() -> tuple[str, str] | None:
+    """Return (tool, session ID) of the agent session running this process, if any.
+
+    Codex sets CODEX_THREAD_ID for its own process. A Codex worker launched from a
+    Claude session inherits the Claude variables too, so the Codex thread wins.
+    """
+    for tool, variable in (('codex', 'CODEX_THREAD_ID'), ('claude', 'CLAUDE_CODE_SESSION_ID')):
+        value = os.environ.get(variable, '').strip()
+        if value:
+            return tool, value
+    return None
+
+
+def appointment_errors(data) -> list[str]:
+    if not isinstance(data, dict) or not isinstance(data.get('brain'), dict):
+        return ['brain: expected an object']
+    brain = data['brain']
+    errors = []
+    if brain.get('tool') not in BRAIN_TOOLS:
+        errors.append(f'brain.tool: expected one of {sorted(BRAIN_TOOLS)}')
+    if not isinstance(brain.get('session_id'), str) or not brain['session_id'].strip():
+        errors.append('brain.session_id: required')
+    words = data.get('user_appointment')
+    if not isinstance(words, dict) or any(not isinstance(words.get(key), str) or not words[key].strip()
+                                          for key in ('user_words', 'said_at', 'source')):
+        errors.append('user_appointment: the user\'s words, time and source session are required')
+    return errors
+
+
+def appointment_gate() -> str | None:
+    """Refuse when a brain is appointed and this process is not that brain.
+
+    Without coordination/brain/appointment.json there is no appointed brain and
+    nothing is refused here; the user hold and the stall gate still apply.
+    """
+    if not APPOINTMENT.exists():
+        return None
+    where = APPOINTMENT.relative_to(ROOT).as_posix()
+    try:
+        data = json.loads(APPOINTMENT.read_text())
+    except (OSError, ValueError) as error:
+        return f'{where} is unreadable ({error}); only the appointed brain dispatches, so nothing is dispatched.'
+    problems = appointment_errors(data)
+    if problems:
+        return f'{where} is invalid: {"; ".join(problems)}.'
+    brain = data['brain']
+    if caller() == (brain['tool'], brain['session_id']):
+        return None
+    here = '{} session {}'.format(*caller()) if caller() else 'a process outside any agent session'
+    return (f'Only the appointed brain ({brain["tool"]} session {brain["session_id"]}, {where}) exports missions '
+            f'and captures dispatch snapshots; this is {here}. Only the user appoints a brain: '
+            'python3 scripts/brain_control.py appoint.')
 
 
 def user_hold(dispatch_round: int | None = None) -> str | None:
@@ -25,7 +81,8 @@ def user_hold(dispatch_round: int | None = None) -> str | None:
     continue/hold decision, which a coordinator may revise. The user may record
     in the file an authorization for listed rounds and one named dispatcher; the
     hold then does not block the mission export and snapshot of those rounds.
-    A grant with a machine-readable session ID is matched to the Codex session.
+    A grant with a machine-readable session ID is matched to the calling Codex
+    thread or Claude session (see caller).
     """
     if not USER_HOLD.exists():
         return None
@@ -40,7 +97,8 @@ def user_hold(dispatch_round: int | None = None) -> str | None:
     dispatcher_id = grant.get('dispatcher_session_id') if named else None
     authorized_session = dispatcher_id is None or (
         isinstance(dispatcher_id, str) and bool(dispatcher_id.strip())
-        and dispatcher_id == os.environ.get('CODEX_THREAD_ID')
+        and caller() is not None and dispatcher_id == caller()[1]
+        and grant.get('dispatcher_tool', caller()[0]) == caller()[0]
     )
     if named and dispatch_round in rounds and authorized_session:
         return None
@@ -425,7 +483,8 @@ def main() -> int:
         validate(data, selected.round_number, current_required)
         hold = user_hold()
         if args.command == 'mission':
-            blocked = user_hold(selected.round_number + 1) or stall_gate(data, selected.round_number)
+            blocked = (user_hold(selected.round_number + 1) or appointment_gate()
+                       or stall_gate(data, selected.round_number))
             if blocked:
                 raise ValueError(blocked)
             print(mission(data, args.call, path, hashlib.sha256(content).hexdigest()))

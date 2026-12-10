@@ -18,6 +18,10 @@ When `coordination/user-hold.json` exists, the user has paused new assignments. 
 - The file may carry an `authorization` for listed rounds and one named dispatcher. If you are not that dispatcher, you are still on hold: do not export, capture or dispatch those rounds, and do not treat the authorization as a release. For a scope bound to a Codex session ID, use `python3 -B scripts/brain_watchdog.py codex --dispatch-round N` from that session before starting each call in round N. The named scope preserves the registered coordinator and uses the same telemetry and quota checks.
 - When the user lifts it by saying so, first add a `release` field to the file (an English rendering of the user's words, the time, the source session), then move the file to `coordination/drafts/` to keep it on record.
 
+## Brain appointment (from 2026-12-10)
+
+Start every turn that may dispatch with `python3 scripts/brain_control.py status`. If `coordination/brain/appointment.json` names another session, you are not the brain: do not export, capture or dispatch, whatever a registry or handoff says. If the rotation monitor opened you as the successor of the appointed Claude brain, run `python3 scripts/brain_control.py claim` first. Appointing, pausing, authorizing and releasing are the user's decisions; see `docs/BRAIN_CONTROL.md`.
+
 ## Language (from 2026-12-05)
 
 Every file in this repository is written in English, with no Chinese characters and no fullwidth punctuation. This is the user's rule; see the Language section of `AGENTS.md`. It covers notes, records, handoffs, mission briefs, scripts and commit messages, and it applies to the sessions you dispatch, so say so in each brief. Conversation with the user may be in Chinese. When a file records a user instruction, give an English rendering and name the session that holds the original words. A file whose hash is bound by an acceptance, coordinator or inflight record keeps its bytes; do not translate it on your own.

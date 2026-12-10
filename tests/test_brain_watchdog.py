@@ -68,3 +68,17 @@ class DispatchGateTest(unittest.TestCase):
             check("named", 315)
         self.codex["secondaryPct"] = 90
         self.assertFalse(check("named", 312))
+
+    def test_only_the_appointed_brain_passes(self):
+        state = {"tool": "codex", "currentRootSessionId": "brain"}
+
+        def allow(appointment):
+            return evaluate("codex", "brain", state, self.config, self.sessions, self.summary, self.now,
+                            appointment=appointment)
+
+        self.assertTrue(allow({"brain": {"tool": "codex", "session_id": "brain"}})["allow"])
+        for other in ({"brain": {"tool": "claude", "session_id": "brain"}},
+                      {"brain": {"tool": "codex", "session_id": "successor"}}, {}):
+            result = allow(other)
+            self.assertFalse(result["allow"])
+            self.assertIn("not the appointed brain (coordination/brain/appointment.json)", result["limits_reached"])

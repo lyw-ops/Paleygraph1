@@ -26,6 +26,7 @@ def percent(value, label):
 
 
 USER_HOLD = Path(__file__).resolve().parents[1] / "coordination" / "user-hold.json"
+APPOINTMENT = Path(__file__).resolve().parents[1] / "coordination" / "brain" / "appointment.json"
 
 
 def named_dispatch_authorized(hold, session_id, dispatch_round):
@@ -38,7 +39,7 @@ def named_dispatch_authorized(hold, session_id, dispatch_round):
 
 
 def evaluate(provider, session_id, state, config, sessions, summary, now,
-             rotation_signal=None, user_hold=False, dispatch_round=None):
+             rotation_signal=None, user_hold=False, dispatch_round=None, appointment=None):
     scoped = named_dispatch_authorized(user_hold, session_id, dispatch_round)
     if not scoped and (state["tool"] != "codex" or session_id != state["currentRootSessionId"]):
         raise ValueError("this chat is not the registered Paley coordinator")
@@ -71,6 +72,10 @@ def evaluate(provider, session_id, state, config, sessions, summary, now,
         reached.append("automatic coordinator rotation")
     if user_hold is not False and not scoped:
         reached.append("user hold on new assignments (coordination/user-hold.json)")
+    if appointment is not None:
+        brain = appointment.get("brain") if isinstance(appointment, dict) else None
+        if not isinstance(brain, dict) or (brain.get("tool"), brain.get("session_id")) != ("codex", session_id):
+            reached.append("not the appointed brain (coordination/brain/appointment.json)")
     return {"allow": not reached, "used_percent": readings, "limits_reached": reached}
 
 
@@ -98,7 +103,8 @@ def main():
                           read(Path(project["stateFile"])), config,
                           read(home / "state/sessions.json"), read(home / "state/summary.json"),
                           datetime.now(timezone.utc), latched_root,
-                          hold if isinstance(hold, dict) else USER_HOLD.exists(), args.dispatch_round)
+                          hold if isinstance(hold, dict) else USER_HOLD.exists(), args.dispatch_round,
+                          read(APPOINTMENT) if APPOINTMENT.exists() else None)
     except (OSError, KeyError, TypeError, ValueError, AttributeError, StopIteration) as error:
         result = {"allow": False, "reason": f"unavailable telemetry or registration: {error}"}
         if USER_HOLD.exists():

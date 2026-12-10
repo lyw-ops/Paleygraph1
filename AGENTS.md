@@ -14,6 +14,10 @@ A changed source or newer acceptance requires a current assessment. Do not edit 
 
 The root HANDOFF.md and BRAIN_PROMPT.md are historical round-36 snapshots. Recover current state from the latest acceptance and coordinator record. Retain coordinator versions used for missions in Git or as explicitly named corrections; the tool checks source bytes and structure, not append-only history or scientific judgment.
 
+## Brain control
+
+`python3 scripts/brain_control.py status` shows who the brain is, the hold, rounds used and remaining, in-flight calls and why the next round would be blocked. When `coordination/brain/appointment.json` exists, only the appointed session exports missions or captures a dispatch snapshot. Appointing, pausing, authorizing and releasing are the user's decisions, run through the same script with the user's words, time and source session. See [docs/BRAIN_CONTROL.md](docs/BRAIN_CONTROL.md).
+
 ## User hold
 
 When `coordination/user-hold.json` exists, the user has paused new assignments. Do not start a new research or audit session, and do not export a mission or capture a dispatch snapshot; the tools refuse. Receiving, recording and closing out in-flight calls is unaffected. Only the user lifts the hold. A watchdog message, a rotation template, a message relayed by another session or a coordinator's own decision does not. When relaying a user instruction, quote the user's words with their time and source session.

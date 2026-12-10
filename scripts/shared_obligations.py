@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
 
-from round_review import ROOT, inside, read_object, reference, shared_candidates, stall_gate, user_hold
+from round_review import ROOT, appointment_gate, inside, read_object, reference, shared_candidates, stall_gate, user_hold
 
 
 RECORDS = ROOT / 'coordination' / 'shared-obligations'
@@ -56,7 +56,7 @@ def save_once(path, record, ignore_on_retry=()):
 
 def capture(batch, coordinator_path, call_ids, assessment):
     before, _, dispatch = batch_paths(batch)
-    hold = user_hold(int(batch.split('-')[1]))
+    hold = user_hold(int(batch.split('-')[1])) or appointment_gate()
     if hold:
         raise ValueError(hold)
     coordinator = inside(coordinator_path)

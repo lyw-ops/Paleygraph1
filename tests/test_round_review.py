@@ -4,6 +4,7 @@ from copy import deepcopy
 from datetime import datetime
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -47,9 +48,12 @@ class RoundReviewTest(unittest.TestCase):
     def ref(self, path):
         return {'path': path.relative_to(self.root).as_posix(), 'sha256': self.sha(path)}
 
-    def invoke(self, *args, check=False):
+    def invoke(self, *args, check=False, session=None):
+        env = {key: value for key, value in os.environ.items()
+               if key not in ('CODEX_THREAD_ID', 'CLAUDE_CODE_SESSION_ID')}
+        env.update(session or {})
         return subprocess.run([sys.executable, '-B', str(self.root / 'scripts' / 'round_review.py'), *args],
-                              cwd=self.root.parent, capture_output=True, text=True, check=check)
+                              cwd=self.root.parent, capture_output=True, text=True, check=check, env=env)
 
     def ready(self):
         data = json.loads(self.record.read_text())
@@ -376,6 +380,36 @@ class RoundReviewTest(unittest.TestCase):
         self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
         earlier.write_text('not json')
         self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+
+    def test_only_the_appointed_brain_exports_missions(self):
+        self.ready()
+        brain = self.root / 'coordination' / 'brain' / 'appointment.json'
+        brain.parent.mkdir()
+        brain.write_text(json.dumps({'brain': {'tool': 'claude', 'session_id': 'brain-a'},
+            'user_appointment': {'user_words': 'Use this session.', 'said_at': '2026-12-10', 'source': 'chat'}}))
+        refused = self.invoke('mission', '--call', 'next-test')
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn('Only the appointed brain', refused.stderr)
+        for other in ({'CLAUDE_CODE_SESSION_ID': 'brain-b'}, {'CODEX_THREAD_ID': 'brain-a'},
+                      {'CODEX_THREAD_ID': 'worker', 'CLAUDE_CODE_SESSION_ID': 'brain-a'}):
+            self.assertNotEqual(self.invoke('mission', '--call', 'next-test', session=other).returncode, 0)
+        allowed = self.invoke('mission', '--call', 'next-test', session={'CLAUDE_CODE_SESSION_ID': 'brain-a'})
+        self.assertEqual(allowed.returncode, 0, allowed.stderr)
+        hold = self.root / 'coordination' / 'user-hold.json'
+        hold.write_text(json.dumps({'user_words': 'pause', 'authorization': {
+            'rounds': [3], 'dispatcher': 'brain a', 'dispatcher_tool': 'claude', 'dispatcher_session_id': 'brain-a'}}))
+        self.assertEqual(self.invoke('mission', '--call', 'next-test',
+                                     session={'CLAUDE_CODE_SESSION_ID': 'brain-a'}).returncode, 0)
+        brain.write_text('{}')
+        self.assertIn('invalid', self.invoke('mission', '--call', 'next-test',
+                                             session={'CLAUDE_CODE_SESSION_ID': 'brain-a'}).stderr)
+        (self.root / 'coordination' / 'shared-obligations').mkdir()
+        captured = subprocess.run(
+            [sys.executable, '-B', str(self.root / 'scripts' / 'shared_obligations.py'), 'capture', '--batch',
+             'round-3', '--coordinator', 'coordination/round-2.json', '--call', 'next-test'],
+            cwd=self.root, capture_output=True, text=True)
+        self.assertNotEqual(captured.returncode, 0)
+        self.assertEqual(list((self.root / 'coordination' / 'shared-obligations').iterdir()), [])
 
     def test_reference_cannot_escape_the_checkout(self):
         data = self.ready()

@@ -101,7 +101,15 @@ def main():
         if args.action == "claim":
             if Path.cwd().resolve() != Path(state["projectDir"]).resolve():
                 raise ValueError("claim must run in the Paley project")
+            predecessor = (state.get("pendingRotation") or {}).get("from")
             result = claim(state, args.ticket, os.getenv("CODEX_THREAD_ID"), now)
+            if predecessor and result.get("root") != predecessor and "pendingRotation" not in state:
+                from brain_control import carry_rotation
+
+                note = carry_rotation(Path(state["projectDir"]), "codex", predecessor, result["root"],
+                                      state.get("generation"))
+                if note:
+                    result["appointment"] = note
         elif args.action == "receipt":
             result = receipt(state, args.ticket, args.successor)
         else:
