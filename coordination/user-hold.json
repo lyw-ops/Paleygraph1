@@ -10,22 +10,21 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      336,
-      337,
-      338,
-      339,
       340
     ],
-    "dispatcher": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9 (Claude Fable 5.2 coordinator), Paley checkout",
-    "user_words": "Authorize the next 5 rounds; you judge.",
-    "user_words_note": "English rendering. The user wrote in Chinese. The session had reported that rounds 325 to 335 were used up, that the hold applied again, that it was not the previously named dispatcher, and had asked whether to authorize this session to dispatch R336 for the K1 summability test of the Fable route selection. The user answered with the words above. Read as: rounds 336 to 340, this session as the one dispatcher, and the choice of each round's question left to this session. The original words are in the source session.",
-    "said_at": "2026-12-09 about 00:08 +08:00",
-    "source": "Claude Code session 23d23cae-22bf-49b2-85ec-51fceccfc2b9, Paley checkout",
-    "scope": "Research and audit assignments of rounds 336 to 340, dispatched by the named session only. R336 is the K1 test (boundedness of the limit-model energy of the cold orbit); the questions of rounds 337 to 340 are chosen by the named session from the audited results. The hold stays in force for every other session, including the earlier dispatcher 2591793e-72e9-4584-a3cb-453bc9111411 and the registered Codex coordinator, and for any round after 340.",
-    "working_rules": "Dispatch follows coordination/drafts/round-296-convergence-rules.md (user-confirmed 2026-12-04): one decidable statement per round, controls first, at most one open draft, independent audit before the next round. Proving Conjecture 26 has priority over write-ups (user, 2026-12-08). Proof work goes to a Claude Fable subagent, audits to a fresh Claude Opus subagent; GPT is used only when the Codex weekly quota is below its 90 percent gate (97 percent at the last sample, 2026-12-08T13:00Z). Claude quota gates: 5-hour 90 percent, weekly 80 percent. Outside outreach is not part of the work (user, 2026-12-08).",
+    "dispatcher": "claude session e311941d-51fc-444a-a909-9fb8869f4425 (appointed brain, generation 5)",
+    "dispatcher_tool": "claude",
+    "dispatcher_session_id": "e311941d-51fc-444a-a909-9fb8869f4425",
+    "through_rotation": false,
+    "user_words": "Appoint this session.",
+    "user_words_note": "English rendering. The user wrote in Chinese, choosing the option that this session be appointed brain and then dispatch R340 as the first round of a campaign whose target GPT Astra chooses (stall_decision in coordination/round-339.json). R340 was authorized on 2026-12-09 for session 23d23cae, which belongs to the user's earlier account and cannot be reached; this grant moves the unused R340 to the newly appointed brain. Later campaign rounds need a new grant from the user.",
+    "said_at": "2026-12-10T17:57+0800",
+    "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
+    "recorded_by": "claude session e311941d-51fc-444a-a909-9fb8869f4425, through scripts/brain_control.py, 2026-12-10T17:57:55+08:00",
+    "scope": "Research and audit assignments of rounds 340 to 340, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/round-335-dispatch-authorization.json",
-      "sha256": "a9d24b2cca45a8b2c8616c5dd0943612ba966e9a6c5d7e2a2c1cd2426033672d"
+      "path": "coordination/drafts/user-hold-superseded-20261210T175755.json",
+      "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
     }
   }
 }
