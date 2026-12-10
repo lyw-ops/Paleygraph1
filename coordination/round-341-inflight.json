@@ -1,0 +1,196 @@
+{
+ "round": 341,
+ "dispatcher": "Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8 (desktop local_2b06ff2c-ad66-4895-af3c-a0f2af145563), appointed brain generation 6 (coordination/brain/appointment.json), Claude (model reported as Fable 5.2 at dispatch)",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "0722df363c2c220cfb222b90122855b838b16d029199cd37246980ef4d375709"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
+ },
+ "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
+ "dispatch_status": "dispatched; four calls running",
+ "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
+ "coordinator": {
+  "path": "coordination/round-340.json",
+  "sha256": "0edc0ba655f8d1b0d95312e34c120c29e58f33f0b303156cc231aaa131b0aad2",
+  "previous_version": {
+   "path": "coordination/drafts/round-340-coordinator-hold-version.json",
+   "sha256": "326b96c2f6f76628b22280efca6816b6db795c69e5c8dbc97e38e40f956f21e1"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-341-before.json",
+  "sha256": "8f7f882f1cbfc90960d8152f74a49acd0051af256c0583733cc3fa402dd447ba"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-341-dependency-assessment.json",
+  "sha256": "6fb47eee41d27bbf0294422f6f651aaedda5f87b6df58034a3955eb86f3e357e"
+ },
+ "lanes": [
+  {
+   "call_id": "fable-weighted-stepanov-341",
+   "session_id": "subagent of Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Fable subagent (general-purpose, model fable, fresh context, shared checkout)",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796899963.0410979,
+   "started_utc_epoch": 1796899963.0410979
+  },
+  {
+   "call_id": "gpt-direction-theorems-341",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
+   "requested_utc_epoch": 1796900004.292371,
+   "started_utc_epoch": 1796900004.292371
+  },
+  {
+   "call_id": "gpt-crossratio-slice-341",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
+   "requested_utc_epoch": 1796900004.392482,
+   "started_utc_epoch": 1796900004.392482
+  },
+  {
+   "call_id": "fable-burgess-free-completion-341",
+   "session_id": "subagent of Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Fable subagent (general-purpose, model fable, fresh context, shared checkout)",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796899963.0410979,
+   "started_utc_epoch": 1796899963.0410979
+  }
+ ],
+ "calls": {
+  "fable-weighted-stepanov-341": {
+   "call_id": "fable-weighted-stepanov-341",
+   "session_id": "subagent of Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Fable subagent (general-purpose, model fable, fresh context, shared checkout)",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796899963.0410979,
+   "started_utc_epoch": 1796899963.0410979,
+   "status": "running",
+   "report": "research/claude-weighted-stepanov-341.md",
+   "mission": {
+    "path": "coordination/missions/round-341/fable-weighted-stepanov-341.md",
+    "sha256": "93974f982299ac9a8c98ee0af4ab7a8b6e482c9c76e4ebc52b3b6bd94fae72f5"
+   },
+   "brief": {
+    "path": "coordination/missions/round-341/fable-weighted-stepanov-341.brief.md",
+    "sha256": "267489dd31bbb79586e9b0e0a0b79865694d3b33ab4731a8ea3feceac8bc7fd3"
+   }
+  },
+  "gpt-direction-theorems-341": {
+   "call_id": "gpt-direction-theorems-341",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
+   "requested_utc_epoch": 1796900004.292371,
+   "started_utc_epoch": 1796900004.292371,
+   "status": "running",
+   "report": "research/gpt-direction-theorems-341.md",
+   "mission": {
+    "path": "coordination/missions/round-341/gpt-direction-theorems-341.md",
+    "sha256": "5f19105249cd26a53fd60edaa120e7bc07bdc39705b0130fbe5414a3d43e1eee"
+   },
+   "brief": {
+    "path": "coordination/missions/round-341/gpt-direction-theorems-341.brief.md",
+    "sha256": "42682072226bc358322b61b422de3aeeb8fa50477f57d3be70a06d6474f7bda5"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "9fa9ae44f3075e3ef895adc6832b66207430b7d261fb27fd4a46d03a6ec4427c",
+    "inlined_files": {
+     "coordination/missions/round-341/gpt-direction-theorems-341.brief.md": "42682072226bc358322b61b422de3aeeb8fa50477f57d3be70a06d6474f7bda5",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/gpt-local-strong-square-fibres-203.md": "02c88e2bc5b21f45b93bf823669d901ca9766dc16ae1abd3763ace15e59e72ce",
+     "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+     "research/native-claude-audit-204.md": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75",
+     "research/gpt-five-routes-331.md": "2897d75ac4ffccffe9ce86db10b3200424fc4b795eba52570056b022e180f768",
+     "research/claude-independent-audit-five-routes-331.md": "4287e8eed787e02ce9a22e577927e3c0a5a22defa2a20b0d404d8644fabc9b80",
+     "research/gpt-code-gain-334.md": "4524758e2641749a6421ab3699724729e402257f0631f550c29287859bf26205",
+     "research/claude-independent-audit-code-gain-334.md": "75c3a36db063ee7b987435cadd65bfb6ca7960544fcf3807f1e8b3b8a519052c",
+     "research/gpt-prime-step-339.md": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec",
+     "research/claude-independent-audit-prime-step-339.md": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d"
+    }
+   },
+   "model_settings": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   }
+  },
+  "gpt-crossratio-slice-341": {
+   "call_id": "gpt-crossratio-slice-341",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository; 600 s timeout)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
+   "requested_utc_epoch": 1796900004.392482,
+   "started_utc_epoch": 1796900004.392482,
+   "status": "running",
+   "report": "research/gpt-crossratio-slice-341.md",
+   "mission": {
+    "path": "coordination/missions/round-341/gpt-crossratio-slice-341.md",
+    "sha256": "164057a92bea314863ed7c1f6044183523aa1aa91ce5859682ef7c9b73194e5a"
+   },
+   "brief": {
+    "path": "coordination/missions/round-341/gpt-crossratio-slice-341.brief.md",
+    "sha256": "f50aadeb5215bb1e166e4be38c6e016c818137f13f578ce4cb7034d03a938741"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' in order, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "efedc5536fa6ec7a18fb958ea23644d94fa027e421085d3299c7000389f0f2f8",
+    "inlined_files": {
+     "coordination/missions/round-341/gpt-crossratio-slice-341.brief.md": "f50aadeb5215bb1e166e4be38c6e016c818137f13f578ce4cb7034d03a938741",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+     "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a",
+     "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    }
+   },
+   "model_settings": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   }
+  },
+  "fable-burgess-free-completion-341": {
+   "call_id": "fable-burgess-free-completion-341",
+   "session_id": "subagent of Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Fable subagent (general-purpose, model fable, fresh context, shared checkout)",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796899963.0410979,
+   "started_utc_epoch": 1796899963.0410979,
+   "status": "running",
+   "report": "research/claude-burgess-free-completion-341.md",
+   "mission": {
+    "path": "coordination/missions/round-341/fable-burgess-free-completion-341.md",
+    "sha256": "44a74fca547c29df5fc3e403672a9b203f496d87c67909849911670c4a32a668"
+   },
+   "brief": {
+    "path": "coordination/missions/round-341/fable-burgess-free-completion-341.brief.md",
+    "sha256": "7a711172ee0adc5064296a57500b7d5b7d48ecded448249a0bdb432f3bc8be2c"
+   }
+  }
+ },
+ "inflight_formal_remaining": [
+  "fable-weighted-stepanov-341",
+  "gpt-direction-theorems-341",
+  "gpt-crossratio-slice-341",
+  "fable-burgess-free-completion-341"
+ ],
+ "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds."
+}

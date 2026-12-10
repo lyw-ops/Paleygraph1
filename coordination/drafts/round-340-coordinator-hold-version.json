@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "round": 340,
+  "record_status": "ready",
+  "prepared_by": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384), appointed brain generation 5, Claude Opus 5.5. Scoped agent assessment, not mathematical certification.",
+  "sources": {
+    "baseline": {
+      "path": "research/round-339-acceptance.json",
+      "sha256": "58775fe78739ae5f5ef07ed97dafe012871b85893117e1048d546beb29ea35e7"
+    },
+    "current": {
+      "path": "research/round-340-acceptance.json",
+      "sha256": "585512862d6b2927b3d38dc76773fb148342f5fe7b7b72558b21670401657725"
+    }
+  },
+  "changes": [
+    {
+      "id": "r340-moebius-overlap-moment",
+      "route": "RNC (robust near-clique bound; structured half of C24) through a fixed-constant fourth moment of Moebius overlaps |A cap gA| over PGL_2(p)",
+      "effect": "reformulated",
+      "before": "RNC open (R326, R327); no prime-specific technique named for it; 22 rounds (R318 to R339) without a removed or weakened obligation.",
+      "after": "New sufficient criterion, strictly stronger than RNC: sum_g (h_g)_4 <= 3.5 m^6 for |A| = floor(0.99 sqrt p). Proved given Bourgain and Stevens-de Zeeuw: the range h_g >= m^(1-eta) contributes O(m^(11/2)) at primes. Auditor: Lemma P gives M_4 = O(m^(13/2)) with known tools; Proposition Q shows the intermediate range fails at squares too. Finite probes up to p = 32009 stay below 0.9 m^6.",
+      "remaining": "Estimate (4): the sum over 7 <= h_g < m^(1-eta) of (h_g)_4 at most 0.49 m^6, a cross-ratio energy bound at |A| about sqrt p with a power saving of m^(1/2) over the best F_p bound, prime-specific by Proposition Q; no named technique. RNC, M1, (G) open.",
+      "evidence": [
+        {
+          "path": "research/gpt-campaign-target-340.md",
+          "sha256": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80"
+        },
+        {
+          "path": "research/claude-independent-audit-campaign-target-340.md",
+          "sha256": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
+        },
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        }
+      ]
+    }
+  ],
+  "decision": "hold",
+  "decision_reason": "The round removes or weakens no obligation, and the audit recommends stopping the campaign: estimate (4) has no named technique and the report's stop rule was unsound. The user decides whether to stop, to spend one round on the audit's prove-or-barrier lemma for the slice just below Bourgain's range (with a stop rule requiring o(m^6) on a fixed power-width slice), or to have GPT choose another target. No round after 340 is authorized.",
+  "next_calls": [],
+  "stall_decision": {
+    "user_words": "OK. We now have plenty of compute; let us attack from several directions, or toward several targets.",
+    "user_words_note": "English rendering. The user wrote in Chinese after being shown that R340 made no progress (the 23rd round, R318 to R340) and that the audit recommended stopping the single-target campaign, with the options: stop, one more round on the audit's slice lemma, or a new GPT-chosen target. Read as: continue the campaign as several parallel lines toward several targets. The number of rounds and the assignment of lines are not yet fixed. The original words are in the source session.",
+    "said_at": "2026-12-10T18:47+0800",
+    "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
+    "rounds_without_progress": [
+      318,
+      340
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "round": 340,
   "record_status": "ready",
-  "prepared_by": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384), appointed brain generation 5, Claude Opus 5.5. Scoped agent assessment, not mathematical certification.",
+  "prepared_by": "Assessment of R340 by Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384), appointed brain generation 5, Claude Opus 5.5. Decision, the two unchanged route entries and next_calls for R341 added on 2026-12-10 by Claude Code session 9d4eda9c-1be5-4ffb-91c6-899047c015a8 (desktop local_2b06ff2c-ad66-4895-af3c-a0f2af145563), appointed brain generation 6, after the user's stall_decision; the earlier bytes are kept at coordination/drafts/round-340-coordinator-hold-version.json. Scoped agent assessment, not mathematical certification.",
   "sources": {
     "baseline": {
       "path": "research/round-339-acceptance.json",
@@ -39,11 +39,178 @@
           "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
         }
       ]
+    },
+    {
+      "id": "r340-c18-c25-direction-line",
+      "route": "C18 (independent codes in the strong square of H with (1/2 + eps) n words) and C25 (capped direction-multiplicity inequality for near-cliques), rows of the R332 route table",
+      "effect": "unchanged",
+      "before": "C18: at most (1+o(1)) n words (R203), n/2 + 1 words by augmenting a line (R204), no construction with fixed eps and no barrier for general codes; R339 added a field-general obstruction for codes near a line. C25: the published direction theorem gives order p against the needed p^(3/2). Both paused, no prime-specific step named.",
+      "after": "Not addressed by R340. Same state.",
+      "remaining": "C18: a code with (1/2 + eps) n words at primes, or a barrier for general codes; cand:partial-matching-prime-gain or cand:matching-conflict-fractional-gain. C25: a direction-multiplicity bound at order p^(3/2) with the cap. Either needs an input that fails at squares.",
+      "evidence": [
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/gpt-prime-step-339.md",
+          "sha256": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec"
+        },
+        {
+          "path": "research/claude-independent-audit-prime-step-339.md",
+          "sha256": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d"
+        }
+      ]
+    },
+    {
+      "id": "r340-c16-free-completion",
+      "route": "C16 (free codegree PSD completion: a fixed gain limsup c_free(p)/p < 1/8), row of the R332 route table",
+      "effect": "unchanged",
+      "before": "Proved limsup c_free/p <= 1/8, which reproduces the benchmark; on hold since R217; the formula is capped (c > p/192 gives a floor sqrt(25/24) after division by sqrt n), so the route can give at most an intermediate bound, which would still give (G).",
+      "after": "Not addressed by R340. Same state.",
+      "remaining": "A strict limsup saving below 1/8 at primes, from an input that fails at squares; the record names a new separation certificate derived from the simultaneous non-edge zero constraints.",
+      "evidence": [
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        }
+      ]
     }
   ],
-  "decision": "hold",
-  "decision_reason": "The round removes or weakens no obligation, and the audit recommends stopping the campaign: estimate (4) has no named technique and the report's stop rule was unsound. The user decides whether to stop, to spend one round on the audit's prove-or-barrier lemma for the slice just below Bourgain's range (with a stop rule requiring o(m^6) on a fixed power-width slice), or to have GPT choose another target. No round after 340 is authorized.",
-  "next_calls": [],
+  "decision": "continue",
+  "decision_reason": "The user decided (stall_decision, 2026-12-10 18:47 +08:00) that after 23 rounds without progress the campaign continues as several parallel lines toward several targets, and then approved the four-line plan for R341 shown by the generation-5 brain and authorized rounds 341 to 343 for the appointed brain (coordination/user-hold.json; original words in session e311941d). R341 runs four parallel proof attempts, one per tool family named by the R339 audit as failing at squares and not exhausted on record. Route and target choice inside each line is the worker's (GPT Astra or Claude Fable), not the coordinator's. Each worker states a quantitative lemma, a first decidable step and a stop rule, then attacks the first step; each line gets an independent Opus audit, which must check the proposed stop rule against known bounds (the R340 stop rule was unsound). Lines A and C both pay only through RNC (cand:robust-near-clique-rnc); they are parallel by the user's decision, not by oversight. Two route entries with effect unchanged (C18/C25 and C16) were added so that lines B and D link to an assessed route; they assert no mathematical change. The hold version of this record is kept at coordination/drafts/round-340-coordinator-hold-version.json.",
+  "next_calls": [
+    {
+      "id": "fable-weighted-stepanov-341",
+      "priority": 1,
+      "change_id": "r340-moebius-overlap-moment",
+      "question": "Line A. Within the family of exception-tolerant or weighted Hanson-Petridis/Stepanov polynomial methods, choose one target lemma toward RNC (R326 Section 0: there are eps_0, c_0 > 0 such that for all large primes p = 1 mod 4 every A in F_p with at most eps_0 n^2 bad ordered pairs has n <= (1 - c_0) sqrt p) or toward its minimal instance M1 (R327: the bad graph is a perfect matching). State it as an inequality with explicit constants or exponents, give a first step that one round can prove or refute and a stop rule, then attack the first step to a proof, a refutation or proved barrier, or the strongest partial estimate with the exact failing inequality.",
+      "why_now": "The user chose several parallel lines after 23 rounds without progress. R326 and R327 bar only a scoped method class (auxiliary polynomials sum of G_a (t-a)^d + H with vanishing chi-free part: each exception costs its full multiplicity); the record states that paired schemes, products of characters and weighted or non-polynomial variants are not covered, and that the multiplicity cost is not fatal at the level of counts given a nonvanishing statement (NV, UNV). The R339 audit calls the weighted form the most concrete candidate. Claude Fable is available again.",
+      "scope": "Primes p = 1 mod 4; A in F_p; notation of R326 Section 0. The worker chooses the target and must stay outside the method class barred by R326 Proposition 2 and Lemmas 3 to 5 and R327 Proposition R, or say exactly how the new scheme escapes it. Every step says where it fails at squares q = r^2 (RNC is false there). Statements labelled proved, cited or numerical. A reformulation of RNC, M1 or UNV is not an answer (filter 13 of the R332 table). Output: research/claude-weighted-stepanov-341.md.",
+      "if_yes": "The first step is proved: after the independent audit, the line's plan and next step go to the user; a proof of RNC or M1 itself would be assessed against the C24 structured half.",
+      "if_no": "The first step is refuted or a barrier for the stated method class is proved: the line is recorded with its barrier and scope; the user decides whether the line gets another target or stops.",
+      "if_inconclusive": "The strongest partial estimate and the exact failing inequality are recorded as the line's open lemma; after the audit has checked the stop rule against known bounds, the user decides on a further round.",
+      "inputs": [
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        },
+        {
+          "path": "research/claude-matching-near-clique-327.md",
+          "sha256": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/gpt-campaign-target-340.md",
+          "sha256": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80"
+        },
+        {
+          "path": "research/claude-independent-audit-campaign-target-340.md",
+          "sha256": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
+        }
+      ]
+    },
+    {
+      "id": "gpt-direction-theorems-341",
+      "priority": 2,
+      "change_id": "r340-c18-c25-direction-line",
+      "question": "Line B. Using direction theorems at primes (Redei, Lovasz-Schrijver, Blokhuis, Ball, Szonyi's extension with the Stohr-Voloch range, and direction-set bounds for Cartesian products such as Di Benedetto, Solymosi and White), choose one target lemma toward C18 (an independent code in the strong square of H with (1/2 + eps) n words, or a barrier for general codes) or toward C25 (the capped direction-multiplicity inequality for near-cliques, where order p is known against the needed p^(3/2)). State it with explicit constants or exponents, give a first step that one round can prove or refute and a stop rule, then attack the first step to a proof, a refutation or proved barrier, or the strongest partial estimate with the exact failing inequality.",
+      "why_now": "The user chose several parallel lines. Direction theorems at primes are known to fail at squares (Baer subplanes and subfield sets determine few directions) and the R339 audit lists them as not exhausted on record. C18 and C25 are open rows of the R332 table whose obstructions are stated in terms of lines, slopes and direction multiplicities, so this family addresses them directly.",
+      "scope": "Primes p = 1 mod 4. The worker chooses between C18 and C25 and the exact target. Every step says where it fails at squares. The known caps are respected: R203 (at most (1+o(1)) n words), R204 (curves of degree o(p^(1/4)) capped at n/2 + 1), R339 (codes near a line), A7 (restrictions of maximum ambient codes). Statements labelled proved, cited or numerical; a reformulation of a recorded obligation is not an answer. The worker has no repository access; the dossier is inlined and hashed in the manifest. Output: research/gpt-direction-theorems-341.md from the raw API output saved under coordination/drafts/.",
+      "if_yes": "The first step is proved: after the independent audit, the line's plan and next step go to the user.",
+      "if_no": "The first step is refuted or a barrier for the stated method class is proved: the line is recorded with its barrier and scope; the user decides whether the line gets another target or stops.",
+      "if_inconclusive": "The strongest partial estimate and the exact failing inequality are recorded as the line's open lemma; after the audit has checked the stop rule against known bounds, the user decides on a further round.",
+      "inputs": [
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/gpt-partial-matching-gain-204.md",
+          "sha256": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd"
+        },
+        {
+          "path": "research/native-claude-audit-204.md",
+          "sha256": "42a3895b0f0a140ccb6348efdd7b25e4bddbcecd3d205b976a7618245a60ac75"
+        },
+        {
+          "path": "research/gpt-prime-step-339.md",
+          "sha256": "16d4b947ba9777631f2ee054c40184cf14f42330508623191cfa104cdaceb8ec"
+        },
+        {
+          "path": "research/claude-independent-audit-prime-step-339.md",
+          "sha256": "4c63ddc517c99c2161511e76858fa9eeff26f4eeb9780759377e369e5dc1c69d"
+        }
+      ]
+    },
+    {
+      "id": "gpt-crossratio-slice-341",
+      "priority": 3,
+      "change_id": "r340-moebius-overlap-moment",
+      "question": "Line C. Continue the R340 target (sum over g in PGL_2(p) of (h_g)_4 <= 3.5 m^6 for |A| = m = floor(0.99 sqrt p), h_g = |A cap gA|, which implies RNC). First the audit's prove-or-barrier lemma for the slice just below Bourgain's range: prove that there are absolute constants eta' with 2 eta < eta' < 2/7 and epsilon > 0 such that the sum over m^(1-eta') <= h_g < m^(1-eta) of (h_g)_4 is at most m^(6-epsilon) for all large p (eta the constant of R340 Theorem (3)); or prove that no argument using Bourgain's Proposition 1 as a black box together with point-line incidence bounds can give o(m^6) on any such slice. Beyond that lemma the worker may choose its own next target inside cross-ratio energy and Bourgain-type expansion in F_p, with a quantitative statement and a stop rule.",
+      "why_now": "R340 proved the high-overlap range negligible at primes and its audit located the open part: estimate (4), where known tools give m^(13/2) (Lemma P) against the needed m^6, and where the statement fails at squares (Proposition Q), so a prime-specific input is required. The audit named this slice as the one question it would dispatch. The user chose to keep this line among several.",
+      "scope": "Primes p = 1 mod 4, m = floor(0.99 sqrt p). Known: Lemma P gives m^(6+eta') on the slice. Stop rule fixed by the R340 audit (correction D1): the line continues only if the round proves o(m^6) on a fixed power-width slice of [sqrt m, m^(1-eta)); bounds that only improve the trivial K m^6 estimate do not count. Every step says where it fails at squares (Proposition Q construction with m^eta < t < m^(eta'/2)). Statements labelled proved, cited or numerical. The worker has no repository access; the dossier is inlined and hashed in the manifest. Output: research/gpt-crossratio-slice-341.md from the raw API output saved under coordination/drafts/.",
+      "if_yes": "The slice bound is proved: after the independent audit the line continues toward the range [7, m^(1-eta')) of estimate (4), with the user's authorization.",
+      "if_no": "A barrier for the black-box class is proved, or the slice bound is refuted at primes: the Moebius-overlap line stops under its stop rule and is recorded with the barrier.",
+      "if_inconclusive": "No o(m^6) bound on a fixed power-width slice: under the stop rule the line stops unless the audit finds a named technique; the partial estimate is recorded.",
+      "inputs": [
+        {
+          "path": "research/gpt-campaign-target-340.md",
+          "sha256": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80"
+        },
+        {
+          "path": "research/claude-independent-audit-campaign-target-340.md",
+          "sha256": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
+        },
+        {
+          "path": "research/claude-robust-near-clique-326.md",
+          "sha256": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b"
+        },
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        }
+      ]
+    },
+    {
+      "id": "fable-burgess-free-completion-341",
+      "priority": 4,
+      "change_id": "r340-c16-free-completion",
+      "question": "Line D. Using Burgess-type short character sum bounds and sum-product or energy estimates in F_p (inputs that fail at squares), choose one target lemma toward a strict saving in the C16 free codegree PSD completion, limsup c_free(p)/p < 1/8 at primes p = 1 mod 4 (R201, R202, R207 to R217), or toward another recorded sufficient statement for (G) that this family reaches. State it with explicit constants or exponents, give a first step that one round can prove or refute and a stop rule, then attack the first step to a proof, a refutation or proved barrier, or the strongest partial estimate with the exact failing inequality.",
+      "why_now": "The user chose several parallel lines. C16 has been on hold since R217 with limsup c_free/p <= 1/8 proved, which only reproduces the benchmark; the R332 table lists a strict saving at primes as its open obligation and names no technique. Burgess bounds and sum-product estimates are listed by the R339 audit as square-failing inputs not exhausted on record, and no round has applied them to C16.",
+      "scope": "Primes p = 1 mod 4; definitions of c_free and the free completion as in research/gpt-free-nonedge-support-202.md and coordination/roadmaps/psd-fourier-reassessment-after-r217.md. The cap on the formula (floor sqrt(25/24) after division by sqrt n) is respected: the line aims at (G), not at Conjecture 26. Every step says where it fails at squares. Statements labelled proved, cited or numerical; a reformulation of a recorded obligation is not an answer. Output: research/claude-burgess-free-completion-341.md.",
+      "if_yes": "The first step is proved: after the independent audit, the line's plan and next step go to the user; a strict saving itself would give (G) and be assessed as such.",
+      "if_no": "The first step is refuted or a barrier for the stated method class is proved: the line is recorded with its barrier and scope; the user decides whether the line gets another target or stops.",
+      "if_inconclusive": "The strongest partial estimate and the exact failing inequality are recorded as the line's open lemma; after the audit has checked the stop rule against known bounds, the user decides on a further round.",
+      "inputs": [
+        {
+          "path": "research/claude-route-status-audit-332.md",
+          "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+        },
+        {
+          "path": "research/fourier.md",
+          "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+        },
+        {
+          "path": "research/square-order-control.md",
+          "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+        }
+      ]
+    }
+  ],
+  "shared_candidates": [
+    {
+      "id": "cand:robust-near-clique-rnc",
+      "statement": "RNC (research/claude-robust-near-clique-326.md, Section 0, verbatim): There are eps_0, c_0 > 0 such that for all large p, every A with E(A) <= eps_0 n^2 has n <= (1 - c_0) sqrt(p). Here p is a prime with p = 1 mod 4, A is a subset of F_p, n = |A|, and E(A) is the number of ordered pairs (a,b) in A x A, a != b, with chi(a-b) = -1.",
+      "calls": [
+        "fable-weighted-stepanov-341",
+        "gpt-crossratio-slice-341"
+      ]
+    }
+  ],
   "stall_decision": {
     "user_words": "OK. We now have plenty of compute; let us attack from several directions, or toward several targets.",
     "user_words_note": "English rendering. The user wrote in Chinese after being shown that R340 made no progress (the 23rd round, R318 to R340) and that the audit recommended stopping the single-target campaign, with the options: stop, one more round on the audit's slice lemma, or a new GPT-chosen target. Read as: continue the campaign as several parallel lines toward several targets. The number of rounds and the assignment of lines are not yet fixed. The original words are in the source session.",
