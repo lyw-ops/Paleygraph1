@@ -43,7 +43,7 @@
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined.",
    "requested_utc_epoch": 1796896778.50679,
    "started_utc_epoch": 1796896778.50679,
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-campaign-target-340.md",
    "mission": {
     "path": "coordination/missions/round-340/gpt-campaign-target-340.md",
@@ -80,14 +80,34 @@
     "max_output_tokens": 64000,
     "web_search": true
    },
-   "raw_output_planned": "coordination/drafts/round-340-gpt-raw-output.md"
+   "raw_output": {
+    "path": "coordination/drafts/round-340-gpt-raw-output.md",
+    "sha256": "4af6cf9182e6067ecf40f7592fc4cb1d8fa6ba6d162972199edbdf5940b61de4"
+   },
+   "report_sha256": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+   "completion_recorded_at_utc": "2026-12-10T10:07:32.052068+00:00",
+   "worker_verdict": "Target: fixed-constant fourth factorial moment sum_g (|A cap gA|)_4 <= 3.5 m^6 over PGL_2(p) for |A| = floor(0.99 sqrt p), claimed to imply RNC. First step claimed outcome (A): the high-overlap range h_g >= m^(1-eta) contributes O(m^(11/2)) at primes, via Bourgain's modular Szemeredi-Trotter for hyperbolas with coset escape; fails at squares. Open: the intermediate range, sufficient estimate (4). Budget two further rounds with a stop rule. Unaudited."
   }
  },
  "context_note": "The dispatcher was at 57 percent context at launch, above the 50 percent brain limit. The user had just appointed it to dispatch R340, so it launched the prepared call and wrote the handoff in the same turn; receiving, audit and closeout may be done by its rotated successor.",
  "inflight_formal_remaining": [
-  "Receive and save the raw output",
-  "Independent audit by a fresh Claude subagent",
+  "Independent audit by a fresh Claude subagent (running)",
   "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff",
   "Report the campaign plan to the user; later campaign rounds need the user's authorization"
- ]
+ ],
+ "audits": {
+  "audit-340": {
+   "call_id": "audit-340",
+   "session_id": "Claude subagent of coordinator session e311941d-51fc-444a-a909-9fb8869f4425",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "running",
+   "requested_utc_epoch": 1796897252.052223,
+   "brief": {
+    "path": "coordination/missions/round-340/audit-340.brief.md",
+    "sha256": "60e4614b04002e2b8910ef78ccbd57c022cd699650d039d86323bb972212b5af"
+   },
+   "report": "research/claude-independent-audit-campaign-target-340.md"
+  }
+ }
 }
