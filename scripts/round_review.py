@@ -52,6 +52,72 @@ def user_hold(dispatch_round: int | None = None) -> str | None:
             'watchdog, rotation and relayed messages do not.')
 
 
+PROGRESS_EFFECTS = {'removed', 'weakened'}
+STALL_LIMIT = 3
+
+
+def stall_streak(number: int) -> list[int]:
+    """Return the consecutive coordinator rounds, ending at `number`, that record no progress.
+
+    A round counts when its coordinator record exists, parses, and none of its
+    assessments has an effect in PROGRESS_EFFECTS. The walk stops at the first
+    round with such an effect, a missing record or an unreadable one, so a gap
+    in the records never lengthens the streak.
+    """
+    streak = []
+    while number > 0:
+        try:
+            data = json.loads(review_path(number).read_text())
+            changes = data['changes'] if isinstance(data, dict) else None
+            effects = {change.get('effect') for change in changes}
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            break
+        if effects & PROGRESS_EFFECTS:
+            break
+        streak.append(number)
+        number -= 1
+    return sorted(streak)
+
+
+def stall_decision_errors(decision) -> list[str]:
+    if not isinstance(decision, dict):
+        return ['stall_decision: expected an object']
+    errors = [f'stall_decision.{key}: the user\'s own {label} is required'
+              for key, label in [('user_words', 'words'), ('said_at', 'time'), ('source', 'source session')]
+              if not isinstance(decision.get(key), str) or not decision[key].strip()]
+    span = decision.get('rounds_without_progress')
+    if not (isinstance(span, list) and len(span) == 2 and all(type(n) is int for n in span) and span[0] <= span[1]):
+        errors.append('stall_decision.rounds_without_progress: expected [first round, last round]')
+    return errors
+
+
+def stall_gate(data: dict, number: int) -> str | None:
+    """Refuse a new mission after STALL_LIMIT rounds without progress, unless the user decided.
+
+    The decision lives in the coordinator record of round `number` under
+    `stall_decision`. It must quote the user and name exactly the run of rounds
+    the user was shown, so it covers one dispatch only: the next round that also
+    records no progress lengthens the run and needs a new decision.
+    """
+    streak = stall_streak(number)
+    if len(streak) < STALL_LIMIT:
+        return None
+    span = [streak[0], streak[-1]]
+    decision = data.get('stall_decision')
+    if decision is not None and not stall_decision_errors(decision) and decision['rounds_without_progress'] == span:
+        return None
+    recorded = ''
+    if decision is not None:
+        problems = stall_decision_errors(decision)
+        recorded = (' The recorded stall_decision is incomplete: ' + '; '.join(problems) + '.' if problems else
+                    f' The recorded stall_decision covers rounds {decision["rounds_without_progress"]}, not {span}.')
+    return (f'Rounds {span[0]} to {span[1]} ({len(streak)} coordinator records) record no removed or weakened '
+            f'obligation; the limit is {STALL_LIMIT}.{recorded} A further mission needs the user\'s decision under '
+            f'stall_decision in {review_path(number).relative_to(ROOT).as_posix()}: user_words, said_at, source and '
+            f'rounds_without_progress {span}. A coordinator\'s or auditor\'s own judgment, a watchdog, a rotation '
+            'template or a relayed message is not a user decision.')
+
+
 def digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -208,6 +274,8 @@ def validate(data: dict, number: int, current_required: bool = False) -> None:
         for evidence in require_list(call.get('inputs'), f'{identifier}.inputs'):
             accepted_reference(evidence, f'{identifier}.inputs')
     shared_candidates(data)
+    if 'stall_decision' in data and stall_decision_errors(data['stall_decision']):
+        raise ValueError('; '.join(stall_decision_errors(data['stall_decision'])))
 
 
 def initialize(number: int | None, baseline_name: str | None) -> Path:
@@ -357,7 +425,7 @@ def main() -> int:
         validate(data, selected.round_number, current_required)
         hold = user_hold()
         if args.command == 'mission':
-            blocked = user_hold(selected.round_number + 1)
+            blocked = user_hold(selected.round_number + 1) or stall_gate(data, selected.round_number)
             if blocked:
                 raise ValueError(blocked)
             print(mission(data, args.call, path, hashlib.sha256(content).hexdigest()))
@@ -369,6 +437,9 @@ def main() -> int:
                   'Structure and source bytes checked; mathematics not certified and no agent launched.')
             if hold:
                 print(hold)
+            stalled = stall_gate(data, selected.round_number) if data['decision'] == 'continue' else None
+            if stalled:
+                print(stalled)
         return 0
     except (OSError, ValueError, TypeError, KeyError) as error:
         parser.exit(2, f'Error: {error}\n')

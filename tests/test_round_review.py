@@ -328,6 +328,55 @@ class RoundReviewTest(unittest.TestCase):
         hold.unlink()
         self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
 
+    def test_rounds_without_progress_need_a_user_decision(self):
+        third = self.root / 'research' / 'round-3-acceptance.json'
+        third.write_text(json.dumps({'round': 3, 'target_status': 'open',
+            'previous': 'research/round-2-acceptance.json', 'previous_sha256': self.sha(self.current)}))
+        self.invoke('init', check=True)
+        self.record = self.root / 'coordination' / 'round-3.json'
+        earlier = self.root / 'coordination' / 'round-1.json'
+        earlier.write_text(json.dumps({'round': 1, 'changes': [{'effect': 'evidence_only'}]}))
+        data = self.ready()
+
+        refused = self.invoke('mission', '--call', 'next-test')
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn('Rounds 1 to 3 (3 coordinator records)', refused.stderr)
+        self.assertNotIn('# Proposed research mission', refused.stdout)
+        status = self.invoke('status')
+        self.assertEqual(status.returncode, 0, status.stderr)
+        self.assertIn('rounds_without_progress [1, 3]', status.stdout)
+        (self.root / 'coordination' / 'shared-obligations').mkdir()
+        captured = subprocess.run(
+            [sys.executable, '-B', str(self.root / 'scripts' / 'shared_obligations.py'), 'capture', '--batch',
+             'round-4', '--coordinator', 'coordination/round-3.json', '--call', 'next-test'],
+            cwd=self.root, capture_output=True, text=True)
+        self.assertNotEqual(captured.returncode, 0)
+        self.assertIn('no removed or weakened obligation', captured.stderr)
+        self.assertEqual(list((self.root / 'coordination' / 'shared-obligations').iterdir()), [])
+
+        decision = {'user_words': 'Run one more round on this lemma.', 'said_at': '2026-12-10T10:00+08:00',
+                    'source': 'fixture session', 'rounds_without_progress': [2, 3]}
+        data['stall_decision'] = decision
+        self.write(data)
+        stale = self.invoke('mission', '--call', 'next-test')
+        self.assertNotEqual(stale.returncode, 0)
+        self.assertIn('covers rounds [2, 3], not [1, 3]', stale.stderr)
+        data['stall_decision'] = {**decision, 'rounds_without_progress': [1, 3], 'source': ' '}
+        self.write(data)
+        incomplete = self.invoke('check')
+        self.assertNotEqual(incomplete.returncode, 0)
+        self.assertIn('stall_decision.source', incomplete.stderr)
+        data['stall_decision']['source'] = 'fixture session'
+        self.write(data)
+        self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+
+        del data['stall_decision']
+        self.write(data)
+        earlier.write_text(json.dumps({'round': 1, 'changes': [{'effect': 'weakened'}]}))
+        self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+        earlier.write_text('not json')
+        self.assertEqual(self.invoke('mission', '--call', 'next-test').returncode, 0)
+
     def test_reference_cannot_escape_the_checkout(self):
         data = self.ready()
         data['next_calls'][0]['inputs'][0]['path'] = '../outside.md'

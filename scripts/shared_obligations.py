@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 from tempfile import NamedTemporaryFile
 
-from round_review import ROOT, inside, read_object, reference, shared_candidates, user_hold
+from round_review import ROOT, inside, read_object, reference, shared_candidates, stall_gate, user_hold
 
 
 RECORDS = ROOT / 'coordination' / 'shared-obligations'
@@ -66,6 +66,9 @@ def capture(batch, coordinator_path, call_ids, assessment):
     if (not isinstance(plan, dict) or plan.get('round') != dispatch_round - 1 or plan.get('record_status') != 'ready'
             or plan.get('decision') != 'continue'):
         raise ValueError('capture needs the ready coordinator plan for the previous round')
+    stalled = stall_gate(plan, dispatch_round - 1)
+    if stalled:
+        raise ValueError(stalled)
     calls = {call['id']: call for call in plan['next_calls']}
     changes = {change['id']: change for change in plan['changes']}
     if len(set(call_ids)) != len(call_ids) or set(call_ids) - calls.keys():

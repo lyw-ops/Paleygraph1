@@ -20,6 +20,10 @@ When `coordination/user-hold.json` exists, the user has paused new assignments. 
 
 The user may authorize a fixed list of rounds for one named dispatcher. The authorization is recorded in the same file under `authorization`, with the user's words, time and source session. Mission export and the dispatch snapshot then proceed for those rounds only. Every other session stays on hold, and so does the named dispatcher once the listed rounds are used.
 
+## Rounds without progress
+
+After three consecutive coordinator records with no `removed` or `weakened` assessment, the mission export and the dispatch snapshot refuse until the user decides. Report the run to the user and record their answer under `stall_decision` in the current coordinator record, with their words, time, source session and the exact run of rounds the tool reports. See [the field guide](docs/ROUND_REVIEW.md#rounds-without-progress). The user's hold authorization for a list of rounds does not count as this decision.
+
 ## Language
 
 Write every file in this repository in English. Notes, records, scripts, instructions for other agents and commit messages contain no Chinese characters and no fullwidth punctuation. This is the user's rule of 2026-12-05. Conversation with the user may be in Chinese. Record a user instruction in a file as an English rendering and name the session that holds the original words.

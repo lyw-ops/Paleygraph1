@@ -53,6 +53,25 @@ python3 scripts/round_review.py mission --call CALL_ID > /tmp/paley-next-mission
 
 Export refuses a draft, empty rationale, stale source, unknown route link or an assessment superseded by a newer acceptance. The prompt includes the coordinator-record hash, question, remaining obligation, scope, source paths and outcome-dependent decisions. Add the existing role instructions and file ownership when assigning it.
 
+## Rounds without progress
+
+A round makes progress when at least one of its assessments has the effect `removed` or `weakened`. Counting back from the current coordinator record, the tool collects the consecutive rounds whose records make no progress. It stops at the first round that does, and at a missing or unreadable record. Once that run reaches three rounds, `mission` and the dispatch snapshot refuse, and `status` and `check` print the run.
+
+A further mission then needs the user's own decision, recorded in the current coordinator record:
+
+```json
+{
+  "stall_decision": {
+    "user_words": "English rendering of what the user said",
+    "said_at": "2026-12-10T10:00+08:00",
+    "source": "The session that holds the user's original words",
+    "rounds_without_progress": [318, 338]
+  }
+}
+```
+
+`rounds_without_progress` must name exactly the run the tool reports, so the decision covers the run the user was shown and one dispatch only. If the next round also makes no progress, the run grows and a new decision is needed. A coordinator's or auditor's own judgment, a watchdog, a rotation template or a relayed message is not a user decision. The tool checks the fields, not who wrote them. Choosing an effect to clear this check misstates the assessment: the effect follows the mathematics.
+
 The tool does not intercept every possible agent-launch API. The coordinator follows this workflow, and actual launches are recorded through the existing dispatch process. Proposed mission text is never evidence that an agent was launched.
 
 ## Keep one ID for a shared estimate

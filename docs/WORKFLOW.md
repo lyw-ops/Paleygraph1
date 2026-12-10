@@ -47,7 +47,7 @@ Before a new agent call, export the selected proposed mission:
 python3 scripts/round_review.py mission --call CALL_ID > /tmp/paley-next-mission.md
 ```
 
-Use the exported text as the research assignment, adding the existing role and file-ownership instructions. Export checks that the record covers the latest acceptance, its cited sources still match, and the proposal explains why this call matters and what supported, refuted or inconclusive outcomes would decide. It does not launch an agent. Actual launch identifiers remain in the existing dispatch records. See the [field guide](ROUND_REVIEW.md) for the record format and limitations.
+Use the exported text as the research assignment, adding the existing role and file-ownership instructions. Export checks that the record covers the latest acceptance, its cited sources still match, and the proposal explains why this call matters and what supported, refuted or inconclusive outcomes would decide. It does not launch an agent. Export also refuses after three consecutive rounds that remove or weaken no obligation, until the user's decision is recorded under `stall_decision` (see the [field guide](ROUND_REVIEW.md#rounds-without-progress)). Actual launch identifiers remain in the existing dispatch records. See the [field guide](ROUND_REVIEW.md) for the record format and limitations.
 
 For each new research batch, save the [shared-obligation comparison](../coordination/shared-obligations/README.md) before launching it. Automated launchers can capture the selected calls and bind the snapshot in their inflight manifest. At closeout, classify confirmed overlaps and note which ones would have changed the dispatch. An unavailable pre-dispatch comparison goes down as unknown.
 
