@@ -10,7 +10,7 @@
   "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
  },
  "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
- "dispatch_status": "dispatched; four calls running",
+ "dispatch_status": "dispatched; lines A, B and C returned; B confirmed by both audits; C confirmed by its audit; line A audit stopped on quota and resumed by generation 7; line D failed on quota with no report",
  "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
  "coordinator": {
   "path": "coordination/round-340.json",
@@ -75,7 +75,7 @@
    "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
    "requested_utc_epoch": 1796899963.0410979,
    "started_utc_epoch": 1796899963.0410979,
-   "status": "running",
+   "status": "completed",
    "report": "research/claude-weighted-stepanov-341.md",
    "mission": {
     "path": "coordination/missions/round-341/fable-weighted-stepanov-341.md",
@@ -84,7 +84,10 @@
    "brief": {
     "path": "coordination/missions/round-341/fable-weighted-stepanov-341.brief.md",
     "sha256": "267489dd31bbb79586e9b0e0a0b79865694d3b33ab4731a8ea3feceac8bc7fd3"
-   }
+   },
+   "report_sha256": "a651a2a9968fe4c916b8ff4eac0bbd6964439b32ebaff5903fc6e3f9fcfa3043",
+   "worker_verdict": "Target: Theorem W, a Wronskian Stepanov inequality (determinant of rho+1 Hanson-Petridis polynomials), multilinear in the character values. Claims outcome (A), self-contained: Theorem W; M1 with n <= sqrt(d) + d^(1/4) + 2; RNC for every eps_0 < (2 - sqrt 3)/4; a character-sum form. Prime-specific step: exact degrees (d + kappa below the characteristic). Does not claim (G) or U(c). Open lemma 2L (two-level test function). Checker research/paley-341-stepanov-wronskian-check.py. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-10T11:31:23.161826+00:00"
   },
   "gpt-direction-theorems-341": {
    "call_id": "gpt-direction-theorems-341",
@@ -94,7 +97,7 @@
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
    "requested_utc_epoch": 1796900004.292371,
    "started_utc_epoch": 1796900004.292371,
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-direction-theorems-341.md",
    "mission": {
     "path": "coordination/missions/round-341/gpt-direction-theorems-341.md",
@@ -127,7 +130,14 @@
     "model": "gpt-6.2-astra",
     "max_output_tokens": 64000,
     "web_search": true
-   }
+   },
+   "report_sha256": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+   "worker_verdict": "Target C25. Claims outcome (A): a weighted direction inequality (1) for every A with |A|^2 < p, proved by a full-rank statement for a matrix of high coefficients of Redei remainders (prime-specific: zero derivative forces constancy below degree p); claims C25 and M1 follow, and that every set of size floor(0.99 sqrt p) has at least p/40 ordered differences of each quadratic sign, which would give RNC. Says this does not give (G). Unaudited.",
+   "raw_output": {
+    "path": "coordination/drafts/round-341-gpt-direction-theorems-raw-output.md",
+    "sha256": "800e87a1d1861dd2b49b79db30e38d7f9c57b730dd99724767b8adb0fec7ba1b"
+   },
+   "completion_recorded_at_utc": "2026-12-10T10:59:42.637025+00:00"
   },
   "gpt-crossratio-slice-341": {
    "call_id": "gpt-crossratio-slice-341",
@@ -137,7 +147,7 @@
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r341/) until saved under coordination/drafts/.",
    "requested_utc_epoch": 1796900004.392482,
    "started_utc_epoch": 1796900004.392482,
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-crossratio-slice-341.md",
    "mission": {
     "path": "coordination/missions/round-341/gpt-crossratio-slice-341.md",
@@ -164,7 +174,14 @@
     "model": "gpt-6.2-astra",
     "max_output_tokens": 64000,
     "web_search": true
-   }
+   },
+   "report_sha256": "7e62b00e14f0878b500e51806027c82e0996b0bc66903e330130fe3e16aab96b",
+   "worker_verdict": "Claims outcome (A): the slice lemma with eta' = 21/1000 and epsilon = 1/2000 from published inputs (Petridis, Roche-Newton, Rudnev and Warren Theorems 2.1 and 2.3; Stevens-de Zeeuw; audit Lemma P), and eta' = 1/30 using 2026 preprints (Lewko, Zhi); mechanism: pencils extracted from rich maps and a product law for three pencils. Says the line continues under the stop rule; estimate (4), RNC and (G) not reached. Unaudited.",
+   "raw_output": {
+    "path": "coordination/drafts/round-341-gpt-crossratio-slice-raw-output.md",
+    "sha256": "978909c7b74943c16d736229fd79c3ac6e28b34ed02029275cb052c23ae50b05"
+   },
+   "completion_recorded_at_utc": "2026-12-10T11:02:54.592387+00:00"
   },
   "fable-burgess-free-completion-341": {
    "call_id": "fable-burgess-free-completion-341",
@@ -174,7 +191,7 @@
    "provider_note": "A subagent is attached to the coordinator session: after a rotation, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
    "requested_utc_epoch": 1796899963.0410979,
    "started_utc_epoch": 1796899963.0410979,
-   "status": "running",
+   "status": "failed",
    "report": "research/claude-burgess-free-completion-341.md",
    "mission": {
     "path": "coordination/missions/round-341/fable-burgess-free-completion-341.md",
@@ -183,14 +200,96 @@
    "brief": {
     "path": "coordination/missions/round-341/fable-burgess-free-completion-341.brief.md",
     "sha256": "7a711172ee0adc5064296a57500b7d5b7d48ecded448249a0bdb432f3bc8be2c"
-   }
+   },
+   "failure_note": "The Fable subagent terminated at 2026-12-10 19:55 CST on an API rate limit (five-hour limit of the generation-6 account, HTTP 429). No report was written; it left scripts research/paley-341-burgess-cfree-scan.py, research/paley-341-burgess-edge-compression.py and research/paley-341-burgess-window-search.py."
   }
  },
  "inflight_formal_remaining": [
-  "fable-weighted-stepanov-341",
-  "gpt-direction-theorems-341",
-  "gpt-crossratio-slice-341",
   "fable-burgess-free-completion-341"
  ],
- "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds."
+ "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds.",
+ "audits": {
+  "audit-b-341": {
+   "call_id": "audit-b-341",
+   "session_id": "Claude subagent of coordinator session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "completed",
+   "requested_utc_epoch": 1796900382.6655319,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-b-341.brief.md",
+    "sha256": "506d71c59acb2712331dbc5d069aaa454fac556f6f7575c7e722eae6d8d4c431"
+   },
+   "report": "research/claude-independent-audit-direction-theorems-341.md",
+   "report_sha256": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a",
+   "verdict": "All five claims confirmed (inequality (1), rank claim, degree and multiplicity budget with an optional sharpening D1, C25 and M1, both signs at density p/40). RNC follows with eps_0 = 0.025, c_0 = 0.01. Exact tests: no violation of (1) in 1,700,115 sets; the square control fails as it should. Judges C25, M1 (B5) and RNC (B4) removed; U(c), C24 and (G) unchanged. Recommends waiting for the second audit before recording."
+  },
+  "audit-b2-341": {
+   "call_id": "audit-b2-341",
+   "session_id": "Claude subagent of coordinator session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Fable subagent (general-purpose, fresh context); second audit added by the coordinator because line B claims a full proof of recorded obligations (M1, RNC)",
+   "status": "completed",
+   "requested_utc_epoch": 1796900382.692445,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-b2-341.brief.md",
+    "sha256": "3dd8b976f07a0c7efac42a0f0bfdc3fa2ee1d3aa13ea063d7a2a2bc2f4960f30"
+   },
+   "report": "research/claude-second-audit-direction-theorems-341.md",
+   "report_sha256": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453",
+   "verdict": "Claims 1 to 5 confirmed (inequality (1), rank claim, degree and kernel counts, C25 and M1, both signs at positive density). Adds a sharpened inequality (1') giving a robust Hanson-Petridis bound: sets with o(n^2) bad pairs have size at most (1/sqrt 2 + o(1)) sqrt p; RNC at primes with eps_0 = 1/40, c_0 = 1/100, p >= 2700. Exact tests: every set for p <= 61 (38 million), several million structured, random and adversarial sets up to p = 601, the finite target at p = 4001; the square control fails as required. Does not prove (G): U(c), an inverse theorem and the diffuse half remain open. Recommends that (1'), the explicit thresholds and the refined RNC constants, which are the audit's additions, be checked by the other auditor or in the acceptance review, and a human reading before any outside use.",
+   "completion_recorded_at_utc": "2026-12-10T12:03:49.315049+00:00",
+   "completion_note": "The generation-6 coordinator received the report at 2026-12-10 19:52 CST and stopped on its five-hour limit before recording it; recorded by generation 7."
+  },
+  "audit-c-341": {
+   "call_id": "audit-c-341",
+   "session_id": "Claude subagent of coordinator session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "completed",
+   "requested_utc_epoch": 1796900574.6178718,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-c-341.brief.md",
+    "sha256": "e5d9268afefeab229f04c3f2ab4b7583b8bf2ddc84bc9c4ec446b59e01eb3383"
+   },
+   "report": "research/claude-independent-audit-crossratio-slice-341.md",
+   "report_sha256": "b7414fa79d91ce89aa5bbd5c179b7cce88aad22ce1760f48d2cb29eae1869d07",
+   "verdict": "Regime I (a = 21/1000, slice bound m^(6-1/2000), published inputs) confirmed with minor corrections F1 to F4; regime II (a = 1/30) confirmed conditional on the unrefereed preprint Lewko arXiv:2609.27023 Theorem 1 (F5). The proof never uses Bourgain or eta (F2). Square control: only the rich-count input in (9) is false as a statement at squares (F3). Stop rule met on published inputs; R340 estimate (4) weakened to the range [7, m^0.979); RNC unchanged by this line. Recommends a second check before relying on it, and stopping line C if line B's RNC claim survives."
+  },
+  "audit-a-341": {
+   "call_id": "audit-a-341",
+   "session_id": "Claude subagent of coordinator session 9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "stopped",
+   "requested_utc_epoch": 1796902283.231595,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-a-341.brief.md",
+    "sha256": "9998c5f0d6e1c099ae502fe3683a0000c54a45f5334b0e733ac832b3826d3904"
+   },
+   "report": "research/claude-independent-audit-weighted-stepanov-341.md",
+   "stop_note": "Stopped incomplete when the generation-6 account hit its five-hour limit (2026-12-10 19:52 CST); its background search was killed. The report has Sections 0 to 7 with Section 3.3 unfilled and the Judgment empty (SHA-256 at stop: bf8bea49ed81ff9256b92a899649dbd920966ce70e7f0c63f7054970ce724438)."
+  },
+  "audit-a-341-resume": {
+   "call_id": "audit-a-341-resume",
+   "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context); completes audit-a-341 in the same report",
+   "status": "running",
+   "requested_utc_epoch": 1796904229.315229,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-a-341-resume.brief.md",
+    "sha256": "eec8c2d0f8357e26c23a9db682d6fe28eb60ec729d15291cf71dc240d3e08cf9"
+   },
+   "report": "research/claude-independent-audit-weighted-stepanov-341.md"
+  }
+ },
+ "coordinator_rotation": {
+  "from": "claude session 9d4eda9c-1be5-4ffb-91c6-899047c015a8 (desktop local_2b06ff2c-ad66-4895-af3c-a0f2af145563), generation 6, stopped on its five-hour limit at 2026-12-10 19:52 CST",
+  "to": "claude session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc), generation 7, appointed by the user at 2026-12-10 20:01 CST",
+  "user_words": "This session takes over.",
+  "user_words_note": "English rendering. The user wrote in Chinese, choosing the option in which this session takes over to close out R341: record the line B second audit, finish the line A audit, re-dispatch the line D worker and accept R341. The original words are in the source session.",
+  "source": "Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc)",
+  "quota_at_takeover": "get_usage on this account (Team plan): five-hour 11 percent, weekly all models 72 percent, weekly Fable 100 percent (resets 2026-12-15). Fable is not available from this account."
+ }
 }
