@@ -10,21 +10,23 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      340
+      341,
+      342,
+      343
     ],
-    "dispatcher": "claude session e311941d-51fc-444a-a909-9fb8869f4425 (appointed brain, generation 5)",
+    "dispatcher": "claude session 9d4eda9c-1be5-4ffb-91c6-899047c015a8 (appointed brain, generation 6)",
     "dispatcher_tool": "claude",
-    "dispatcher_session_id": "e311941d-51fc-444a-a909-9fb8869f4425",
-    "through_rotation": false,
-    "user_words": "Appoint this session.",
-    "user_words_note": "English rendering. The user wrote in Chinese, choosing the option that this session be appointed brain and then dispatch R340 as the first round of a campaign whose target GPT Astra chooses (stall_decision in coordination/round-339.json). R340 was authorized on 2026-12-09 for session 23d23cae, which belongs to the user's earlier account and cannot be reached; this grant moves the unused R340 to the newly appointed brain. Later campaign rounds need a new grant from the user.",
-    "said_at": "2026-12-10T17:57+0800",
+    "dispatcher_session_id": "9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+    "through_rotation": true,
+    "user_words": "Good, do it this way.",
+    "user_words_note": "English rendering. The user wrote in Chinese, answering the question whether to open a new Fable brain session, appoint it, and authorize rounds 341 to 343 through rotation, for the multi-line campaign of the stall decision in coordination/round-340.json. The original words are in the source session.",
+    "said_at": "2026-12-10T18:49+0800",
     "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
-    "recorded_by": "claude session e311941d-51fc-444a-a909-9fb8869f4425, through scripts/brain_control.py, 2026-12-10T17:57:55+08:00",
-    "scope": "Research and audit assignments of rounds 340 to 340, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "recorded_by": "claude session e311941d-51fc-444a-a909-9fb8869f4425, through scripts/brain_control.py, 2026-12-10T18:49:16+08:00",
+    "scope": "Research and audit assignments of rounds 341 to 343, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/user-hold-superseded-20261210T175755.json",
-      "sha256": "dbff69ab42ba220f0a0806b082e139dd1374ba4126aa9f587ba72a4652910459"
+      "path": "coordination/drafts/user-hold-superseded-20261210T184916.json",
+      "sha256": "ce7cb0fff9fbb4b1e4d1c7d742f3ff954b3345c0baca74a20f30b566eda45cf5"
     }
   }
 }
