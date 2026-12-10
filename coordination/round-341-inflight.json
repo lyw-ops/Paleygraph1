@@ -10,7 +10,7 @@
   "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
  },
  "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
- "dispatch_status": "dispatched; lines A, B and C returned; A confirmed by its audit (completed after a quota stop); B confirmed by both audits; C confirmed by its audit; line D re-run on Opus after the Fable run failed on quota",
+ "dispatch_status": "all four lines returned; A confirmed by its audit; B confirmed by both audits; C confirmed by its audit; D (Opus re-run) under audit",
  "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
  "coordinator": {
   "path": "coordination/round-340.json",
@@ -212,7 +212,7 @@
    "quota_check": "get_usage before dispatch: five-hour 12 percent, weekly all models 72 percent, weekly Fable 100 percent (gates 90 and 80).",
    "requested_utc_epoch": 1796904489.51169,
    "started_utc_epoch": 1796904489.51169,
-   "status": "running",
+   "status": "completed",
    "report": "research/claude-burgess-free-completion-341.md",
    "mission": {
     "path": "coordination/missions/round-341/fable-burgess-free-completion-341.md",
@@ -225,12 +225,13 @@
    "redispatch_note": {
     "path": "coordination/missions/round-341/fable-burgess-free-completion-341-redispatch.note.md",
     "sha256": "c72d07755db279438d83c9821e31ff92dd37fc56ae12aabc7c84911234613d17"
-   }
+   },
+   "report_sha256": "8186e0c64cfacad5f96625c2f36a98c1ee02401856f3437192689c7bf8912c70",
+   "worker_verdict": "Outcome (C) with a proved barrier (B). Target: the structured half of C16; first step S1, a bound (1 - delta) p on real parts of shifted-subgroup sums of the Legendre trace over subgroups G of Q with sqrt(p)/2 <= |G| <= 4 sqrt(p), false at q = r^2. Proved: Lemma 1 (w(S) <= sqrt(|S|/theta_-), all fields, sharp at squares); Lemma 2 (localization of C16 to concentrated near-real mass); S1 equivalent to a coset-average form and giving a fixed saving on subgroup-supported duals; S1 for |G| <= (1/2 - kappa) sqrt(p); at most O(1) failing characters per subgroup in the window. Barrier: uniform shifted-subgroup sup bounds weaker than square-root cancellation cannot give S1 (bars Burgess and Weil type sup bounds). Numerics: c_free/p in [0.053, 0.075] at 117 primes up to 9949; squares at least 0.115; S1 window sums at most 0.893 p for p <= 10^4. Open: S1 in its window and an inverse step that is not a Burgess statement. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-10T12:40:13.751810+00:00"
   }
  },
- "inflight_formal_remaining": [
-  "opus-burgess-free-completion-341-redispatch"
- ],
+ "inflight_formal_remaining": [],
  "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds.",
  "audits": {
   "audit-b-341": {
@@ -310,6 +311,20 @@
    "report_sha256": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c",
    "verdict": "Completed the line A audit after re-deriving Lemma 1, Lemmas 2 to 4, the nonvanishing of the Wronskian, the order count and Corollaries M, R and RNC (new Section 1.6). Theorem W, Lemmas 1 to 4, Corollary M (n <= sqrt(d) + d^(1/4) + 2), Corollary R and RNC for eps_0 < 0.0670 (p >= 17), and the escape from R327 Proposition R confirmed; Corollary S confirmed with wording corrections C1, C2; the Lemma 2L stop rule is defective (C3, met by known tools at small theta). New C4: RNC does not discharge the structured half of C24; the C24 row of R332 overstates RNC. Finite evidence: exhaustive at p = 5, 13, 17, 29; search at 8 primes up to 401 (paley-341-audit-stepanov-search.py); no violation; squares fail only through d + kappa < char. Judges B4 (RNC) and B5 (M1) removed; C25 not touched by line A; U(c) unchanged except its indicator case; (G) open. Agent audit, not a certification.",
    "completion_recorded_at_utc": "2026-12-10T12:16:51.619016+00:00"
+  },
+  "audit-d-341": {
+   "call_id": "audit-d-341",
+   "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "running",
+   "quota_check": "get_usage before dispatch: five-hour 7 percent, weekly all models 73 percent, weekly Fable 100 percent.",
+   "requested_utc_epoch": 1796906413.7519271,
+   "brief": {
+    "path": "coordination/missions/round-341/audit-d-341.brief.md",
+    "sha256": "cdaf4ca7b7a113f29536f55f1201953352758c1e44777bfe53aafec559528d20"
+   },
+   "report": "research/claude-independent-audit-burgess-free-completion-341.md"
   }
  },
  "coordinator_rotation": {
