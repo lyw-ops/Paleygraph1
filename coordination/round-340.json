@@ -43,5 +43,15 @@
   ],
   "decision": "hold",
   "decision_reason": "The round removes or weakens no obligation, and the audit recommends stopping the campaign: estimate (4) has no named technique and the report's stop rule was unsound. The user decides whether to stop, to spend one round on the audit's prove-or-barrier lemma for the slice just below Bourgain's range (with a stop rule requiring o(m^6) on a fixed power-width slice), or to have GPT choose another target. No round after 340 is authorized.",
-  "next_calls": []
+  "next_calls": [],
+  "stall_decision": {
+    "user_words": "OK. We now have plenty of compute; let us attack from several directions, or toward several targets.",
+    "user_words_note": "English rendering. The user wrote in Chinese after being shown that R340 made no progress (the 23rd round, R318 to R340) and that the audit recommended stopping the single-target campaign, with the options: stop, one more round on the audit's slice lemma, or a new GPT-chosen target. Read as: continue the campaign as several parallel lines toward several targets. The number of rounds and the assignment of lines are not yet fixed. The original words are in the source session.",
+    "said_at": "2026-12-10T18:47+0800",
+    "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
+    "rounds_without_progress": [
+      318,
+      340
+    ]
+  }
 }
