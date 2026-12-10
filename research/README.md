@@ -6,30 +6,29 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **339** — [round-339-acceptance.json](round-339-acceptance.json).
-- Target status reported by this record: `Open. The fixed-gain milestone (G), limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4, is neither proved nor refuted, and no published proof of it was found. Conjecture 26 is open.`.
-- Acceptance timestamp in the record: `2026-12-10T08:22:02.148526+00:00`.
+- Round: **340** — [round-340-acceptance.json](round-340-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. RNC, M1, U(c) and C24 are exactly as open as before.`.
+- Acceptance timestamp in the record: `2026-12-10T10:32:00.350500+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [claude-independent-audit-code-gain-334.md](claude-independent-audit-code-gain-334.md)
-- [claude-independent-audit-prime-step-339.md](claude-independent-audit-prime-step-339.md)
+- [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
+- [claude-independent-audit-campaign-target-340.md](claude-independent-audit-campaign-target-340.md)
+- [claude-matching-near-clique-327.md](claude-matching-near-clique-327.md)
+- [claude-robust-near-clique-326.md](claude-robust-near-clique-326.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
 - [fourier.md](fourier.md)
-- [gpt-code-gain-334.md](gpt-code-gain-334.md)
-- [gpt-partial-matching-gain-204.md](gpt-partial-matching-gain-204.md)
-- [gpt-prime-step-339.md](gpt-prime-step-339.md)
-- [native-claude-audit-204.md](native-claude-audit-204.md)
+- [gpt-campaign-target-340.md](gpt-campaign-target-340.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the line-augmentation obstruction as audited at agent level and field-general, and the literature finding that (G) is not known.
-2. The round brings no payment toward (G) or Conjecture 26; the auditor sees no one-round question that would pay and supports pausing.
-3. Dispatch pauses as agreed with the user before this round. Round 340 remains authorized for this dispatcher and unused; it is not used without the user's decision.
+1. Record the campaign target with the audit corrections, Theorem (3), Lemma P and Proposition Q as the state of the Moebius-overlap line.
+2. The round removes or weakens no recorded obligation (effect reformulated for the RNC line): the 23rd consecutive round without progress.
+3. The audit recommends stopping the campaign now; if the user wants one more round, the only question it would dispatch is the prove-or-barrier lemma for the slice just below Bourgain's range (2 eta < eta' < 2/7, target m^(6-epsilon), known m^(6+eta')), with a stop rule requiring o(m^6) on a fixed power-width slice. The user decides; no round is authorized.
 
 ## Acceptance record archive
 
@@ -37,6 +36,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 340 | [round-340-acceptance.json](round-340-acceptance.json) |
 | 339 | [round-339-acceptance.json](round-339-acceptance.json) |
 | 338 | [round-338-acceptance.json](round-338-acceptance.json) |
 | 337 | [round-337-acceptance.json](round-337-acceptance.json) |

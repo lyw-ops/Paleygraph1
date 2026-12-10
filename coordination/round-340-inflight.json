@@ -10,7 +10,7 @@
   "sha256": "742cf9fe1bc90c7a0b0cb0950af99d31e225c645da6703b3558adeed56ffb37a"
  },
  "user_decision": "English rendering: the user chose to use round 340 for a focused campaign on one barrier lemma, the target chosen by GPT Astra (stall_decision in coordination/round-339.json), then appointed this session as brain to dispatch it, and noted that a new Max plan makes Claude Fable available. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425, 2026-12-10.",
- "dispatch_status": "in flight",
+ "dispatch_status": "closed after independent audit; target recorded, first step proved, no obligation removed or weakened; audit recommends stopping",
  "coordinator": {
   "path": "coordination/round-339.json",
   "sha256": "aadd3c82c4df0fec27f6a0004e3f9764b4120ca9299ebffbe035a21da1d99372",
@@ -90,24 +90,25 @@
   }
  },
  "context_note": "The dispatcher was at 57 percent context at launch, above the 50 percent brain limit. The user had just appointed it to dispatch R340, so it launched the prepared call and wrote the handoff in the same turn; receiving, audit and closeout may be done by its rotated successor.",
- "inflight_formal_remaining": [
-  "Independent audit by a fresh Claude subagent (running)",
-  "Closeout: acceptance, shared-obligation closeout, coordinator record, checkpoint, ledger, index, handoff",
-  "Report the campaign plan to the user; later campaign rounds need the user's authorization"
- ],
+ "inflight_formal_remaining": [],
  "audits": {
   "audit-340": {
    "call_id": "audit-340",
    "session_id": "Claude subagent of coordinator session e311941d-51fc-444a-a909-9fb8869f4425",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, fresh context)",
-   "status": "running",
+   "status": "completed",
    "requested_utc_epoch": 1796897252.052223,
    "brief": {
     "path": "coordination/missions/round-340/audit-340.brief.md",
     "sha256": "60e4614b04002e2b8910ef78ccbd57c022cd699650d039d86323bb972212b5af"
    },
-   "report": "research/claude-independent-audit-campaign-target-340.md"
+   "report": "research/claude-independent-audit-campaign-target-340.md",
+   "report_sha256": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
   }
+ },
+ "closeout": {
+  "acceptance": "research/round-340-acceptance.json",
+  "shared_obligations_after": "coordination/shared-obligations/round-340-after.json"
  }
 }

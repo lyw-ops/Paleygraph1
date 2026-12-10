@@ -1,0 +1,57 @@
+{
+  "round": 340,
+  "previous": "research/round-339-acceptance.json",
+  "previous_sha256": "58775fe78739ae5f5ef07ed97dafe012871b85893117e1048d546beb29ea35e7",
+  "accepted_at_utc": "2026-12-10T10:32:00.350500+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384), appointed brain generation 5, Claude Opus 5.5, based on an independent audit. Worker: GPT Astra through one OpenAI API call, campaign target chosen by GPT at the user's decision (stall_decision in coordination/round-339.json). Auditor: a fresh Claude Opus subagent. Not human acceptance and not mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. RNC, M1, U(c) and C24 are exactly as open as before.",
+  "proof_scope": [
+    "Campaign target chosen by GPT (audited): for A in F_p with |A| = m = floor(0.99 sqrt p) and h_g = |A cap gA| over g in PGL_2(p), the bound sum_g (h_g)_4 <= 3.5 m^6 implies RNC (R326 Section 0) with eps_0 = 10^-3 (any eps_0 below about 0.0091) and c_0 = 0.01, through sum_g (h_g)_4 = sum_z R(z)^2 (cross-ratio coincidences), sum_g (h_g)_3 = (m)_3^2, the near-clique lower bound 3.827 m^6 and sampling. The target is strictly stronger than RNC, new on record, and pays toward (G) only through RNC.",
+    "Theorem (3), proved given Bourgain's modular Szemeredi-Trotter Proposition 1 (C. R. Math. 350 (2012), proof printed as a sketch) and Stevens-de Zeeuw Theorem 4: for an ineffective absolute eta > 0 and all large primes, #{g : h_g >= m^(1-eta)} = O(m^(3/2)), so that range contributes O(m^(11/2)) to the moment. False at squares (subline construction, order m^3 maps).",
+    "Auditor additions. Lemma P (given Stevens-de Zeeuw): for k >= C sqrt m the number of g with h_g >= k is O(m^7/k^5), so M_4 = O(m^(13/2)); the target needs a power saving of m^(1/2) over this. Proposition Q: for fixed eta < 1/7 every large square has A whose mass on sqrt m <= h_g < m^(1-eta) is at least c m^(7-7eta); so the proposed next lemma and estimate (4) fail at squares, and Theorem (3) did not isolate the square obstruction (report claim corrected)."
+  ],
+  "finite_evidence_scope": [
+    "Exact integer computations by the audit (scripts and outputs in the coordinator session scratchpad, r340-audit; hashes in the audit file): at p = 1009 (m = 31) M_4/m^6 is 0.641 for random sets and 0.692 to 0.764 for an interval, a geometric progression, subgroup-based sets and near-cliques; at p = 2017 (m = 44) the maximum found is 0.895; up to p = 32009 random sets approach 0.98 and structured excesses shrink relative to m^6. Nothing approaches 3.5. About 80 to 96 percent of the moment sits in h <= 6. At q = 961 the square example gives M_4/m^6 = 20.46. Finite evidence only; hill-climbing gives lower bounds on what sets can do."
+  ],
+  "failed_paths_and_open_bounds": [
+    "Estimate (4), the intermediate range 7 <= h_g < m^(1-eta) with total at most 0.49 m^6: open; no named technique; fails at squares (Proposition Q).",
+    "The report's stop rule (continue if a round beats the trivial triple-count estimate on a power-width slice) is unsound: Lemma P already meets it. A sound rule needs o(m^6) on a fixed power-width slice.",
+    "Rudnev arXiv:1508.05142 is withdrawn (main proposition false as stated); nothing depends on it. Warren-Wheeler arXiv:2107.12286 does not apply at these sizes.",
+    "(G), RNC, M1 and Conjecture 26 remain open."
+  ],
+  "main_ranked_closeout": [
+    "Record the campaign target with the audit corrections, Theorem (3), Lemma P and Proposition Q as the state of the Moebius-overlap line.",
+    "The round removes or weakens no recorded obligation (effect reformulated for the RNC line): the 23rd consecutive round without progress.",
+    "The audit recommends stopping the campaign now; if the user wants one more round, the only question it would dispatch is the prove-or-barrier lemma for the slice just below Bourgain's range (2 eta < eta' < 2/7, target m^(6-epsilon), known m^(6+eta')), with a stop rule requiring o(m^6) on a fixed power-width slice. The user decides; no round is authorized."
+  ],
+  "independent_review": {
+    "report": "research/claude-independent-audit-campaign-target-340.md",
+    "session": "Claude Opus subagent of coordinator session e311941d-51fc-444a-a909-9fb8869f4425 (general-purpose, fresh context)",
+    "scope": "Implication to RNC, Theorem (3) against Bourgain and Stevens-de Zeeuw at the source, square example and low range, exact numerical probe at p = 1009, 2017 and up to 32009, novelty against R324, R326, R327, R332 and R339, the cited literature, and a judgment.",
+    "verdict": "Implication to RNC confirmed; Theorem (3) confirmed as proved given the cited theorems; square example and low range confirmed; the claim that the intermediate bounds need not fail at squares not confirmed (Proposition Q); stop rule unsound (D1); target new on record; recommends stopping the campaign."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+    "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a",
+    "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+    "research/claude-matching-near-clique-327.md": "ff5e6233b589cc0c138b53049da0621d0fd05d1bcf545bdbb294175b9b981793",
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-339.json": "aadd3c82c4df0fec27f6a0004e3f9764b4120ca9299ebffbe035a21da1d99372",
+    "coordination/drafts/round-339-coordinator-hold-version.json": "2720dc623e6977574e6daf9ac678014cdc87a7e265099fe843f1aa2655179e69",
+    "coordination/missions/round-340/gpt-campaign-target-340.md": "dddb2b393214c6457945ed49f5de7e7679dbe22729927c974f8bc190265e870c",
+    "coordination/missions/round-340/gpt-campaign-target-340.brief.md": "335a7577488f3cd43915270dafd24c074f7ba2615c36f48bc501b45feff40f8a",
+    "coordination/missions/round-340/audit-340.brief.md": "60e4614b04002e2b8910ef78ccbd57c022cd699650d039d86323bb972212b5af",
+    "coordination/drafts/round-340-gpt-raw-output.md": "4af6cf9182e6067ecf40f7592fc4cb1d8fa6ba6d162972199edbdf5940b61de4",
+    "coordination/shared-obligations/round-340-before.json": "efc8c11d9c3b3bbd353a1cc3f16bb8143f5cbcfa7d9fcc83217fbfc8d3c97d77",
+    "coordination/brain/appointment.json": "742cf9fe1bc90c7a0b0cb0950af99d31e225c645da6703b3558adeed56ffb37a",
+    "coordination/user-hold.json": "ce7cb0fff9fbb4b1e4d1c7d742f3ff954b3345c0baca74a20f30b566eda45cf5"
+  },
+  "finite_replay_sha256": {}
+}
