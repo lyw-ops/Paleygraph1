@@ -10,7 +10,7 @@
   "sha256": "8056476a745501eda9ffd3838021d2f57d20c2545b9ed51d963e23cf34ce197c"
  },
  "user_decision": "English rendering: after R340 (the 23rd round without progress) the user decided to attack from several directions or toward several targets in parallel (stall_decision in coordination/round-340.json), approved the four-line plan for R341 shown by the generation-5 brain, appointed this session as brain generation 6 and authorized rounds 341 to 343 through rotation. The original words are in Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), 2026-12-10.",
- "dispatch_status": "dispatched; lines A, B and C returned; B confirmed by both audits; C confirmed by its audit; line A audit resumed by generation 7; line D re-run on Opus after the Fable run failed on quota",
+ "dispatch_status": "dispatched; lines A, B and C returned; A confirmed by its audit (completed after a quota stop); B confirmed by both audits; C confirmed by its audit; line D re-run on Opus after the Fable run failed on quota",
  "quota_check": "get_usage at dispatch: Claude five-hour 20 percent, weekly all models 3 percent, weekly Fable 1 percent (gates 90 and 80). brain_watchdog.py accepts only the registered Codex thread, so the Claude brain checks quotas by hand.",
  "coordinator": {
   "path": "coordination/round-340.json",
@@ -292,20 +292,24 @@
     "sha256": "9998c5f0d6e1c099ae502fe3683a0000c54a45f5334b0e733ac832b3826d3904"
    },
    "report": "research/claude-independent-audit-weighted-stepanov-341.md",
-   "stop_note": "Stopped incomplete when the generation-6 account hit its five-hour limit (2026-12-10 19:52 CST); its background search was killed. The report has Sections 0 to 7 with Section 3.3 unfilled and the Judgment empty (SHA-256 at stop: bf8bea49ed81ff9256b92a899649dbd920966ce70e7f0c63f7054970ce724438)."
+   "stop_note": "Stopped incomplete when the generation-6 account hit its five-hour limit (2026-12-10 19:52 CST); its background search was killed. The report has Sections 0 to 7 with Section 3.3 unfilled and the Judgment empty (SHA-256 at stop: bf8bea49ed81ff9256b92a899649dbd920966ce70e7f0c63f7054970ce724438).",
+   "completed_by": "audit-a-341-resume"
   },
   "audit-a-341-resume": {
    "call_id": "audit-a-341-resume",
    "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, fresh context); completes audit-a-341 in the same report",
-   "status": "running",
+   "status": "completed",
    "requested_utc_epoch": 1796904229.315229,
    "brief": {
     "path": "coordination/missions/round-341/audit-a-341-resume.brief.md",
     "sha256": "eec8c2d0f8357e26c23a9db682d6fe28eb60ec729d15291cf71dc240d3e08cf9"
    },
-   "report": "research/claude-independent-audit-weighted-stepanov-341.md"
+   "report": "research/claude-independent-audit-weighted-stepanov-341.md",
+   "report_sha256": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c",
+   "verdict": "Completed the line A audit after re-deriving Lemma 1, Lemmas 2 to 4, the nonvanishing of the Wronskian, the order count and Corollaries M, R and RNC (new Section 1.6). Theorem W, Lemmas 1 to 4, Corollary M (n <= sqrt(d) + d^(1/4) + 2), Corollary R and RNC for eps_0 < 0.0670 (p >= 17), and the escape from R327 Proposition R confirmed; Corollary S confirmed with wording corrections C1, C2; the Lemma 2L stop rule is defective (C3, met by known tools at small theta). New C4: RNC does not discharge the structured half of C24; the C24 row of R332 overstates RNC. Finite evidence: exhaustive at p = 5, 13, 17, 29; search at 8 primes up to 401 (paley-341-audit-stepanov-search.py); no violation; squares fail only through d + kappa < char. Judges B4 (RNC) and B5 (M1) removed; C25 not touched by line A; U(c) unchanged except its indicator case; (G) open. Agent audit, not a certification.",
+   "completion_recorded_at_utc": "2026-12-10T12:16:51.619016+00:00"
   }
  },
  "coordinator_rotation": {
