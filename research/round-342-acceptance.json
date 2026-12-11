@@ -1,0 +1,89 @@
+{
+  "round": 342,
+  "previous": "research/round-341-acceptance.json",
+  "previous_sha256": "a3012cdaa948996ae2b441541b484d3f27fdab0d4c172df12a59279db748e127",
+  "accepted_at_utc": "2026-12-11T14:00:54.104358+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8, Claude Fable 5.2, based on one independent audit per line. The round was dispatched by generation 7 (session cf1f356c-f07a-4add-91b1-0cbe24c28c4a, Claude Opus 5.5), which became unreachable when the user moved to a personal Max account on 2026-12-11; the user appointed generation 8 at 21:35 CST. Workers: line A2 a Claude Opus subagent with repository access; line B2 GPT Astra through one OpenAI API call with web search and no repository access. Auditors: fresh Claude Opus subagents; the line A2 audit of generation 7 was lost with that session and was run again from the unchanged brief by a subagent of generation 8 after the user's authorization ('Authorized; audit with Opus.', English rendering, 21:41 CST). This is an agent acceptance. It is not a human acceptance and not a mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. U(c) (row B3) is unchanged as an obligation: R342 proves it for every complex test function on a support of at most 1.03 sqrt p points (line B2) and for flat signed vectors on at most K sqrt p points (line A2, Corollary F); the remaining statement is U(c) up to constants. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.",
+  "proof_scope": [
+    "Line B2 (audited; outcome (A) for a support-restricted weighted edge): for every prime p = 1 mod 4, every A in F_p with |A| <= floor(1.03 sqrt p) and every complex f supported on A, |<f, T f>| <= (199/200)||f||^2, where T = [chi(x - y)/sqrt p]; in particular for A in D and M. The worker proved it for large p; the audit (E1) extends it to every prime by evaluating the proof's inequalities exactly for p <= 60000 and by a closed form for sqrt p > 207. Mask form: for 0 <= h <= 1 with sum h <= 1.03 sqrt p, ||diag(sqrt h) T diag(sqrt h)|| <= 0.995, for large p only (E2: about sqrt p > 10^6 as written). Steps: (1) from the R341 sharpened minor (1'), every V in F_p with |V| >= floor(0.99 sqrt p) has both signs in proportion at least 0.06 among its differences, so |sum chi(x - y)| <= 0.88 v(v - 1); (2) inversion about each anchor turns this into the signed triangle bound |H(V)| <= 0.88 v(v - 1)(v - 2), H(V) = sum chi((a - x)(x - y)(y - a)); (3) weighted form |H(h)| <= 0.88 s^3 + O(p) by independent sampling; (4) tr L^2 <= 1.0609 and the third trace exclude an eigenvalue of modulus 0.995. Prime-specific input: (1') only, false at squares on the subfield by a factor of order one. Consequence (E4): R341 Lemma 2L at K = 1.03 for every theta with c = 1/200, for disjoint A, B in F_p.",
+    "Line A2 (audited; outcome (B), a proved barrier for a stated method class). Proved: Lemma E (linearly independent polynomials of degree at most p - 1 have nonzero Wronskian in characteristic p; the degree bound is necessary); Theorem W^s (R341 Theorem W for every Seidel switching, both orientations, with rho + kappa = n - 2); Corollaries R^s and F (every f with values in {-1, 0, 1} on at most K sqrt p points has Rayleigh quotient at most (1 - 1/(4K^2) + 7K/sqrt p)^(1/2)); Proposition J (closed-form two-level degree-profile inequalities). Theorem B: within the class 'Theorem W and W^s applied to every point set and shift set inside the support, every sign function, both orientations, together with ||T_S|| <= 1', no argument proves F_2(2) or Lemma 2L at |A| = |B| = sqrt p with a constant above 0.001; the proof uses random block sign patterns, Lemma N and an exact rational branch-and-bound certificate (replayed bit for bit by the audit: 102,918 cells, largest leaf bound -0.020001). The barrier patterns are abstract sign patterns, not Paley patterns, and the barrier is local to that class; the pattern also satisfies line B2's conclusion at B2's scale.",
+    "Audit corrections carried into this record. B2 audit E3: the phrases 'indicator case of U(c) proved' in research/round-341-acceptance.json, coordination/round-341.json, the R342 briefs and Section 7 of research/claude-second-audit-direction-theorems-341.md hold only for |A| <= K sqrt p at fixed K; those files keep their bytes and are read with this correction. A2 audit C1: the separate bounds reach about 1 already at alpha about 0.64 (binary64 grid), so Proposition J adds information on about (0.64, 0.79), not (0.707, 0.79); numerical. A2 audit C2: open Lemma H is to be restated with s = 1 or with the hypothesis on E_s(A), and with floor(sqrt p), before it is assigned.",
+    "Which two-level cases are settled, for f = sigma(1_A + theta 1_B) with |A| + |B| <= K sqrt p: every theta and every amplitude for K <= 1.03 (line B2); theta in {0, 1} for every K, with signs for flat vectors (R341 Corollary S, Corollary F); small theta by perturbation (R341 audit C3). Open: middle theta on total supports above 1.03 sqrt p."
+  ],
+  "finite_evidence_scope": [
+    "Line B2 audit: exact evaluation of the proof's inequalities at every prime p = 1 mod 4 up to 60000 (part of the proof of E1, one reader); tests of the theorem and of (2) up to p = 10009 and at q = 25 to 361, no violation at primes and the square failure reproduced exactly; open lemma (6) at p = 4001: largest value found 0.205 of the bound 0.99 p^2; (6) fails at q = 121, 169.",
+    "Line A2 audit: (W^s) exhaustively at p = 13 and 17 (about 43 million instances, no violation, slack 0 attained); exact checks of Corollaries R^s and F and Proposition J at primes up to 2017; exact sampling of the relaxation (largest value -0.0335 against the required -0.02); one sampled barrier pattern at p = 22817 passed every tested inequality (norm 0.99987 sqrt p, two-level quotient 0.992); heuristic searches at p <= 2017 found no two-level quotient near 0.95 at total support 2 sqrt p.",
+    "The branch-and-bound certificate of Theorem B is exact rational arithmetic and is part of a proof about abstract sign patterns, not finite evidence about primes. Everything else above is finite evidence only."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(G) and Conjecture 26 open. U(c) open: by both audits the complementary statement to line B2's theorem (unit vectors on D not concentrated within l2 distance 10^(-3) on 1.03 sqrt p coordinates) is U(c) up to constants, and a gap on supports of K sqrt p points for every K would still not give U(c) (the constant decays with K; the computed near-top eigenvectors of M are delocalized, R325 Section 7; the step to |D| is an inverse-theorem form, filter 13).",
+    "Line A2: the degree-profile Wronskian class inside the support stops at total support 2 sqrt p (Theorem B). Open Lemma H (after correction C2): the two-level bound at |A| = |B| = floor(sqrt p) for near-cliques A; it needs input from points outside the support or structure that is not a degree profile; it is neither U(c) nor lemma (6).",
+    "Line B2: the anchored-minor and third-trace method stops near 1.035 to 1.04 sqrt p. Open lemma (6): sum over ordered a != b in A of P_ab(A)^2 <= 0.99 p^2 for A in D, sqrt p <= |A| <= 2 sqrt p, which would give a gap for every amplitude up to 2 sqrt p; false at squares; the anchored minor controls the signed total of the row sums, not their sum of squares.",
+    "Incident: generation 7 and its line A2 auditor were lost when the user changed accounts; the stub of the lost attempt is kept at coordination/drafts/round-342-audit-a2-lost-attempt-stub.md and the audit was run again by generation 8."
+  ],
+  "main_ranked_closeout": [
+    "Record line B2's theorem as proved at every prime p = 1 mod 4 subject to this agent acceptance, with the mask form for large p only, and R341 Lemma 2L as proved at K <= 1.03. Record line A2's Lemma E, Theorem W^s, Corollaries R^s and F and Proposition J as proved, and Theorem B as a proved barrier for its stated class.",
+    "U(c) (B3) is unchanged as an obligation. Read the R341 'indicator case' wording with correction E3.",
+    "Before any outside use: a human reading of both lines; the explicit range E1 has one reader.",
+    "Next (the user authorized rounds 343 to 345 for generation 8 on 2026-12-11, 21:44 CST, target U(c)): first settle whether square-root-scale inputs together with field-general identities can reach delocalized vectors at all (prove a barrier or isolate the bridging constraint), and in parallel look for a prime-specific input at density scale. Lemma (6) and Lemma H are sound and decidable but would extend the small-support class and leave U(c) unchanged; they rank below the scale question. See coordination/round-342.json."
+  ],
+  "independent_review": {
+    "reports": [
+      "research/claude-independent-audit-weighted-redei-342.md",
+      "research/claude-independent-audit-weighted-wronskian-342.md"
+    ],
+    "session": "Fresh Claude Opus subagents: the line B2 auditor of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (generation 7), the line A2 auditor of coordinator session 5515173f-feea-44ff-b917-b9c75237c34c (generation 8); see coordination/round-342-inflight.json audits.",
+    "verdict": "Line B2: no error found; claims 1 to 6 confirmed, with additions E1 (every prime), E2 (mask form for large p only), E3 (scope of the R341 indicator wording), E4 (Lemma 2L at K = 1.03), E5 (U(c) unchanged). Line A2: no error found in any proof; claims 1 to 3 confirmed with remarks R1 to R4 on Theorem B, claim 4 confirmed with corrections C1 and C2; recommended effect new_obstruction for the line."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+    "research/claude-independent-audit-weighted-wronskian-342.md": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088",
+    "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+    "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+    "research/paley-342-wronskian-barrier-certificate.py": "f157abc0f74125be900c8d01912478a65d475bfc3605e75dfe795af59dd0b6ad",
+    "research/paley-342-wronskian-relaxation.py": "495c5a71fcf8c008a8db49ccde2e3f44e686e43fdb6433e85958be56b9ac4961",
+    "research/paley-342-wronskian-switched-check.py": "464e2b04673add63be8bb738b24be56bfe5ca584cabcca8579280705f51a843c",
+    "research/claude-weighted-stepanov-341.md": "a651a2a9968fe4c916b8ff4eac0bbd6964439b32ebaff5903fc6e3f9fcfa3043",
+    "research/claude-independent-audit-weighted-stepanov-341.md": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c",
+    "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+    "research/claude-independent-audit-direction-theorems-341.md": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a",
+    "research/claude-second-audit-direction-theorems-341.md": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453",
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-robust-near-clique-326.md": "f10c58cde9d6235535fcb4326e629735deb7d103f039ad6ca624e3e3e2ee007b",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-341.json": "9f9ebbb7fe4bde6ab1c0473e24a2d682acbad1fda5b60778ccf594a148d99756",
+    "coordination/round-342-inflight.json": "ceb3b8637169852b88b3e9d40019581a5a563653d5072e194f5638bff9d1136b",
+    "coordination/shared-obligations/round-342-before.json": "4372634f0fe6b6ab51acdce63cfac2f7c3606d6ef049ca8c47dc7eb71d880e59",
+    "coordination/drafts/round-342-dependency-assessment.json": "e59d550e09c00da0c3798b97497c3881d02c00ae5821a9b8eab8c4484d3986e7",
+    "coordination/drafts/round-342-gpt-weighted-redei-raw-output.md": "6291d597119e4f38929d0d0bd62f5a765a45d845354249b5f408173926a0f28e",
+    "coordination/drafts/round-342-audit-a2-lost-attempt-stub.md": "691976e6896d9aeaa051e5bf9cb0f291c8f77c0348eeeaac830d5c2973008d66",
+    "coordination/brain/appointment.json": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284",
+    "coordination/user-hold.json": "352dfcd4ed73b72124f2a0330c794c1511c39b00ac1f9f88719ab56f66f33dc3",
+    "coordination/drafts/user-hold-superseded-20261211T214114.json": "875fa0f6f33bc6c9a22851ab73b4bdb3e132fbaecf39ec307022415970ebd8c2",
+    "coordination/drafts/user-hold-superseded-20261211T214407.json": "a4b1ebdb2a1f22660d853fab79444e91ab20a5c891d2bd1b2e3ad743c20c198a",
+    "coordination/missions/round-342/audit-a2-342.brief.md": "714b5ca97f9ee07483b789b06fcfd312960959d7ee5037b6b2aed269e830ecd3",
+    "coordination/missions/round-342/audit-b2-342.brief.md": "abdc15c465f547011686f8289f47f810ebe97caab0ea661b74a3b64c38c8612d",
+    "coordination/missions/round-342/gpt-weighted-redei-342.brief.md": "b8e4cfd4b9ffd6b9cf8f152fce4b1098fdbdd23a3fbac445854fbff3d273c527",
+    "coordination/missions/round-342/gpt-weighted-redei-342.md": "1cc40bf115eec06be29b77e8cbb45cfd51b3cda7a22e968d8b589d3330881d03",
+    "coordination/missions/round-342/opus-weighted-wronskian-342.brief.md": "bf3032561801acd932cbebd4769315ac8b1d57c491bef9a30b298387e750f22d",
+    "coordination/missions/round-342/opus-weighted-wronskian-342.md": "7b7faedbc1e4d212e3e18ef9d5ef41980bd0bb2061d5f7c40229e4e7b3e57894",
+    "coordination/shared-obligations/round-342-after.json": "ea9176ed55ceaf606d8d54246b52d4bb3301c4e05b0de064e6c6deec5ee46093"
+  },
+  "finite_replay_sha256": {
+    "research/paley-342-audit-redei-exact.py": "be62a34bd4f30e3c0b8aea890c9f54c8a8fcdc0f02cfb8a255792a375585f016",
+    "research/paley-342-audit-redei-search.py": "55e522931079b97b40068820b859e00a49efcbe75db573ced8e5faa734e6376e",
+    "research/paley-342-audit-redei-twoanchor.py": "b6e5f456d7bc1e3a1eab63c89589385b9b12df78d4ef8b8959af8489d5f8d920",
+    "research/paley-342-audit-wronskian-barrier.py": "907c2bc3d5555634e939397fce88f2dd2634f1b8604358de0994c6036b3b0d29",
+    "research/paley-342-audit-wronskian-flat.py": "b38a15b34b3593bbf5d19abf5bc54d6d66a2a8cc94973524ed1f4e4da3bdce06",
+    "research/paley-342-audit-wronskian-poly.py": "90f458107ed2968ac0ab60a095a1a98dc7c5b465c0e3203c13ccb2c33da69c9d",
+    "research/paley-342-wronskian-paley-search.py": "47985af1470f03b22c1f6765c2b43085a1d2ecf4ab6074609383581c35e4009b"
+  }
+}

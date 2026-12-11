@@ -10,7 +10,7 @@
   "sha256": "5c95cc579eba0d30d6558fd1f66fc6bc01bd2ea8ca3973a761eb167e9bfb69de"
  },
  "user_decision": "English rendering: asked which target the next round should attack, the user answered 'Attack U(c), the weighted version.' (2026-12-11, about 20:14 CST), recorded as the authorization of round 342 for generation 7 in coordination/user-hold.json. The original words are in Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc).",
- "dispatch_status": "both lines returned; B2 audited; A2 under audit",
+ "dispatch_status": "closed; both lines returned and audited (B2: one audit; A2: one audit, run again by generation 8 after the first attempt was lost with generation 7)",
  "quota_check": "get_usage before dispatch: Claude five-hour 2 percent, weekly all models 75 percent, weekly Fable 100 percent (gates 90 and 80; Fable not used). OpenAI API: model access checked.",
  "coordinator": {
   "path": "coordination/round-341.json",
@@ -200,13 +200,63 @@
    "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, fresh context)",
-   "status": "running",
+   "status": "lost",
    "requested_utc_epoch": 1796994364.128726,
    "brief": {
     "path": "coordination/missions/round-342/audit-a2-342.brief.md",
     "sha256": "714b5ca97f9ee07483b789b06fcfd312960959d7ee5037b6b2aed269e830ecd3"
    },
-   "report": "research/claude-independent-audit-weighted-wronskian-342.md"
+   "report": "research/claude-independent-audit-weighted-wronskian-342.md",
+   "status_note": "The auditor was a subagent of generation 7 (session cf1f356c). It ended when the user moved to another account on 2026-12-11; it left a seven-line stub saying 'in progress', last written at 21:13 CST, and no audit script. The stub bytes are kept at the path below. Recorded by generation 8.",
+   "lost_stub": {
+    "path": "coordination/drafts/round-342-audit-a2-lost-attempt-stub.md",
+    "sha256": "691976e6896d9aeaa051e5bf9cb0f291c8f77c0348eeeaac830d5c2973008d66"
+   }
+  },
+  "audit-a2-342-rerun": {
+   "call_id": "audit-a2-342-rerun",
+   "session_id": "Claude subagent of coordinator session 5515173f-feea-44ff-b917-b9c75237c34c",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, model opus, fresh context, shared checkout), at the user's choice",
+   "status": "completed",
+   "requested_utc_epoch": 1796996497.95939,
+   "brief": {
+    "path": "coordination/missions/round-342/audit-a2-342.brief.md",
+    "sha256": "714b5ca97f9ee07483b789b06fcfd312960959d7ee5037b6b2aed269e830ecd3"
+   },
+   "report": "research/claude-independent-audit-weighted-wronskian-342.md",
+   "dispatcher": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8, Claude Fable 5.2",
+   "dispatch_authorization": {
+    "path": "coordination/user-hold.json",
+    "sha256": "a4b1ebdb2a1f22660d853fab79444e91ab20a5c891d2bd1b2e3ad743c20c198a",
+    "later_copy": {
+     "path": "coordination/drafts/user-hold-superseded-20261211T214407.json",
+     "note": "The hold bytes bound here were superseded at 21:44 CST when the user added rounds 343 to 345; this copy keeps them."
+    }
+   },
+   "appointment": {
+    "path": "coordination/brain/appointment.json",
+    "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
+   },
+   "user_decision": "English rendering: 'Authorized; audit with Opus.' (2026-12-11, 21:41 CST), answering generation 8's question whether to authorize round 342 so that the lost line A2 audit can be dispatched again. The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
+   "quota_check": "get_usage before dispatch (personal Max account): five-hour 8 percent, weekly all models 1 percent, weekly Fable 2 percent (gates 90 and 80).",
+   "note": "Same brief as the lost attempt, unchanged. The auditor is told only that the report file holds the stub of an attempt that did not finish and is to be replaced. An audit repetition, not a new research call: no new shared-obligation snapshot.",
+   "started_utc_epoch": 1796996536.9769862,
+   "started_note": "Recorded right after the Agent tool confirmed the launch (background subagent).",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation or a quota stop, check whether the report ends with a Judgment section and dispatch again, with the user's authorization, if it is incomplete.",
+   "report_sha256": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088",
+   "scripts": {
+    "research/paley-342-audit-wronskian-barrier.py": "907c2bc3d5555634e939397fce88f2dd2634f1b8604358de0994c6036b3b0d29",
+    "research/paley-342-audit-wronskian-flat.py": "b38a15b34b3593bbf5d19abf5bc54d6d66a2a8cc94973524ed1f4e4da3bdce06",
+    "research/paley-342-audit-wronskian-poly.py": "90f458107ed2968ac0ab60a095a1a98dc7c5b465c0e3203c13ccb2c33da69c9d"
+   },
+   "verdict": "No error found in any proof. Claim 1 (target F_2(K)) confirmed. Claim 2 confirmed line by line: Lemma E (degree at most p - 1 is exactly what it needs), Theorem W^s (every hypothesis of Theorem W survives switching, at the cost rho + kappa = n - 2), Corollaries R^s and F with every constant, Proposition J. Claim 3, Theorem B, confirmed for the method class as stated: Lemma N and the reduction to the relaxation are correct, the exact rational certificate is sound, covers the domain and replays bit for bit (102,918 cells, largest leaf bound -0.020001); remarks R1 to R4 (the proof also covers the stronger switched form; 'sufficiently large p' is about 7e19 in the proof, while a sampled pattern passed every tested inequality at p = 22817; two of the three certified points need A and B exchanged, one also a switching; the pattern satisfies line B2's conclusion at B2's scale, so the lines are compatible). Claim 4 confirmed with corrections: C1, the separate bounds already reach about 1 at alpha about 0.64 (binary64 grid), so Proposition J adds information on about (0.64, 0.79), not (0.707, 0.79); C2, Lemma H mixes an unsigned hypothesis with an arbitrary sign function and should be restated with s = 1 or with the hypothesis on E_s(A), and with floor(sqrt p). Lemma H is neither U(c) nor B2's lemma (6). Finite tests: (W^s) exhaustively at p = 13 and 17 (about 43 million instances, no violation, slack 0 attained); exact checks of Corollaries R^s and F and Proposition J up to p = 2017; no two-level quotient near 0.95 at p >= 401. Judgment: U(c) (B3) unchanged; for this line new_obstruction, a correctly scoped barrier showing that the next input must come from points outside the support or from structure that is not a degree profile; needs a human reading before any outside use.",
+   "completion_recorded_at_utc": "2026-12-11T13:59:49+00:00"
   }
+ },
+ "successor_note": "Generation 7 (cf1f356c) became unreachable on 2026-12-11 when the user moved to a personal Max account. Generation 8 (5515173f-feea-44ff-b917-b9c75237c34c), appointed by the user at 21:35 CST, receives and closes out this round. The fields dispatcher, dispatch_authorization and appointment at the top describe the original dispatch by generation 7; the hold bytes of that time are coordination/drafts/user-hold-superseded-20261211T214114.json.",
+ "shared_obligations_after": {
+  "path": "coordination/shared-obligations/round-342-after.json",
+  "sha256": "ea9176ed55ceaf606d8d54246b52d4bb3301c4e05b0de064e6c6deec5ee46093"
  }
 }
