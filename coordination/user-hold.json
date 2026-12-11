@@ -10,7 +10,6 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      342,
       343,
       344,
       345
@@ -18,16 +17,16 @@
     "dispatcher": "claude session 5515173f-feea-44ff-b917-b9c75237c34c (appointed brain, generation 8)",
     "dispatcher_tool": "claude",
     "dispatcher_session_id": "5515173f-feea-44ff-b917-b9c75237c34c",
-    "through_rotation": false,
-    "user_words": "Authorize 343-345.",
-    "user_words_note": "English rendering. The user wrote in Chinese. Sequence in the source session: at 21:41 CST 'Authorized; audit with Opus.' (round 342, for dispatching the lost line A2 audit again; recorded in the superseded hold bytes linked below); at about 21:42 CST 'Carry on with the attack once the audit is done.'; then, asked which rounds to authorize for that (options: 343 only; 343 to 345; see the proposals first), the user answered with the words above. Round 342 stays listed because its audit is still in flight under the 21:41 authorization; rounds 343 to 345 are the new grant. The user did not say that the grant follows a rotation, so it is recorded as not through rotation. The coordinator chooses the routes from the audited R342 results and reports each round; the original words are in the source session.",
-    "said_at": "2026-12-11T21:44+08:00",
+    "through_rotation": true,
+    "user_words": "It follows the rotation.",
+    "user_words_note": "English rendering. The user wrote in Chinese, answering the generation 8 coordinator's question whether the grant of rounds 343 to 345 ('Authorize 343-345.', 2026-12-11 21:44 CST, same session; recorded in the superseded hold bytes linked below) passes to the next brain when this session rotates; the options were 'follows the rotation' and 'does not'. Rounds and target are unchanged: 343 to 345, U(c); round 343 is in flight. Round 342 is closed and no longer listed. The coordinator's stop rule stands: if R343 and R344 both end without a removed or weakened obligation, it stops and reports before using round 345. The original words are in the source session.",
+    "said_at": "2026-12-11T23:08+08:00",
     "source": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), Paley checkout",
-    "recorded_by": "claude session 5515173f-feea-44ff-b917-b9c75237c34c, through scripts/brain_control.py, 2026-12-11T21:44:07+08:00",
-    "scope": "Research and audit assignments of rounds 342 to 345, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "recorded_by": "claude session 5515173f-feea-44ff-b917-b9c75237c34c, through scripts/brain_control.py, 2026-12-11T23:08:28+08:00",
+    "scope": "Research and audit assignments of rounds 343 to 345, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/user-hold-superseded-20261211T214407.json",
-      "sha256": "a4b1ebdb2a1f22660d853fab79444e91ab20a5c891d2bd1b2e3ad743c20c198a"
+      "path": "coordination/drafts/user-hold-superseded-20261211T230828.json",
+      "sha256": "352dfcd4ed73b72124f2a0330c794c1511c39b00ac1f9f88719ab56f66f33dc3"
     }
   }
 }
