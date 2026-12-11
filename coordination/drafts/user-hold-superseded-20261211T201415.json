@@ -1,0 +1,32 @@
+{
+  "status": "hold",
+  "scope": "New research and audit assignments. Receiving, recording and closing out in-flight calls is not blocked.",
+  "user_words": "Pause once this round has finished.",
+  "user_words_note": "English rendering. The user wrote in Chinese; the original words are in the source session.",
+  "said_at": "2026-12-05T13:57+08:00",
+  "source": "Codex goal session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5, read from its rollout",
+  "recorded_by": "Claude Fable 5.2 review session, 2026-12-05 17:28 CST, after the user approved making the pause a tool-checked switch",
+  "in_flight_when_recorded": "R310 audit-prime-jacobi-exterior-interface, started 17:19 CST by coordinator generation 51 before this file existed. The user has not lifted the pause; whether R310 runs to completion is the user's call.",
+  "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
+  "authorization": {
+    "rounds": [
+      341,
+      342,
+      343
+    ],
+    "dispatcher": "claude session 9d4eda9c-1be5-4ffb-91c6-899047c015a8 (appointed brain, generation 6)",
+    "dispatcher_tool": "claude",
+    "dispatcher_session_id": "9d4eda9c-1be5-4ffb-91c6-899047c015a8",
+    "through_rotation": true,
+    "user_words": "Good, do it this way.",
+    "user_words_note": "English rendering. The user wrote in Chinese, answering the question whether to open a new Fable brain session, appoint it, and authorize rounds 341 to 343 through rotation, for the multi-line campaign of the stall decision in coordination/round-340.json. The original words are in the source session.",
+    "said_at": "2026-12-10T18:49+0800",
+    "source": "Claude Code session e311941d-51fc-444a-a909-9fb8869f4425 (desktop local_9e1ee384-04dd-4ed2-86c3-18419ad1c4fb), Paley checkout",
+    "recorded_by": "claude session e311941d-51fc-444a-a909-9fb8869f4425, through scripts/brain_control.py, 2026-12-10T18:49:16+08:00",
+    "scope": "Research and audit assignments of rounds 341 to 343, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "previous_authorization": {
+      "path": "coordination/drafts/user-hold-superseded-20261210T184916.json",
+      "sha256": "ce7cb0fff9fbb4b1e4d1c7d742f3ff954b3345c0baca74a20f30b566eda45cf5"
+    }
+  }
+}

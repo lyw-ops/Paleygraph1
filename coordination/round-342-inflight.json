@@ -1,0 +1,164 @@
+{
+ "round": 342,
+ "dispatcher": "Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc), appointed brain generation 7 (coordination/brain/appointment.json), Claude Opus 5.5",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "875fa0f6f33bc6c9a22851ab73b4bdb3e132fbaecf39ec307022415970ebd8c2"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "5c95cc579eba0d30d6558fd1f66fc6bc01bd2ea8ca3973a761eb167e9bfb69de"
+ },
+ "user_decision": "English rendering: asked which target the next round should attack, the user answered 'Attack U(c), the weighted version.' (2026-12-11, about 20:14 CST), recorded as the authorization of round 342 for generation 7 in coordination/user-hold.json. The original words are in Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc).",
+ "dispatch_status": "dispatched; two calls running",
+ "quota_check": "get_usage before dispatch: Claude five-hour 2 percent, weekly all models 75 percent, weekly Fable 100 percent (gates 90 and 80; Fable not used). OpenAI API: model access checked.",
+ "coordinator": {
+  "path": "coordination/round-341.json",
+  "sha256": "9f9ebbb7fe4bde6ab1c0473e24a2d682acbad1fda5b60778ccf594a148d99756",
+  "previous_version": {
+   "path": "coordination/drafts/round-341-coordinator-hold-version.json",
+   "sha256": "b73d19b939710dc474bdb5b523ffc364937de40dd632dce6781b62a2b81e9de8"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-342-before.json",
+  "sha256": "4372634f0fe6b6ab51acdce63cfac2f7c3606d6ef049ca8c47dc7eb71d880e59"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-342-dependency-assessment.json",
+  "sha256": "e59d550e09c00da0c3798b97497c3881d02c00ae5821a9b8eab8c4484d3986e7"
+ },
+ "lanes": [
+  {
+   "call_id": "opus-weighted-wronskian-342",
+   "session_id": "subagent of Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, model opus, fresh context, shared checkout); Claude Fable weekly quota of this account is used up until 2026-12-15",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation or a quota stop, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796991407.3996422,
+   "started_utc_epoch": 1796991407.3996422,
+   "started_note": "Recorded right after the launch, which followed the shared-obligation capture.",
+   "status": "running",
+   "report": "research/claude-weighted-wronskian-342.md",
+   "mission": {
+    "path": "coordination/missions/round-342/opus-weighted-wronskian-342.md",
+    "sha256": "7b7faedbc1e4d212e3e18ef9d5ef41980bd0bb2061d5f7c40229e4e7b3e57894"
+   },
+   "brief": {
+    "path": "coordination/missions/round-342/opus-weighted-wronskian-342.brief.md",
+    "sha256": "bf3032561801acd932cbebd4769315ac8b1d57c491bef9a30b298387e750f22d"
+   }
+  },
+  {
+   "call_id": "gpt-weighted-redei-342",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r342/) until saved under coordination/drafts/. A first attempt failed to start (the script is not executable; exit 126, no request sent) and was rerun with python3.",
+   "requested_utc_epoch": 1796991386.9574301,
+   "started_utc_epoch": 1796991386.9574301,
+   "status": "running",
+   "report": "research/gpt-weighted-redei-342.md",
+   "mission": {
+    "path": "coordination/missions/round-342/gpt-weighted-redei-342.md",
+    "sha256": "1cc40bf115eec06be29b77e8cbb45cfd51b3cda7a22e968d8b589d3330881d03"
+   },
+   "brief": {
+    "path": "coordination/missions/round-342/gpt-weighted-redei-342.brief.md",
+    "sha256": "b8e4cfd4b9ffd6b9cf8f152fce4b1098fdbdd23a3fbac445854fbff3d273c527"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "4f9e71a8cf482c04ebd61f7404b29f9fcfec45c555a4ff0870b020a1c59898f2",
+    "inlined_files": {
+     "coordination/missions/round-342/gpt-weighted-redei-342.brief.md": "b8e4cfd4b9ffd6b9cf8f152fce4b1098fdbdd23a3fbac445854fbff3d273c527",
+     "coordination/missions/round-342/gpt-weighted-redei-342.md": "1cc40bf115eec06be29b77e8cbb45cfd51b3cda7a22e968d8b589d3330881d03",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/claude-independent-audit-direction-theorems-341.md": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a",
+     "research/claude-second-audit-direction-theorems-341.md": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453",
+     "research/claude-weighted-stepanov-341.md": "a651a2a9968fe4c916b8ff4eac0bbd6964439b32ebaff5903fc6e3f9fcfa3043",
+     "research/claude-independent-audit-weighted-stepanov-341.md": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   }
+  }
+ ],
+ "calls": {
+  "opus-weighted-wronskian-342": {
+   "call_id": "opus-weighted-wronskian-342",
+   "session_id": "subagent of Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, model opus, fresh context, shared checkout); Claude Fable weekly quota of this account is used up until 2026-12-15",
+   "provider_note": "A subagent is attached to the coordinator session: after a rotation or a quota stop, check whether the report ends with a Verdict section and dispatch again if it is incomplete.",
+   "requested_utc_epoch": 1796991407.3996422,
+   "started_utc_epoch": 1796991407.3996422,
+   "started_note": "Recorded right after the launch, which followed the shared-obligation capture.",
+   "status": "running",
+   "report": "research/claude-weighted-wronskian-342.md",
+   "mission": {
+    "path": "coordination/missions/round-342/opus-weighted-wronskian-342.md",
+    "sha256": "7b7faedbc1e4d212e3e18ef9d5ef41980bd0bb2061d5f7c40229e4e7b3e57894"
+   },
+   "brief": {
+    "path": "coordination/missions/round-342/opus-weighted-wronskian-342.brief.md",
+    "sha256": "bf3032561801acd932cbebd4769315ac8b1d57c491bef9a30b298387e750f22d"
+   }
+  },
+  "gpt-weighted-redei-342": {
+   "call_id": "gpt-weighted-redei-342",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r342/) until saved under coordination/drafts/. A first attempt failed to start (the script is not executable; exit 126, no request sent) and was rerun with python3.",
+   "requested_utc_epoch": 1796991386.9574301,
+   "started_utc_epoch": 1796991386.9574301,
+   "status": "running",
+   "report": "research/gpt-weighted-redei-342.md",
+   "mission": {
+    "path": "coordination/missions/round-342/gpt-weighted-redei-342.md",
+    "sha256": "1cc40bf115eec06be29b77e8cbb45cfd51b3cda7a22e968d8b589d3330881d03"
+   },
+   "brief": {
+    "path": "coordination/missions/round-342/gpt-weighted-redei-342.brief.md",
+    "sha256": "b8e4cfd4b9ffd6b9cf8f152fce4b1098fdbdd23a3fbac445854fbff3d273c527"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "4f9e71a8cf482c04ebd61f7404b29f9fcfec45c555a4ff0870b020a1c59898f2",
+    "inlined_files": {
+     "coordination/missions/round-342/gpt-weighted-redei-342.brief.md": "b8e4cfd4b9ffd6b9cf8f152fce4b1098fdbdd23a3fbac445854fbff3d273c527",
+     "coordination/missions/round-342/gpt-weighted-redei-342.md": "1cc40bf115eec06be29b77e8cbb45cfd51b3cda7a22e968d8b589d3330881d03",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/claude-independent-audit-direction-theorems-341.md": "70359a333135dded33da358185c7d35afa50994f46a299cbddf11c5fd6ceec8a",
+     "research/claude-second-audit-direction-theorems-341.md": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453",
+     "research/claude-weighted-stepanov-341.md": "a651a2a9968fe4c916b8ff4eac0bbd6964439b32ebaff5903fc6e3f9fcfa3043",
+     "research/claude-independent-audit-weighted-stepanov-341.md": "18ef529281947192bbf625c531e2db43cb2214cb9bba6ed5af8812df7b87671c",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   }
+  }
+ },
+ "inflight_formal_remaining": [
+  "opus-weighted-wronskian-342",
+  "gpt-weighted-redei-342"
+ ],
+ "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds (indicator case, ||M|| <= 1, R325 Theorems A to D, perturbation at small weights)."
+}

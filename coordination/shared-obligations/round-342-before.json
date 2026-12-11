@@ -1,0 +1,42 @@
+{
+  "captured_at_utc": "2026-12-11T12:15:59.706296Z",
+  "prepared_by": "Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a, appointed brain generation 7 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-341.json#next_calls",
+  "coordinator_sha256": "9f9ebbb7fe4bde6ab1c0473e24a2d682acbad1fda5b60778ccf594a148d99756",
+  "call_ids": [
+    "opus-weighted-wronskian-342",
+    "gpt-weighted-redei-342"
+  ],
+  "routes": {
+    "r342/opus-weighted-wronskian-342": {
+      "question": "Line A2. Extend the R341 line A Wronskian Stepanov scheme (Theorem W and its character-sum form, Corollary S) from indicators of sets to weighted test functions, toward U(c). Choose one target inside this family, for example the two-level Lemma 2L with a corrected statement, a bound for every nonnegative f, or a bound for every f with at most K distinct values or a bounded ratio of values on its support, uniformly in p, stated as <f, M f> <= (1 - c_K)||f||^2 with explicit c_K. Say exactly how the target pays toward U(c) (which reduction from a general f, including sign changes, remains), give a first step that one round can prove or refute and a stop rule checked against known bounds, then attack the first step to a proof, a refutation or a proved barrier for a stated method class, or the strongest partial estimate with the exact failing inequality.",
+      "scope": "Primes p = 1 mod 4; D = D_+, M and U(c) as in R325 Section 0; by R325 Theorems A and B, U(c) is equivalent to the same statement for the centred matrix. The indicator case (f the indicator of a subset of D) follows from R341 (line A Corollary S and Corollary R; line B (1')); U(c) itself is open. Every step says where it fails at squares q = r^2, where lambda_max(M) -> 1 (R325 identity (1.1), research/square-order-control.md). Excluded by the R332 filters: trace or moment proofs with term-by-term bounds valid over all finite fields (filter 4, R325 Proposition E); the quantitative Chebotarev, approximate-inverse and inverse-theorem forms of U(c) as answers (filter 13). The stop rule must be checked against known bounds, including the indicator case, the trivial bound ||M|| <= 1, R325 Theorems A to D, and perturbation from the indicator case at small weights (the R341 line A audit, correction C3, showed that a rule of the form 'some saving for some two-level weight' is met by known tools). Statements labelled proved, cited or numerical. Output: research/claude-weighted-wronskian-342.md and scripts research/paley-342-wronskian-*.py.",
+      "remaining": "U(c) (weighted form; indicator case proved), an inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24; RNC does not discharge the structured half of C24 (line A audit C4). Human reading of lines A and B before outside use; second check of the B2 auditor's additions (1') and thresholds."
+    },
+    "r342/gpt-weighted-redei-342": {
+      "question": "Line B2. Extend the R341 line B Redei-remainder minor (inequality (1) and the sharpened (1') of the second audit) from the indicator of A x A to weighted point sets or functions, toward U(c). Choose one target inside this family, for example a weighted direction inequality whose specialization to f on D bounds <f, M f>, or a bound for every nonnegative f or every f with at most K values, uniformly in p, with explicit constants. Say exactly how the target pays toward U(c) (which reduction from a general f remains), give a first step that one round can prove or refute and a stop rule checked against known bounds, then attack the first step to a proof, a refutation or a proved barrier for a stated method class, or the strongest partial estimate with the exact failing inequality.",
+      "scope": "Primes p = 1 mod 4; D = D_+, M and U(c) as in R325 Section 0; by R325 Theorems A and B, U(c) is equivalent to the same statement for the centred matrix. The indicator case (f the indicator of a subset of D) follows from R341 (line A Corollary S and Corollary R; line B (1')); U(c) itself is open. Every step says where it fails at squares q = r^2, where lambda_max(M) -> 1 (R325 identity (1.1), research/square-order-control.md). Excluded by the R332 filters: trace or moment proofs with term-by-term bounds valid over all finite fields (filter 4, R325 Proposition E); the quantitative Chebotarev, approximate-inverse and inverse-theorem forms of U(c) as answers (filter 13). The stop rule must be checked against known bounds, including the indicator case, the trivial bound ||M|| <= 1, R325 Theorems A to D, and perturbation from the indicator case at small weights (the R341 line A audit, correction C3, showed that a rule of the form 'some saving for some two-level weight' is met by known tools). Statements labelled proved, cited or numerical. The worker has no repository access; the dossier is inlined and hashed in the manifest. Output: research/gpt-weighted-redei-342.md from the raw API output saved under coordination/drafts/.",
+      "remaining": "C18 (codes with (1/2 + eps) n words) unchanged."
+    }
+  },
+  "candidate_ids_by_call": {
+    "opus-weighted-wronskian-342": [
+      "cand:a2-spectral-edge-uc"
+    ],
+    "gpt-weighted-redei-342": [
+      "cand:a2-spectral-edge-uc"
+    ]
+  },
+  "known_shared": [
+    {
+      "id": "cand:a2-spectral-edge-uc",
+      "statement": "U(c) (research/claude-dispersion-proof-route-324.md, spectral form; research/claude-a2-spectral-edge-325.md, Section 0): there are c > 0 and p_0 such that for every prime p = 1 mod 4 with p >= p_0, lambda_max(M) <= 1 - c, where D = D_+ = {x in F_p : chi(x) = chi(1 - x) = 1} and M = [chi(x - y)/sqrt(p)] for x, y in D; equivalently <f, M f> <= (1 - c)||f||^2 for every f : D -> C.",
+      "routes": [
+        "r342/opus-weighted-wronskian-342",
+        "r342/gpt-weighted-redei-342"
+      ]
+    }
+  ],
+  "comparison_status": "assessed",
+  "comparison": "Two parallel calls, no other route active at dispatch (R341 closed, nothing in flight). Both lines aim at the same estimate, U(c) for test functions beyond indicators, recorded once as cand:a2-spectral-edge-uc in coordination/round-341.json shared_candidates. They use different methods (a Wronskian of Stepanov polynomials against a minor of Redei remainders), so the overlap is intentional: the user chose this target, and a second method guards against a method-specific failure, as in R341 where both methods independently proved RNC. Neither call needs a quantity measured by the other; each compares its stop rule with known bounds (indicator case, ||M|| <= 1, R325 Theorems A to D, perturbation at small weights), not with the other's output. Worker A2 has repository access and writes only its own report and scripts; worker B2 has no repository access and cannot see A2's output. Common constraints: the square control and the R332 filters, not shared estimates."
+}
