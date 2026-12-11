@@ -1,0 +1,29 @@
+# R343 independent audit brief, line S (single call, no repository access)
+
+You are the independent auditor of round 343, line S, of a research project on the Lovasz theta function of Paley local graphs. You took no part in the round. Do not trust the worker report, the coordinator or this brief; check everything against the appended sources and by your own derivation. Write in English, with no Chinese characters and no fullwidth punctuation.
+
+All material is appended below, each file under a line `===== FILE: path =====`. You cannot run code on the project machine; where the report relies on a computation, read the appended script, check what it computes and whether that supports the claim, and redo small cases by hand or by exact reasoning where you can. Say plainly which numerical claims you could not replay. You may search the web for published theorems; give exact references.
+
+## What to audit
+
+The worker report is `research/claude-scale-barrier-343.md` (a Claude Fable worker with repository access), with scripts `research/paley-343-scale-quartic-check.py` and `research/paley-343-scale-models-check.py`. The brief it answered is `coordination/missions/round-343/fable-scale-barrier-343.brief.md`. U(c), T, D and M are defined in `research/claude-a2-spectral-edge-325.md`, Section 0. The worker reports a partial result on the barrier side. Claims (read the exact statements in the report):
+
+1. **The class C** of inputs, as stated in the report's Section 2, including the worker's additions (Fourier uniformity, the single anchor at 0) and its corrections to the brief (the range of the mask bound; which traces are exact on record; the hypotheses of R325 Theorem C).
+2. **The quartic model.** With the genuine pattern T_p and D replaced by X_4, the nonzero fourth powers (|X_4| = |D| + 1): at primes p = d^4 + 1 the flat vector equal to +1 on eighth powers and -1 on the other fourth powers is an exact eigenvector of T_{X_4} with eigenvalue (d^2 - 1)/sqrt(d^4 + 1) >= 1 - 1.1/sqrt p, and every listed member of C holds for (T_p, X_4).
+3. **Other proved statements:** Theorem A on every subset of Q with a constant above 2 using only the anchor 0; intervals of (p - 5)/4 points have lambda_max >= 1 - O((log p)^(-3)) at every large prime and fail Theorems A and C; the coordinator's independent planted candidate has norm about 5/4 and violates ||M|| <= 1; the Wronskian family at density scale gives only RQ^2 <= 1 - 2/n + 4/p for flat vectors; line B2's mask bound is implied by the field-general bound sqrt(p) s^2 above mass 1.14 sqrt p.
+4. **Cited and numerical statements:** lambda_max(T_{X_4}) -> 1 at every prime p = 1 mod 4 through Katz as quoted by Kunisky (arXiv:2303.16475, Theorem 3.9); the numerical range checked.
+5. **Consequence and open lemma:** square-root-scale inputs together with the listed facts cannot prove U(c), nor 1 - lambda_max(M) > 1.1/sqrt p; lemma (6) and Lemma H alone are not steps toward U(c); the open lemma L343, sqrt(p)(1 - lambda_max(M_p)) -> infinity, and the acceptance test for a density-scale input.
+
+## Checks, in this order
+
+1. **The class:** is C stated exactly? Is it the natural class, or is a fact on record about D left out that would change the conclusion? The report itself lists unlisted field-general facts that separate D from X_4 (row-sum variance, fourth trace, a character test) and says they hold at squares; check that.
+2. **The quartic model, line by line:** the eigenvector identity at p = d^4 + 1 (give your own derivation, with the Gauss or Jacobi sum evaluation it needs, and check p = 257 by exact reasoning); the constant 1.1; then each listed member of C for (T_p, X_4), one by one. Members that are statements about arbitrary point sets of F_p hold for any subset because the pattern is the genuine T_p: say for each member whether it is of that kind or uses D, and for those that use D whether the report's verification for X_4 is right.
+3. **Is it a barrier?** The model exists only at primes of the form d^4 + 1. State exactly what is proved unconditionally (finitely many explicit primes, or a statement for every prime through the cited input) and what depends on an open conjecture. Does a barrier at a sparse or conjectural set of primes justify the report's consequence for the campaign? What does the cited statement lambda_max(T_{X_4}) -> 1 at every prime give, and is the citation right at its source?
+4. **The other statements of claim 3:** proofs and constants; in particular the interval statement and the norm of the planted candidate.
+5. **Open lemma L343:** is it decidable in a round, is it a restatement of a recorded obligation (filter 13 of `research/claude-route-status-audit-332.md`), and what do ||M|| <= 1, R325 Theorems A to D, R342 line B2 and Corollary F give for sqrt(p)(1 - lambda_max(M_p))?
+6. **Squares and filters:** square controls; filters 1 to 13.
+7. **Effect on the record** in terms of: removed, weakened, new_obstruction, reformulated, evidence_only, unchanged; and a **route judgment**: given this result and the audited line N of the same round (summary: the characteristic-p rank of the Paley matrix gives a density-scale count of exterior disagreements at height one, its quantitative upgrade with extra columns fails, U(c) unchanged), which single question would you give the next round toward U(c), and why; say so even if your answer is that the campaign should stop. In particular: is there a known prime-specific fact about D = {x : chi(x) = chi(1 - x) = 1} that fails for the fourth powers X_4 and fails at squares?
+
+## Output
+
+Sections: a verdict per claim (table); each correction stated precisely; what you could not check; the effect on the record; the route judgment; and a judgment section last, with the last heading `## Judgment`. It will be saved as `research/gpt-independent-audit-scale-barrier-343.md`.

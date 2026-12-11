@@ -15,7 +15,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: 'Carry on with the attack once the audit is done.' (2026-12-11, about 21:42 CST) and, asked which rounds, 'Authorize 343-345.' (21:44 CST), recorded as the authorization of rounds 343 to 345 for generation 8 in coordination/user-hold.json; the target stays U(c) and the coordinator chooses the routes (the user's standing rule: GPT or Fable picks routes). The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
- "dispatch_status": "both lines returned; line N audited; line S audit not dispatched (five-hour quota at 92 percent, above the 90 percent gate, at 23:13 CST; resets about 02:20 CST on 2026-12-12)",
+ "dispatch_status": "both lines returned; line N audited; line S under audit by GPT Astra",
  "quota_check": "get_usage before dispatch (personal Max account): Claude five-hour 35 percent, weekly all models 5 percent, weekly Fable 7 percent (gates 90 and 80). OpenAI API: model access checked.",
  "coordinator": {
   "path": "coordination/round-342.json",
@@ -218,6 +218,42 @@
    },
    "completion_recorded_at_utc": "2026-12-11T14:28:37+00:00",
    "verdict": "No proof invalidated. Claim 1 (input and target) correct with corrections: (a) the target's b = 0 consequence is two-sided and would also bound the lower edge of M, for which nothing quantitative is on record; (b) its second-moment form over all vectors is a filter-13 restatement (least singular value of T on R x D). The cited Proposition (rank ((l+1)/2)^e; the binomials are units at a prime; the rank drops at r^2) was checked in the authors' preprint; the journal pages 336-337 cited by the worker could not be fetched and are unchecked. Claim 2, Lemma 1 and Corollary 2 with (1) to (3): proved line by line; for b = 0 and odd m parity alone beats (2) on any field. Claim 3, Theorem 3: proved with every constant, but only along a sparse sequence of primes (least non-residue above L of order 3200/eps), invisible at computable primes; it reuses the recorded congruence device of row A4 and filter 3; the extra columns are essential. Claim 4: stop rule met, foreseeable from the recorded device. The open lemma is not decidable in one round; it implies U(c) on the flat class and its lower-edge mirror, U(c) does not imply it, and it appears to hold at squares (r >= 101), so it cannot be the prime-specific step. Finite tests: Corollary 2 exhaustively at 7 primes up to 61 (equality at p = 13, 17, 37); rank and square failure at 11 primes and 5 squares; Theorem 3 hypotheses at 21 progression primes up to 8.17 million with the left side of (4) at 0.48 to 1.80 against the bound 185 to 935; the p = 4001 diagnostic gives 2424 against the target 126; lambda_max and lambda_min of M at p = 4001 are 0.875 and -0.862. Effect: U(c) unchanged; a scoped new_obstruction for the extra-column method; nothing removed or weakened. Route judgment: stop line N; whether the campaign continues depends only on line S's scale question; if square-root-scale inputs cannot reach U(c), no question that is not a restatement remains and changing the target or stopping is the user's decision."
+  },
+  "audit-s-343": {
+   "call_id": "audit-s-343",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via .paley-local/openai_research.py (web search, 64000 output tokens, no repository access; material inlined)",
+   "provider_note": "A substitution for the planned Claude subagent audit, at the user's instruction: at 23:13 CST the Claude five-hour quota was 92 percent, above the 90 percent gate. Asked whether to wait for the reset or dispatch now, the user answered 'You can have GPT do it.' (English rendering, 2026-12-11 about 23:20 CST, Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c). The auditor cannot run code; numerical claims it cannot replay are to be replayed separately. Prompt and raw output in the dispatcher's scratchpad r343/ (audit-s-prompt.txt, audit-s-raw-output.md) until saved under coordination/drafts/.",
+   "status": "running",
+   "requested_utc_epoch": 1797002794.510583,
+   "started_utc_epoch": 1797002794.510583,
+   "brief": {
+    "path": "coordination/missions/round-343/audit-s-343.brief.md",
+    "sha256": "78edf46dbe7b78fbe314f7eb1deb50e965d1399c539f96a34201937e8f378f77"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped, parts joined by blank lines, one final newline",
+    "sha256": "5a640288c6ddf448f08386beb7c2ab42d2dbc80fd95a94e24a239c32a9e2c0a0",
+    "inlined_files": {
+     "coordination/missions/round-343/audit-s-343.brief.md": "78edf46dbe7b78fbe314f7eb1deb50e965d1399c539f96a34201937e8f378f77",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/paley-343-scale-quartic-check.py": "9af8f7a2e493b468e8a87f1ccc214da0c29e10a9ba276a014bda874277d3e546",
+     "research/paley-343-scale-models-check.py": "ccec84c3443a0db431d4c91794f64881a1548b5d3e6f9e4449449d09926c157b",
+     "coordination/missions/round-343/fable-scale-barrier-343.brief.md": "28092e73dfa1eaed37667157984991fc869385383fa1399bfeb5e251fe8d2c33",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+     "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+     "research/claude-independent-audit-weighted-wronskian-342.md": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/claude-second-audit-direction-theorems-341.md": "4753fd101c3e6d16e6fa084968dad82517753886e4f04b48904655e0d8a5c453",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    }
+   },
+   "report": "research/gpt-independent-audit-scale-barrier-343.md"
   }
  }
 }
