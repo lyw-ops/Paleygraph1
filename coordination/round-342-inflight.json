@@ -10,7 +10,7 @@
   "sha256": "5c95cc579eba0d30d6558fd1f66fc6bc01bd2ea8ca3973a761eb167e9bfb69de"
  },
  "user_decision": "English rendering: asked which target the next round should attack, the user answered 'Attack U(c), the weighted version.' (2026-12-11, about 20:14 CST), recorded as the authorization of round 342 for generation 7 in coordination/user-hold.json. The original words are in Claude Code session cf1f356c-f07a-4add-91b1-0cbe24c28c4a (desktop local_e1839fb6-2401-4efb-8d7d-ce85f4979ebc).",
- "dispatch_status": "dispatched; two calls running",
+ "dispatch_status": "dispatched; line B2 returned and under audit; line A2 running",
  "quota_check": "get_usage before dispatch: Claude five-hour 2 percent, weekly all models 75 percent, weekly Fable 100 percent (gates 90 and 80; Fable not used). OpenAI API: model access checked.",
  "coordinator": {
   "path": "coordination/round-341.json",
@@ -57,7 +57,7 @@
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r342/) until saved under coordination/drafts/. A first attempt failed to start (the script is not executable; exit 126, no request sent) and was rerun with python3.",
    "requested_utc_epoch": 1796991386.9574301,
    "started_utc_epoch": 1796991386.9574301,
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-weighted-redei-342.md",
    "mission": {
     "path": "coordination/missions/round-342/gpt-weighted-redei-342.md",
@@ -89,7 +89,14 @@
     "model": "gpt-6.2-astra",
     "max_output_tokens": 64000,
     "web_search": true
-   }
+   },
+   "report_sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+   "raw_output": {
+    "path": "coordination/drafts/round-342-gpt-weighted-redei-raw-output.md",
+    "sha256": "6291d597119e4f38929d0d0bd62f5a765a45d845354249b5f408173926a0f28e"
+   },
+   "worker_verdict": "Claims outcome (A) for a support-restricted weighted edge: for large primes, every A in D with |A| <= 1.03 sqrt p and every complex f supported on A, |<f, M f>| <= (199/200)||f||^2, and a mask form for 0 <= h <= 1 of mass at most 1.03 sqrt p. Method: the R341 minor applied after inversion about each anchor controls a weighted signed triangle sum (at most 0.88 (sum h)^3 + o(p^(3/2))); a second-trace budget and the third trace exclude an outlier of either sign. Says the complementary bound for non-concentrated vectors is equivalent to U, and proposes a two-anchor test (6) at twice the square-root scale. Corrects the record: the R341 line A indicator gap is uniform only for |A| <= K sqrt p. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-11T12:20:44.468302+00:00"
   }
  ],
  "calls": {
@@ -121,7 +128,7 @@
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (r342/) until saved under coordination/drafts/. A first attempt failed to start (the script is not executable; exit 126, no request sent) and was rerun with python3.",
    "requested_utc_epoch": 1796991386.9574301,
    "started_utc_epoch": 1796991386.9574301,
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-weighted-redei-342.md",
    "mission": {
     "path": "coordination/missions/round-342/gpt-weighted-redei-342.md",
@@ -153,12 +160,33 @@
     "model": "gpt-6.2-astra",
     "max_output_tokens": 64000,
     "web_search": true
-   }
+   },
+   "report_sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+   "raw_output": {
+    "path": "coordination/drafts/round-342-gpt-weighted-redei-raw-output.md",
+    "sha256": "6291d597119e4f38929d0d0bd62f5a765a45d845354249b5f408173926a0f28e"
+   },
+   "worker_verdict": "Claims outcome (A) for a support-restricted weighted edge: for large primes, every A in D with |A| <= 1.03 sqrt p and every complex f supported on A, |<f, M f>| <= (199/200)||f||^2, and a mask form for 0 <= h <= 1 of mass at most 1.03 sqrt p. Method: the R341 minor applied after inversion about each anchor controls a weighted signed triangle sum (at most 0.88 (sum h)^3 + o(p^(3/2))); a second-trace budget and the third trace exclude an outlier of either sign. Says the complementary bound for non-concentrated vectors is equivalent to U, and proposes a two-anchor test (6) at twice the square-root scale. Corrects the record: the R341 line A indicator gap is uniform only for |A| <= K sqrt p. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-11T12:20:44.468131+00:00"
   }
  },
  "inflight_formal_remaining": [
-  "opus-weighted-wronskian-342",
-  "gpt-weighted-redei-342"
+  "opus-weighted-wronskian-342"
  ],
- "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds (indicator case, ||M|| <= 1, R325 Theorems A to D, perturbation at small weights)."
+ "audit_plan": "One independent audit per line by a fresh Claude Opus subagent after the line returns; each audit checks the worker's stop rule against known bounds (indicator case, ||M|| <= 1, R325 Theorems A to D, perturbation at small weights).",
+ "audits": {
+  "audit-b2-342": {
+   "call_id": "audit-b2-342",
+   "session_id": "Claude subagent of coordinator session cf1f356c-f07a-4add-91b1-0cbe24c28c4a",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, fresh context)",
+   "status": "running",
+   "requested_utc_epoch": 1796991644.4683049,
+   "brief": {
+    "path": "coordination/missions/round-342/audit-b2-342.brief.md",
+    "sha256": "abdc15c465f547011686f8289f47f810ebe97caab0ea661b74a3b64c38c8612d"
+   },
+   "report": "research/claude-independent-audit-weighted-redei-342.md"
+  }
+ }
 }
