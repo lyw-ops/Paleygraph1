@@ -10,7 +10,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: 'Carry on with the attack once the audit is done.' (2026-12-11, about 21:42 CST) and, asked which rounds, 'Authorize 343-345.' (21:44 CST), recorded as the authorization of rounds 343 to 345 for generation 8 in coordination/user-hold.json; the target stays U(c) and the coordinator chooses the routes (the user's standing rule: GPT or Fable picks routes). The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
- "dispatch_status": "both lines running",
+ "dispatch_status": "line N returned and under audit; line S running",
  "quota_check": "get_usage before dispatch (personal Max account): Claude five-hour 35 percent, weekly all models 5 percent, weekly Fable 7 percent (gates 90 and 80). OpenAI API: model access checked.",
  "coordinator": {
   "path": "coordination/round-342.json",
@@ -51,7 +51,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r343/) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-density-scale-input-343.md",
    "mission": {
     "path": "coordination/missions/round-343/gpt-density-scale-input-343.md",
@@ -87,7 +87,15 @@
    },
    "requested_utc_epoch": 1796997893.252783,
    "started_utc_epoch": 1796997893.252783,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session.",
+   "report_sha256": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+   "raw_output": {
+    "path": "coordination/drafts/round-343-gpt-density-scale-input-raw-output.md",
+    "sha256": "b7ddcb23693996a02446e543d14b97c4117b49550749fa8936e1da58e22e1f4a"
+   },
+   "ended_utc_epoch": 1796998366.688168,
+   "worker_verdict": "Outcome (B) with a positive rank result. Input: the characteristic-p rank of the Paley matrix (Brouwer and van Eijl 1992, Section 4.1), prime-specific at density scale. Proved as claimed: Lemma 1 (a rank bound for blocks with at most (p-1)/2 columns and at least (p+1)/2 rows) and Corollary 2 (for every nonzero f on D and every three constants fitted on the exterior character cells, at least (p-1)/4 exterior rows have S f(x) different from the fitted value; for integer f, by at least one). Theorem 3: the quantitative upgrade (4) that keeps robustness to p/16 adjoined columns fails at arbitrarily large primes, with a nearly balanced flat signed vector on a positive fraction of D. Stop rule met for the extra-column method. Open lemma: the three-cell exterior height test with the original columns only, for flat signed f on at least |D|/25 points, at height sqrt(m)/8 on at least p/32 rows. U(c) not proved. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-11T14:13:29+00:00"
   }
  ],
  "calls": {
@@ -117,7 +125,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r343/) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-density-scale-input-343.md",
    "mission": {
     "path": "coordination/missions/round-343/gpt-density-scale-input-343.md",
@@ -153,13 +161,37 @@
    },
    "requested_utc_epoch": 1796997893.252783,
    "started_utc_epoch": 1796997893.252783,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session.",
+   "report_sha256": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+   "raw_output": {
+    "path": "coordination/drafts/round-343-gpt-density-scale-input-raw-output.md",
+    "sha256": "b7ddcb23693996a02446e543d14b97c4117b49550749fa8936e1da58e22e1f4a"
+   },
+   "ended_utc_epoch": 1796998366.688168,
+   "worker_verdict": "Outcome (B) with a positive rank result. Input: the characteristic-p rank of the Paley matrix (Brouwer and van Eijl 1992, Section 4.1), prime-specific at density scale. Proved as claimed: Lemma 1 (a rank bound for blocks with at most (p-1)/2 columns and at least (p+1)/2 rows) and Corollary 2 (for every nonzero f on D and every three constants fitted on the exterior character cells, at least (p-1)/4 exterior rows have S f(x) different from the fitted value; for integer f, by at least one). Theorem 3: the quantitative upgrade (4) that keeps robustness to p/16 adjoined columns fails at arbitrarily large primes, with a nearly balanced flat signed vector on a positive fraction of D. Stop rule met for the extra-column method. Open lemma: the three-cell exterior height test with the original columns only, for flat signed f on at least |D|/25 points, at height sqrt(m)/8 on at least p/32 rows. U(c) not proved. Unaudited.",
+   "completion_recorded_at_utc": "2026-12-11T14:13:29+00:00"
   }
  },
  "inflight_formal_remaining": [
-  "fable-scale-barrier-343",
-  "gpt-density-scale-input-343"
+  "fable-scale-barrier-343"
  ],
  "audit_plan": "One independent audit per line by a fresh Claude subagent after the line returns; each audit checks the worker's stop rule against known bounds (||M|| <= 1, R325 Theorems A to D, the R341 indicator results, R342 line B2 and Corollary F), checks filter 13, and gives a route judgment for R344.",
- "audits": {}
+ "audits": {
+  "audit-n-343": {
+   "call_id": "audit-n-343",
+   "session_id": "Claude subagent of coordinator session 5515173f-feea-44ff-b917-b9c75237c34c",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, model opus, fresh context)",
+   "status": "running",
+   "requested_utc_epoch": 1796998409.175665,
+   "brief": {
+    "path": "coordination/missions/round-343/audit-n-343.brief.md",
+    "sha256": "0593cae95fff9d7559fcf18cc6139481d50d6891b2af28c9de888a4a5e1265a4"
+   },
+   "report": "research/claude-independent-audit-density-scale-input-343.md",
+   "quota_check": "get_usage before dispatch: five-hour 40 percent, weekly all models 6 percent, weekly Fable 8 percent (gates 90 and 80).",
+   "provider_note": "After a rotation or a quota stop, check that the report ends with a Judgment section; dispatching it again needs a brain covered by the grant of round 343.",
+   "started_utc_epoch": 1796998424.782818
+  }
+ }
 }
