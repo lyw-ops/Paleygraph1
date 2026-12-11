@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **342** — [round-342-acceptance.json](round-342-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, and Conjecture 26 are open. U(c) (row B3) is unchanged as an obligation: R342 proves it for every complex test function on a support of at most 1.03 sqrt p points (line B2) and for flat signed vectors on at most K sqrt p points (line A2, Corollary F); the remaining statement is U(c) up to constants. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.`.
-- Acceptance timestamp in the record: `2026-12-11T14:00:54.104358+00:00`.
+- Round: **343** — [round-343-acceptance.json](round-343-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R343 adds two scoped obstructions and no payment. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.`.
+- Acceptance timestamp in the record: `2026-12-11T15:33:24.763433+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -17,26 +17,24 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 - [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
 - [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
-- [claude-independent-audit-direction-theorems-341.md](claude-independent-audit-direction-theorems-341.md)
+- [claude-independent-audit-density-scale-input-343.md](claude-independent-audit-density-scale-input-343.md)
 - [claude-independent-audit-weighted-redei-342.md](claude-independent-audit-weighted-redei-342.md)
-- [claude-independent-audit-weighted-stepanov-341.md](claude-independent-audit-weighted-stepanov-341.md)
 - [claude-independent-audit-weighted-wronskian-342.md](claude-independent-audit-weighted-wronskian-342.md)
-- [claude-robust-near-clique-326.md](claude-robust-near-clique-326.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
-- [claude-second-audit-direction-theorems-341.md](claude-second-audit-direction-theorems-341.md)
-- [claude-weighted-stepanov-341.md](claude-weighted-stepanov-341.md)
+- [claude-scale-barrier-343.md](claude-scale-barrier-343.md)
 - [claude-weighted-wronskian-342.md](claude-weighted-wronskian-342.md)
 - [fourier.md](fourier.md)
-- [gpt-direction-theorems-341.md](gpt-direction-theorems-341.md)
+- [gpt-density-scale-input-343.md](gpt-density-scale-input-343.md)
+- [gpt-independent-audit-scale-barrier-343.md](gpt-independent-audit-scale-barrier-343.md)
 - [gpt-weighted-redei-342.md](gpt-weighted-redei-342.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record line B2's theorem as proved at every prime p = 1 mod 4 subject to this agent acceptance, with the mask form for large p only, and R341 Lemma 2L as proved at K <= 1.03. Record line A2's Lemma E, Theorem W^s, Corollaries R^s and F and Proposition J as proved, and Theorem B as a proved barrier for its stated class.
-2. U(c) (B3) is unchanged as an obligation. Read the R341 'indicator case' wording with correction E3.
-3. Before any outside use: a human reading of both lines; the explicit range E1 has one reader.
-4. Next (the user authorized rounds 343 to 345 for generation 8 on 2026-12-11, 21:44 CST, target U(c)): first settle whether square-root-scale inputs together with field-general identities can reach delocalized vectors at all (prove a barrier or isolate the bridging constraint), and in parallel look for a prime-specific input at density scale. Lemma (6) and Lemma H are sound and decidable but would extend the small-support class and leave U(c) unchanged; they rank below the scale question. See coordination/round-342.json.
+1. Record the quartic control and the rank result with the scopes above; U(c) (B3) unchanged. Rounds without progress: this round is the first after R342.
+2. The coordinator's planted model of coordination/drafts/round-343-route-notes.md is withdrawn (not contractive).
+3. Do not use round 344 before the user has seen the two route judgments: the coordinator told the user it would report first if R343 ended on the barrier side.
+4. Before any outside use: a human reading; the line S audit had no code execution.
 
 ## Acceptance record archive
 
@@ -44,6 +42,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 343 | [round-343-acceptance.json](round-343-acceptance.json) |
 | 342 | [round-342-acceptance.json](round-342-acceptance.json) |
 | 341 | [round-341-acceptance.json](round-341-acceptance.json) |
 | 340 | [round-340-acceptance.json](round-340-acceptance.json) |

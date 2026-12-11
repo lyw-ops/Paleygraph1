@@ -1,0 +1,84 @@
+{
+  "round": 343,
+  "previous": "research/round-342-acceptance.json",
+  "previous_sha256": "95973941a7b1bea39bbf2feeec0ca76efac7b720bb3312ba3ac0d07f02b3092e",
+  "accepted_at_utc": "2026-12-11T15:33:24.763433+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8, Claude Fable 5.2, based on one independent audit per line. Workers: line S a Claude Fable subagent with repository access; line N GPT Astra through one OpenAI API call. Auditors: line N a fresh Claude Opus subagent; line S GPT Astra through one OpenAI API call without code execution, in place of a Claude subagent at the user's instruction ('You can have GPT do it.', English rendering, 2026-12-11 about 23:20 CST) because the Claude five-hour quota was above its gate; the coordinator replayed the exact part of one worker script at two primes. This is an agent acceptance. It is not a human acceptance and not a mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R343 adds two scoped obstructions and no payment. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.",
+  "proof_scope": [
+    "Line S (audited by GPT Astra; partial, on the barrier side). The quartic control: with the genuine pattern T_p and D replaced by X_4, the nonzero fourth powers (|X_4| = |D| + 1), at every prime p = d^4 + 1 with d even, the flat vector equal to +1 on eighth powers and -1 on the other fourth powers is an exact eigenvector of T on X_4 with eigenvalue (d^2 - 1)/sqrt(d^4 + 1), at least 1 - 1.1/sqrt p for d >= 4; the row sums are constant (-1 before normalization). Every member of the worker's listed class C holds for (T_p, X_4) at these primes: the statements on record about arbitrary point sets and masks of F_p in every Moebius chart (R341 Theorem W and (1'), R342 line B2, Theorem W^s, Corollary F) hold because the pattern is the genuine one, and T^2 = I - J/p, the norm bound, the second trace and the conclusions and numerical hypotheses of R325 Theorems A to C hold by computation. Scopes fixed by the audit: unconditionally this is a theorem at each prime of the form d^4 + 1 (explicit instances 257, 1297, 65537; infinitude is an open conjecture); with the class relaxed by the two numerical requirements of Theorem C the quartic block has top eigenvalue tending to 1 at every large prime p = 1 mod 4, with rate of order p^(-1/8), by Katz (Gauss Sums, Kloosterman Sums, and Monodromy Groups, Theorems 9.5 and 9.6, checked at source by the auditor). The class C is a chosen list, not all recorded information about D: the multiplicative Fourier identity of research/fourier.md separates D from X_4. There is no unconditional statement that no bridging constraint exists.",
+    "Line S, further statements confirmed by its audit: R325 Theorem A on every subset of Q with a constant above 2 using only the anchor 0; intervals of (p - 5)/4 points have top eigenvalue at least 1 - O((log p)^(-3)) at every large prime; the coordinator's independent planted candidate is not contractive and is withdrawn; line B2's mask bound is implied by the field-general bound above mass 1.14 sqrt p. Not confirmed: universal failure of Theorem A on intervals, the norm 5/4 as derived, optimality of the density-scale Wronskian bound; Lemma S2 needs a parity distinction and a sign repair.",
+    "Line N (audited by Claude Opus; outcome (B) with a positive rank result). Input: the characteristic-p rank of the Paley matrix (Brouwer and van Eijl 1992; checked in the authors' preprint, the journal pages cited by the worker were not fetched). Proved: Lemma 1, a rank bound for blocks with at most (p - 1)/2 columns and at least (p + 1)/2 rows; Corollary 2, for every nonzero f on D and every three constants fitted on the exterior character cells, at least (p - 1)/4 exterior rows have S f(x) different from the fitted value. Theorem 3: the quantitative upgrade that keeps robustness to p/16 adjoined columns fails along a sparse sequence of primes (least non-residue above a bound), by the congruence device already on record (row A4, filter 3). Audit corrections: the target's b = 0 consequence would also bound the lower edge of M; its second-moment form over all vectors is a filter-13 restatement; the open lemma of the report appears to hold at squares, so it cannot be the prime-specific step, and it is not decidable in one round.",
+    "Corrections to the R343 brief noted by the line S worker and kept by its audit: line B2's mask bound (3) is stated in its source only for 0.995 sqrt p <= s <= 1.03 sqrt p (the proof extends); only tr M^2 is exact on record; R325 Theorem C is conditional on (E1) and (E2), not on Kunisky's conjecture."
+  ],
+  "finite_evidence_scope": [
+    "Line S: exact integer checks of the quartic eigen-equation at p = 257, 1297 and 65537 (worker; the coordinator replayed 257 and 1297); binary64 values lambda_max(M) = 0.730, 0.829, 0.863 on D against 0.936, 0.989 on X_4 at 257 and 1297; a binary64 scan of the quartic edge at the primes in [3e5, 1e6]. The auditor could not run code.",
+    "Line N audit: Corollary 2 exhaustively at 7 primes up to 61 (equality at p = 13, 17, 37); rank and square failure at 11 primes and 5 squares; at p = 4001, lambda_max and lambda_min of M are 0.875 and -0.862 and the diagnostic count is 2424 against the target 126.",
+    "All of the above is finite evidence only, except the exact eigen-equation at the three named primes, which is an instance of a proved identity."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(G), Conjecture 26 and U(c) open. Nothing removed or weakened in R343.",
+    "Any proposed input toward U(c) must fail at squares and must also fail for the quartic block (T_p, X_4); the quartic block and an interval of (p - 5)/4 points are controls for future proposals (falsification tests, not acceptance tests).",
+    "Line S open lemma L343: sqrt(p)(1 - lambda_max(M_p)) -> infinity; weaker than U(c), false at squares; no input on record gives any rate. Line N open lemma (three-cell height test): set aside by its audit.",
+    "Lemma (6) and Lemma H of R342 remain open and are not steps toward U(c) by themselves.",
+    "Both auditors recommend stopping or pausing: the line N auditor sees no question that is not a restatement unless the scale question opens one; the line S auditor would pause the unrestricted-edge campaign and names one reopening question (a quantitative loss, from the ratio-deficit form of line B2 (1), for a specified growing family of signed multiplicative Fourier packets on D), to be written out before a proof round is assigned."
+  ],
+  "main_ranked_closeout": [
+    "Record the quartic control and the rank result with the scopes above; U(c) (B3) unchanged. Rounds without progress: this round is the first after R342.",
+    "The coordinator's planted model of coordination/drafts/round-343-route-notes.md is withdrawn (not contractive).",
+    "Do not use round 344 before the user has seen the two route judgments: the coordinator told the user it would report first if R343 ended on the barrier side.",
+    "Before any outside use: a human reading; the line S audit had no code execution."
+  ],
+  "independent_review": {
+    "reports": [
+      "research/claude-independent-audit-density-scale-input-343.md",
+      "research/gpt-independent-audit-scale-barrier-343.md"
+    ],
+    "session": "Line N: a fresh Claude Opus subagent of coordinator session 5515173f-feea-44ff-b917-b9c75237c34c. Line S: one OpenAI API call (gpt-6.2-astra, web search, no code execution). See coordination/round-343-inflight.json audits.",
+    "verdict": "Line N: no proof invalidated; corrections on the target's scope; U(c) unchanged; a scoped new_obstruction; stop line N. Line S: the quartic eigenvector confirmed with its scopes; the campaign-wide consequence weakened to a pointwise or conditional barrier for the literal class and an unconditional asymptotic barrier for the relaxed class; several side statements not proved; U(c) unchanged; pause the unrestricted-edge campaign."
+  },
+  "proof_and_code_sha256": {
+    "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+    "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+    "research/gpt-density-scale-input-343.md": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+    "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+    "research/paley-343-scale-quartic-check.py": "9af8f7a2e493b468e8a87f1ccc214da0c29e10a9ba276a014bda874277d3e546",
+    "research/paley-343-scale-models-check.py": "ccec84c3443a0db431d4c91794f64881a1548b5d3e6f9e4449449d09926c157b",
+    "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+    "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+    "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+    "research/claude-independent-audit-weighted-wronskian-342.md": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088",
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-342.json": "60109ee20ca9a64cf7150307c363b995302f3f681f86d0b5190b227c63bcf850",
+    "coordination/round-343-inflight.json": "63a1ff679937adf2dacad5cea3ad39521edb6740398f2d829006b7dd9c858906",
+    "coordination/shared-obligations/round-343-before.json": "25d71034d66c824a5c9626c1a8df1c22ad5706c7709f18fbea9df844c3b49029",
+    "coordination/shared-obligations/round-343-after.json": "f1b9f3a001aec324bc5b4a8391eee74b6f9e15ea7d92420d74f5f35e5d55b2c3",
+    "coordination/drafts/round-343-dependency-assessment.json": "0ef1fce04d58f0ec3740e6db358dfaa641ffba8c922a107fdba32200936cb90d",
+    "coordination/drafts/round-343-gpt-density-scale-input-raw-output.md": "b7ddcb23693996a02446e543d14b97c4117b49550749fa8936e1da58e22e1f4a",
+    "coordination/drafts/round-343-gpt-audit-scale-barrier-raw-output.md": "6af271f7b5b86f78cf71e7dbe46c2a96d69000f3d7cffcdf785612712c08131c",
+    "coordination/drafts/round-343-route-notes.md": "293e46a7265cff2643ee199be47e71e5ffe8632aab7ee6c297629370a8109822",
+    "coordination/brain/appointment.json": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284",
+    "coordination/user-hold.json": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47",
+    "coordination/drafts/user-hold-superseded-20261211T230828.json": "352dfcd4ed73b72124f2a0330c794c1511c39b00ac1f9f88719ab56f66f33dc3",
+    "coordination/missions/round-343/audit-n-343.brief.md": "0593cae95fff9d7559fcf18cc6139481d50d6891b2af28c9de888a4a5e1265a4",
+    "coordination/missions/round-343/audit-s-343.brief.md": "78edf46dbe7b78fbe314f7eb1deb50e965d1399c539f96a34201937e8f378f77",
+    "coordination/missions/round-343/fable-scale-barrier-343.brief.md": "28092e73dfa1eaed37667157984991fc869385383fa1399bfeb5e251fe8d2c33",
+    "coordination/missions/round-343/fable-scale-barrier-343.md": "f4e748ba5a50a154f8ebced864097da84a0a1c1ca68bf30ececb72eed88402b4",
+    "coordination/missions/round-343/gpt-density-scale-input-343.brief.md": "f69ddacf9bdbf3f344017ade3e51348879222a620102a05eeaebb1eaae59b83c",
+    "coordination/missions/round-343/gpt-density-scale-input-343.md": "a076976ac0e54d7d666072693f6fa4de4d6ca3e2feb12becefdd89b559a0311d"
+  },
+  "finite_replay_sha256": {
+    "research/paley-343-audit-density-diagnostic.py": "a2442ae2b32541cbf939fa13aa817de322a6947cc62c3ffd42bc21f3f904a5d4",
+    "research/paley-343-audit-density-rank-check.py": "cfb2fd0c1e72b39da56b32a1fba771b67e99d4cacc661bb05437a7ee8b26fbcd",
+    "research/paley-343-audit-density-square-check.py": "bcf1de40d0a32cc0f6b498869b0e1535cdd7f8d1de834db6749f243fad573ab5",
+    "research/paley-343-audit-density-thm3-check.py": "2c48f9888c3981fbf05ad9976a53a093cbefbb136d92bc2bccd56ff35cbf714e"
+  }
+}
