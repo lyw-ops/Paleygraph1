@@ -10,7 +10,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: shown the three options after R343 (one round on the line S auditor's reopening question; a route selection for another target; a pause), the user answered 'One more round on the packets.' (2026-12-11, about 23:55 CST). Round 344 is covered by the grant of rounds 343 to 345 through rotation in coordination/user-hold.json. The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
- "dispatch_status": "one call running",
+ "dispatch_status": "call returned; audit not yet dispatched (Claude five-hour quota 99 percent at 00:15 CST on 2026-12-12)",
  "quota_check": "The worker is an OpenAI API call (model access checked) and uses no Claude quota. Claude five-hour quota was 92 percent at 23:13 CST, above its gate, and resets at about 02:20 CST on 2026-12-12; no Claude worker is dispatched.",
  "coordinator": {
   "path": "coordination/round-343.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r344/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-fourier-packets-344.md",
    "mission": {
     "path": "coordination/missions/round-344/gpt-fourier-packets-344.md",
@@ -70,7 +70,15 @@
    },
    "requested_utc_epoch": 1797003832.233789,
    "started_utc_epoch": 1797003832.233789,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+   "raw_output": {
+    "path": "coordination/drafts/round-344-gpt-fourier-packets-raw-output.md",
+    "sha256": "df100c2e173abff3c05f2cfd647e28404fc547282f6c5b0b7c8d5550ca7dc1d0"
+   },
+   "ended_utc_epoch": 1797004051.785952,
+   "completion_recorded_at_utc": "2026-12-11T15:47:59+00:00",
+   "worker_verdict": "Outcome (B): a barrier for the one-sided ratio-deficit method, not a refutation of the packet inequality on D. Family: packets of floor((sqrt p + 1)/4) cosine modes of multiplicative characters with unit coefficients and arbitrary phases, restricted to a mask; target a 1/100 upper-edge gap. Claimed: there is a mask X in Q of exactly |D| points (a square dilate of the quartic block, with one point deleted) such that every set of v points of Q has at least v(v - 2)/2 ordered ratios outside X, so X passes the ratio test, while these packets have Rayleigh quotients tending to 1 on X, signed and with negligible mass on every 1.03 sqrt p coordinates. The barrier does not preserve the exact Fourier identity of 1_D or the lower bound on ratios inside D. Verdict: stop the one-sided ratio-deficit method as a stand-alone bridge; no loss proved on the genuine D; the worker would not continue the U(c) campaign on the one-sided statistic alone. Unaudited."
   }
  ],
  "calls": {
@@ -80,7 +88,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r344/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-fourier-packets-344.md",
    "mission": {
     "path": "coordination/missions/round-344/gpt-fourier-packets-344.md",
@@ -115,12 +123,18 @@
    },
    "requested_utc_epoch": 1797003832.233789,
    "started_utc_epoch": 1797003832.233789,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+   "raw_output": {
+    "path": "coordination/drafts/round-344-gpt-fourier-packets-raw-output.md",
+    "sha256": "df100c2e173abff3c05f2cfd647e28404fc547282f6c5b0b7c8d5550ca7dc1d0"
+   },
+   "ended_utc_epoch": 1797004051.785952,
+   "completion_recorded_at_utc": "2026-12-11T15:47:59+00:00",
+   "worker_verdict": "Outcome (B): a barrier for the one-sided ratio-deficit method, not a refutation of the packet inequality on D. Family: packets of floor((sqrt p + 1)/4) cosine modes of multiplicative characters with unit coefficients and arbitrary phases, restricted to a mask; target a 1/100 upper-edge gap. Claimed: there is a mask X in Q of exactly |D| points (a square dilate of the quartic block, with one point deleted) such that every set of v points of Q has at least v(v - 2)/2 ordered ratios outside X, so X passes the ratio test, while these packets have Rayleigh quotients tending to 1 on X, signed and with negligible mass on every 1.03 sqrt p coordinates. The barrier does not preserve the exact Fourier identity of 1_D or the lower bound on ratios inside D. Verdict: stop the one-sided ratio-deficit method as a stand-alone bridge; no loss proved on the genuine D; the worker would not continue the U(c) campaign on the one-sided statistic alone. Unaudited."
   }
  },
- "inflight_formal_remaining": [
-  "gpt-fourier-packets-344"
- ],
+ "inflight_formal_remaining": [],
  "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent once the Claude five-hour quota is below its gate (after about 02:20 CST on 2026-12-12), or a GPT Astra call if the user prefers; it checks the family, the inequality and the three controls (squares, the quartic block, intervals), filter 13, and gives a judgment on whether the campaign continues.",
  "audits": {}
 }
