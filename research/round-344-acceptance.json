@@ -1,0 +1,72 @@
+{
+  "round": 344,
+  "previous": "research/round-343-acceptance.json",
+  "previous_sha256": "f63d1741aad949c3a9ea87267e4154e91c428157b615ac8fdc51dba263038e4b",
+  "accepted_at_utc": "2026-12-11T16:47:56.452880+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2 (desktop local_1c02c15b-8fd4-4e74-b93a-1e4a15a5e203), Claude Opus 5.5, on the organization Team account, at the user's instruction ('Audit and close out', English rendering, 2026-12-12 about 00:35 CST; original words in that session). This session is not the appointed brain: generation 8 (5515173f, Claude Fable 5.2) dispatched and received the call, runs on the user's personal Max account and cannot be reached from the Team account; its handoff left the audit and closeout to the next session. Closing out an in-flight call is not gated by the hold or the appointment. Worker: GPT Astra through one OpenAI API call with web search and no repository access. Auditor: a fresh Claude Opus subagent of the closing session; the closing session also replayed the report's finite diagnostic at two primes. This is an agent acceptance. It is not a human acceptance and not a mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R344 adds one scoped obstruction (the one-sided ratio-deficit method) and no payment. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.",
+  "proof_scope": [
+    "Packet barrier (GPT Astra, audited by Claude Opus; outcome (B)). Family: packets of k = floor((sqrt p + 1)/4) cosine modes Re(b_j psi_j) of full-field multiplicative characters, |b_j| = 1, restricted to a mask; target 0.99 on D (not proved, not refuted). Proved, given Katz's equidistribution as cited (Kunisky, arXiv:2303.16475, Theorem 3.9, with not all exponents zero; Katz itself not read at source): with H = X_4, a in Q minus H, X = aH minus one point, |X| = |D| = (p - 5)/4, every nonnegative weight h on Q has ordered off-diagonal mass at least s^2/2 - sum h^2 on pairs with ratio outside X (in particular v(v - 2)/2 pairs for a set of v points), while for every fixed eps a positive proportion of the characters of H have T-eigenvalue above 1 - eps at every large prime p = 1 mod 4, so X carries signed packets of the family with Rayleigh quotient 1 - o(1) and mass fraction o(1) on every 1.03 sqrt p coordinates. The eigenvalue formula holds for every nontrivial character of H (audit sharpening). The family contains spread signed members on the genuine D. At squares q = r^2, r = 1 mod 4, the exact packet (1/2) 1_D (h 1_B - 1) with B = F_r^* has quotient tending to 1. Identity (3): r<f, T f> = (sum f)^2 - ||f||^2 - 2K[f_+, f_+] - 2K[f_-, f_-] + 4K[f_+, f_-] with K the indicator of ratios outside D.",
+    "Scope fixed by the audit: the coset model is the quartic control of R343 dilated by a square. It refutes every method that derives a fixed gap from the one-sided ratio-deficit property of the support mask, with the genuine T and all ambient statements (R342 B2 (1) to (4) in sign form included). It does not reach the two-sided support-mask reading of B2 (1), the multiplicative Fourier identity 2 1_D = 1 + w - delta_1 on Q, or the defining relation D = Q cap (1 - Q); each of these, and the row-sum variance, already excludes the coset.",
+    "Audit correction to Section 4.5 of the report: the two-sided form of B2 (1) does give an upper bound on the mixed term through the union of the levels; it fails for spread vectors by scale, not by the direction of the inequality. The only mechanism on record (sampling and averaging) gives <f, T f> <= beta (N - 1)/(s - 1) ||f||^2, a loss of about 0.24 sqrt p at N = |D| and s = 1.03 sqrt p; any fixed-proportion pair count loses the factor N/sqrt p for flat vectors (a limitation of the mechanism, not a theorem about every use of the counts). Wording correction to Section 1: 'ordered pairs of distinct points whose ratio lies outside X'."
+  ],
+  "finite_evidence_scope": [
+    "Audit (scripts research/paley-344-audit-packets.py and research/paley-344-audit-squares.py): at p = 4001, 9973, 10009 the character transform matches a direct eigensolver to 8e-15; the coset packet quotient equals the mean of the best k eigenvalues (0.960, 0.959, 0.961) for every phase choice and is 0.93 to 0.96 after deletion, with both signs and top-block mass 0.23 to 0.34; the same packets on D give 0.42 to 0.52 and the maximum over the span of the modes is about 0.6, against lambda_max(M) = 0.875, 0.853, 0.854; at squares r = 13 to 53 the exact packet identity holds with r(1 - RQ) from 1.03 to 1.18; on intervals the family stays far from the edge (span maximum 0.15 to 0.18).",
+    "Closing-session replay at p = 4001 and 10009 (not saved in the repository), in agreement: coset quotient 0.9601 and 0.9615 for every phase, ratio fraction outside X 0.493 and 0.496 for random sets and 1.000 inside X_4 and inside the coset, packets on D 0.47 to 0.48, lambda_max(M) 0.875 and 0.854, sqrt p (1 - lambda_max(M)) = 7.9 and 14.6.",
+    "All of the above is finite evidence only. The packet inequality on the genuine D holds numerically with a wide margin at three primes and remains open."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(G), Conjecture 26 and U(c) open. Nothing removed or weakened in R344; R343 had none either, so this is the second consecutive round without progress.",
+    "The one-sided ratio-deficit property of the support mask, alone or with the genuine T and ambient statements, cannot give any fixed gap (the reopening question of the R343 line S audit is closed).",
+    "The two-sided support-mask reading of B2 (1) and dilation-invariant ratio versions escape the coset model but are pair counts at the square-root scale and fall under the scale loss above; no mechanism on record carries them to vectors spread over D.",
+    "Packet inequality (b) on D for the specified family: not a filter-13 restatement, false at squares and on X_4 and the coset, numerically true on D; it needs prime-specific cancellation among about k^2 two-variable character sums, with no technique on record; not decidable in one round (audit).",
+    "R342 open (6), Lemma H and L343 remain unassigned."
+  ],
+  "main_ranked_closeout": [
+    "Record the coset barrier as a scoped new_obstruction with the scope and the two audit corrections above; U(c) (B3) unchanged. Rounds without progress: 2 of 3 (R343 to R344).",
+    "Stop the U(c) campaign: the mission's refutation branch and the auditor's route judgment agree that no question toward U(c) on record is decidable in one round without being a restatement. Do not use round 345; the user decides between a route selection for another target and a pause.",
+    "Before any outside use: a human reading; Katz's theorem was used as restated by Kunisky and the R343 line S audit, not read at source in this round."
+  ],
+  "independent_review": {
+    "reports": [
+      "research/claude-independent-audit-fourier-packets-344.md"
+    ],
+    "session": "A fresh Claude Opus subagent of Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2. See coordination/round-344-inflight.json audits.",
+    "verdict": "Outcome (B) accepted as a scoped new_obstruction with two corrections (the mixed-term direction; the scope of the dilated quartic control); claims 1 to 7 accepted; U(c) unchanged; stop the U(c) campaign for the user's decision."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-fourier-packets-344.md": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+    "research/claude-independent-audit-fourier-packets-344.md": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874",
+    "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+    "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+    "research/gpt-density-scale-input-343.md": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+    "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+    "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+    "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-343.json": "d811c18d75f31782e53fec7089992bc7b2cab3f11bda96b6615574e111f1d4e3",
+    "coordination/drafts/round-343-coordinator-hold-version.json": "00ee0b11e1f88260fefaa8c09a845ac0999ac8f1408e2dafbdcb79fbb641e176",
+    "coordination/round-344-inflight.json": "5d80e002c9c60181ee8be5fa5177ac82c4e0dff91084ff0812af9e358eecf8bc",
+    "coordination/shared-obligations/round-344-before.json": "52d0fc1a55901f57327929047a917daea0bee91489e8f947d4a3d3e87868d13f",
+    "coordination/shared-obligations/round-344-after.json": "e0d38c95e6f64a6b828a93881b6057d039d2ec347feafed2e257573ee5a465cf",
+    "coordination/shared-obligations/counting-corrections.json": "e988e1924da8662fd6c7afcc3ec552d9e4fbad9159f36d6bfdc116ad6f1a8564",
+    "coordination/drafts/round-344-dependency-assessment.json": "a7f64cd07ca1f05135f13a52e4f4043f7704f1bd4d46fab2d6ec16066b3c7f70",
+    "coordination/drafts/round-344-gpt-fourier-packets-raw-output.md": "df100c2e173abff3c05f2cfd647e28404fc547282f6c5b0b7c8d5550ca7dc1d0",
+    "coordination/brain/appointment.json": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284",
+    "coordination/user-hold.json": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47",
+    "coordination/missions/round-344/gpt-fourier-packets-344.brief.md": "95a646d60b7c72a588b50edac28c9cdb8fc516a845cf22c043a0c65faafd52a5",
+    "coordination/missions/round-344/gpt-fourier-packets-344.md": "ce3cd985ac9caf54d3480dc152c1781dff2c5e605ff963004101ae13a20c6bd5",
+    "coordination/missions/round-344/audit-344.brief.md": "b0f8b5f7a5938f7933756763754dc7def5dfc3bbe91929a135f7608d61665b44"
+  },
+  "finite_replay_sha256": {
+    "research/paley-344-audit-packets.py": "863a4d40e8c472cc50c1a9f24437c20be0b62127c6b8318ed088c0b482e07466",
+    "research/paley-344-audit-squares.py": "b21779f1f403478f167aeede1e2a3b42f32a8481cb2a2996681525d401b1cb36"
+  }
+}

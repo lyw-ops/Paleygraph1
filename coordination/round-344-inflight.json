@@ -10,7 +10,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: shown the three options after R343 (one round on the line S auditor's reopening question; a route selection for another target; a pause), the user answered 'One more round on the packets.' (2026-12-11, about 23:55 CST). Round 344 is covered by the grant of rounds 343 to 345 through rotation in coordination/user-hold.json. The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
- "dispatch_status": "call returned; audit not yet dispatched (Claude five-hour quota 99 percent at 00:15 CST on 2026-12-12)",
+ "dispatch_status": "closed; the call returned and was audited (Claude Opus subagent), with a replay of the finite diagnostic by the closing session; closed by Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2 at the user's instruction",
  "quota_check": "The worker is an OpenAI API call (model access checked) and uses no Claude quota. Claude five-hour quota was 92 percent at 23:13 CST, above its gate, and resets at about 02:20 CST on 2026-12-12; no Claude worker is dispatched.",
  "coordinator": {
   "path": "coordination/round-343.json",
@@ -136,5 +136,30 @@
  },
  "inflight_formal_remaining": [],
  "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent once the Claude five-hour quota is below its gate (after about 02:20 CST on 2026-12-12), or a GPT Astra call if the user prefers; it checks the family, the inequality and the three controls (squares, the quartic block, intervals), filter 13, and gives a judgment on whether the campaign continues.",
- "audits": {}
+ "audits": {
+  "audit-344": {
+   "call_id": "audit-344",
+   "session_id": "Claude subagent of Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2 (not the appointed brain)",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context)",
+   "status": "completed",
+   "requested_utc_epoch": 1797006843.366797,
+   "brief": {
+    "path": "coordination/missions/round-344/audit-344.brief.md",
+    "sha256": "b0f8b5f7a5938f7933756763754dc7def5dfc3bbe91929a135f7608d61665b44"
+   },
+   "report": "research/claude-independent-audit-fourier-packets-344.md",
+   "quota_check": "get_usage before dispatch (organization Team account): Claude five-hour 14 percent, weekly all models 77 percent, weekly Fable 100 percent (gates 90 and 80; Fable unavailable, so Opus).",
+   "dispatcher_note": "English rendering: shown the option that the R344 audit and closeout be done now, the user answered 'Audit and close out' (2026-12-12, about 00:35 CST, Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2, desktop local_1c02c15b-8fd4-4e74-b93a-1e4a15a5e203). The appointed brain, generation 8 (5515173f), runs on the user's personal Max account and cannot be reached from this session on the Team account; its handoff left the audit and closeout to the next session. Auditing and closing out an in-flight call is not gated by the hold or the appointment; this session exports no mission and captures no dispatch snapshot.",
+   "started_utc_epoch": 1797006843.366797,
+   "report_sha256": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874",
+   "scripts": {
+    "research/paley-344-audit-packets.py": "863a4d40e8c472cc50c1a9f24437c20be0b62127c6b8318ed088c0b482e07466",
+    "research/paley-344-audit-squares.py": "b21779f1f403478f167aeede1e2a3b42f32a8481cb2a2996681525d401b1cb36"
+   },
+   "completion_recorded_at_utc": "2026-12-11T16:47:01+00:00",
+   "verdict": "Outcome (B) accepted as a scoped new_obstruction; no proof invalidated. Claims 1 to 7 accepted. Corrections: (1) Section 1 wording, 'ordered pairs of distinct points whose ratio lies outside X'; (2) the eigenvalue formula of Section 4.2 holds for every nontrivial character of X_4 (the excluded full-field characters are exactly the extensions of its trivial character), and Kunisky Theorem 3.9 needs 'not all exponents zero', which the report adds; Katz was not read at source (scanned PDF); (3) Section 4.5: the two-sided form of R342 B2 (1) does bound the mixed term through the union of the levels; it fails for spread vectors by scale, not by the direction of the inequality: sampling and averaging gives <f, Tf> <= beta (N - 1)/(s - 1) ||f||^2, a loss of about 0.24 sqrt p at N = |D|, s = 1.03 sqrt p; (4) scope: the coset model is the quartic control dilated by a square; it refutes every method using the one-sided support-mask ratio property with the genuine T and all ambient statements (B2 in sign form included); it does not reach the two-sided support-mask reading, the identity 2 1_D = 1 + w - delta_1 or the defining relation of D, each of which (with the row-sum variance) already excludes the coset. Finite evidence at p = 4001, 9973, 10009: character transform against eigensolver to 8e-15; coset packet quotient equal to the mean of the best k eigenvalues (0.960, 0.959, 0.961) for every phase, 0.93 to 0.96 after deletion, both signs, top-block mass 0.23 to 0.34; the same packets on D 0.42 to 0.52, span maximum about 0.6, lambda_max(M) 0.875, 0.853, 0.854; squares r = 13 to 53, exact packet identity, r(1 - RQ) 1.03 to 1.18; intervals far from the edge (span maximum 0.15 to 0.18). Effect: U(c) unchanged; nothing removed or weakened (second consecutive round without progress). Route judgment: no question toward U(c) on record is decidable in one round without being a filter-13 restatement; inequality (b) on the family is not a restatement but needs prime-specific cancellation with no technique on record; stop the U(c) campaign; the user decides between another target and a pause."
+  }
+ },
+ "coordinator_replay": "Before the audit, the closing session ran its own check of the report's finite diagnostic at p = 4001 and 10009 (scratchpad script, not saved in the repository): eigenvalues of T on X_4 by the character transform agree with eigvalsh to 4e-15; best k pairs mean 0.9601 and 0.9615, equal to the coset packet quotient for three random phase choices; 0.959 to 0.961 after deletion with both signs; top 1.03 sqrt p mass 0.32 to 0.35 and 0.24 to 0.25; one-sided ratio fraction outside X 0.493 and 0.496 for random sets, 1.000 inside X_4 and inside the coset; the same packets on D 0.47 to 0.48, span maximum 0.60 and 0.59; lambda_max(M) 0.875 and 0.854. These agree with the audit."
 }

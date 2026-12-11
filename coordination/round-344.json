@@ -1,0 +1,82 @@
+{
+ "schema_version": 1,
+ "round": 344,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2 (desktop local_1c02c15b-8fd4-4e74-b93a-1e4a15a5e203), Claude Opus 5.5, R344 closeout at the user's instruction; not the appointed brain (generation 8, 5515173f, unreachable from the Team account). Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-343-acceptance.json",
+   "sha256": "f63d1741aad949c3a9ea87267e4154e91c428157b615ac8fdc51dba263038e4b"
+  },
+  "current": {
+   "path": "research/round-344-acceptance.json",
+   "sha256": "4846064c5e56c070b5615da7821ac87f29aff52ade3029b0ad5bc110a0c5c97a"
+  }
+ },
+ "changes": [
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open. R343: the recorded square-root-scale statements about arbitrary point sets hold for the quartic block, which has an eigenvalue near 1; the only recorded statistic separating D from X_4 that also fails at squares and is not field-general is the ratio-deficit form of R342 line B2 (1).",
+   "after": "U(c) open. R344 gives a scoped obstruction for the one-sided ratio-deficit method (below) and no estimate for vectors spread over D. The specified packet inequality holds numerically on D at three primes (span maximum about 0.6) and is open. The audit records the obligation as unchanged.",
+   "remaining": "U(c) itself. A proof needs an input that fails at squares and for the quartic block and its square dilates, and that bounds a signed quadratic form for spread vectors; on record this means using the multiplicative Fourier identity or the defining relation of D together with a prime-specific input, for which no technique is on record. Pair counts at a fixed proportion lose a factor of about N/sqrt p through the only mechanism on record.",
+   "evidence": [
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-independent-audit-fourier-packets-344.md",
+     "sha256": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/gpt-fourier-packets-344.md",
+     "sha256": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed"
+    },
+    {
+     "path": "research/gpt-independent-audit-scale-barrier-343.md",
+     "sha256": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba"
+    }
+   ]
+  },
+  {
+   "id": "r344-one-sided-ratio-deficit",
+   "route": "The one-sided ratio-deficit form of R342 line B2 (1) as a bridge to signed multiplicative Fourier packets on D (the reopening question of the R343 line S audit)",
+   "effect": "new_obstruction",
+   "before": "Not assessed: whether an indicator statement about ratios of sets of about sqrt p points can bound a signed quadratic form on any growing family of vectors spread over D.",
+   "after": "The coset mask X = aX_4 minus one point (a in Q minus X_4) has exactly |D| points and passes the one-sided ratio test in weighted form, while T on X carries signed packets of floor((sqrt p + 1)/4) multiplicative modes with Rayleigh quotient 1 - o(1) and o(1) mass on every 1.03 sqrt p coordinates, at every large prime given Katz's equidistribution as cited. Audited scope: refutes any fixed gap from the one-sided support-mask property with the genuine T and all ambient statements; does not reach the two-sided support-mask reading, the identity 2 1_D = 1 + w - delta_1 or the defining relation of D. Audit correction: the two-sided form bounds the mixed term but loses by scale (about 0.24 sqrt p at N = |D|).",
+   "remaining": "Packet inequality (b) on D for the specified family: not a filter-13 restatement, false at squares and on X_4, numerically true on D; needs prime-specific cancellation among about k^2 two-variable character sums; not decidable in one round (audit).",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-fourier-packets-344.md",
+     "sha256": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874"
+    },
+    {
+     "path": "research/claude-independent-audit-weighted-redei-342.md",
+     "sha256": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/gpt-fourier-packets-344.md",
+     "sha256": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed"
+    },
+    {
+     "path": "research/gpt-weighted-redei-342.md",
+     "sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R344 ended with no removed or weakened obligation; with R343 this is the second consecutive round without progress. The mission's refutation branch applies: the call produced a barrier for its mechanism, so the U(c) campaign has no further question on record, and the auditor finds no question toward U(c) decidable in one round that is not a filter-13 restatement. The coordinator stop rule of the R343 record holds: round 345 is not used. The user decides between a route selection for another target and a pause. Round 345 remains authorized for generation 8 under coordination/user-hold.json; this record proposes no call.",
+ "next_calls": [],
+ "shared_candidates": []
+}

@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **343** — [round-343-acceptance.json](round-343-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R343 adds two scoped obstructions and no payment. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.`.
-- Acceptance timestamp in the record: `2026-12-11T15:33:24.763433+00:00`.
+- Round: **344** — [round-344-acceptance.json](round-344-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R344 adds one scoped obstruction (the one-sided ratio-deficit method) and no payment. The inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18 remain open.`.
+- Acceptance timestamp in the record: `2026-12-11T16:47:56.452880+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,25 +16,23 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
-- [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
 - [claude-independent-audit-density-scale-input-343.md](claude-independent-audit-density-scale-input-343.md)
+- [claude-independent-audit-fourier-packets-344.md](claude-independent-audit-fourier-packets-344.md)
 - [claude-independent-audit-weighted-redei-342.md](claude-independent-audit-weighted-redei-342.md)
-- [claude-independent-audit-weighted-wronskian-342.md](claude-independent-audit-weighted-wronskian-342.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
 - [claude-scale-barrier-343.md](claude-scale-barrier-343.md)
-- [claude-weighted-wronskian-342.md](claude-weighted-wronskian-342.md)
 - [fourier.md](fourier.md)
 - [gpt-density-scale-input-343.md](gpt-density-scale-input-343.md)
+- [gpt-fourier-packets-344.md](gpt-fourier-packets-344.md)
 - [gpt-independent-audit-scale-barrier-343.md](gpt-independent-audit-scale-barrier-343.md)
 - [gpt-weighted-redei-342.md](gpt-weighted-redei-342.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the quartic control and the rank result with the scopes above; U(c) (B3) unchanged. Rounds without progress: this round is the first after R342.
-2. The coordinator's planted model of coordination/drafts/round-343-route-notes.md is withdrawn (not contractive).
-3. Do not use round 344 before the user has seen the two route judgments: the coordinator told the user it would report first if R343 ended on the barrier side.
-4. Before any outside use: a human reading; the line S audit had no code execution.
+1. Record the coset barrier as a scoped new_obstruction with the scope and the two audit corrections above; U(c) (B3) unchanged. Rounds without progress: 2 of 3 (R343 to R344).
+2. Stop the U(c) campaign: the mission's refutation branch and the auditor's route judgment agree that no question toward U(c) on record is decidable in one round without being a restatement. Do not use round 345; the user decides between a route selection for another target and a pause.
+3. Before any outside use: a human reading; Katz's theorem was used as restated by Kunisky and the R343 line S audit, not read at source in this round.
 
 ## Acceptance record archive
 
@@ -42,6 +40,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 344 | [round-344-acceptance.json](round-344-acceptance.json) |
 | 343 | [round-343-acceptance.json](round-343-acceptance.json) |
 | 342 | [round-342-acceptance.json](round-342-acceptance.json) |
 | 341 | [round-341-acceptance.json](round-341-acceptance.json) |
