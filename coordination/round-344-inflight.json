@@ -1,0 +1,126 @@
+{
+ "round": 344,
+ "dispatcher": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8 (coordination/brain/appointment.json), Claude Fable 5.2",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
+ },
+ "user_decision": "English rendering: shown the three options after R343 (one round on the line S auditor's reopening question; a route selection for another target; a pause), the user answered 'One more round on the packets.' (2026-12-11, about 23:55 CST). Round 344 is covered by the grant of rounds 343 to 345 through rotation in coordination/user-hold.json. The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
+ "dispatch_status": "one call running",
+ "quota_check": "The worker is an OpenAI API call (model access checked) and uses no Claude quota. Claude five-hour quota was 92 percent at 23:13 CST, above its gate, and resets at about 02:20 CST on 2026-12-12; no Claude worker is dispatched.",
+ "coordinator": {
+  "path": "coordination/round-343.json",
+  "sha256": "d811c18d75f31782e53fec7089992bc7b2cab3f11bda96b6615574e111f1d4e3",
+  "previous_version": {
+   "path": "coordination/drafts/round-343-coordinator-hold-version.json",
+   "sha256": "00ee0b11e1f88260fefaa8c09a845ac0999ac8f1408e2dafbdcb79fbb641e176"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-344-before.json",
+  "sha256": "52d0fc1a55901f57327929047a917daea0bee91489e8f947d4a3d3e87868d13f"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-344-dependency-assessment.json",
+  "sha256": "a7f64cd07ca1f05135f13a52e4f4043f7704f1bd4d46fab2d6ec16066b3c7f70"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-fourier-packets-344",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r344/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
+   "status": "running",
+   "report": "research/gpt-fourier-packets-344.md",
+   "mission": {
+    "path": "coordination/missions/round-344/gpt-fourier-packets-344.md",
+    "sha256": "ce3cd985ac9caf54d3480dc152c1781dff2c5e605ff963004101ae13a20c6bd5"
+   },
+   "brief": {
+    "path": "coordination/missions/round-344/gpt-fourier-packets-344.brief.md",
+    "sha256": "95a646d60b7c72a588b50edac28c9cdb8fc516a845cf22c043a0c65faafd52a5"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "cec90d99c0e82dbd9a78b8d4f9f2cdc5e006e5f2b3f68af64609adf8668f81ff",
+    "inlined_files": {
+     "coordination/missions/round-344/gpt-fourier-packets-344.brief.md": "95a646d60b7c72a588b50edac28c9cdb8fc516a845cf22c043a0c65faafd52a5",
+     "coordination/missions/round-344/gpt-fourier-packets-344.md": "ce3cd985ac9caf54d3480dc152c1781dff2c5e605ff963004101ae13a20c6bd5",
+     "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/gpt-density-scale-input-343.md": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+     "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797003832.233789,
+   "started_utc_epoch": 1797003832.233789,
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ ],
+ "calls": {
+  "gpt-fourier-packets-344": {
+   "call_id": "gpt-fourier-packets-344",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r344/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
+   "status": "running",
+   "report": "research/gpt-fourier-packets-344.md",
+   "mission": {
+    "path": "coordination/missions/round-344/gpt-fourier-packets-344.md",
+    "sha256": "ce3cd985ac9caf54d3480dc152c1781dff2c5e605ff963004101ae13a20c6bd5"
+   },
+   "brief": {
+    "path": "coordination/missions/round-344/gpt-fourier-packets-344.brief.md",
+    "sha256": "95a646d60b7c72a588b50edac28c9cdb8fc516a845cf22c043a0c65faafd52a5"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "cec90d99c0e82dbd9a78b8d4f9f2cdc5e006e5f2b3f68af64609adf8668f81ff",
+    "inlined_files": {
+     "coordination/missions/round-344/gpt-fourier-packets-344.brief.md": "95a646d60b7c72a588b50edac28c9cdb8fc516a845cf22c043a0c65faafd52a5",
+     "coordination/missions/round-344/gpt-fourier-packets-344.md": "ce3cd985ac9caf54d3480dc152c1781dff2c5e605ff963004101ae13a20c6bd5",
+     "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/gpt-density-scale-input-343.md": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434",
+     "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797003832.233789,
+   "started_utc_epoch": 1797003832.233789,
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ },
+ "inflight_formal_remaining": [
+  "gpt-fourier-packets-344"
+ ],
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent once the Claude five-hour quota is below its gate (after about 02:20 CST on 2026-12-12), or a GPT Astra call if the user prefers; it checks the family, the inequality and the three controls (squares, the quartic block, intervals), filter 13, and gives a judgment on whether the campaign continues.",
+ "audits": {}
+}

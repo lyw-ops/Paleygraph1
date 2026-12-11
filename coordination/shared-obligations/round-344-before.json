@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-11T15:43:15.847019Z",
+  "prepared_by": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c, appointed brain generation 8 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-343.json#next_calls",
+  "coordinator_sha256": "d811c18d75f31782e53fec7089992bc7b2cab3f11bda96b6615574e111f1d4e3",
+  "call_ids": [
+    "gpt-fourier-packets-344"
+  ],
+  "routes": {
+    "r344/gpt-fourier-packets-344": {
+      "question": "Can the ratio-deficit bound be turned into a quantitative loss for a specified growing family of signed multiplicative Fourier packets on D? First, in writing and before any proof: (a) the packet family, a set of real functions on D given by an explicit description in terms of multiplicative characters (for example sums of characters psi over a set Psi of growing size with prescribed coefficients, restricted to D), not covered by R342 line B2 (supports of at most 1.03 sqrt p points) or by the single-character test of the record; (b) the inequality, <f, M f> <= (1 - c)||f||^2 or an explicit weaker loss such as 1 - omega(p^(-1/2)), for every f in the family, with the constant; (c) the comparison with known bounds for that family: ||M|| <= 1, R325 Theorems A to D, R342 line B2 and Corollary F, the multiplicative Fourier identity of research/fourier.md, and what the three controls (squares, the quartic block X_4, intervals) give for the same family; (d) the mechanism by which an indicator statement about ratios of a set of about sqrt p points is to act on a signed packet (for example a level-set, sampling or positivity argument), and the exact step where sign cancellation could defeat it. Then attack the inequality for that family to a proof, a refutation, a proved barrier for a stated method class, or the strongest partial estimate with the exact failing inequality.",
+      "scope": "Primes p = 1 mod 4; chi the quadratic character, T = [chi(x - y)/sqrt p] on F_p, Q the nonzero squares, D = D_+ = {x : chi(x) = chi(1 - x) = 1}, M the block of T on D, U(c) as in research/claude-a2-spectral-edge-325.md Section 0; the multiplicative Fourier description of T on Q and of D as in research/fourier.md. Proved input (agent acceptance): R342 line B2 (1), for every V in F_p with at least 0.99 sqrt p points both signs occur in proportion at least 0.06 among the differences; in ratio form, for A in Q with |A| = v >= 0.99 sqrt p, at least 0.06 v(v - 1) ordered pairs (x, y) of distinct points have y/x outside D. Controls that every step must pass: the statement must fail at squares q = r^2 (A = F_r^*), and must fail with D replaced by the nonzero fourth powers X_4 (the quartic control of R343, exact at p = 257, 1297, 65537), and an interval of (p - 5)/4 points is a third control. Excluded by the R332 filters: trace or moment proofs with term-by-term bounds valid over all fields (filter 4); a gap for all sets of a given size (filter 3); per-sum statements about Jacobi sums (filter 10); restatements of U(c), including the least-singular-value, quantitative Chebotarev and inverse-theorem forms (filter 13). Counts of disagreements at height one do not bound weighted energy (R343 line N audit). Statements labelled proved, cited, numerical or heuristic. Single call without repository access; the cited material is inlined. Output saved as research/gpt-fourier-packets-344.md with the raw output under coordination/drafts/.",
+      "remaining": "An input about D that fails for X_4 and at squares and bounds a signed quadratic form for spread vectors. Open lemma L343 (sqrt(p)(1 - lambda_max(M_p)) -> infinity) is a weaker rate target with no technique on record."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-fourier-packets-344": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single call; no other route is active at dispatch (R343 closed, nothing in flight). The planned independent audit is intentional reviewer repetition. The call serves U(c) (cand:a2-spectral-edge-uc in earlier records); with one call there is no pair to compare."
+}

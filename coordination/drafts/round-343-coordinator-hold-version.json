@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "round": 343,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8, Claude Fable 5.2. Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-342-acceptance.json",
+   "sha256": "95973941a7b1bea39bbf2feeec0ca76efac7b720bb3312ba3ac0d07f02b3092e"
+  },
+  "current": {
+   "path": "research/round-343-acceptance.json",
+   "sha256": "f63d1741aad949c3a9ea87267e4154e91c428157b615ac8fdc51dba263038e4b"
+  }
+ },
+ "changes": [
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open; proved for every amplitude on supports of at most 1.03 sqrt p points and for flat signed vectors on K sqrt p points (R342); nothing prime-specific on record at density scale.",
+   "after": "U(c) open. R343 gives two scoped obstructions (below) and no estimate for vectors spread over D. Both audits record the obligation as unchanged.",
+   "remaining": "U(c) itself. A proof needs an input that fails at squares and also fails for the quartic block (T_p, X_4); the recorded square-root-scale statements about arbitrary point sets do neither for X_4. The only recorded information that separates D from X_4 is field-general (the multiplicative Fourier identity of research/fourier.md, row-sum variance, the fourth trace) or an indicator statement inherited from the square-root scale (the ratio-deficit form of R342 line B2 (1)).",
+   "evidence": [
+    {
+     "path": "research/claude-scale-barrier-343.md",
+     "sha256": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2"
+    },
+    {
+     "path": "research/gpt-independent-audit-scale-barrier-343.md",
+     "sha256": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba"
+    },
+    {
+     "path": "research/gpt-density-scale-input-343.md",
+     "sha256": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434"
+    },
+    {
+     "path": "research/claude-independent-audit-density-scale-input-343.md",
+     "sha256": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66"
+    },
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    }
+   ]
+  },
+  {
+   "id": "r343-quartic-control",
+   "route": "Square-root-scale inputs with the listed field-general facts, as a route to U(c)",
+   "effect": "new_obstruction",
+   "before": "Not assessed: R342 left open whether statements about point sets of about sqrt p points, in every Moebius chart, can control vectors spread over D.",
+   "after": "With the genuine pattern T_p and D replaced by the nonzero fourth powers X_4, at each prime p = d^4 + 1 (d even) a flat signed vector is an exact eigenvector with eigenvalue at least 1 - 1.1/sqrt p (d >= 4), and every member of the worker's listed class holds. Audited scopes: unconditional at each such prime (explicit instances; infinitude open); for the class without the two numerical requirements of R325 Theorem C, the quartic edge tends to 1 at every large prime p = 1 mod 4 (Katz, rate of order p^(-1/8)). The class is a chosen list, not all recorded information about D, and no unconditional statement excludes a bridging constraint. Intervals of (p - 5)/4 points also have top eigenvalue tending to 1.",
+   "remaining": "An input about D that fails for X_4 and at squares and bounds a signed quadratic form for spread vectors. Open lemma L343 (sqrt(p)(1 - lambda_max(M_p)) -> infinity) is a weaker rate target with no technique on record.",
+   "evidence": [
+    {
+     "path": "research/claude-scale-barrier-343.md",
+     "sha256": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2"
+    },
+    {
+     "path": "research/gpt-independent-audit-scale-barrier-343.md",
+     "sha256": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba"
+    },
+    {
+     "path": "research/paley-343-scale-quartic-check.py",
+     "sha256": "9af8f7a2e493b468e8a87f1ccc214da0c29e10a9ba276a014bda874277d3e546"
+    }
+   ]
+  },
+  {
+   "id": "r343-rank-extra-columns",
+   "route": "The characteristic-p rank of the Paley matrix as a density-scale input (line N)",
+   "effect": "new_obstruction",
+   "before": "Not assessed: no density-scale prime-specific input had been tried for U(c).",
+   "after": "The rank gives, for every nonzero f on D and every three fitted exterior constants, at least (p - 1)/4 exterior rows of disagreement, at height one (proved, audited). The upgrade to rms height that keeps robustness to p/16 adjoined columns fails along a sparse sequence of primes by the recorded congruence device (row A4, filter 3). The report's open lemma appears to hold at squares and is set aside by its audit.",
+   "remaining": "Counts of disagreements at height one do not bound weighted exterior energy; a height estimate would have to distinguish the original columns D at the step from height one to rms height.",
+   "evidence": [
+    {
+     "path": "research/gpt-density-scale-input-343.md",
+     "sha256": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434"
+    },
+    {
+     "path": "research/claude-independent-audit-density-scale-input-343.md",
+     "sha256": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R343 ended with no removed or weakened obligation, and both independent audits recommend stopping or pausing: the line N auditor (stop line N; no question that is not a restatement unless the scale question opens one) and the line S auditor (pause the unrestricted-edge campaign). The coordinator told the user on 2026-12-11 that it would report with options before using round 344 if R343 ended on the barrier side, so no call is proposed here. Rounds 344 and 345 stay authorized through rotation and unused. Options put to the user: (1) one more round on the line S auditor's single reopening question, whether the ratio-deficit bound (for A in Q with at least 0.99 sqrt p points, at least 0.06 v(v - 1) ordered pairs have y/x outside D; false with X_4 in place of D and false at squares) gives a quantitative loss for a specified growing family of signed multiplicative Fourier packets on D not covered by R342 line B2 or the single-character test, with the family, the inequality and the comparison with known bounds written out first; (2) pause the U(c) campaign and have a route selection choose another target among the open obligations (the inverse theorem, the diffuse half of C24, C16, C18); (3) pause and wait. If the user chooses a call, this record is replaced by a named correction that carries the proposal.",
+ "next_calls": [],
+ "shared_candidates": []
+}

@@ -89,8 +89,70 @@
    ]
   }
  ],
- "decision": "hold",
- "decision_reason": "R343 ended with no removed or weakened obligation, and both independent audits recommend stopping or pausing: the line N auditor (stop line N; no question that is not a restatement unless the scale question opens one) and the line S auditor (pause the unrestricted-edge campaign). The coordinator told the user on 2026-12-11 that it would report with options before using round 344 if R343 ended on the barrier side, so no call is proposed here. Rounds 344 and 345 stay authorized through rotation and unused. Options put to the user: (1) one more round on the line S auditor's single reopening question, whether the ratio-deficit bound (for A in Q with at least 0.99 sqrt p points, at least 0.06 v(v - 1) ordered pairs have y/x outside D; false with X_4 in place of D and false at squares) gives a quantitative loss for a specified growing family of signed multiplicative Fourier packets on D not covered by R342 line B2 or the single-character test, with the family, the inequality and the comparison with known bounds written out first; (2) pause the U(c) campaign and have a route selection choose another target among the open obligations (the inverse theorem, the diffuse half of C24, C16, C18); (3) pause and wait. If the user chooses a call, this record is replaced by a named correction that carries the proposal.",
- "next_calls": [],
- "shared_candidates": []
+ "decision": "continue",
+ "decision_reason": "R343 ended with no removed or weakened obligation and both auditors recommended stopping or pausing. Shown the options (the line S auditor's reopening question; a route selection for another target; a pause), the user chose the reopening question: 'One more round on the packets.' (English rendering, 2026-12-11 about 23:55 CST, session 5515173f-feea-44ff-b917-b9c75237c34c). Round 344 is used for it under the grant of rounds 343 to 345. One call, GPT Astra through one API call (the Claude five-hour quota is above its gate until about 02:20 CST on 2026-12-12), then one independent audit. Stop rule of the coordinator: if R344 also ends with no removed or weakened obligation, stop and report before using round 345.",
+ "next_calls": [
+  {
+   "id": "gpt-fourier-packets-344",
+   "priority": 1,
+   "change_id": "r343-quartic-control",
+   "question": "Can the ratio-deficit bound be turned into a quantitative loss for a specified growing family of signed multiplicative Fourier packets on D? First, in writing and before any proof: (a) the packet family, a set of real functions on D given by an explicit description in terms of multiplicative characters (for example sums of characters psi over a set Psi of growing size with prescribed coefficients, restricted to D), not covered by R342 line B2 (supports of at most 1.03 sqrt p points) or by the single-character test of the record; (b) the inequality, <f, M f> <= (1 - c)||f||^2 or an explicit weaker loss such as 1 - omega(p^(-1/2)), for every f in the family, with the constant; (c) the comparison with known bounds for that family: ||M|| <= 1, R325 Theorems A to D, R342 line B2 and Corollary F, the multiplicative Fourier identity of research/fourier.md, and what the three controls (squares, the quartic block X_4, intervals) give for the same family; (d) the mechanism by which an indicator statement about ratios of a set of about sqrt p points is to act on a signed packet (for example a level-set, sampling or positivity argument), and the exact step where sign cancellation could defeat it. Then attack the inequality for that family to a proof, a refutation, a proved barrier for a stated method class, or the strongest partial estimate with the exact failing inequality.",
+   "why_now": "R343 showed that the recorded square-root-scale statements about arbitrary point sets hold verbatim for the quartic block, which has an eigenvalue near 1, so they cannot prove U(c) as they stand. The line S audit found one recorded statistic that separates D from the quartic block and fails at squares: the ratio-deficit form of R342 line B2 (1). It is an indicator statement; whether it can bound a signed quadratic form on any growing family is the one question the auditor would reopen the campaign for. The user chose to spend round 344 on it.",
+   "scope": "Primes p = 1 mod 4; chi the quadratic character, T = [chi(x - y)/sqrt p] on F_p, Q the nonzero squares, D = D_+ = {x : chi(x) = chi(1 - x) = 1}, M the block of T on D, U(c) as in research/claude-a2-spectral-edge-325.md Section 0; the multiplicative Fourier description of T on Q and of D as in research/fourier.md. Proved input (agent acceptance): R342 line B2 (1), for every V in F_p with at least 0.99 sqrt p points both signs occur in proportion at least 0.06 among the differences; in ratio form, for A in Q with |A| = v >= 0.99 sqrt p, at least 0.06 v(v - 1) ordered pairs (x, y) of distinct points have y/x outside D. Controls that every step must pass: the statement must fail at squares q = r^2 (A = F_r^*), and must fail with D replaced by the nonzero fourth powers X_4 (the quartic control of R343, exact at p = 257, 1297, 65537), and an interval of (p - 5)/4 points is a third control. Excluded by the R332 filters: trace or moment proofs with term-by-term bounds valid over all fields (filter 4); a gap for all sets of a given size (filter 3); per-sum statements about Jacobi sums (filter 10); restatements of U(c), including the least-singular-value, quantitative Chebotarev and inverse-theorem forms (filter 13). Counts of disagreements at height one do not bound weighted energy (R343 line N audit). Statements labelled proved, cited, numerical or heuristic. Single call without repository access; the cited material is inlined. Output saved as research/gpt-fourier-packets-344.md with the raw output under coordination/drafts/.",
+   "if_yes": "A proved loss for a growing packet family: after the audit this is the first estimate on record for vectors spread over D; the user decides on round 345 for the extension to general spread vectors.",
+   "if_no": "A refutation or a barrier for the mechanism: the U(c) campaign has no further question on record; the coordinator stops and the user decides between a route selection for another target and a pause.",
+   "if_inconclusive": "The packet family, the inequality and the exact failing step are recorded; the auditor judges whether the statement is a restatement under filter 13 and whether another round is decidable.",
+   "inputs": [
+    {
+     "path": "research/gpt-independent-audit-scale-barrier-343.md",
+     "sha256": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba"
+    },
+    {
+     "path": "research/claude-scale-barrier-343.md",
+     "sha256": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2"
+    },
+    {
+     "path": "research/gpt-density-scale-input-343.md",
+     "sha256": "1530f7e5307136b377945a32693f2f5a4ecb34220a53b1421343c5c65cba3434"
+    },
+    {
+     "path": "research/claude-independent-audit-density-scale-input-343.md",
+     "sha256": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66"
+    },
+    {
+     "path": "research/gpt-weighted-redei-342.md",
+     "sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    },
+    {
+     "path": "research/claude-independent-audit-weighted-redei-342.md",
+     "sha256": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a"
+    },
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "shared_candidates": [],
+ "correction": {
+  "kind": "named correction of the hold version",
+  "previous_version": {
+   "path": "coordination/drafts/round-343-coordinator-hold-version.json",
+   "sha256": "00ee0b11e1f88260fefaa8c09a845ac0999ac8f1408e2dafbdcb79fbb641e176"
+  },
+  "reason": "The hold version proposed no call and put three options to the user. The user chose one more round on the packet question ('One more round on the packets.', English rendering, 2026-12-11 about 23:55 CST, Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c). The assessments are unchanged; only the decision, its reason and the proposed call change."
+ }
 }
