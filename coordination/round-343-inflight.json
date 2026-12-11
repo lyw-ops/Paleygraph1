@@ -10,7 +10,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: 'Carry on with the attack once the audit is done.' (2026-12-11, about 21:42 CST) and, asked which rounds, 'Authorize 343-345.' (21:44 CST), recorded as the authorization of rounds 343 to 345 for generation 8 in coordination/user-hold.json; the target stays U(c) and the coordinator chooses the routes (the user's standing rule: GPT or Fable picks routes). The original words are in Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238).",
- "dispatch_status": "line N returned and under audit; line S running",
+ "dispatch_status": "line N returned and audited; line S running",
  "quota_check": "get_usage before dispatch (personal Max account): Claude five-hour 35 percent, weekly all models 5 percent, weekly Fable 7 percent (gates 90 and 80). OpenAI API: model access checked.",
  "coordinator": {
   "path": "coordination/round-342.json",
@@ -182,7 +182,7 @@
    "session_id": "Claude subagent of coordinator session 5515173f-feea-44ff-b917-b9c75237c34c",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, model opus, fresh context)",
-   "status": "running",
+   "status": "completed",
    "requested_utc_epoch": 1796998409.175665,
    "brief": {
     "path": "coordination/missions/round-343/audit-n-343.brief.md",
@@ -191,7 +191,16 @@
    "report": "research/claude-independent-audit-density-scale-input-343.md",
    "quota_check": "get_usage before dispatch: five-hour 40 percent, weekly all models 6 percent, weekly Fable 8 percent (gates 90 and 80).",
    "provider_note": "After a rotation or a quota stop, check that the report ends with a Judgment section; dispatching it again needs a brain covered by the grant of round 343.",
-   "started_utc_epoch": 1796998424.782818
+   "started_utc_epoch": 1796998424.782818,
+   "report_sha256": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+   "scripts": {
+    "research/paley-343-audit-density-diagnostic.py": "a2442ae2b32541cbf939fa13aa817de322a6947cc62c3ffd42bc21f3f904a5d4",
+    "research/paley-343-audit-density-rank-check.py": "cfb2fd0c1e72b39da56b32a1fba771b67e99d4cacc661bb05437a7ee8b26fbcd",
+    "research/paley-343-audit-density-square-check.py": "bcf1de40d0a32cc0f6b498869b0e1535cdd7f8d1de834db6749f243fad573ab5",
+    "research/paley-343-audit-density-thm3-check.py": "2c48f9888c3981fbf05ad9976a53a093cbefbb136d92bc2bccd56ff35cbf714e"
+   },
+   "completion_recorded_at_utc": "2026-12-11T14:28:37+00:00",
+   "verdict": "No proof invalidated. Claim 1 (input and target) correct with corrections: (a) the target's b = 0 consequence is two-sided and would also bound the lower edge of M, for which nothing quantitative is on record; (b) its second-moment form over all vectors is a filter-13 restatement (least singular value of T on R x D). The cited Proposition (rank ((l+1)/2)^e; the binomials are units at a prime; the rank drops at r^2) was checked in the authors' preprint; the journal pages 336-337 cited by the worker could not be fetched and are unchecked. Claim 2, Lemma 1 and Corollary 2 with (1) to (3): proved line by line; for b = 0 and odd m parity alone beats (2) on any field. Claim 3, Theorem 3: proved with every constant, but only along a sparse sequence of primes (least non-residue above L of order 3200/eps), invisible at computable primes; it reuses the recorded congruence device of row A4 and filter 3; the extra columns are essential. Claim 4: stop rule met, foreseeable from the recorded device. The open lemma is not decidable in one round; it implies U(c) on the flat class and its lower-edge mirror, U(c) does not imply it, and it appears to hold at squares (r >= 101), so it cannot be the prime-specific step. Finite tests: Corollary 2 exhaustively at 7 primes up to 61 (equality at p = 13, 17, 37); rank and square failure at 11 primes and 5 squares; Theorem 3 hypotheses at 21 progression primes up to 8.17 million with the left side of (4) at 0.48 to 1.80 against the bound 185 to 935; the p = 4001 diagnostic gives 2424 against the target 126; lambda_max and lambda_min of M at p = 4001 are 0.875 and -0.862. Effect: U(c) unchanged; a scoped new_obstruction for the extra-column method; nothing removed or weakened. Route judgment: stop line N; whether the campaign continues depends only on line S's scale question; if square-root-scale inputs cannot reach U(c), no question that is not a restatement remains and changing the target or stopping is the user's decision."
   }
  }
 }
