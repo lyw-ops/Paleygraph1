@@ -10,7 +10,7 @@
   "sha256": "cbd4cc3d699af3127e61f58e9b2f44be3a70cb2813dee2a25613bc6162b8127b"
  },
  "user_decision": "English rendering: while R347 was being audited the user wrote 'Then attack the hard problem.' and, asked which rounds, authorized rounds 348 and 349 for generation 11 through rotation (question card, 2026-12-12T15:32+08:00, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; recorded in coordination/user-hold.json). After the R347 closeout the user was shown three options (the polynomial-rate gap named by the auditor, as prove or stop; the open lemma (35) as the worker posed it; no round now) and answered 'Attack the polynomial-rate gap.' (about 16:10 CST, same session; the original Chinese words are in that session). Recorded as a named correction of coordination/round-347.json. Worker model at the user's earlier word (session 6d0687dd): route and hard-problem tasks go to GPT Astra 6.3.",
- "dispatch_status": "one call running",
+ "dispatch_status": "the call returned (gpt-6.3-astra, exit code 0, 376 seconds); report saved and bound by generation 11; not yet read in full; independent audit not yet dispatched",
  "quota_check": "get_usage at about 16:20 CST on 2026-12-12: five-hour 79 percent, weekly all models 24 percent, weekly Fable 41 percent; below the gates (90 and 80). The worker is an OpenAI API call (gpt-6.3-astra reported accessible immediately before).",
  "coordinator": {
   "path": "coordination/round-347.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/961221443689/scratchpad/r348/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json, build_prompt.py) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-polynomial-gap-348.md",
    "mission": {
     "path": "coordination/missions/round-348/gpt-polynomial-gap-348.md",
@@ -71,7 +71,15 @@
    },
    "requested_utc_epoch": 1797065402.2761889,
    "started_utc_epoch": 1797065402.2761889,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017",
+   "raw_output": {
+    "path": "coordination/drafts/round-348-gpt-polynomial-gap-raw-output.md",
+    "sha256": "e4c126fa389dbdc92336f7ccc0c50e7074b5126a64f3afa75f82f2a715ed5d2e"
+   },
+   "ended_utc_epoch": 1797065778.026179,
+   "completion_recorded_at_utc": "2026-12-12T08:56:49+00:00",
+   "worker_verdict": "Unaudited worker verdict, taken by generation 11 from the report's last section only; the report has not been read in full by the coordinator. PG-A unresolved, with outcome (B) for a named method class: for every hole of the requested size on the genuine mask, the actual Jacobi hole included, the normalized Gram determinant satisfies det A_E <= exp(-(1/(2 pi^2) + o(1)) p^(3/5)), so an exact determinant evaluation followed by trace, AM-GM or contraction-based extraction of the least eigenvalue cannot give the requested rate; no barrier is claimed for determinant ratios, negative moments or general prime-specific uncertainty estimates. Partial positive results claimed: an explicit O(p^(3/5)) bound on the number of bad Gram directions, and qualitative injectivity with an exponential rate when n = 2 l with l prime. PG-T: a polynomial rate is unresolved at primes and at squares; claimed lower bound at nonsquare orders 1 - lambda_max >= exp(-(1 + o(1)) sqrt q log q) (an improvement of the leading constant to 1/2 stated in the opening summary is withdrawn by the author in the verdict); at large square orders r^(-1) q^(-C_1 r) <= gap <= (3/4 + o(1))/r with the subfield direction the only kernel direction of sampling the endpoint space on D_-. Missing inputs named: a relative cofactor estimate (77) for PG-A and a microscopic positive-multiplier count (78) or (79) for PG-T. Nothing claimed toward (35) or a fixed gain."
   }
  ],
  "calls": {
@@ -81,7 +89,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/961221443689/scratchpad/r348/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json, build_prompt.py) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-polynomial-gap-348.md",
    "mission": {
     "path": "coordination/missions/round-348/gpt-polynomial-gap-348.md",
@@ -117,12 +125,18 @@
    },
    "requested_utc_epoch": 1797065402.2761889,
    "started_utc_epoch": 1797065402.2761889,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017",
+   "raw_output": {
+    "path": "coordination/drafts/round-348-gpt-polynomial-gap-raw-output.md",
+    "sha256": "e4c126fa389dbdc92336f7ccc0c50e7074b5126a64f3afa75f82f2a715ed5d2e"
+   },
+   "ended_utc_epoch": 1797065778.026179,
+   "completion_recorded_at_utc": "2026-12-12T08:56:49+00:00",
+   "worker_verdict": "Unaudited worker verdict, taken by generation 11 from the report's last section only; the report has not been read in full by the coordinator. PG-A unresolved, with outcome (B) for a named method class: for every hole of the requested size on the genuine mask, the actual Jacobi hole included, the normalized Gram determinant satisfies det A_E <= exp(-(1/(2 pi^2) + o(1)) p^(3/5)), so an exact determinant evaluation followed by trace, AM-GM or contraction-based extraction of the least eigenvalue cannot give the requested rate; no barrier is claimed for determinant ratios, negative moments or general prime-specific uncertainty estimates. Partial positive results claimed: an explicit O(p^(3/5)) bound on the number of bad Gram directions, and qualitative injectivity with an exponential rate when n = 2 l with l prime. PG-T: a polynomial rate is unresolved at primes and at squares; claimed lower bound at nonsquare orders 1 - lambda_max >= exp(-(1 + o(1)) sqrt q log q) (an improvement of the leading constant to 1/2 stated in the opening summary is withdrawn by the author in the verdict); at large square orders r^(-1) q^(-C_1 r) <= gap <= (3/4 + o(1))/r with the subfield direction the only kernel direction of sampling the endpoint space on D_-. Missing inputs named: a relative cofactor estimate (77) for PG-A and a microscopic positive-multiplier count (78) or (79) for PG-T. Nothing claimed toward (35) or a fixed gain."
   }
  },
- "inflight_formal_remaining": [
-  "gpt-polynomial-gap-348"
- ],
+ "inflight_formal_remaining": [],
  "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-347/audit-347.brief.md, to be written by the receiving brain). It checks what the trivial and recorded bounds already give for lambda_min(A_t) and for 1 - lambda_max(T_{D_+}), every proof line by line with every constant, the square case of both statements (PG-A must fail at squares; the gap of T_{D_+} is about 0.5/sqrt q there by the coordinator's computation), the controls (X_4 and its translates, a log interval, arbitrary holes), the literature claims at source, numerics at p = 4001 and larger primes and at squares, the effect on the record and a route judgment.",
  "coordinator_precheck": "Finite evidence computed by generation 11 before dispatch (scratchpad script gap.py, not saved in the repository): 1 - lambda_max(T_{D_+}) = 0.180519, 0.146739, 0.133667 at p = 1009, 1861, 3469 and 0.018143, 0.011651, 0.009061 at q = 961, 1849, 3481 (0.56, 0.50, 0.53 times q^(-1/2)). The brief states these numbers and takes the Gram form PG-A as the prime-specific target for that reason.",
  "stall_note": "Rounds without progress are 1 of 3 (round 347). Stop rule of the round, at the user's choice: prove or stop; round 349 of the grant is used only if round 348 yields a proof of PG-A or a usable new input, otherwise the coordinator reports to the user first.",
