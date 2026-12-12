@@ -10,7 +10,7 @@
   "sha256": "cbd4cc3d699af3127e61f58e9b2f44be3a70cb2813dee2a25613bc6162b8127b"
  },
  "user_decision": "English rendering: while R347 was being audited the user wrote 'Then attack the hard problem.' and, asked which rounds, authorized rounds 348 and 349 for generation 11 through rotation (question card, 2026-12-12T15:32+08:00, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; recorded in coordination/user-hold.json). After the R347 closeout the user was shown three options (the polynomial-rate gap named by the auditor, as prove or stop; the open lemma (35) as the worker posed it; no round now) and answered 'Attack the polynomial-rate gap.' (about 16:10 CST, same session; the original Chinese words are in that session). Recorded as a named correction of coordination/round-347.json. Worker model at the user's earlier word (session 6d0687dd): route and hard-problem tasks go to GPT Astra 6.3.",
- "dispatch_status": "the call returned (gpt-6.3-astra, exit code 0, 376 seconds); report saved and bound by generation 11; read in full by generation 12 (appointed brain since 17:11:08 CST by rotation), which wrote the audit brief; independent audit not yet dispatched",
+ "dispatch_status": "the call returned (gpt-6.3-astra); report read in full by generation 12; audit by one GPT Astra 6.3 API call in flight at the user's word (sent 2026-12-12T17:18:23+08:00)",
  "quota_check": "get_usage at about 16:20 CST on 2026-12-12: five-hour 79 percent, weekly all models 24 percent, weekly Fable 41 percent; below the gates (90 and 80). The worker is an OpenAI API call (gpt-6.3-astra reported accessible immediately before).",
  "coordinator": {
   "path": "coordination/round-347.json",
@@ -137,7 +137,7 @@
   }
  },
  "inflight_formal_remaining": [],
- "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-347/audit-347.brief.md, to be written by the receiving brain). It checks what the trivial and recorded bounds already give for lambda_min(A_t) and for 1 - lambda_max(T_{D_+}), every proof line by line with every constant, the square case of both statements (PG-A must fail at squares; the gap of T_{D_+} is about 0.5/sqrt q there by the coordinator's computation), the controls (X_4 and its translates, a log interval, arbitrary holes), the literature claims at source, numerics at p = 4001 and larger primes and at squares, the effect on the record and a route judgment.",
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-347/audit-347.brief.md, to be written by the receiving brain). It checks what the trivial and recorded bounds already give for lambda_min(A_t) and for 1 - lambda_max(T_{D_+}), every proof line by line with every constant, the square case of both statements (PG-A must fail at squares; the gap of T_{D_+} is about 0.5/sqrt q there by the coordinator's computation), the controls (X_4 and its translates, a log interval, arbitrary holes), the literature claims at source, numerics at p = 4001 and larger primes and at squares, the effect on the record and a route judgment. Changed at the user's word of 17:16 CST (see audit_user_instruction): the audit is one GPT Astra 6.3 API call without repository access; the numerics are the coordinator's replay.",
  "coordinator_precheck": "Finite evidence computed by generation 11 before dispatch (scratchpad script gap.py, not saved in the repository): 1 - lambda_max(T_{D_+}) = 0.180519, 0.146739, 0.133667 at p = 1009, 1861, 3469 and 0.018143, 0.011651, 0.009061 at q = 961, 1849, 3481 (0.56, 0.50, 0.53 times q^(-1/2)). The brief states these numbers and takes the Gram form PG-A as the prime-specific target for that reason.",
  "stall_note": "Rounds without progress are 1 of 3 (round 347). Stop rule of the round, at the user's choice: prove or stop; round 349 of the grant is used only if round 348 yields a proof of PG-A or a usable new input, otherwise the coordinator reports to the user first.",
  "context_note": "Generation 11 was at about 77 percent context at dispatch, past its 50 percent line (the user chose that generation 11 closes R347 and then asked for the attack); the user is told and asked whether a generation 12 receives and closes the round. The grant follows a rotation.",
@@ -148,5 +148,61 @@
   "sha256": "7a6c5d61292f9f595a9c1422a6bd1be7a6178f5d9062022e701e7e13bedf68dc",
   "note": "Written by generation 12 after reading the report in full, after the model of coordination/missions/round-347/audit-347.brief.md."
  },
- "audit_quota_note": "get_usage at 17:14 CST on 2026-12-12: five-hour 88 percent (reset 18:40 CST), weekly all models 25 percent, weekly Fable 43 percent. The five-hour gate (90 percent) is open by two points only; an Opus audit of about half an hour would cross it and could be cut off at the limit, so generation 12 holds the audit until the reset at 18:40 CST and uses the wait for its own numerical replay."
+ "audit_quota_note": "get_usage at 17:14 CST on 2026-12-12: five-hour 88 percent (reset 18:40 CST), weekly all models 25 percent, weekly Fable 43 percent. The five-hour gate (90 percent) is open by two points only; an Opus audit of about half an hour would cross it and could be cut off at the limit, so generation 12 holds the audit until the reset at 18:40 CST and uses the wait for its own numerical replay.",
+ "audit_user_instruction": "English rendering: the user wrote 'The audit can be done by the GPT API's Astra.' (2026-12-12T17:16:27+08:00, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; the original Chinese words are in that session). Relayed to generation 12 by generation 11; generation 12 read the user's own message in that session's transcript before acting. The Opus audit that was waiting for the five-hour reset is not sent; the timer was stopped.",
+ "audits": {
+  "audit-348": {
+   "call_id": "audit-348",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "independence_note": "The auditor is the worker's own model (gpt-6.3-astra), at the user's word; independence is weaker than with a Claude Opus audit. It has no repository access and cannot run code; the numerical checks are the coordinator's replay (generation 12), whose numbers are given in the brief, and the coordinator followed the proofs of Theorems 1, 2, 6, 12, (13) and (35) by hand before the audit.",
+   "status": "running",
+   "requested_utc_epoch": 1797067103.2436988,
+   "started_utc_epoch": 1797067103.2436988,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T17:18:23+08:00); background shell task of the coordinator session (generation 12). Prompt, raw output, stderr with the exit code, start and end epochs, meta.json and build_prompt.py in /private/tmp/claude-501/s/387654355910/scratchpad/r348-audit/ until saved under coordination/drafts/. A background request dies if the desktop app restarts: if the output is empty and no openai_research.py process runs, rebuild the prompt and resend.",
+   "brief": {
+    "path": "coordination/missions/round-348/audit-348-gpt.brief.md",
+    "sha256": "4e1593df2eeb8afb81125f7ea22aa563baefb54673b547a8b724ddd9c7e61c79",
+    "note": "The single-call form of coordination/missions/round-348/audit-348.brief.md (bound under audit_brief): the same checks and report-specific points, with the working rules, the numerics check (coordinator replay numbers in place of scripts) and the output section adapted to a call without repository access."
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, then an extract of coordination/round-347.json (the fields id, route, effect, before, after, remaining of each entry of changes, under its own FILE line), parts joined by blank lines, one final newline",
+    "sha256": "50d2b48ac05c6a3eb75f332a2011ba1dd366620fe406c6af36405dfe89540042",
+    "inlined_files": {
+     "coordination/missions/round-348/audit-348-gpt.brief.md": "4e1593df2eeb8afb81125f7ea22aa563baefb54673b547a8b724ddd9c7e61c79",
+     "research/gpt-polynomial-gap-348.md": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017",
+     "coordination/missions/round-348/gpt-polynomial-gap-348.brief.md": "b95eacf1be0b0c38de58eba0c8a46904e260c9dae79f5e631a2f753777a8ae5b",
+     "coordination/missions/round-348/gpt-polynomial-gap-348.md": "1f75106b1142023f8154633d498f43b5d46349050bbdcc659abc42453ff83b52",
+     "research/gpt-route-selection-347.md": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+     "research/claude-independent-audit-route-selection-347.md": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "coordination/checkpoints/round-347.md": "fdc0840b4dc9ce21907b2265fd0a99a863d7ac3e2093c2955d84a5f846a9c7ff",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "docs/ROUND_REVIEW.md": "c7f6b8099a978499739c71c9be4ab6edcd84c4805f12f40a8b43226ed5fd72f2"
+    },
+    "extract": {
+     "source": {
+      "path": "coordination/round-347.json",
+      "sha256": "97da19a68734324073afc0e04a58b42efa9cfb823def3f8b1c9de298df7945d2"
+     },
+     "sha256": "ac7e9984e126f4366284b82f626ff0191494d13d6b2d34301fb59a12d5f68559"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "report": "research/gpt-independent-audit-polynomial-gap-348.md",
+   "quota_check": "The audit is an OpenAI API call (gpt-6.3-astra reported accessible by `--check` immediately before). Claude quota by get_usage at 17:14 CST on 2026-12-12: five-hour 88 percent, weekly all models 25 percent, weekly Fable 43 percent; the coordinator session alone uses it.",
+   "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 12, the appointed brain."
+  }
+ }
 }
