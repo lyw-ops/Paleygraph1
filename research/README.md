@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **347** — [round-347-acceptance.json](round-347-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R347 was a route selection: it put on record a new sufficient criterion for (G), the exact-hole extension statement EH, with a verified direct payment (Theorem 4) and no proved fixed gain. The proved first step is empty at every tested prime, and the open lemma (35) implies an unrecorded polynomial-rate gap for the compression of the Paley matrix to D_+. No payment toward any recorded obligation.`.
-- Acceptance timestamp in the record: `2026-12-12T07:54:43.118189+00:00`.
+- Round: **348** — [round-348-acceptance.json](round-348-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), EH at fixed width and the lemma (35) of R347, JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R348 was a proof attempt, prove or stop, on a polynomial-rate, prime-specific uncertainty bound: PG-A (lambda_min(A_t) >= p^(-K) at t = p^(-1/5) for the Gram matrix of R347 Lemma 6) and PG-T (1 - lambda_max(T_{D_+}) >= p^(-K)). Neither is proved or refuted. The round put on record partial results that are field-general or hold at squares, an exponentially small explicit rate for the compression gap, and a structural analysis of the square case; none is a prime-specific input at density scale and no recorded obligation is smaller.`.
+- Acceptance timestamp in the record: `2026-12-12T09:30:24.000910+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -16,22 +16,22 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 ### Route notes named in this record
 
 - [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
-- [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
-- [claude-independent-audit-campaign-target-345.md](claude-independent-audit-campaign-target-345.md)
-- [claude-independent-audit-jr-low-energy-346.md](claude-independent-audit-jr-low-energy-346.md)
 - [claude-independent-audit-route-selection-347.md](claude-independent-audit-route-selection-347.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
+- [claude-scale-barrier-343.md](claude-scale-barrier-343.md)
 - [fourier.md](fourier.md)
 - [gpt-hoffman-strictness-200.md](gpt-hoffman-strictness-200.md)
+- [gpt-independent-audit-polynomial-gap-348.md](gpt-independent-audit-polynomial-gap-348.md)
+- [gpt-polynomial-gap-348.md](gpt-polynomial-gap-348.md)
 - [gpt-route-selection-347.md](gpt-route-selection-347.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the three assessed routes as unchanged (JR, S1 at the core size with the structured half of C24, U(c)) and the new target EH as reformulated, under the id r347-exact-hole-extension: Theorem 4 is a new, verified, direct sufficient criterion for (G); no recorded remaining obligation is smaller; Theorem 9 and the controls are re-readings of recorded obstructions. No removed or weakened assessment: round 347 starts a run of rounds without progress of one.
-2. Stop rule of the proposed campaign: well posed (the trivial bounds, Lemma 6, Lemma 2 and the results of R341, R342 and R346 neither meet nor fail it), but its lemma (35) is not a one-round question and pays nothing toward (G). The auditor does not recommend a round on (35) as posed. If one round is spent on this target, the question should be a polynomial lower bound for 1 - lambda_max(T_{D_+}), or for lambda_min(A_t) at t = p^(-1/5), as prove or stop.
-3. Route judgment of the audit: the EH campaign meets the same wall as the R340 target, U(c) and JR; no route on record can make progress with the inputs on record; the missing input is a quantitative prime-specific uncertainty principle at density scale, a lower bound for the least singular value of minors of the prime-order Fourier matrix between a Paley-defined support and a Jacobi-defined frequency set, which must fail at q = r^2 and for X_4.
-4. The grant of round 347 is used. During the audit the user wrote 'Then attack the hard problem.' and authorized rounds 348 and 349 for generation 11 through rotation, on the stated condition that if the audit finds EH at the same wall the coordinator reports the audit and alternative targets before dispatching. That condition is met: no call is proposed in the coordinator record and the user decides the target of round 348. The results of this round are agent results with one agent audit; before any outside use they need a human reading.
+1. Record the four assessed routes as unchanged: U(c) (r342-uc-small-support), S1 at the core size with the structured half of C24 (r345-s1-core-size), JR (r345-jacobi-rectangles) and EH (r347-exact-hole-extension). No recorded remaining obligation is smaller; Corollary 3 is not a new obstruction for EH because no live route used the barred extraction. No removed or weakened assessment: rounds without progress become 2 of 3 (347 to 348).
+2. Stop rule of the round (prove or stop): stop. Round 349 of the user's grant is not used: R348 produced no proof of PG-A and, by the audit and the coordinator's reading, no usable new input. The coordinator reports to the user, who decides.
+3. Results worth keeping in the mathematical record with their scopes: the second-moment asymptotic (Theorem 1), the scoped determinant-extraction barrier, the explicit compression rates (33) and (37), Theorem 5 with the audit's range, and, as the most substantial new mathematics, the square-order packet analysis (Lemmas 8-9, Theorems 10-12): strictness of the compression to D_+ at every sufficiently large square order and r Delta_q <= 3/4 + o(1).
+4. Route judgment of the audit, shared by the closing session: no route on record can make progress toward (G) with the inputs on record; the missing input is quantitative control of a prescribed arithmetic sampling problem beyond square-root scale that detects a single approximate kernel direction (compatible with the exact square counterexample), or comparably strong prime-specific cancellation for the genuine signed sources. Caveat on the review: the auditor is the worker's own model and had no repository access; the closing session followed the main proofs by hand and replayed the numerics, but Lemma 8 was checked line by line by the auditor only.
 
 ## Acceptance record archive
 
@@ -39,6 +39,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 348 | [round-348-acceptance.json](round-348-acceptance.json) |
 | 347 | [round-347-acceptance.json](round-347-acceptance.json) |
 | 346 | [round-346-acceptance.json](round-346-acceptance.json) |
 | 345 | [round-345-acceptance.json](round-345-acceptance.json) |

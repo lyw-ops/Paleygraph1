@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "round": 348,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session fea92a0a-7434-461e-93f6-5df91d5468d2 (desktop local_16d6f57f-f06b-4482-b0c0-eb6db96d22e0), Claude Fable 5.2, appointed brain generation 12 (rotation from b04f8911 at the user's word), R348 closeout. Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-347-acceptance.json",
+   "sha256": "6c0097dbf3f7b92691903613ca60a3cb04648941a9d34fa7cf8dafd591db18e2"
+  },
+  "current": {
+   "path": "research/round-348-acceptance.json",
+   "sha256": "53b77b3f95a27173458900d1cbb95c6d8580f7e2e18a6790a576de168d6fa709"
+  }
+ },
+ "changes": [
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open. After R347: R325 Theorem D with no rate; two relations added by the R347 audit that are not reductions (a uniform bound lambda_min(A_t) >= c at a fixed width implies U(c t^2/4); the lemma (35) implies 1 - lambda_max(T_{D_+}) >= p^(-7/5)/50). R348 asked for the polynomial-rate form of the gap (PG-T) and for its Gram form PG-A.",
+   "after": "U(c) open. R348 proves no polynomial rate. On record now, for the compression gap Delta = 1 - lambda_max(T_{D_+}) itself: Delta_q >= exp(-(1 + o(1)) sqrt q log q) at primes and nonsquare prime powers (Theorem 6 and (37); the R347 technique, the product count plus coherence just below sqrt q / 2 modes), strictness with Delta_q >= r^(-1) q^(-C_1 r) at every sufficiently large square order (Theorems 10 and 11, new: R325 Theorem D does not cover squares) and Delta_q <= (3/4 + o(1))/sqrt q at squares (Theorem 12). These are vanishing rates; none is a fixed gap and none narrows the class of vectors on D_+ for which U(c) remains to be proved. Correction of the R347 entry (audit): R200 (5) and R347 Corollary 8 are theta bounds, not rates for the compression; Theorem 6 is the first displayed rate for it.",
+   "remaining": "U(c) itself, as recorded after R344: an input that fails at squares and for the quartic block and its square dilates and that bounds a signed quadratic form for vectors spread over D. Below it, still open: any polynomial rate Delta_p >= p^(-K) at primes (PG-T); the sufficient microscopic count (78) is out of reach of the recorded moment and product bounds (count error O(q^(3/4)); a count of order sqrt q only at thresholds exp(-c sqrt q log q)).",
+   "evidence": [
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/gpt-hoffman-strictness-200.md",
+     "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    },
+    {
+     "path": "research/paley-348-coordinator-replay.py",
+     "sha256": "61dae7326c5ee57fd57d3e1ad426f32a1e573761deca72af936c5f515c210c8e"
+    }
+   ]
+  },
+  {
+   "id": "r345-s1-core-size",
+   "route": "S1 of R324 at the core size and the structured half of C24 (row C24 of the R332 route table; the inverse theorem at the core size)",
+   "effect": "unchanged",
+   "before": "S1 open at K >= 1, with the structured half of C24 at larger supports, the diffuse half and the off-aligned remainder; not addressed since R346 (EH bypasses C24).",
+   "after": "Not addressed by R348. No estimate is proved for the aligned inverse problem at the core size, for larger structured supports, for the diffuse half of C24 or for the off-aligned remainder; the square packet analysis concerns a different restriction and field class (audit).",
+   "remaining": "S1 at K >= 1, the structured half of C24 at larger effective supports, the diffuse half of C24 and the off-aligned remainder, as before.",
+   "evidence": [
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    }
+   ]
+  },
+  {
+   "id": "r345-jacobi-rectangles",
+   "route": "JR: a fixed loss for rectangular averages of normalized Jacobi sums on two arbitrary sets of m = floor(n / sqrt p) characters (campaign target of R345 and R346; campaign stopped by the user after R346)",
+   "effect": "unchanged",
+   "before": "JR open on the Fourier-peaked class; campaign stopped by the user after R346; not addressed in R347.",
+   "after": "Not addressed by R348. The classification of exact endpoint Jacobi sums at squares (Lemma 8) does not classify near-maximal rectangles in the open energy range (audit).",
+   "remaining": "As recorded after R346: JR on the Fourier-peaked class; whether squares carry near-maximal rectangles of energy below 0.501 m^3 is open.",
+   "evidence": [
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    }
+   ]
+  },
+  {
+   "id": "r347-exact-hole-extension",
+   "route": "EH: a bounded Fourier extension with an exact spectral hole for the cross-block from squares to nonsquares (target chosen by GPT Astra 6.3 in R347); a direct sufficient criterion for (G) through the theta_- Fourier LP",
+   "effect": "unchanged",
+   "before": "EH at fixed width and the lemma (35) open. The R347 audit named the question of R348: a polynomial lower bound for lambda_min(A_t) at t = p^(-1/5) (PG-A), the weakest statement showing arithmetic above sqrt p modes.",
+   "after": "EH and (35) open; PG-A is neither proved nor refuted, and not even injectivity of the hole on D_- at t = p^(-1/5) is proved for general primes. Proved, field-general and for every hole on the genuine mask (so none of it prime-specific): tr(A_E - I)^2 = e^2/n + O(e/r) (Theorem 1), det A_E <= exp(-V_E/4) (Theorem 2), at most O(p^(3/5)) eigenvalues below 1/2, and a barrier for absolute determinant extraction (Corollary 3) that closes no live route (audit: the R347 construction asks for the inverse action, not for the determinant). Proved under the hypothesis p = 4l + 1 with l prime (which forces p = 5 mod 8): injectivity for every hole with e up to about p/8 (Theorem 5 with the audit's range, also Loukaki's Theorem A), with a norm-type rate only and no bounded price. PG-A would give only a polynomial extension price, 1 + sqrt(e p^K), not (35). Finite evidence: at p <= 10009 the actual hole is well conditioned (lambda_min 0.29 to 0.41) and indistinguishable from a random hole in second moment, determinant and least eigenvalue.",
+   "remaining": "As after R347: EH at fixed width, and before it (35); below (35), PG-A, or even injectivity at t = p^(-1/5) for general primes. The relative cofactor estimate (77) is PG-A up to a factor e, not a new input. A proof must exclude a single approximate kernel direction at about p^(4/5) modes (the exact direction 1_Z at squares) and separate S from the quartic block; at the moving density p^(-1/5) placement of the hole is not proved necessary (R347 Theorem 9 covers fixed density only). No technique on record addresses this.",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    },
+    {
+     "path": "research/paley-348-coordinator-replay-audit-checks.py",
+     "sha256": "c6475d9084a8c347456daca11bba36c7c2be81424e8302cb63e90bf90004c07b"
+    },
+    {
+     "path": "research/paley-348-coordinator-replay.py",
+     "sha256": "61dae7326c5ee57fd57d3e1ad426f32a1e573761deca72af936c5f515c210c8e"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R348 is closed with no removed or weakened assessment: U(c), S1 at the core size with the structured half of C24, JR and EH are unchanged. The run of rounds without progress is two (347 to 348); a third such round makes the mission export refuse until the user decides. The round was a proof attempt, prove or stop, chosen by the user ('Attack the polynomial-rate gap.', English rendering, session b04f8911): neither PG-A nor PG-T is proved or refuted, so the rule gives stop. Round 349 of the user's grant (rounds 348 and 349 for the appointed brain, through rotation) was to be used only after a proof of PG-A or a usable new input; the audit (one GPT Astra 6.3 API call at the user's word, the worker's own model) and the closing session find none: (77) is PG-A up to a factor e; (78) and (79) are out of reach of the recorded bounds and would pay a vanishing rate only; Theorem 5 is qualitative under a factorization hypothesis; the square-order analysis describes the square obstruction. The auditor's route judgment, shared by the closing session: no route on record can make progress toward (G) with the inputs on record. So no call is proposed and round 349 stays unused; the user chooses. Options put to the user by generation 12: (1) pause: keep round 349 unused, record the R348 results (the square-order strictness theorem and the explicit rates) for the website, and wait for a new idea or input; (2) spend round 349 as one Codex 6.3 Astra session with repository access (it can run code) on a single sharply posed sub-question at density scale that R348 left untouched, the first candidate being qualitative injectivity of the Jacobi hole on D_- at t = p^(-1/5) for all large primes (the weakest prime-specific statement at p^(4/5) modes; false at squares; Theorem 5 proves it only for p = 4l + 1 with l prime), as prove or stop; if it removes or weakens nothing the run of rounds without progress reaches three and the gate asks for the user's decision; (3) an independent Claude Opus line-by-line check of Lemma 8 to Theorem 11 (the square-order strictness theorem), since their only audit is by the worker's own model; this is a review of a result for the website, not a step toward (G); it is a new audit session, so under the hold it needs the user's word, and whether it is counted as round 349 is the user's choice. The coordinator's recommendation is (1), together with (3) if the user wants the square-order theorem published. This record does not dispatch.",
+ "next_calls": [],
+ "shared_candidates": []
+}
