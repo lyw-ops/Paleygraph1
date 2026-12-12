@@ -1,0 +1,30 @@
+{
+  "status": "hold",
+  "scope": "New research and audit assignments. Receiving, recording and closing out in-flight calls is not blocked.",
+  "user_words": "Pause once this round has finished.",
+  "user_words_note": "English rendering. The user wrote in Chinese; the original words are in the source session.",
+  "said_at": "2026-12-05T13:57+08:00",
+  "source": "Codex goal session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5, read from its rollout",
+  "recorded_by": "Claude Fable 5.2 review session, 2026-12-05 17:28 CST, after the user approved making the pause a tool-checked switch",
+  "in_flight_when_recorded": "R310 audit-prime-jacobi-exterior-interface, started 17:19 CST by coordinator generation 51 before this file existed. The user has not lifted the pause; whether R310 runs to completion is the user's call.",
+  "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
+  "authorization": {
+    "rounds": [
+      347
+    ],
+    "dispatcher": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328 (appointed brain, generation 10)",
+    "dispatcher_tool": "claude",
+    "dispatcher_session_id": "f6dd980d-c738-48a9-860e-9823aa2d1328",
+    "through_rotation": false,
+    "user_words": "Stop JR; authorize 347 and let GPT re-choose the route.",
+    "user_words_note": "English rendering of the user's Chinese answer to the three options generation 10 put after the R346 closeout (stop JR with a new route selection by GPT Astra 6.3; one round on the square-stability question; pause). The answer was given in the source session and relayed to generation 10 (session f6dd980d), which read the user's own message in that session's transcript before recording it. The user did not say that the grant follows a rotation.",
+    "said_at": "2026-12-12T15:11+08:00",
+    "source": "Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6 (desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), Paley checkout",
+    "recorded_by": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328, through scripts/brain_control.py, 2026-12-12T15:13:09+08:00",
+    "scope": "Research and audit assignments of rounds 347 to 347, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "previous_authorization": {
+      "path": "coordination/drafts/user-hold-superseded-20261212T151309.json",
+      "sha256": "1cff736062d71550e2b8f722e464b800a4278c73918f3db16d6d0e46dad32a05"
+    }
+  }
+}

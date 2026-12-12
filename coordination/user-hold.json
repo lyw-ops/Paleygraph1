@@ -10,21 +10,22 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      347
+      348,
+      349
     ],
-    "dispatcher": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328 (appointed brain, generation 10)",
+    "dispatcher": "claude session b04f8911-e4a7-4dcb-8871-3556c3536cac (appointed brain, generation 11)",
     "dispatcher_tool": "claude",
-    "dispatcher_session_id": "f6dd980d-c738-48a9-860e-9823aa2d1328",
-    "through_rotation": false,
-    "user_words": "Stop JR; authorize 347 and let GPT re-choose the route.",
-    "user_words_note": "English rendering of the user's Chinese answer to the three options generation 10 put after the R346 closeout (stop JR with a new route selection by GPT Astra 6.3; one round on the square-stability question; pause). The answer was given in the source session and relayed to generation 10 (session f6dd980d), which read the user's own message in that session's transcript before recording it. The user did not say that the grant follows a rotation.",
-    "said_at": "2026-12-12T15:11+08:00",
-    "source": "Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6 (desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), Paley checkout",
-    "recorded_by": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328, through scripts/brain_control.py, 2026-12-12T15:13:09+08:00",
-    "scope": "Research and audit assignments of rounds 347 to 347, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "dispatcher_session_id": "b04f8911-e4a7-4dcb-8871-3556c3536cac",
+    "through_rotation": true,
+    "user_words": "Then attack the hard problem. Authorize two rounds, 348 and 349.",
+    "user_words_note": "English rendering. After choosing that generation 11 closes R347 the user wrote, in Chinese, 'then attack the hard problem'. Asked which rounds to authorize (348 only; 348 and 349; decide after the audit), the user chose the second option on a question card, whose text was: authorize 348 and 349, following a rotation; if 348 proves the open lemma (35) of R347 or obtains a usable new input, 349 goes on to the fixed-width statement EH; if 348 makes no progress, 349 is not used before reporting to the user. The target is chosen by the coordinator from the route judgment of the R347 audit, by default the open lemma (35); if the audit finds that EH meets the same wall, the coordinator reports the audit and alternative targets to the user before dispatching. The original words and the card are in the source session.",
+    "said_at": "2026-12-12T15:32+08:00",
+    "source": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), Paley checkout, appointed brain generation 11",
+    "recorded_by": "claude session b04f8911-e4a7-4dcb-8871-3556c3536cac, through scripts/brain_control.py, 2026-12-12T15:32:29+08:00",
+    "scope": "Research and audit assignments of rounds 348 to 349, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/user-hold-superseded-20261212T151309.json",
-      "sha256": "1cff736062d71550e2b8f722e464b800a4278c73918f3db16d6d0e46dad32a05"
+      "path": "coordination/drafts/user-hold-superseded-20261212T153229.json",
+      "sha256": "d09f172cfddabf23f9a09c9f99a97fa91acd67477160882ab01cb7b1c1e99c17"
     }
   }
 }

@@ -179,5 +179,16 @@
    "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 11, which holds the appointment and no round grant."
   }
  },
- "closeout_decision": "English rendering: asked who receives, audits and closes R347, the user answered 'Open generation 11' (2026-12-12 about 15:18 CST, Claude Code session f6dd980d-c738-48a9-860e-9823aa2d1328, desktop local_067be7f4-43c7-4d9d-8250-910e6fbc2a37). The original words are in that session. Generation 10 started and registered the successor; generation 11 claimed the appointment at 15:19:00 CST and receives, audits and closes the round."
+ "closeout_decision": "English rendering: asked who receives, audits and closes R347, the user answered 'Open generation 11' (2026-12-12 about 15:18 CST, Claude Code session f6dd980d-c738-48a9-860e-9823aa2d1328, desktop local_067be7f4-43c7-4d9d-8250-910e6fbc2a37). The original words are in that session. Generation 10 started and registered the successor; generation 11 claimed the appointment at 15:19:00 CST and receives, audits and closes the round. At about 15:29 CST, told that generation 11 had passed its 50 percent context line and asked whether it or a generation 12 closes the round, the user answered 'Generation 11 finishes it.' (English rendering, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; the original words are in that session).",
+ "authorization_update": {
+  "note": "While R347 was being audited the user wrote 'Then attack the hard problem.' and, asked which rounds, authorized rounds 348 and 349 through rotation for generation 11 (English rendering, 2026-12-12T15:32+08:00, session b04f8911; recorded with brain_control.py authorize). The grant of round 347, bound to generation 10, is used by this round's call and is superseded in the hold file; the hold bytes bound under dispatch_authorization above are kept at the path below.",
+  "hold_at_dispatch": {
+   "path": "coordination/drafts/user-hold-superseded-20261212T153229.json",
+   "sha256": "d09f172cfddabf23f9a09c9f99a97fa91acd67477160882ab01cb7b1c1e99c17"
+  },
+  "hold_now": {
+   "path": "coordination/user-hold.json",
+   "sha256": "3fd8b7c588d3b685bbbe852a11a792d81dc216968654c1b0a72c747863bee508"
+  }
+ }
 }
