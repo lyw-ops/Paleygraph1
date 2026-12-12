@@ -6,32 +6,34 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **348** — [round-348-acceptance.json](round-348-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), EH at fixed width and the lemma (35) of R347, JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R348 was a proof attempt, prove or stop, on a polynomial-rate, prime-specific uncertainty bound: PG-A (lambda_min(A_t) >= p^(-K) at t = p^(-1/5) for the Gram matrix of R347 Lemma 6) and PG-T (1 - lambda_max(T_{D_+}) >= p^(-K)). Neither is proved or refuted. The round put on record partial results that are field-general or hold at squares, an exponentially small explicit rate for the compression gap, and a structural analysis of the square case; none is a prime-specific input at density scale and no recorded obligation is smaller.`.
-- Acceptance timestamp in the record: `2026-12-12T09:30:24.000910+00:00`.
+- Round: **349** — [round-349-acceptance.json](round-349-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), EH at fixed width, the lemma (35) of R347, PG-A and PG-T of R348, JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R349 was a proof attempt, prove or stop, on INJ: injectivity of the Jacobi hole E_t on D_- at t = p^(-1/5) for all large primes (a necessary condition for PG-A and (35), false at squares). INJ is proved on a class of primes of relative lower density at least 0.549 and is open on the complement; the proof is qualitative and changes no recorded obligation.`.
+- Acceptance timestamp in the record: `2026-12-12T10:40:22.350999+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
 
 ### Route notes named in this record
 
-- [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
+- [claude-independent-audit-jacobi-injectivity-349.md](claude-independent-audit-jacobi-injectivity-349.md)
+- [claude-independent-audit-jr-low-energy-346.md](claude-independent-audit-jr-low-energy-346.md)
 - [claude-independent-audit-route-selection-347.md](claude-independent-audit-route-selection-347.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
 - [claude-scale-barrier-343.md](claude-scale-barrier-343.md)
+- [codex-jacobi-injectivity-349.md](codex-jacobi-injectivity-349.md)
 - [fourier.md](fourier.md)
-- [gpt-hoffman-strictness-200.md](gpt-hoffman-strictness-200.md)
 - [gpt-independent-audit-polynomial-gap-348.md](gpt-independent-audit-polynomial-gap-348.md)
+- [gpt-jr-low-energy-346.md](gpt-jr-low-energy-346.md)
 - [gpt-polynomial-gap-348.md](gpt-polynomial-gap-348.md)
 - [gpt-route-selection-347.md](gpt-route-selection-347.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record the four assessed routes as unchanged: U(c) (r342-uc-small-support), S1 at the core size with the structured half of C24 (r345-s1-core-size), JR (r345-jacobi-rectangles) and EH (r347-exact-hole-extension). No recorded remaining obligation is smaller; Corollary 3 is not a new obstruction for EH because no live route used the barred extraction. No removed or weakened assessment: rounds without progress become 2 of 3 (347 to 348).
-2. Stop rule of the round (prove or stop): stop. Round 349 of the user's grant is not used: R348 produced no proof of PG-A and, by the audit and the coordinator's reading, no usable new input. The coordinator reports to the user, who decides.
-3. Results worth keeping in the mathematical record with their scopes: the second-moment asymptotic (Theorem 1), the scoped determinant-extraction barrier, the explicit compression rates (33) and (37), Theorem 5 with the audit's range, and, as the most substantial new mathematics, the square-order packet analysis (Lemmas 8-9, Theorems 10-12): strictness of the compression to D_+ at every sufficiently large square order and r Delta_q <= 3/4 + o(1).
-4. Route judgment of the audit, shared by the closing session: no route on record can make progress toward (G) with the inputs on record; the missing input is quantitative control of a prescribed arithmetic sampling problem beyond square-root scale that detects a single approximate kernel direction (compatible with the exact square counterexample), or comparably strong prime-specific cancellation for the genuine signed sources. Caveat on the review: the auditor is the worker's own model and had no repository access; the closing session followed the main proofs by hand and replayed the numerics, but Lemma 8 was checked line by line by the auditor only.
+1. Record the four assessed routes as unchanged: EH (r347-exact-hole-extension, with an updated after text recording INJ on the class of Theorem 3, the density bound, the finite certificates and the open complement), U(c) (r342-uc-small-support), S1 at the core size with the structured half of C24 (r345-s1-core-size) and JR (r345-jacobi-rectangles). No removed or weakened assessment: rounds without progress become 3 of 3 (347 to 349), so the mission export and the dispatch snapshot refuse until the user records a stall decision.
+2. Stop rule of the round (prove or stop): stop. The grant of round 349 is used; the hold stands.
+3. Results worth keeping in the mathematical record with their scopes: Lemma 1 (a rectangular Chebotarev-type rank criterion for composite cyclic orders with one prime factor, not found in the literature), Theorem 3 and Theorem 4 (with the caveat that the density constant is specialist-unreviewed).
+4. Route judgment of the audit, shared by the closing session: no route on record on which one further round with the inputs on record can remove or weaken an obligation toward (G); the decision goes to the user.
 
 ## Acceptance record archive
 
@@ -39,6 +41,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 349 | [round-349-acceptance.json](round-349-acceptance.json) |
 | 348 | [round-348-acceptance.json](round-348-acceptance.json) |
 | 347 | [round-347-acceptance.json](round-347-acceptance.json) |
 | 346 | [round-346-acceptance.json](round-346-acceptance.json) |

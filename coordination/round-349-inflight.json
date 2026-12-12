@@ -10,7 +10,7 @@
   "sha256": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2"
  },
  "user_decision": "English rendering: the user asked this session to look at the progress and continue the attack. Shown the R348 state and the question whether this session takes over as generation 13 and spends round 349 on injectivity of the Jacobi hole (one Codex 6.3 Astra session, prove or stop), the user answered 'Take over and attack injectivity.' (2026-12-12T17:49+08:00, Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017; the original Chinese words are in that session). Recorded with brain_control.py appoint and authorize --rounds 349 (not through rotation), and as a named correction of coordination/round-348.json. Worker on the user's Codex with gpt-6.3-astra at the user's earlier word (session b04f8911, 2026-12-12 about 16:51 CST).",
- "dispatch_status": "received; the call returned (gpt-6.3-astra, exit code 0) and was bound by generation 13; independent Opus audit running",
+ "dispatch_status": "closed; the call returned (gpt-6.3-astra, exit code 0) and was audited by one Claude Opus subagent; dispatched, received, audited and closed by generation 13",
  "quota_check": "get_usage at about 17:55 CST on 2026-12-12: Claude five-hour 2 percent, weekly all models 77 percent (gate 80), weekly Fable 100 percent; Codex weekly 7.0 percent (MacOps sample 09:40 UTC; gate 90). The worker runs on Codex.",
  "coordinator": {
   "path": "coordination/round-348.json",
@@ -69,7 +69,7 @@
    "session_id": "Claude subagent of Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (appointed brain generation 13)",
    "session_id_kind": "Agent tool subagent",
    "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access)",
-   "status": "running",
+   "status": "completed",
    "requested_utc_epoch": 1797070086.482796,
    "started_utc_epoch": 1797070086.482796,
    "brief": {
@@ -78,7 +78,14 @@
    },
    "report": "research/claude-independent-audit-jacobi-injectivity-349.md",
    "quota_check": "get_usage at about 18:07 CST on 2026-12-12: five-hour 2 percent, weekly all models 77 percent (gate 80), weekly Fable 100 percent.",
-   "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 13, which holds the appointment and the round 349 grant."
+   "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 13, which holds the appointment and the round 349 grant.",
+   "ended_utc_epoch": 1797071932,
+   "ended_note": "Last write time of the audit report (2026-12-12T18:38:52+08:00). The auditor returned its final message to generation 13, which read the report itself.",
+   "report_sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4",
+   "scripts": {
+    "research/paley-349-audit-checks.py": "8a7d49f2cd310ab197c00c9c65cc6ba25143a9f51d778188072d85006693379e"
+   },
+   "verdict": "Every claim of the report is correct; no correction of substance. Lemma 1 (rectangular lifting by divided differences and reduction at a prime over L) re-derived and tested exactly over finite fields on 2474 rectangles satisfying (1), all of full rank; (1) cannot be relaxed by one in general; not found in the literature, the method is that of Frenkel and Loukaki. Lemma 2 with 13/50, 57/50 and Theorem 3 (C > 41/6) correct with uniform error terms. Theorem 4 correct as far as checked; (25 - sqrt 17)/38 = 0.5494 would exceed the best lower density found in the literature for P^+(p - 1) > sqrt p (Goldfeld 1969: 1/2; Yang, arXiv:2609.24347, 2026 preprint: above 0.5436); specialist-unreviewed and not needed by the record. Sections 3.4, 3.5, 7 and the controls correct; p = 13 is the dimension exception e = 4 > d = 3. New finite evidence: exact F_p-rank certificates of INJ at every prime p = 1 mod 4 with 17 <= p <= 20000, smooth n included (E_t selected in binary64 with margin at least 2e-6, not interval-certified). Effect: unchanged for EH (updated after text), U(c), S1 and JR: INJ is necessary for PG-A and (35) but not a reduction, and it is qualitative (only rate about exp(-c p^(9/5) log p)). Route judgment: no route on record on which one further round with the inputs on record can remove or weaken an obligation toward (G)."
   }
  }
 }

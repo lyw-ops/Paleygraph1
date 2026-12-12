@@ -1,0 +1,74 @@
+{
+  "round": 349,
+  "previous": "research/round-348-acceptance.json",
+  "previous_sha256": "53b77b3f95a27173458900d1cbb95c6d8580f7e2e18a6790a576de168d6fa709",
+  "accepted_at_utc": "2026-12-12T10:40:22.350999+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Claude Opus 5.5, the appointed brain, generation 13, appointed by the user in that session ('Take over and attack injectivity.', English rendering, 2026-12-12T17:49+08:00), which also authorized round 349 for it. Generation 13 made the named correction of the R348 coordinator record, exported the mission, captured the dispatch snapshot, launched the Codex worker, bound the report, read it in full, sent the audit (one Claude Opus subagent), read the audit in full and closed the round. This is an agent acceptance after one independent agent audit; it is not human acceptance and not a mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), EH at fixed width, the lemma (35) of R347, PG-A and PG-T of R348, JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R349 was a proof attempt, prove or stop, on INJ: injectivity of the Jacobi hole E_t on D_- at t = p^(-1/5) for all large primes (a necessary condition for PG-A and (35), false at squares). INJ is proved on a class of primes of relative lower density at least 0.549 and is open on the complement; the proof is qualitative and changes no recorded obligation.",
+  "proof_scope": [
+    "Notation as in R348: p = 1 mod 4 prime, n = (p - 1)/2, r = sqrt p, d = n/2, log coordinates on the cyclic group Q, s(x) = chi(1 - x), D_- the points of Q with s = -1, k(j) = r^(-1) sum over Q of s(x) j(x), E_t = {0} union {j != 0 : k(j)^2 >= 1 - t^2}, e = |E_t| = (1/pi + o(1)) p^(4/5) at t = p^(-1/5), A_E = (1/d) F_{E, D_-} F_{E, D_-}^*. INJ: for all large p, lambda_min(A_t) > 0 at t = p^(-1/5). Every statement below is an agent proof (Codex, gpt-6.3-astra, with repository access) checked line by line by one independent Claude Opus audit with exact finite-field tests.",
+    "Lemma 1 (rectangular lifting; arbitrary row set E and sample set D in a cyclic group of order n = mL, L prime, L not dividing m): if every residue class a mod m contains at most as many elements of E as every residue class u mod m contains elements of D (max_a h_a <= min_u d_u), then F_{E, D} has full row rank over C. Proof: CRT coordinates; within each class replace rows by divided differences at the nodes omega^b (integral: complete homogeneous polynomials); reduce at a prime over L, where they become xi^(au) binom(v, i); a polynomial of degree below H <= L in the binomial basis vanishing at d_u >= H distinct residues is zero; the order-m Vandermonde in xi is invertible since L does not divide m; a nonzero maximal minor lifts. Audit: correct; exact tests over F_P on 2474 random rectangles satisfying the hypothesis, all of full rank; the inequality cannot be relaxed by one in general; not found in the literature (method of Frenkel and of Loukaki, Bull. LMS 2025, Theorems A and B).",
+    "Lemma 2 (field-general inputs, every divisor m of n, L = n/m): every class mod m contains at least (L - r - 1)/2 points of D_- (Lemma Q of R343: |s-hat(j)| <= r, s-hat(0) = -1), and at most (13/50 + o(1)) L + (57/50 + o(1)) r characters of E_t (the fixed-degree Chebyshev bound (3) from R346 Lemma 3 for l = 2, 4, 6 averaged over the annihilator, the identity term o(n) by Xi's equidistribution, arXiv:1809.04286, Theorem 1.1, and the nonnegative majorant B with w = (2, 3, 3, 2)/10). Uniform error terms. Audit: correct.",
+    "Theorem 3: for every fixed C > 41/6 and every sufficiently large prime p = 1 mod 4 with P^+((p - 1)/2) >= C sqrt p, INJ holds (then L^2 > n, L divides n exactly once, and Lemma 2 gives min d_u - max h_a >= (12/50) L - (82/50) r - o(L) > 0, so Lemma 1 applies). For an arbitrary hole of the same size the argument needs L >= (2/pi + eps) p^(4/5). The class is empty at every square order (n = (r - 1)(r + 1)/2 has no prime factor above r), so the method separates primes from squares through the factorization of n only. Qualitative: the only rate is the norm bound (5), lambda_min(A_E) >= exp(-1) d^(-e phi(n)/2) L^(2 J phi(n)/(2(L - 1))), about exp(-c p^(9/5) log p). Audit: correct.",
+    "Theorem 4: for every fixed C > 41/6 the class of Theorem 3 has relative lower density at least (25 - sqrt 17)/38 = 0.5494 among primes p = 1 mod 4, by Bombieri-Vinogradov, Brun-Titchmarsh and a second-moment refinement of the one-half argument (Cauchy-Schwarz on the log-weighted count of small prime factors). Audit: correct as far as checked; the constant would exceed the best lower density for P^+(p - 1) > p^(1/2) found in the literature (Goldfeld 1969: 1/2; Yang, arXiv:2609.24347, a 2026 preprint: above 0.5436); an agent proof of a number-theory statement no specialist has reviewed; nothing in the record depends on it.",
+    "Further statements (audited, correct): complete fibres and the count B_m = n/(m 2^m) + O(r + 1) (Lidl and Niederreiter, Theorem 5.41), a density-zero subclass of Theorem 3; the Murty-Whang square-minor test (LAA 2012, Proposition 2, Corollary 3) cannot certify E_t or any e-subset of D_- when n has an odd prime factor; p = 13 is the dimension exception e = 4 > d = 3, not a counterexample to INJ as quantified; Section 7: a sufficient finite-characteristic criterion (6) by reduction at a prime over p and the parametrization of D_- by the odd-order group of (p + 1)/2-th roots of unity in F_(p^2) (unproved premise), and a proof that the triangular shortcut through a short progression containing a dilate of E_t is impossible for large p.",
+    "Controls (audited): at prime squares every step fails for the stated reason (the order-L subgroup lies in F_r^x and misses D_-, or a whole frequency class lies in the annihilator of F_r^x inside the hole); with the quartic block or a square dilate as sample set the sample estimate of Lemma 2 fails and a pair j, j + n/2 in the hole gives lambda_min = 0; for an arbitrary hole of this size only the size-only version survives."
+  ],
+  "finite_evidence_scope": [
+    "Worker scan (research/paley-349-worker-scan.py, .venv/bin/python, binary64): all 1125 primes p = 1 mod 4 with 5 <= p <= 20000: lambda_min(A_t) at t = p^(-1/5) is 0 only at p = 13 (dimension exception), next smallest 0.0397 at p = 113, median 0.394, medians rising from 0.24 (p <= 1000) to 0.43 (15000 to 20000) in the smooth, middle and large-factor bins alike; the integer test of Lemma 1 at the largest prime factor passes at 843 primes; reproduced by the audit (9.1 s).",
+    "Audit (research/paley-349-audit-checks.py): exact F_p-rank certificates of INJ at every prime p = 1 mod 4 with 17 <= p <= 20000, smooth n included (E_t selected in binary64 with threshold margin at least 2e-6, not interval-certified); Lemma 1 exact tests over F_P; class counts at p = 15017, 15077, 19697; at q = 7^2 to 43^2 lambda_min(A_t) = 0 and the test fails; the share of primes p = 1 mod 4 up to 10^7 with P^+(n) >= 7 sqrt p is 0.366 (slow convergence); the longest run missing a dilate of E_t at p = 113, 1009, 4001, 10009 is 19, 38, 85, 195. Finite evidence only."
+  ],
+  "failed_paths_and_open_bounds": [
+    "INJ is open for primes with P^+((p - 1)/2) < C sqrt p (conjectured density about 1 - log 2 = 0.31 at C = 1): with two or more medium prime factors the estimates of Lemma 2 overlap; a composite block has no single residue characteristic; the recursive argument fails (for example a zero 2 x 2 minor of the order-4 Fourier matrix on even indices). The finite-characteristic criterion (6) is a candidate with no mechanism linking the archimedean hole to the F_p-rank (audit).",
+    "No quantitative content toward PG-A: Lemma 1 is a reduction modulo a prime and gives no archimedean lower bound beyond the norm bound (5); PG-A needs the relative minor estimate (77) of R348, which no step touches.",
+    "Even a full proof of INJ for all large primes would change no recorded obligation: EH at fixed width, (35) and PG-A remain as they were."
+  ],
+  "main_ranked_closeout": [
+    "Record the four assessed routes as unchanged: EH (r347-exact-hole-extension, with an updated after text recording INJ on the class of Theorem 3, the density bound, the finite certificates and the open complement), U(c) (r342-uc-small-support), S1 at the core size with the structured half of C24 (r345-s1-core-size) and JR (r345-jacobi-rectangles). No removed or weakened assessment: rounds without progress become 3 of 3 (347 to 349), so the mission export and the dispatch snapshot refuse until the user records a stall decision.",
+    "Stop rule of the round (prove or stop): stop. The grant of round 349 is used; the hold stands.",
+    "Results worth keeping in the mathematical record with their scopes: Lemma 1 (a rectangular Chebotarev-type rank criterion for composite cyclic orders with one prime factor, not found in the literature), Theorem 3 and Theorem 4 (with the caveat that the density constant is specialist-unreviewed).",
+    "Route judgment of the audit, shared by the closing session: no route on record on which one further round with the inputs on record can remove or weaken an obligation toward (G); the decision goes to the user."
+  ],
+  "independent_review": {
+    "reports": [
+      "research/claude-independent-audit-jacobi-injectivity-349.md"
+    ],
+    "session": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access) sent by Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (generation 13). See coordination/round-349-inflight.json audits.",
+    "verdict": "All claims correct; no correction of substance beyond calling the results qualitative. Theorem 4 correct as far as checked and specialist-unreviewed. New exact F_p-rank certificates of INJ for 17 <= p <= 20000. All four assessed routes unchanged; no route judged able to make progress toward (G) with the inputs on record; the decision goes to the user."
+  },
+  "proof_and_code_sha256": {
+    "research/codex-jacobi-injectivity-349.md": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280",
+    "research/claude-independent-audit-jacobi-injectivity-349.md": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4",
+    "research/gpt-polynomial-gap-348.md": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017",
+    "research/gpt-independent-audit-polynomial-gap-348.md": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155",
+    "research/gpt-route-selection-347.md": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+    "research/claude-independent-audit-route-selection-347.md": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca",
+    "research/gpt-jr-low-energy-346.md": "eb491d6456c8768f7c5a3f2fcdd6efee2030c2b8ee223d39d1ba37b5f91063ae",
+    "research/claude-independent-audit-jr-low-energy-346.md": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-348.json": "47cf01448be94ede627b345a6cedb3101989a6ed159284a37e6c87aac444d8dc",
+    "coordination/drafts/round-348-coordinator-hold-version.json": "ba263cb0112dc75aed2cf0022ec251d631c8154f3c44d21483d607efcbf9e9d8",
+    "coordination/round-349-inflight.json": "82090d45b8c4695cd16bd919fc2209d38921b07f103694dd7e526b57bbad7f39",
+    "coordination/shared-obligations/round-349-before.json": "788241b877f67971d00094b6bf0fa8a0de64f3d9ac13baad9a4e49893044d45b",
+    "coordination/shared-obligations/round-349-after.json": "743c7792d8ae00e10a1a3179a33569b5d1fed32bf506428f654b72df3bfd95aa",
+    "coordination/drafts/round-349-dependency-assessment.json": "2fe3d5393220f3d56a8621333c76a24e6b1ddb9f315ccce79a5c41ece6793c3f",
+    "coordination/drafts/round-349-codex-final-message.md": "38bf0cfb453c6d7ee3295ac1a270747b40511d409b1e849e0107667dbf05bdf1",
+    "coordination/brain/appointment.json": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2",
+    "coordination/user-hold.json": "c3fd2ec6d8cb913e21061b4565fd9e14a5c9b465058eba300dbc4bf21dad490f",
+    "coordination/drafts/user-hold-superseded-20261212T175010.json": "71dc95955ad7223f34564292f59d44c47adb23a513175ac4dd262c4c2b2623d6",
+    "coordination/missions/round-349/codex-jacobi-injectivity-349.brief.md": "483bf476b9ae3adad59fb96be8e377cb133bb8f312f53a1816f5a9d67ba86eb4",
+    "coordination/missions/round-349/codex-jacobi-injectivity-349.md": "ec66a21ddc8aa55719f8e6e2582106497a2b6d20960f472f0ad68d2eeae870bb",
+    "coordination/missions/round-349/audit-349.brief.md": "b7b2a07ddf87a1db64d94d87b80d25f1e1a8b175728085e2e541804166337fe2"
+  },
+  "finite_replay_sha256": {
+    "research/paley-349-worker-scan.py": "e44b8c7452c1bd616b488286416b0ffc54ef3bab02e96c210afecf755481113f",
+    "research/paley-349-audit-checks.py": "8a7d49f2cd310ab197c00c9c65cc6ba25143a9f51d778188072d85006693379e"
+  }
+}
