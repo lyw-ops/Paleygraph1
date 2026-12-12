@@ -3,10 +3,26 @@ title: Progress and evidence
 description: A dated snapshot of the reviewed reductions, obstructions, and reproducible finite evidence.
 ---
 
-{span .paley-status}`Selected results · 12 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the fixed gain over the Hoffman coefficient and the ordinary theta conjecture remain open.
+{span .paley-status}`Selected results · 12 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the [fixed gain (G)](./campaign.md#why-this-target) over the Hoffman coefficient and [Conjecture 26](./problem-26.md#the-conjecture) remain open.
 
 (recent-results)=
 ## Most recent work
+
+R347–R349 removed or weakened no recorded proof obligation. The user paused the campaigns on the recorded routes. The task for R350 is to design a new framework and test its first step. {span .paley-sources}`[Campaign decisions](./campaign.md#decisions) · [R349 coordinator record](https://github.com/lyw-ops/Paleygraph1/blob/4fdddac460f15e0d0cceece0d7384cc2c644481e/coordination/round-349.json)`
+
+(r349-sampling)=
+### R349 {span .paley-status}`Scoped independent agent review`
+
+A [rectangular rank criterion](./side-results.md#side-fourier-rank) gives injectivity on the Jacobi hole at width $p^{-1/5}$ for every fixed $C>41/6$ and all sufficiently large primes $p\equiv1\pmod4$ for which $(p-1)/2$ has a prime factor at least $C\sqrt p$. The result is qualitative. The argument for relative lower density at least $(25-\sqrt{17})/38$ awaits specialist review. The question for all large primes remains open.
+
+{span .paley-sources}`[Statement and finite evidence](./side-results.md#side-jacobi-injectivity) · [Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/round-349-acceptance.json) · [Checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/coordination/checkpoints/round-349.md)`
+
+(r348-compression)=
+### R348 {span .paley-status}`Same-model agent audit`
+
+At every sufficiently large square order the top eigenvalue on $D_+$ is strictly below one, though it tends to one. At nonsquare orders the explicit lower bound for the gap decays faster than any inverse power. A second-moment estimate explains why the absolute Gram determinant alone gives too little information about the least eigenvalue. The worker and auditor both used GPT Astra 6.3. The square-order argument still awaits an independent line-by-line check.
+
+{span .paley-sources}`[Compression bounds](./side-results.md#side-jacobi) · [Determinant bound](./side-results.md#side-gram) · [Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/round-348-acceptance.json) · [Checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/coordination/checkpoints/round-348.md)`
 
 ### R343–R344 {span .paley-status}`Method limitation`
 

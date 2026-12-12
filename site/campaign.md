@@ -28,7 +28,7 @@ The statement is open. Every result below that uses it is a conditional criterio
 (why-this-target)=
 ## Why this target
 
-The campaign sits inside the [static Fourier LP route](./routes.md#static-fourier-lp). That route aims first at a fixed gain over the Hoffman coefficient, $\limsup_p\vartheta_+(p)/\sqrt p<1$. The best recorded asymptotic coefficient is $1$, and Conjecture 26 predicts $1/\sqrt2$. A fixed gain would be a milestone short of the conjecture.
+The campaign sits inside the [static Fourier LP route](./routes.md#static-fourier-lp). Its first milestone (G) is a fixed gain over the Hoffman coefficient, $\limsup_p\vartheta_+(p)/\sqrt p<1$. The best recorded asymptotic coefficient is $1$, and Conjecture 26 predicts $1/\sqrt2$. A fixed gain would be a milestone short of the conjecture.
 
 - **R322** reduces the fixed gain to an *unrestricted dispersion estimate* on conjugation-invariant probability laws over the nonzero characters. It proves the estimate for a structured class, mixtures of coset packets with few exceptional characters. The square-order subfield attains equality, so the estimate fails exactly on squares, as it must.
 - **R323** solves the unrestricted problem numerically on 14 ordinary primes up to $32009$. The minimum shows no visible decay and is exactly zero on ordinary squares. The minimizing laws are diffuse, so a proof needs a structured half and a diffuse half.
@@ -62,6 +62,10 @@ The eigenvalue bound $199/200$ holds for [arbitrary complex weights](./near-cliq
 
 A second difficulty arises in trying to reach that scale by sampling pairs. A square dilate of the fourth powers, with one point removed, has the same size as $D_+$. For a dilating square that is not a fourth power, this set passes a one-sided test counting ratios outside it, yet it admits spread signed vectors with Rayleigh quotient tending to one. This example limits the test. It does not share the defining relation $D_+=Q\cap(1-Q)$.
 
+The distinction between *strict* and *uniform* is visible on square orders. At $q=r^2$ the [gap on the full common neighbourhood](./side-results.md#side-square-gap) is positive for all sufficiently large $r$, yet at most $(3/4+o(1))/r$ by R325 (E1) and R348. At primes the [explicit lower bound](./side-results.md#side-nonsquare-gap) tends to zero. U(c) asks for a lower bound independent of $p$.
+
+R349 asks whether samples on $D_-$ determine a function whose Fourier support lies in the [Jacobi hole](./side-results.md#side-jacobi) of width $p^{-1/5}$. The [answer on a class of primes](./side-results.md#side-jacobi-injectivity) gives uniqueness. The extension criterion of R347 for (G) requires a uniform bound on the cost of extension at a *fixed* positive width. That estimate remains open. {span .paley-sources}`[R347, Theorem 4](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-route-selection-347.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/claude-independent-audit-route-selection-347.md)`
+
 (campaign-method)=
 ## What a spectral bound would give
 
@@ -73,6 +77,7 @@ A proof of U(c) would establish the dispersion estimate for laws with effective 
 :::{div}
 :class: paley-milestones
 
+- **12 December · Campaigns paused.** R347–R349 removed or weakened no recorded obligation toward (G) or Conjecture 26. The user paused the campaigns on the recorded routes and assigned R350 the design of a new framework and a test of its first step. Both targets remain open. {span .paley-sources}`[Side results](./side-results.md#side-jacobi) · [Decision](https://github.com/lyw-ops/Paleygraph1/blob/4fdddac460f15e0d0cceece0d7384cc2c644481e/coordination/round-349.json)`
 - **12 December · Spectral approach paused.** The small-support theorems stand independently. The method based on one-sided ratio counts stops at the example above.
 - **8 December · Campaign on U(c).** After R324 the dispersion route was paused at two open problems. The decision was to attack one of them directly, the $a=2$ spectral edge, as a fixed-target campaign of rounds R325 to R335.
 - **8 December · Dispersion route paused.** The R324 review and audit found the structured half at U(c) and the diffuse half without a plan. The audit named four reopening conditions, and a proof of the $a=2$ edge including the all-ones direction is one of them.

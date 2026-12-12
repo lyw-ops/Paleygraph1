@@ -6,7 +6,7 @@ description: Results, computations and tools the search produced along the way t
 :::{div}
 :class: paley-classic-intro
 
-Results the search produced along the way that stand on their own. Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=(p-1)/2$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent AI agent checked the argument. Human review is pending.
+Results the search produced along the way that stand on their own. Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=|Q|$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent AI agent checked the argument. Human review is pending.
 :::
 
 (side-theta)=
@@ -128,6 +128,132 @@ Results the search produced along the way that stand on their own. Throughout, $
 
 {span .classic-meta}`Audited · [Construction](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/gpt-review-cofinal-reflection-budgets-309.md)`
 :::
+
+(side-jacobi)=
+## The spectral gap and the Jacobi hole
+
+:::{admonition} Scope of review
+
+The coordinators accepted the following five results after separate agent audits. In R348 the only auditor used the worker's own model, GPT Astra 6.3. An independent line-by-line check of Lemma 8 through Theorem 11 is still pending. An independent Claude Opus agent audited R349. These are agent acceptances. Human certification is pending. All proof obligations remain unchanged for [the fixed gain (G)](./campaign.md#why-this-target) or [Conjecture 26](./problem-26.md#the-conjecture).
+
+{span .paley-sources}`[R348 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/round-348-acceptance.json) · [R349 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/round-349-acceptance.json) · [Progress](./progress.md#recent-results)`
+:::
+
+In this section $q\equiv1\pmod4$ is a prime power, $Q$ is the group of nonzero squares in $\mathbb F_q$ and $n=(q-1)/2$. Put $s(x)=\chi(1-x)$ and $D_\pm=\{x\in Q:s(x)=\pm1\}$. For $T_{xy}=\chi(x-y)/\sqrt q$ and $D_+\ne\varnothing$ write
+
+$$
+\Delta_q=1-\lambda_{\max}(T_{D_+}).
+$$
+
+How much can one learn about this gap by sampling on $D_-$? For a character $j$ of $Q$ write $k(j)=q^{-1/2}\sum_{x\in Q}s(x)j(x)$ for the normalized Jacobi sum. Including the constant character $0$ separately, we define the *Jacobi hole* by
+
+$$
+E_t=\{0\}\cup\{j\ne0:k(j)^2\ge1-t^2\}.
+$$
+
+On square orders a single point separates the two questions. A function in the span of $E_0$ can vanish on $D_-$ and still be nonzero at $1$. A function supported on $D_+$ must also vanish at $1$.
+
+(side-square-gap)=
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(Strictness at square orders).` For every sufficiently large $q=r^2$ with $r$ an odd prime power, $\lambda_{\max}(T_{D_+})<1$. For an absolute constant $C_1$,
+
+$$
+\frac{q^{-C_1r}}{r}\le\Delta_q\le\frac{3/4+o(1)}{r}.
+$$
+
+{span .classic-meta}`Same-model audit · [R348, Theorems 10–12](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-polynomial-gap-348.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-independent-audit-polynomial-gap-348.md) · [R325, (E1)](https://github.com/lyw-ops/Paleygraph1/blob/91328198d0256f567d7210e5e8de8f96762d47c8/research/claude-a2-spectral-edge-325.md)`
+:::
+
+The lower bound uses Stickelberger's valuation formula to study the characters $\psi$ of $\mathbb F_q^\times$ with Jacobi sum $J(\psi,\chi)=\pm r$. On the span of $E_0$ the kernel of restriction to $D_-$ is exactly the line spanned by the indicator of $\mathbb F_r^\times$. This indicator takes the value one at $1$. The upper bound uses the estimate (E1) of R325 and the indicators of $\mathbb F_r\setminus\{0,1\}$ and of the remaining points of $D_+$.
+
+(side-nonsquare-gap)=
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(The gap at nonsquare orders).` At primes and all other nonsquare prime powers,
+
+$$
+\Delta_q\ge\exp\bigl(-(1+o(1))\sqrt q\log q\bigr).
+$$
+
+{span .classic-meta}`Same-model audit · [R348, Theorem 6 and (37)](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-polynomial-gap-348.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-independent-audit-polynomial-gap-348.md)`
+:::
+
+This lower bound decays faster than every inverse power of $q$. Even a polynomial lower bound would leave the [uniform gap](./campaign.md#campaign-target) open.
+
+(side-gram)=
+### What the determinant can tell us
+
+Write $F_{j,x}=j(x)$ for the unnormalized Fourier matrix on $Q$. For a set $E$ of $e$ characters put $A_E=(2/n)F_{E,D_-}F_{E,D_-}^*$. For $e>0$ its least eigenvalue is positive precisely when the samples on $D_-$ determine every function in the span of $E$.
+
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(Second moment and determinant).` For every such field and every $E$,
+
+$$
+\begin{aligned}
+V_E&=\operatorname{tr}\bigl((A_E-I)^2\bigr)
+    =\frac{e^2}{n}+O\bigl(e/\sqrt q\bigr),\\
+\det A_E&\le\exp(-V_E/4).
+\end{aligned}
+$$
+
+{span .classic-meta}`Same-model audit · [R348, Theorems 1–2 and Corollary 3](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-polynomial-gap-348.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/gpt-independent-audit-polynomial-gap-348.md)`
+:::
+
+At $t=q^{-1/5}$ the hole has $(1/\pi+o(1))q^{4/5}$ characters. Thus even the exact determinant is at most $\exp(-(1/(2\pi^2)+o(1))q^{3/5})$. Dividing it by an upper bound for the product of the other eigenvalues obtained from the trace and dimension alone, or from $A_E\le2I$, cannot give a polynomial lower bound for the least eigenvalue. This limitation on *absolute determinant extraction* leaves estimates by ratios of minors open.
+
+(side-fourier-rank)=
+### When do the samples determine the function?
+
+Choose a generator of $Q$ to index both rows and columns by $\mathbb Z/n\mathbb Z$. The following test applies to any cyclic group of the stated order.
+
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Lemma` {span .classic-title}`(Rectangular Fourier matrices).` Let $n=mL$ with $L$ prime and $L\nmid m$. For $E,D\subseteq\mathbb Z/n\mathbb Z$ let $h_a$ count the elements of $E$ in class $a$ modulo $m$ and $d_u$ the elements of $D$ in class $u$ modulo $m$. Then
+
+$$
+\max_a h_a\le\min_u d_u
+\quad\Longrightarrow\quad
+\operatorname{rank}_{\mathbb C} F_{E,D}=|E|.
+$$
+
+{span .classic-meta}`Audited · [R349, Lemma 1](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/codex-jacobi-injectivity-349.md) · [Audit and literature search](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
+:::
+
+The proof takes divided differences of the rows within each class before reducing at a prime over $L$. It uses the method of Frenkel and Loukaki. The auditor did not find the rectangular criterion in the literature. We make no claim of priority.
+
+(side-jacobi-injectivity)=
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(Sampling the Jacobi hole).` Fix $C>41/6$. Let $p\equiv1\pmod4$ be a sufficiently large prime for which $(p-1)/2$ has a prime factor at least $C\sqrt p$. At $t=p^{-1/5}$ the only function on $Q$ with Fourier support in $E_t$ that vanishes on $D_-$ is the zero function. Among primes $p\equiv1\pmod4$ this class has relative lower density at least
+
+$$
+\frac{25-\sqrt{17}}{38}\approx0.5494.
+$$
+
+{span .classic-meta}`Audited · [R349, Theorems 3–4](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/codex-jacobi-injectivity-349.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
+:::
+
+{span .classic-runin}`Why this threshold?` Take $L$ to be the largest prime factor of $n$. Then $L^2>n$, so $L\nmid m=n/L$. For $E=E_t$ and $D=D_-$ Lemma 2 of R349 gives
+
+$$
+\min_u d_u-\max_a h_a
+\ge\frac{12L-82\sqrt p}{50}-o(L).
+$$
+
+The right side is positive for all sufficiently large $p$ since $C>82/12=41/6$. The rank criterion applies.
+
+{span .classic-runin}`Scope.` The injectivity result is qualitative. The question for all sufficiently large primes remains open, as does a polynomial lower bound for the least eigenvalue.
+
+{span .classic-runin}`Density.` No specialist has reviewed the agent proof of the density bound. Its constant would exceed the best lower density the auditor found in the literature for the weaker condition that $p-1$ has a prime factor above $\sqrt p$: above $0.5436$, in [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347), after Goldfeld's $1/2$.
+
+{span .classic-runin}`Finite evidence.` For every prime $p\equiv1\pmod4$ with $17\le p\le20000$, the audit certified full row rank over $\mathbb F_p$ for the selected $E_t$, including primes outside the stated class. The rank calculation was exact. The selection of $E_t$ used binary64 arithmetic without interval certification. {span .classic-meta}`[Finite checks](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-349-audit-checks.py) · [Audit, section 7](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
 
 (side-data)=
 ## Computations
