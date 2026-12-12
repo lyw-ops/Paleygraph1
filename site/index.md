@@ -16,7 +16,7 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{div}
 :class: paley-actions
 
-[Read Problem 26](./problem-26.md) [See the current campaign](./campaign.md)
+[Read Problem 26](./problem-26.md) [Near-cliques and spectral gaps](./near-cliques.md)
 :::
 ::::
 
@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-The conjecture is open. R324 is the latest round with recorded independent agent review. The search now aims first at a fixed gain over the Hoffman coefficient through the static Fourier linear program of $\vartheta_+$. Its structured half reduces to a spectral-edge bound U(c) on the common neighbourhood of $0$ and $1$. Rounds R325 to R335 form a campaign on that bound, one lemma per round. The bound fails on square-order fields, as it must, so a proof needs arithmetic specific to primes.
+The conjecture is open. Two results now hold on the full prime field. A bound on near-cliques tolerates a positive fraction of missing edges. A second bound controls arbitrary complex weights on at most $1.03\sqrt p$ vertices. A uniform spectral gap on the full common neighbourhood of $0$ and $1$ remains open.
 
-[See the campaign](./campaign.md#campaign-target) [See the latest results](./progress.md#recent-results)
+[The spectral question](./campaign.md#campaign-target) [See the latest results](./progress.md#recent-results)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -45,10 +45,10 @@ The conjecture is open. R324 is the latest round with recorded independent agent
 ::::{grid} 1
 :class: paley-reading-links
 
-:::{card} Current campaign
+:::{card} The spectral edge
 :link: ./campaign.md
 
-See the target U(c), the controls it must pass, the lemma queue, and the decisions that led to it.
+Why the common neighbourhood matters, which bounds hold on small sets, and where the argument stops.
 :::
 
 :::{card} Routes explored
@@ -74,5 +74,5 @@ Theorems on Paley cliques and character sums, certified theta computations, and 
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **8 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **12 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::
