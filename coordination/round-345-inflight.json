@@ -1,0 +1,139 @@
+{
+ "round": 345,
+ "dispatcher": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), appointed brain generation 8 (coordination/brain/appointment.json), Claude Fable 5.2",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
+ },
+ "user_decision": "English rendering: after R344 the user chose 'New target' (2026-12-12 about 00:55 CST, Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2, desktop local_1c02c15b-8fd4-4e74-b93a-1e4a15a5e203), recorded there as a named correction of coordination/round-344.json. Round 345 is the last round of the grant of rounds 343 to 345 given to generation 8 in session 5515173f ('Authorize 343-345.', carried through rotation). The user's later message in session 5515173f, 'Use GPT now' (English rendering), answered a question about the R344 audit asked before that session was interrupted; by then R344 had been audited by a Claude Opus subagent and closed by session 2b361f6e, so no second audit was run.",
+ "dispatch_status": "one call running",
+ "quota_check": "get_usage at 13:43 CST on 2026-12-12: five-hour 5 percent, weekly 14 percent, Fable weekly 24 percent; below the gates. The worker is an OpenAI API call (model access checked).",
+ "coordinator": {
+  "path": "coordination/round-344.json",
+  "sha256": "437134aefeb5339ec4069cb7b13ef79451e313df576d4c5ed30d932833b59ef1"
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-345-before.json",
+  "sha256": "aa1b14a53bd003f8acc209fe1782dbf5c63a9490e10a1ebff7ba7849271654d8"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-345-dependency-assessment.json",
+  "sha256": "36d11599bc6b0160cc4a725117928fad9aacc52de542ce5f7d3eb15083d573b4"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-campaign-target-345",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r345/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
+   "status": "running",
+   "report": "research/gpt-campaign-target-345.md",
+   "mission": {
+    "path": "coordination/missions/round-345/gpt-campaign-target-345.md",
+    "sha256": "0955757d4768cbfd75ae172be2fd56c260b4ed598b1c524225f53e7debeb271e"
+   },
+   "brief": {
+    "path": "coordination/missions/round-345/gpt-campaign-target-345.brief.md",
+    "sha256": "b79011561f92ec389f3b79a8e326892640ee3d755af688905036f88dd8c71913"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "cb9822f8e8fd1f7235a168ca75f8fa51ac8447085e2cd9c630850d0170ce14ce",
+    "inlined_files": {
+     "coordination/missions/round-345/gpt-campaign-target-345.brief.md": "b79011561f92ec389f3b79a8e326892640ee3d755af688905036f88dd8c71913",
+     "coordination/missions/round-345/gpt-campaign-target-345.md": "0955757d4768cbfd75ae172be2fd56c260b4ed598b1c524225f53e7debeb271e",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+     "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+     "research/gpt-fourier-packets-344.md": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+     "research/claude-independent-audit-fourier-packets-344.md": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+     "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797054254.0275059,
+   "started_utc_epoch": 1797054254.0275059,
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ ],
+ "calls": {
+  "gpt-campaign-target-345": {
+   "call_id": "gpt-campaign-target-345",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r345/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
+   "status": "running",
+   "report": "research/gpt-campaign-target-345.md",
+   "mission": {
+    "path": "coordination/missions/round-345/gpt-campaign-target-345.md",
+    "sha256": "0955757d4768cbfd75ae172be2fd56c260b4ed598b1c524225f53e7debeb271e"
+   },
+   "brief": {
+    "path": "coordination/missions/round-345/gpt-campaign-target-345.brief.md",
+    "sha256": "b79011561f92ec389f3b79a8e326892640ee3d755af688905036f88dd8c71913"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "cb9822f8e8fd1f7235a168ca75f8fa51ac8447085e2cd9c630850d0170ce14ce",
+    "inlined_files": {
+     "coordination/missions/round-345/gpt-campaign-target-345.brief.md": "b79011561f92ec389f3b79a8e326892640ee3d755af688905036f88dd8c71913",
+     "coordination/missions/round-345/gpt-campaign-target-345.md": "0955757d4768cbfd75ae172be2fd56c260b4ed598b1c524225f53e7debeb271e",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+     "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+     "research/gpt-fourier-packets-344.md": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+     "research/claude-independent-audit-fourier-packets-344.md": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+     "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    }
+   },
+   "request": {
+    "model": "gpt-6.2-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797054254.0275059,
+   "started_utc_epoch": 1797054254.0275059,
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ },
+ "inflight_formal_remaining": [
+  "gpt-campaign-target-345"
+ ],
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting). It checks the chosen target against filters 1 to 13 and the controls (squares, the quartic block, intervals), the chain to (G) or Conjecture 26, the stop rule against known bounds, every proof of the first step, and gives a route judgment.",
+ "stall_note": "Rounds without progress are 2 of 3 (343 to 344). If R345 removes or weakens nothing, the stall gate stops further missions until the user decides; the grant is used up with this round in any case.",
+ "audits": {}
+}

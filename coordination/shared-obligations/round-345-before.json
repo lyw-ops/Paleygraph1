@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-12T05:43:14.633237Z",
+  "prepared_by": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c, appointed brain generation 8 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-344.json#next_calls",
+  "coordinator_sha256": "437134aefeb5339ec4069cb7b13ef79451e313df576d4c5ed30d932833b59ef1",
+  "call_ids": [
+    "gpt-campaign-target-345"
+  ],
+  "routes": {
+    "r345/gpt-campaign-target-345": {
+      "question": "Choose a new campaign target toward the fixed-gain milestone (G), limsup theta_+(p)/sqrt p < 1 along primes p = 1 mod 4 (theta_+ = theta of the complement of the Paley local graph on the nonzero squares), or toward Conjecture 26, that is not U(c) (row B3, the a = 2 spectral edge) and not a restatement of it, and attack its first step in this call. The target is one barrier lemma: an inequality with explicit exponents or constants whose proof would pay toward (G) or Conjecture 26 through a stated chain of implications on record, which needs an input known to fail at squares q = r^2, and which passes filters 1 to 13 of the R332 route table, in particular filter 13. Candidates named open on record include the inverse theorem from near-extremal vectors to near-cliques, the diffuse half of C24, C16 and C18; the worker may choose another. Give the campaign plan (target, implication chain, why it avoids the U(c) obstructions of R343 and R344, first step, next two steps, a budget of at most four further rounds, a stop rule checked against known bounds), then push the first step to a proof, a refutation, or the strongest partial estimate with the exact failing inequality.",
+      "scope": "A target choice plus a proof attempt, not a survey: at most 25 lines for the campaign plan, then the attack. Controls every step must pass: failure at squares q = r^2; and, if the target is spectral on a subset of Q, failure with D replaced by X_4 or a square dilate aX_4, and an interval of (p - 5)/4 points as a third control. Excluded by the R332 filters: field-general term-by-term trace or moment proofs (filter 4), gaps for all sets of a given size (filter 3), per-sum Jacobi statements (filter 10), restatements of U(c) or of (G) (filter 13). Statements labelled proved, cited, numerical or heuristic. Single call without repository access; the cited material is inlined and hashed in the manifest. Output: research/gpt-campaign-target-345.md from the raw API output saved under coordination/drafts/. Later campaign rounds need the user's authorization.",
+      "remaining": "U(c) itself. A proof needs an input that fails at squares and for the quartic block and its square dilates, and that bounds a signed quadratic form for spread vectors; on record this means using the multiplicative Fourier identity or the defining relation of D together with a prime-specific input, for which no technique is on record. Pair counts at a fixed proportion lose a factor of about N/sqrt p through the only mechanism on record."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-campaign-target-345": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single call; no other route is active at dispatch (R344 closed, nothing in flight). The planned independent audit is intentional reviewer repetition. The worker chooses its own target, which must not be U(c); with one call there is no pair to compare."
+}
