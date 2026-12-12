@@ -10,7 +10,7 @@
   "sha256": "7cebb4cc86b88ebd9506a4dd0a987d2fe3542e49d0f6bd029542518e42c6a4eb"
  },
  "user_decision": "English rendering: after the R346 closeout the user was shown three options (stop JR and spend one round on a new route selection by GPT Astra 6.3; one more round on JR at the square-stability question; a pause) and answered 'Stop JR; authorize 347 and let GPT re-choose the route.' (2026-12-12T15:11+08:00, Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6, desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89, the Paley checkout handoff session; the original Chinese words are in that session). The answer was relayed to generation 10, which read the user's own message in that session's transcript before recording it. Recorded as the authorization of round 347 in coordination/user-hold.json (bound to this session; the user did not say that it follows a rotation) and as a named correction of coordination/round-346.json. Worker model at the user's earlier word (session 6d0687dd): route and hard-problem tasks go to GPT Astra 6.3.",
- "dispatch_status": "one call running",
+ "dispatch_status": "the call returned (gpt-6.3-astra); report saved and bound by generation 11; one independent audit running",
  "quota_check": "get_usage at 15:12 CST on 2026-12-12: five-hour 51 percent, weekly all models 21 percent, weekly Fable 34 percent; below the gates (90 and 80). The worker is an OpenAI API call (gpt-6.3-astra reported accessible immediately before).",
  "coordinator": {
   "path": "coordination/round-346.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/767585749762/scratchpad/r347/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-route-selection-347.md",
    "mission": {
     "path": "coordination/missions/round-347/gpt-route-selection-347.md",
@@ -78,7 +78,18 @@
    },
    "requested_utc_epoch": 1797059724.050286,
    "started_utc_epoch": 1797059724.050286,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+   "raw_output": {
+    "path": "coordination/drafts/round-347-gpt-route-selection-raw-output.md",
+    "sha256": "dc6391038e9b35dc2f0d1cd852660fb0dbd4847a77e9cefb9534acb712e29fc7",
+    "api_bytes_sha256": "d34ee200ccee71f164f5815f20c3aedc86b3caba0aba5151d589eef9ad9657fe",
+    "note": "The saved file is the API output with one change, made for the repository language rule (AGENTS.md, no fullwidth characters): in the last line of the API-produced source list (line 851, a page-title fragment) 16 ideographic spaces (U+3000) were replaced by ASCII spaces. Nothing else differs; the report text above the source list is byte-identical. api_bytes_sha256 is the hash of the output as returned, which stays in the dispatcher scratchpad only."
+   },
+   "ended_utc_epoch": 1797060064.678281,
+   "completion_recorded_at_utc": "2026-12-12T07:23:30+00:00",
+   "received_by": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), appointed brain generation 11 by rotation from f6dd980d; the request ran to its end as a background shell task of generation 10 and was not relaunched.",
+   "worker_verdict": "Unaudited worker verdict. Target chosen: EH, a bounded Fourier extension with an exact spectral hole for the cross-block B = T restricted to nonsquares by squares, whose singular multipliers are b_j with b_0 = 0 and b_j^2 = 1 - k(j)^2 (Lemma 1, field-general). EH: for every large prime p = 1 mod 4 and every a in S = {1} union D_+ there is a complex h on Q with h = delta_a on S, Fourier transform zero on E_t = {j : b_j <= t} at t = 10^(-3), and sup norm of the transform at most 10; dual form (9): n max over S of |f| <= 10 times the sum over j outside E_t of |f^(j)| for every complex f supported on S. Claimed chain (Theorem 4): an extension at a = 1 with hole width t and price C gives theta_+ <= (1 - t^2/(4C)) (sqrt p - 1) through the complementary Fourier row of research/fourier.md, so EH gives (G) with c = 1 - 10^(-8) and no other obligation; the separately claimed payment to the strip criterion of R324 is withdrawn by the author in Section 4.5 (it needs the extra bound (15)). Prime-specific input (Lemma 2): the matrix chi(ux - y) on Q x Q has rank n - 1 modulo p and the product of its nonzero normalized singular values is at least p^(-(n-1)/2); at squares the subfield gives an exact kernel vector and the extension is impossible (Proposition 3). First step, claimed outcome (A) with a qualification: Theorem 7, the extension price at hole width p^(-ceil(sqrt p)) is at most 3 for every a in S (Lemma 2 bounds the number of such modes by about sqrt p / 2 and a field-general coherence lemma, Lemma 6, extends below that count); Corollary 8, theta_+(p) <= (1 - p^(-2 ceil(sqrt p))/12)(sqrt p - 1), a rate for strictness and not a fixed gain. Also claimed: Theorem 9, a barrier, no bounded extension for arbitrary holes of positive density on the genuine mask S, so a proof at fixed width must use the placement of E_t; the quartic block, its punctured translates, a multiplicative-log interval and the square subfield fail the fixed-width extension test. The author states that the proved step deletes only O(sqrt p) modes at an exponentially small width and that the fixed-width statement is open. Open lemma (35): the extension with constant 10 at width p^(-1/5), a hole of about p^(4/5)/pi modes by Xi's theorem; it would give theta_+ <= (1 - p^(-2/5)/40)(sqrt p - 1). Stop rule: one further round on (35); stop unless it is proved or a stronger extension theorem is obtained. A test prescription at p = 4001 is given without a computation."
   }
  ],
  "calls": {
@@ -88,7 +99,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/767585749762/scratchpad/r347/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-route-selection-347.md",
    "mission": {
     "path": "coordination/missions/round-347/gpt-route-selection-347.md",
@@ -131,13 +142,42 @@
    },
    "requested_utc_epoch": 1797059724.050286,
    "started_utc_epoch": 1797059724.050286,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+   "raw_output": {
+    "path": "coordination/drafts/round-347-gpt-route-selection-raw-output.md",
+    "sha256": "dc6391038e9b35dc2f0d1cd852660fb0dbd4847a77e9cefb9534acb712e29fc7",
+    "api_bytes_sha256": "d34ee200ccee71f164f5815f20c3aedc86b3caba0aba5151d589eef9ad9657fe",
+    "note": "The saved file is the API output with one change, made for the repository language rule (AGENTS.md, no fullwidth characters): in the last line of the API-produced source list (line 851, a page-title fragment) 16 ideographic spaces (U+3000) were replaced by ASCII spaces. Nothing else differs; the report text above the source list is byte-identical. api_bytes_sha256 is the hash of the output as returned, which stays in the dispatcher scratchpad only."
+   },
+   "ended_utc_epoch": 1797060064.678281,
+   "completion_recorded_at_utc": "2026-12-12T07:23:30+00:00",
+   "received_by": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), appointed brain generation 11 by rotation from f6dd980d; the request ran to its end as a background shell task of generation 10 and was not relaunched.",
+   "worker_verdict": "Unaudited worker verdict. Target chosen: EH, a bounded Fourier extension with an exact spectral hole for the cross-block B = T restricted to nonsquares by squares, whose singular multipliers are b_j with b_0 = 0 and b_j^2 = 1 - k(j)^2 (Lemma 1, field-general). EH: for every large prime p = 1 mod 4 and every a in S = {1} union D_+ there is a complex h on Q with h = delta_a on S, Fourier transform zero on E_t = {j : b_j <= t} at t = 10^(-3), and sup norm of the transform at most 10; dual form (9): n max over S of |f| <= 10 times the sum over j outside E_t of |f^(j)| for every complex f supported on S. Claimed chain (Theorem 4): an extension at a = 1 with hole width t and price C gives theta_+ <= (1 - t^2/(4C)) (sqrt p - 1) through the complementary Fourier row of research/fourier.md, so EH gives (G) with c = 1 - 10^(-8) and no other obligation; the separately claimed payment to the strip criterion of R324 is withdrawn by the author in Section 4.5 (it needs the extra bound (15)). Prime-specific input (Lemma 2): the matrix chi(ux - y) on Q x Q has rank n - 1 modulo p and the product of its nonzero normalized singular values is at least p^(-(n-1)/2); at squares the subfield gives an exact kernel vector and the extension is impossible (Proposition 3). First step, claimed outcome (A) with a qualification: Theorem 7, the extension price at hole width p^(-ceil(sqrt p)) is at most 3 for every a in S (Lemma 2 bounds the number of such modes by about sqrt p / 2 and a field-general coherence lemma, Lemma 6, extends below that count); Corollary 8, theta_+(p) <= (1 - p^(-2 ceil(sqrt p))/12)(sqrt p - 1), a rate for strictness and not a fixed gain. Also claimed: Theorem 9, a barrier, no bounded extension for arbitrary holes of positive density on the genuine mask S, so a proof at fixed width must use the placement of E_t; the quartic block, its punctured translates, a multiplicative-log interval and the square subfield fail the fixed-width extension test. The author states that the proved step deletes only O(sqrt p) modes at an exponentially small width and that the fixed-width statement is open. Open lemma (35): the extension with constant 10 at width p^(-1/5), a hole of about p^(4/5)/pi modes by Xi's theorem; it would give theta_+ <= (1 - p^(-2/5)/40)(sqrt p - 1). Stop rule: one further round on (35); stop unless it is proved or a stronger extension theorem is obtained. A test prescription at p = 4001 is given without a computation."
   }
  },
- "inflight_formal_remaining": [
-  "gpt-route-selection-347"
- ],
+ "inflight_formal_remaining": [],
  "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-345/audit-345.brief.md). It checks the target's chain to (G) at the cited places, the scale test, the square control and the other controls, filter 13 against U(c), JR and the recorded obligations, every proof of the first step, the literature claims, the stop rule against known bounds, numerics where the report names a test case, the effect on the record, and a route judgment.",
  "stall_note": "Rounds without progress are 0 of 3 on the recorded reading of R346 (JR weakened, narrowly); on the audit's alternative reading (reformulated) the run 343 to 346 would be four rounds, and the user was told so before choosing. The grant of round 347 is used up with this round; it does not follow a rotation, but receiving, auditing and closing an in-flight call is not gated by the hold.",
- "context_note": "Generation 10 was at about 70 percent context at dispatch, past its 50 percent line; the user has been told and asked whether generation 10 or a generation 11 receives and closes the round."
+ "context_note": "Generation 10 was at about 70 percent context at dispatch, past its 50 percent line; the user has been told and asked whether generation 10 or a generation 11 receives and closes the round.",
+ "audits": {
+  "audit-347": {
+   "call_id": "audit-347",
+   "session_id": "Claude subagent of Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (appointed brain generation 11)",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access)",
+   "status": "running",
+   "requested_utc_epoch": 1797060251.777306,
+   "started_utc_epoch": 1797060251.777306,
+   "brief": {
+    "path": "coordination/missions/round-347/audit-347.brief.md",
+    "sha256": "4eaec6e2fe81a352a92e10fccc6fc7aaa864bee2fefc0a6e1e5a5ecdfac7f5a4",
+    "note": "The brief prepared by generation 10 (commit 7d84155) with a section of report-specific points added by generation 11 after reading the report."
+   },
+   "report": "research/claude-independent-audit-route-selection-347.md",
+   "quota_check": "get_usage at 15:20 CST on 2026-12-12: five-hour 58 percent, weekly all models 21 percent, weekly Fable 36 percent; below the gates (90 and 80).",
+   "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 11, which holds the appointment and no round grant."
+  }
+ },
+ "closeout_decision": "English rendering: asked who receives, audits and closes R347, the user answered 'Open generation 11' (2026-12-12 about 15:18 CST, Claude Code session f6dd980d-c738-48a9-860e-9823aa2d1328, desktop local_067be7f4-43c7-4d9d-8250-910e6fbc2a37). The original words are in that session. Generation 10 started and registered the successor; generation 11 claimed the appointment at 15:19:00 CST and receives, audits and closes the round."
 }
