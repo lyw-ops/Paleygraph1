@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **345** — [round-345-acceptance.json](round-345-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R345 adds a new open sufficient statement JR for S1 at the core size, with a proved partial step, and no payment: S1, the structured and diffuse halves of C24, the inverse theorem from near-extremal vectors to near-cliques, C16 and C18 remain open.`.
-- Acceptance timestamp in the record: `2026-12-12T06:16:08.748493+00:00`.
+- Round: **346** — [round-346-acceptance.json](round-346-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. JR (the Jacobi rectangle target of R345) is open and strictly smaller: R346 proves the fixed loss 10^(-40) for every rectangle with at least one Fourier-diffuse side, by a field-general argument. The remaining part of JR, rectangles with both sides Fourier-peaked, carries the whole prime-specific difficulty and has no technique on record. No payment toward S1, C24, C16 or C18.`.
+- Acceptance timestamp in the record: `2026-12-12T07:06:58.944666+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -17,28 +17,23 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 - [claude-a2-spectral-edge-325.md](claude-a2-spectral-edge-325.md)
 - [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
-- [claude-independent-audit-campaign-target-340.md](claude-independent-audit-campaign-target-340.md)
 - [claude-independent-audit-campaign-target-345.md](claude-independent-audit-campaign-target-345.md)
-- [claude-independent-audit-density-scale-input-343.md](claude-independent-audit-density-scale-input-343.md)
-- [claude-independent-audit-fourier-packets-344.md](claude-independent-audit-fourier-packets-344.md)
+- [claude-independent-audit-jr-low-energy-346.md](claude-independent-audit-jr-low-energy-346.md)
 - [claude-independent-audit-weighted-redei-342.md](claude-independent-audit-weighted-redei-342.md)
 - [claude-independent-audit-weighted-wronskian-342.md](claude-independent-audit-weighted-wronskian-342.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
 - [claude-weighted-wronskian-342.md](claude-weighted-wronskian-342.md)
 - [fourier.md](fourier.md)
-- [gpt-campaign-target-340.md](gpt-campaign-target-340.md)
 - [gpt-campaign-target-345.md](gpt-campaign-target-345.md)
-- [gpt-fourier-packets-344.md](gpt-fourier-packets-344.md)
-- [gpt-independent-audit-scale-barrier-343.md](gpt-independent-audit-scale-barrier-343.md)
-- [gpt-partial-matching-gain-204.md](gpt-partial-matching-gain-204.md)
+- [gpt-jr-low-energy-346.md](gpt-jr-low-energy-346.md)
 - [gpt-weighted-redei-342.md](gpt-weighted-redei-342.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record JR as reformulated: a new open sufficient statement for S1 at the core size, law-general, with the proved high-energy exclusion (Theorem R345, conditional on R342 Corollary F with C1) and (38). S1 at the core size, the structured half of C24 and U(c) unchanged. Rounds without progress: 3 of 3 (R343 to R345); the stall gate stops further missions until the user decides.
-2. If the user grants a further round on JR: not JR45, but the low-energy end, a fixed loss for rectangles with both energies at most eta m^3 for a fixed eta > 0, or a barrier showing that the entry cap, the near-isometry, equidistribution of k and the R341 and R342 inputs cannot give it; alternatively a refutation-oriented search for laws at K = 1 that bound how much JR can pay (audit route judgment). Otherwise stop the JR campaign and keep JR on record as a sharpened core-size form of the C24 structured half.
-3. The grant of rounds 343 to 345 is used up. The proved prime-specific results on record remain those of R341 (RNC, M1, C25) and R342 (line B2 and Corollary F); before any outside use they need a human reading.
+1. Record JR as weakened, narrowly: the fixed loss is proved for every rectangle with a Fourier-diffuse side (Theorem 2, field-general) and for smaller energy at most 10^5 m^2 ((10)); the remaining obligation is the Fourier-peaked class with energies between 10^5 m^2 and 0.501 m^3. The prime-specific part of JR is unchanged, and the audit names 'reformulated' as the alternative reading. S1 at the core size, the structured half of C24 and U(c) unchanged. The run of rounds without progress ends with round 345.
+2. Stop rule of the round: met by its first clause (a fixed loss on a named low-energy class), not by its second (the product test fails at squares but is not usable, K3). The rule therefore does not end the JR campaign by itself. The auditor finds no one-round question toward JR that would change the assessment and recommends stopping the campaign, keeping on record: Theorem R345 (high-energy exclusion), Theorem 2 (diffuse exclusion, field-general), (10), Proposition 1 (exact square classification) and the remaining Fourier-peaked class with its open square status.
+3. The grant of round 346 is used up; the hold stands; the user decides the next step. Theorem 2 and Proposition 1 are field-general agent results with one agent audit; before any outside use they need a human reading, in particular of the hypergeometric normalization at source (Katz, ESDE, Theorem 8.4.2).
 
 ## Acceptance record archive
 
@@ -46,6 +41,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 346 | [round-346-acceptance.json](round-346-acceptance.json) |
 | 345 | [round-345-acceptance.json](round-345-acceptance.json) |
 | 344 | [round-344-acceptance.json](round-344-acceptance.json) |
 | 343 | [round-343-acceptance.json](round-343-acceptance.json) |
