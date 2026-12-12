@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": 349,
  "record_status": "ready",
- "prepared_by": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Claude Opus 5.5, appointed brain generation 13 (appointed by the user in that session), R349 closeout. Scoped agent assessment, not mathematical certification.",
+ "prepared_by": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Claude Opus 5.5, appointed brain generation 13 (appointed by the user in that session), R349 closeout. Scoped agent assessment, not mathematical certification. Named correction by the same session after the user's further instruction.",
  "sources": {
   "baseline": {
    "path": "research/round-348-acceptance.json",
@@ -103,8 +103,80 @@
    ]
   }
  ],
- "decision": "hold",
- "decision_reason": "R349 is closed with no removed or weakened assessment: EH, U(c), S1 at the core size with the structured half of C24, and JR are unchanged. The round was a proof attempt, prove or stop, chosen by the user ('Take over and attack injectivity.', English rendering, 2026-12-12T17:49+08:00, session 77d3ae2d): INJ is proved on the primes with P^+((p - 1)/2) >= C sqrt p, C > 41/6, a class of relative lower density at least 0.549, and open on the complement; the independent Opus audit finds every claim correct and assesses the effect as unchanged because INJ is a qualitative necessary condition for PG-A and (35), not a reduction. The run of rounds without progress is now three (347 to 349): the mission export and the dispatch snapshot refuse until the user records a stall decision in this record. The grant of round 349 is used and the hold stands. The auditor's route judgment, shared by the closing session: no route on record on which one further round with the inputs on record can remove or weaken an obligation toward (G). No call is proposed; the user decides. Options put to the user by generation 13: (1) pause: record the R348 and R349 results (the square-order strictness theorem, the rectangular lifting lemma, INJ on a class of density at least 0.549) for the website and wait for a new idea or input; (2) a different kind of round toward (G), for example a fresh route review by GPT Astra 6.3 or Claude that may question the framework of the last campaigns (S1, C24, U(c), JR, EH) rather than pick among them, with the user's stall decision recorded first; (3) one more round on INJ for the remaining primes, which the auditor judges unlikely to succeed in one round and which would change no recorded obligation. The coordinator recommends (1), or (2) if the user wants to keep spending rounds. This record does not dispatch.",
- "next_calls": [],
- "shared_candidates": []
+ "decision": "continue",
+ "decision_reason": "R349 closed with no removed or weakened assessment; the run of rounds without progress is three (347 to 349). The user decided (stall_decision): 'Pause and put it on the website. Then let Codex's Astra design a new framework.' (English rendering, 2026-12-12T18:45 and 18:46+08:00, Claude Code session 77d3ae2d, desktop local_dc921d1e). The campaigns on the recorded routes (U(c), JR, EH with PG-A and INJ, S1 and C24) are paused; the R348 and R349 results go to the website; round 350, authorized for generation 13 with the same words, is one Codex CLI session on gpt-6.3-astra with repository access that designs a new framework toward (G) and Conjecture 26 rather than choosing among the recorded routes, and attacks its first step. The auditors of R346 to R349 found no route on record that can make progress with the inputs on record; the five campaigns since R340 met the same wall (every proved prime-specific input acts at about sqrt p points or modes, or is qualitative, while every target needs a quantitative statement at density scale). This record does not dispatch.",
+ "next_calls": [
+  {
+   "id": "codex-new-framework-350",
+   "priority": 1,
+   "change_id": "r347-exact-hole-extension",
+   "question": "Design a new framework toward the fixed-gain milestone (G), theta_+(p) <= c sqrt p with c < 1 for all large primes p = 1 mod 4, or toward Conjecture 26 (theta_+(p)/sqrt n -> 1, n = (p - 1)/2), that is not a choice among the recorded routes (S1 and C24, U(c), JR, EH with PG-A and INJ, the R340 fourth moment) and not a restatement of any of them, and attack its first step. First diagnose, from the record, why the campaigns since R340 met one wall (proved prime-specific inputs act at about sqrt p points or modes, or are qualitative, while every target needs a quantitative statement at density scale) and which assumptions shared by those routes the wall depends on (for example: working through the theta_- Fourier LP and an explicit feasible row; reducing to a spectral statement on a subset of Q; using only Jacobi-sum or character-sum inputs). Then state a framework that drops or replaces at least one of those assumptions: the object it works with, the chain of implications to (G) or Conjecture 26 with every link labelled proved, cited or open, the one key open lemma, the prime-specific input it needs, the scale at which that input must act and why that input is not known to be out of reach, and the controls (failure at squares q = r^2, where theta_+ = r - 1; the quartic block or square dilates where relevant). Then push the first step of the framework to a proof, a refutation, or the strongest partial result with the exact failing inequality, using computation where it helps. If after the diagnosis no framework passes the square control and the scale test, say so plainly with the reasons, instead of proposing a weak one.",
+   "why_now": "Three rounds without progress (347 to 349) after five campaigns (R340; U(c) in R342 to R344; JR in R345 and R346; EH in R347 with PG-A in R348 and INJ in R349). The R349 audit, like those of R346 to R348, finds no route on record on which a further round with the inputs on record can remove or weaken an obligation toward (G). The user paused the campaigns and asked GPT Astra 6.3 on the user's Codex to design a new framework. Results proved along the way that a new framework may use: R341 (RNC, M1, C25 at primes), R342 (line B2, Corollary F), R346 Lemma 3 and Theorem 2, R347 Theorem 4 (an exact-hole extension of price C at width t gives theta_+ <= (1 - t^2/(4C))(sqrt p - 1)), R348 Theorems 1, 2, 6 and 10 to 12, R349 Lemma 1 and Theorem 3 (a rectangular rank criterion; injectivity of the Jacobi hole when (p - 1)/2 has a prime factor above (41/6) sqrt p).",
+   "scope": "One Codex CLI session on gpt-6.3-astra (reasoning effort high) with repository access; it may run code and must record exact commands. A framework design plus a first-step attack, not a survey and not a pick among recorded routes: at most 60 lines for the diagnosis and the framework, then the attack. Labels: [P] proved, [C] cited with exact place, [N] numerical or heuristic; every gap marked. The literature check comes first: if (G), Conjecture 26 or the key lemma is known or refuted in the literature, say so with the reference. Controls: squares q = r^2 for every step toward (G); filters 1 to 13 of research/claude-route-status-audit-332.md; the scale test of R347. Output: research/codex-new-framework-350.md ending with a section '## Verdict', scripts as research/paley-350-worker-*.py; no other repository file is changed and nothing is committed. Later rounds need the user's authorization.",
+   "if_yes": "A framework passes the diagnosis, the square control and the scale test and its first step is proved: after an independent audit the framework, its key lemma and a proposed round budget with a stop rule go to the user.",
+   "if_no": "No framework passes, or the first step is refuted: the reasons are recorded after the audit, and the user decides between a longer pause and a different kind of work.",
+   "if_inconclusive": "The framework and the exact failing inequality of its first step are recorded after the audit as an open lemma; the user decides whether to authorize rounds on it.",
+   "inputs": [
+    {
+     "path": "research/codex-jacobi-injectivity-349.md",
+     "sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280"
+    },
+    {
+     "path": "research/claude-independent-audit-jacobi-injectivity-349.md",
+     "sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    },
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/claude-scale-barrier-343.md",
+     "sha256": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "shared_candidates": [],
+ "stall_decision": {
+  "user_words": "Pause and put it on the website. Then let Codex's Astra design a new framework.",
+  "user_words_note": "English rendering of two consecutive Chinese messages of the user in the source session (18:45 and about 18:46 CST), after the R349 report had shown the run of three rounds without progress (347 to 349) and three options (pause and record the R348 and R349 results for the website; a different kind of round such as a framework-questioning route review; one more round on INJ). The first message chose the pause and the website; the second asked GPT Astra 6.3 on the user's Codex to design a new framework. The decision covers one dispatch: the framework call of round 350, authorized for generation 13 with the same words. The original words are in the source session.",
+  "said_at": "2026-12-12T18:46+08:00",
+  "source": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017)",
+  "rounds_without_progress": [
+   347,
+   349
+  ]
+ },
+ "correction": {
+  "kind": "named correction of the hold version",
+  "previous_version": {
+   "path": "coordination/drafts/round-349-coordinator-hold-version.json",
+   "sha256": "c63ab831f347f2e166c38e8fa069aed203e025b06f5530cacb887d18d08813e2"
+  },
+  "reason": "The hold version proposed no call. With the stall decision the user asked GPT Astra 6.3 on the user's Codex to design a new framework ('Pause and put it on the website. Then let Codex's Astra design a new framework.', English rendering, 2026-12-12T18:46+08:00, Claude Code session 77d3ae2d). The assessments are unchanged; only prepared_by, the decision, its reason and the proposed call change."
+ }
 }

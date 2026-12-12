@@ -1,0 +1,54 @@
+{
+ "round": 350,
+ "dispatcher": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), appointed brain generation 13 (coordination/brain/appointment.json), Claude Opus 5.5",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "281406659477a0a1ebb163682b2cc27253d51b47364b002aea8591523fdd8c84"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2"
+ },
+ "user_decision": "English rendering: after the R349 report showed three rounds without progress (347 to 349) and three options, the user wrote 'Pause and put it on the website.' (18:45 CST) and then 'Then let Codex's Astra design a new framework.' (about 18:46 CST), Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017); the original Chinese words are in that session. Recorded as stall_decision in coordination/round-349.json, as authorize --rounds 350 (not through rotation), and as a named correction of coordination/round-349.json.",
+ "dispatch_status": "running",
+ "quota_check": "get_usage at about 18:07 CST: Claude five-hour 2 percent, weekly all models 77 percent; MacOps sample 10:44 UTC: Codex weekly 9.0 percent (gate 90). The worker runs on Codex.",
+ "coordinator": {
+  "path": "coordination/round-349.json",
+  "sha256": "70d65e48c918505d4bf14c364bd2dadd9a3d98b8428e5a1584a27f14ae6662f4",
+  "previous_version": {
+   "path": "coordination/drafts/round-349-coordinator-hold-version.json",
+   "sha256": "c63ab831f347f2e166c38e8fa069aed203e025b06f5530cacb887d18d08813e2"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-350-before.json",
+  "sha256": "56a39e548eaba1394464d63cb55ff7ae2bc893c8b65fcb8912400e65bc011d1c"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-350-dependency-assessment.json",
+  "sha256": "8a00c6acc0be2b92932a01ce1c25a61b47bde230a39a003bc1a7a54bef5ad754"
+ },
+ "lanes": [
+  {
+   "call_id": "codex-new-framework-350",
+   "session_id": "01a269dd-1274-78c3-bbb5-29ac02e1eee8",
+   "session_id_kind": "Codex CLI thread id from the first exec event",
+   "provider": "Codex CLI exec, gpt-6.3-astra, reasoning effort high, workspace-write sandbox, repository access",
+   "provider_note": "Background shell task of the coordinator session; events, final message, stderr (last line 'exit code N') and epochs in /private/tmp/claude-501/s/342178570445/scratchpad/r350. A background task dies if the desktop app restarts: then check the events and resume or resend.",
+   "status": "running",
+   "report": "research/codex-new-framework-350.md",
+   "mission": {
+    "path": "coordination/missions/round-350/codex-new-framework-350.md",
+    "sha256": "422a95e11f08cf520730c261640212305c7dfd9c8f2509eb85d7a3db86fa4a13"
+   },
+   "brief": {
+    "path": "coordination/missions/round-350/codex-new-framework-350.brief.md",
+    "sha256": "d541c27e784cf65c3a9b56cf5f32136d1739fd1170732dc9c17edeb0ef17ffe7"
+   },
+   "requested_utc_epoch": 1797072425.493357,
+   "started_utc_epoch": 1797072425.493357,
+   "started_note": "Sampled immediately before codex exec (2026-12-12T18:47:05+08:00); the manifest write gives the upper bound.",
+   "started_utc_epoch_upper_bound": 1797072439.902567
+  }
+ ]
+}

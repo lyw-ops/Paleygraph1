@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-12T10:47:01.590471Z",
+  "prepared_by": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, appointed brain generation 13 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-349.json#next_calls",
+  "coordinator_sha256": "70d65e48c918505d4bf14c364bd2dadd9a3d98b8428e5a1584a27f14ae6662f4",
+  "call_ids": [
+    "codex-new-framework-350"
+  ],
+  "routes": {
+    "r350/codex-new-framework-350": {
+      "question": "Design a new framework toward the fixed-gain milestone (G), theta_+(p) <= c sqrt p with c < 1 for all large primes p = 1 mod 4, or toward Conjecture 26 (theta_+(p)/sqrt n -> 1, n = (p - 1)/2), that is not a choice among the recorded routes (S1 and C24, U(c), JR, EH with PG-A and INJ, the R340 fourth moment) and not a restatement of any of them, and attack its first step. First diagnose, from the record, why the campaigns since R340 met one wall (proved prime-specific inputs act at about sqrt p points or modes, or are qualitative, while every target needs a quantitative statement at density scale) and which assumptions shared by those routes the wall depends on (for example: working through the theta_- Fourier LP and an explicit feasible row; reducing to a spectral statement on a subset of Q; using only Jacobi-sum or character-sum inputs). Then state a framework that drops or replaces at least one of those assumptions: the object it works with, the chain of implications to (G) or Conjecture 26 with every link labelled proved, cited or open, the one key open lemma, the prime-specific input it needs, the scale at which that input must act and why that input is not known to be out of reach, and the controls (failure at squares q = r^2, where theta_+ = r - 1; the quartic block or square dilates where relevant). Then push the first step of the framework to a proof, a refutation, or the strongest partial result with the exact failing inequality, using computation where it helps. If after the diagnosis no framework passes the square control and the scale test, say so plainly with the reasons, instead of proposing a weak one.",
+      "scope": "One Codex CLI session on gpt-6.3-astra (reasoning effort high) with repository access; it may run code and must record exact commands. A framework design plus a first-step attack, not a survey and not a pick among recorded routes: at most 60 lines for the diagnosis and the framework, then the attack. Labels: [P] proved, [C] cited with exact place, [N] numerical or heuristic; every gap marked. The literature check comes first: if (G), Conjecture 26 or the key lemma is known or refuted in the literature, say so with the reference. Controls: squares q = r^2 for every step toward (G); filters 1 to 13 of research/claude-route-status-audit-332.md; the scale test of R347. Output: research/codex-new-framework-350.md ending with a section '## Verdict', scripts as research/paley-350-worker-*.py; no other repository file is changed and nothing is committed. Later rounds need the user's authorization.",
+      "remaining": "As after R348: EH at fixed width, and before it (35); below (35), PG-A, whose missing step is the quantitative relative minor estimate (77) of R348. INJ itself remains open for primes with P^+((p - 1)/2) < C sqrt p (conjectured density about 0.31): Lemma 2's estimates overlap when n has two or more medium prime factors, a composite block has no single residue characteristic, and the finite-characteristic criterion (6) of the report has no mechanism linking the archimedean hole to the F_p-rank. Closing it would not change EH, (35) or PG-A."
+    }
+  },
+  "candidate_ids_by_call": {
+    "codex-new-framework-350": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single call; no other route is active at dispatch (R349 closed, nothing in flight). The planned independent audit is intentional reviewer repetition. The worker designs its own framework, which must differ from the recorded routes; with one call there is no pair to compare and no estimate shared with another dispatched route."
+}

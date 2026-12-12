@@ -1,0 +1,120 @@
+{
+ "schema_version": 1,
+ "round": 349,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Claude Opus 5.5, appointed brain generation 13 (appointed by the user in that session), R349 closeout. Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-348-acceptance.json",
+   "sha256": "53b77b3f95a27173458900d1cbb95c6d8580f7e2e18a6790a576de168d6fa709"
+  },
+  "current": {
+   "path": "research/round-349-acceptance.json",
+   "sha256": "d25235c3f303298fadda049ce843987ea5cce15b4fc07929c0eee9cc695d562d"
+  }
+ },
+ "changes": [
+  {
+   "id": "r347-exact-hole-extension",
+   "route": "EH: a bounded Fourier extension with an exact spectral hole for the cross-block from squares to nonsquares (target chosen by GPT Astra 6.3 in R347); a direct sufficient criterion for (G) through the theta_- Fourier LP",
+   "effect": "unchanged",
+   "before": "EH and (35) open; PG-A is neither proved nor refuted, and not even injectivity of the hole on D_- at t = p^(-1/5) is proved for general primes. Proved, field-general and for every hole on the genuine mask (so none of it prime-specific): tr(A_E - I)^2 = e^2/n + O(e/r) (Theorem 1), det A_E <= exp(-V_E/4) (Theorem 2), at most O(p^(3/5)) eigenvalues below 1/2, and a barrier for absolute determinant extraction (Corollary 3) that closes no live route (audit: the R347 construction asks for the inverse action, not for the determinant). Proved under the hypothesis p = 4l + 1 with l prime (which forces p = 5 mod 8): injectivity for every hole with e up to about p/8 (Theorem 5 with the audit's range, also Loukaki's Theorem A), with a norm-type rate only and no bounded price. PG-A would give only a polynomial extension price, 1 + sqrt(e p^K), not (35). Finite evidence: at p <= 10009 the actual hole is well conditioned (lambda_min 0.29 to 0.41) and indistinguishable from a random hole in second moment, determinant and least eigenvalue.",
+   "after": "EH at fixed width, (35) and PG-A as after R348. R349 proves INJ, the qualitative necessary condition named in the R348 remaining text, on a large class of primes: for every fixed C > 41/6 and every sufficiently large prime p = 1 mod 4 with P^+((p - 1)/2) >= C sqrt p, no nonzero function with Fourier support in E_t, t = p^(-1/5), vanishes on D_- (Theorem 3, from Lemma 1, a rectangular lifting lemma by divided differences and reduction at a prime over the large factor L, and Lemma 2, field-general class counts: at least (L - r - 1)/2 samples and at most (13/50 + o(1))L + (57/50 + o(1))r hole characters per class). That class has relative lower density at least (25 - sqrt 17)/38 = 0.549 among primes p = 1 mod 4 (Theorem 4, specialist-unreviewed). Exact F_p-rank certificates show INJ at every prime p = 1 mod 4 with 17 <= p <= 20000 (finite evidence); p = 13 is the dimension exception e > d. The proof is qualitative (rate about exp(-c p^(9/5) log p)) and separates primes from squares through the factorization of n only. Assessed unchanged: INJ is necessary for PG-A and (35), not a reduction of either, so no recorded obligation is smaller.",
+   "remaining": "As after R348: EH at fixed width, and before it (35); below (35), PG-A, whose missing step is the quantitative relative minor estimate (77) of R348. INJ itself remains open for primes with P^+((p - 1)/2) < C sqrt p (conjectured density about 0.31): Lemma 2's estimates overlap when n has two or more medium prime factors, a composite block has no single residue characteristic, and the finite-characteristic criterion (6) of the report has no mechanism linking the archimedean hole to the F_p-rank. Closing it would not change EH, (35) or PG-A.",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-jacobi-injectivity-349.md",
+     "sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4"
+    },
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/codex-jacobi-injectivity-349.md",
+     "sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    }
+   ]
+  },
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open. R348 proves no polynomial rate. On record now, for the compression gap Delta = 1 - lambda_max(T_{D_+}) itself: Delta_q >= exp(-(1 + o(1)) sqrt q log q) at primes and nonsquare prime powers (Theorem 6 and (37); the R347 technique, the product count plus coherence just below sqrt q / 2 modes), strictness with Delta_q >= r^(-1) q^(-C_1 r) at every sufficiently large square order (Theorems 10 and 11, new: R325 Theorem D does not cover squares) and Delta_q <= (3/4 + o(1))/sqrt q at squares (Theorem 12). These are vanishing rates; none is a fixed gap and none narrows the class of vectors on D_+ for which U(c) remains to be proved. Correction of the R347 entry (audit): R200 (5) and R347 Corollary 8 are theta bounds, not rates for the compression; Theorem 6 is the first displayed rate for it.",
+   "after": "Unchanged by R349, which does not address this route (the R349 audit: not touched; R346 Lemma 3 is used as an input only). U(c) open. R348 proves no polynomial rate. On record now, for the compression gap Delta = 1 - lambda_max(T_{D_+}) itself: Delta_q >= exp(-(1 + o(1)) sqrt q log q) at primes and nonsquare prime powers (Theorem 6 and (37); the R347 technique, the product count plus coherence just below sqrt q / 2 modes), strictness with Delta_q >= r^(-1) q^(-C_1 r) at every sufficiently large square order (Theorems 10 and 11, new: R325 Theorem D does not cover squares) and Delta_q <= (3/4 + o(1))/sqrt q at squares (Theorem 12). These are vanishing rates; none is a fixed gap and none narrows the class of vectors on D_+ for which U(c) remains to be proved. Correction of the R347 entry (audit): R200 (5) and R347 Corollary 8 are theta bounds, not rates for the compression; Theorem 6 is the first displayed rate for it.",
+   "remaining": "U(c) itself, as recorded after R344: an input that fails at squares and for the quartic block and its square dilates and that bounds a signed quadratic form for vectors spread over D. Below it, still open: any polynomial rate Delta_p >= p^(-K) at primes (PG-T); the sufficient microscopic count (78) is out of reach of the recorded moment and product bounds (count error O(q^(3/4)); a count of order sqrt q only at thresholds exp(-c sqrt q log q)).",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-jacobi-injectivity-349.md",
+     "sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4"
+    },
+    {
+     "path": "research/codex-jacobi-injectivity-349.md",
+     "sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280"
+    }
+   ]
+  },
+  {
+   "id": "r345-s1-core-size",
+   "route": "S1 of R324 at the core size and the structured half of C24 (row C24 of the R332 route table; the inverse theorem at the core size)",
+   "effect": "unchanged",
+   "before": "Not addressed by R348. No estimate is proved for the aligned inverse problem at the core size, for larger structured supports, for the diffuse half of C24 or for the off-aligned remainder; the square packet analysis concerns a different restriction and field class (audit).",
+   "after": "Unchanged by R349, which does not address this route (the R349 audit: not touched; R346 Lemma 3 is used as an input only). Not addressed by R348. No estimate is proved for the aligned inverse problem at the core size, for larger structured supports, for the diffuse half of C24 or for the off-aligned remainder; the square packet analysis concerns a different restriction and field class (audit).",
+   "remaining": "S1 at K >= 1, the structured half of C24 at larger effective supports, the diffuse half of C24 and the off-aligned remainder, as before.",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-jacobi-injectivity-349.md",
+     "sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4"
+    },
+    {
+     "path": "research/codex-jacobi-injectivity-349.md",
+     "sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280"
+    }
+   ]
+  },
+  {
+   "id": "r345-jacobi-rectangles",
+   "route": "JR: a fixed loss for rectangular averages of normalized Jacobi sums on two arbitrary sets of m = floor(n / sqrt p) characters (campaign target of R345 and R346; campaign stopped by the user after R346)",
+   "effect": "unchanged",
+   "before": "Not addressed by R348. The classification of exact endpoint Jacobi sums at squares (Lemma 8) does not classify near-maximal rectangles in the open energy range (audit).",
+   "after": "Unchanged by R349, which does not address this route (the R349 audit: not touched; R346 Lemma 3 is used as an input only). Not addressed by R348. The classification of exact endpoint Jacobi sums at squares (Lemma 8) does not classify near-maximal rectangles in the open energy range (audit).",
+   "remaining": "As recorded after R346: JR on the Fourier-peaked class; whether squares carry near-maximal rectangles of energy below 0.501 m^3 is open.",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-jacobi-injectivity-349.md",
+     "sha256": "e3187a4289386622c259388bd2e4380d16370e67c044d9cb3d6582bc9de4f0d4"
+    },
+    {
+     "path": "research/codex-jacobi-injectivity-349.md",
+     "sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R349 is closed with no removed or weakened assessment: EH, U(c), S1 at the core size with the structured half of C24, and JR are unchanged. The round was a proof attempt, prove or stop, chosen by the user ('Take over and attack injectivity.', English rendering, 2026-12-12T17:49+08:00, session 77d3ae2d): INJ is proved on the primes with P^+((p - 1)/2) >= C sqrt p, C > 41/6, a class of relative lower density at least 0.549, and open on the complement; the independent Opus audit finds every claim correct and assesses the effect as unchanged because INJ is a qualitative necessary condition for PG-A and (35), not a reduction. The run of rounds without progress is now three (347 to 349): the mission export and the dispatch snapshot refuse until the user records a stall decision in this record. The grant of round 349 is used and the hold stands. The auditor's route judgment, shared by the closing session: no route on record on which one further round with the inputs on record can remove or weaken an obligation toward (G). No call is proposed; the user decides. Options put to the user by generation 13: (1) pause: record the R348 and R349 results (the square-order strictness theorem, the rectangular lifting lemma, INJ on a class of density at least 0.549) for the website and wait for a new idea or input; (2) a different kind of round toward (G), for example a fresh route review by GPT Astra 6.3 or Claude that may question the framework of the last campaigns (S1, C24, U(c), JR, EH) rather than pick among them, with the user's stall decision recorded first; (3) one more round on INJ for the remaining primes, which the auditor judges unlikely to succeed in one round and which would change no recorded obligation. The coordinator recommends (1), or (2) if the user wants to keep spending rounds. This record does not dispatch. User decision after this record was prepared (stall_decision): pause the campaigns, put the R348 and R349 results on the website, and have GPT Astra 6.3 on the user's Codex design a new framework.",
+ "next_calls": [],
+ "shared_candidates": [],
+ "stall_decision": {
+  "user_words": "Pause and put it on the website. Then let Codex's Astra design a new framework.",
+  "user_words_note": "English rendering of two consecutive Chinese messages of the user in the source session (18:45 and about 18:46 CST), after the R349 report had shown the run of three rounds without progress (347 to 349) and three options (pause and record the R348 and R349 results for the website; a different kind of round such as a framework-questioning route review; one more round on INJ). The first message chose the pause and the website; the second asked GPT Astra 6.3 on the user's Codex to design a new framework. The decision covers one dispatch: the framework call of round 350, authorized for generation 13 with the same words. The original words are in the source session.",
+  "said_at": "2026-12-12T18:46+08:00",
+  "source": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017)",
+  "rounds_without_progress": [
+   347,
+   349
+  ]
+ }
+}
