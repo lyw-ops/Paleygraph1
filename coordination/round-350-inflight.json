@@ -10,7 +10,7 @@
   "sha256": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2"
  },
  "user_decision": "English rendering: after the R349 report showed three rounds without progress (347 to 349) and three options, the user wrote 'Pause and put it on the website.' (18:45 CST) and then 'Then let Codex's Astra design a new framework.' (about 18:46 CST), Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017); the original Chinese words are in that session. Recorded as stall_decision in coordination/round-349.json, as authorize --rounds 350 (not through rotation), and as a named correction of coordination/round-349.json.",
- "dispatch_status": "running",
+ "dispatch_status": "received; the call returned (gpt-6.3-astra, exit code 0) and was bound by generation 13; independent Opus audit running",
  "quota_check": "get_usage at about 18:07 CST: Claude five-hour 2 percent, weekly all models 77 percent; MacOps sample 10:44 UTC: Codex weekly 9.0 percent (gate 90). The worker runs on Codex.",
  "coordinator": {
   "path": "coordination/round-349.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "Codex CLI thread id from the first exec event",
    "provider": "Codex CLI exec, gpt-6.3-astra, reasoning effort high, workspace-write sandbox, repository access",
    "provider_note": "Background shell task of the coordinator session; events, final message, stderr (last line 'exit code N') and epochs in /private/tmp/claude-501/s/342178570445/scratchpad/r350. A background task dies if the desktop app restarts: then check the events and resume or resend.",
-   "status": "running",
+   "status": "completed",
    "report": "research/codex-new-framework-350.md",
    "mission": {
     "path": "coordination/missions/round-350/codex-new-framework-350.md",
@@ -48,7 +48,36 @@
    "requested_utc_epoch": 1797072425.493357,
    "started_utc_epoch": 1797072425.493357,
    "started_note": "Sampled immediately before codex exec (2026-12-12T18:47:05+08:00); the manifest write gives the upper bound.",
-   "started_utc_epoch_upper_bound": 1797072439.902567
+   "started_utc_epoch_upper_bound": 1797072439.902567,
+   "ended_utc_epoch": 1797073553.5810182,
+   "ended_note": "Sampled immediately after codex exec returned with exit code 0.",
+   "report_sha256": "a35df5b4d7b4b42f8ef327484390acc7b481eb2319eef96cb89224ae3d9d06fd",
+   "scripts": {
+    "research/paley-350-worker-search.py": "fddb60184d56362bf72bc23138b835f371fbbfd3a3e67e8082123bd6d5d11095"
+   },
+   "final_message": {
+    "path": "coordination/drafts/round-350-codex-final-message.md",
+    "sha256": "8bbb01a302d049af230452cd8eb43e2acb2990e0c722ec7ac23745f5d51d84bd"
+   },
+   "worker_verdict": "Coordinator summary by generation 13 from the full report, unaudited. Framework: a sampling lemma (1) for sparse signed integer polynomials on Q (mean modulus at least 0.95 sqrt p forces zero-padded rms at least c on D_-) on a relative-density-one set of primes, as the one open lemma for a density-one version of (G). Claimed proved: the reduction from near-Hoffman optimality to a violation of (1) (Section 5.1); a Ford-type sieve (4) on the orders of sample points; cancellation (5) of s on the units of every high order by power maps and Weil, saving R^(-1/5), R = exp((log p)^0.04); no feasible plus row with spectrum in a low-degree number field has objective above o(r) on those primes (Section 5.4); sampling for profiles of low variation (6); a floor (7); a per-vector exceptional bound (8); controls (squares, quartic cosets, intervals). Open: the remaining inequality (9) for adaptively chosen high-variation profiles. Numerics [N]: smallest zero-padded rms found 0.268 at p up to 32009. Recommends one proof-or-stop round on the clipped test after audit."
   }
- ]
+ ],
+ "audits": {
+  "audit-350": {
+   "call_id": "audit-350",
+   "session_id": "Claude subagent of Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (appointed brain generation 13)",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access)",
+   "status": "running",
+   "requested_utc_epoch": 1797073598.503283,
+   "started_utc_epoch": 1797073598.503283,
+   "brief": {
+    "path": "coordination/missions/round-350/audit-350.brief.md",
+    "sha256": "ed82f07decfebfea4a01653c44b8b9e2c413115b056c9b0fddf477253e743c44"
+   },
+   "report": "research/claude-independent-audit-new-framework-350.md",
+   "quota_check": "get_usage at about 19:06 CST: five-hour 7 percent, weekly all models 78 percent (gate 80), weekly Fable 100 percent.",
+   "dispatcher_note": "Auditing an in-flight call is not gated by the hold."
+  }
+ }
 }
