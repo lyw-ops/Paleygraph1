@@ -6,9 +6,9 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 
 ## Latest recorded acceptance
 
-- Round: **346** — [round-346-acceptance.json](round-346-acceptance.json).
-- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. JR (the Jacobi rectangle target of R345) is open and strictly smaller: R346 proves the fixed loss 10^(-40) for every rectangle with at least one Fourier-diffuse side, by a field-general argument. The remaining part of JR, rectangles with both sides Fourier-peaked, carries the whole prime-specific difficulty and has no technique on record. No payment toward S1, C24, C16 or C18.`.
-- Acceptance timestamp in the record: `2026-12-12T07:06:58.944666+00:00`.
+- Round: **347** — [round-347-acceptance.json](round-347-acceptance.json).
+- Target status reported by this record: `Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26, U(c) (row B3), JR on the Fourier-peaked class, S1 and both halves of C24 are open and unchanged. R347 was a route selection: it put on record a new sufficient criterion for (G), the exact-hole extension statement EH, with a verified direct payment (Theorem 4) and no proved fixed gain. The proved first step is empty at every tested prime, and the open lemma (35) implies an unrecorded polynomial-rate gap for the compression of the Paley matrix to D_+. No payment toward any recorded obligation.`.
+- Acceptance timestamp in the record: `2026-12-12T07:54:43.118189+00:00`.
 - Read the [latest ledger entries](ledger.md) alongside the record and its route notes.
 - Files from later rounds may be in progress; their presence alone gives them no acceptance status.
 - The working tree can contain unpublished records. Use Git status to distinguish local work from a committed snapshot.
@@ -19,21 +19,19 @@ Refresh with `python3 scripts/research_index.py --write` from the repository roo
 - [claude-dispersion-proof-route-324.md](claude-dispersion-proof-route-324.md)
 - [claude-independent-audit-campaign-target-345.md](claude-independent-audit-campaign-target-345.md)
 - [claude-independent-audit-jr-low-energy-346.md](claude-independent-audit-jr-low-energy-346.md)
-- [claude-independent-audit-weighted-redei-342.md](claude-independent-audit-weighted-redei-342.md)
-- [claude-independent-audit-weighted-wronskian-342.md](claude-independent-audit-weighted-wronskian-342.md)
+- [claude-independent-audit-route-selection-347.md](claude-independent-audit-route-selection-347.md)
 - [claude-route-status-audit-332.md](claude-route-status-audit-332.md)
-- [claude-weighted-wronskian-342.md](claude-weighted-wronskian-342.md)
 - [fourier.md](fourier.md)
-- [gpt-campaign-target-345.md](gpt-campaign-target-345.md)
-- [gpt-jr-low-energy-346.md](gpt-jr-low-energy-346.md)
-- [gpt-weighted-redei-342.md](gpt-weighted-redei-342.md)
+- [gpt-hoffman-strictness-200.md](gpt-hoffman-strictness-200.md)
+- [gpt-route-selection-347.md](gpt-route-selection-347.md)
 - [square-order-control.md](square-order-control.md)
 
 ### Priorities recorded by the research session
 
-1. Record JR as weakened, narrowly: the fixed loss is proved for every rectangle with a Fourier-diffuse side (Theorem 2, field-general) and for smaller energy at most 10^5 m^2 ((10)); the remaining obligation is the Fourier-peaked class with energies between 10^5 m^2 and 0.501 m^3. The prime-specific part of JR is unchanged, and the audit names 'reformulated' as the alternative reading. S1 at the core size, the structured half of C24 and U(c) unchanged. The run of rounds without progress ends with round 345.
-2. Stop rule of the round: met by its first clause (a fixed loss on a named low-energy class), not by its second (the product test fails at squares but is not usable, K3). The rule therefore does not end the JR campaign by itself. The auditor finds no one-round question toward JR that would change the assessment and recommends stopping the campaign, keeping on record: Theorem R345 (high-energy exclusion), Theorem 2 (diffuse exclusion, field-general), (10), Proposition 1 (exact square classification) and the remaining Fourier-peaked class with its open square status.
-3. The grant of round 346 is used up; the hold stands; the user decides the next step. Theorem 2 and Proposition 1 are field-general agent results with one agent audit; before any outside use they need a human reading, in particular of the hypergeometric normalization at source (Katz, ESDE, Theorem 8.4.2).
+1. Record the three assessed routes as unchanged (JR, S1 at the core size with the structured half of C24, U(c)) and the new target EH as reformulated, under the id r347-exact-hole-extension: Theorem 4 is a new, verified, direct sufficient criterion for (G); no recorded remaining obligation is smaller; Theorem 9 and the controls are re-readings of recorded obstructions. No removed or weakened assessment: round 347 starts a run of rounds without progress of one.
+2. Stop rule of the proposed campaign: well posed (the trivial bounds, Lemma 6, Lemma 2 and the results of R341, R342 and R346 neither meet nor fail it), but its lemma (35) is not a one-round question and pays nothing toward (G). The auditor does not recommend a round on (35) as posed. If one round is spent on this target, the question should be a polynomial lower bound for 1 - lambda_max(T_{D_+}), or for lambda_min(A_t) at t = p^(-1/5), as prove or stop.
+3. Route judgment of the audit: the EH campaign meets the same wall as the R340 target, U(c) and JR; no route on record can make progress with the inputs on record; the missing input is a quantitative prime-specific uncertainty principle at density scale, a lower bound for the least singular value of minors of the prime-order Fourier matrix between a Paley-defined support and a Jacobi-defined frequency set, which must fail at q = r^2 and for X_4.
+4. The grant of round 347 is used. During the audit the user wrote 'Then attack the hard problem.' and authorized rounds 348 and 349 for generation 11 through rotation, on the stated condition that if the audit finds EH at the same wall the coordinator reports the audit and alternative targets before dispatching. That condition is met: no call is proposed in the coordinator record and the user decides the target of round 348. The results of this round are agent results with one agent audit; before any outside use they need a human reading.
 
 ## Acceptance record archive
 
@@ -41,6 +39,7 @@ Rows are ordered by round, not by filename. A record may cover one route or an e
 
 | Round | Acceptance record |
 | --- | --- |
+| 347 | [round-347-acceptance.json](round-347-acceptance.json) |
 | 346 | [round-346-acceptance.json](round-346-acceptance.json) |
 | 345 | [round-345-acceptance.json](round-345-acceptance.json) |
 | 344 | [round-344-acceptance.json](round-344-acceptance.json) |
