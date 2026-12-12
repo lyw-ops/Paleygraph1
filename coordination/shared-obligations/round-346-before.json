@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-12T06:42:12.737461Z",
+  "prepared_by": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043, appointed brain generation 9 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-345.json#next_calls",
+  "coordinator_sha256": "e73a1bf0a53a7dbf2c26e407533d2537bc9067a1750cf30e2462e08cbe3cd832",
+  "call_ids": [
+    "gpt-jr-low-energy-346"
+  ],
+  "routes": {
+    "r346/gpt-jr-low-energy-346": {
+      "question": "Low-energy rectangles of JR. Notation of R345: p = 1 mod 4 prime, r = sqrt p, n = (p - 1)/2, G the character group of Q, m = floor(n/r), k(j) = r^(-1) sum over x in Q of chi(1 - x) j(x), R(A, B) = m^(-2) sum over a in A, b in B of k(a - b), E(A) = sum over t of |A cap (A + t)|^2. Prove or refute: there are fixed eta > 0 and delta > 0 such that for all large primes p = 1 mod 4 and all A, B in G with |A| = |B| = m and E(A), E(B) <= eta m^3, |R(A, B)| <= 1 - delta. If this cannot be proved, prove the strongest fixed loss on a named low-energy class (for example generic or random sets, Sidon-type sets, sets with all overlaps at most eta m), or a barrier: a model that satisfies the entry cap |k| <= 1, the near-isometry of the kernel, equidistribution of k as cited and the R341 and R342 inputs as they are stated on record, yet has low-energy rectangles with |R| tending to 1, so that those inputs alone cannot give the bound.",
+      "scope": "All statements at primes p = 1 mod 4 with p large; A, B arbitrary subsets of G of size exactly m unless a class is named; constants fixed and explicit. Every step says where it fails at squares q = r^2, where |R| = 1 exactly on the norm-one circle with its quadratic character (audit C4): a step that also holds at squares cannot give the loss. A barrier must state exactly which recorded inputs the model satisfies, with their hypotheses, and must not be the square model itself unless it is shown that no recorded prime-specific input excludes it at primes. Not acceptable: JR45 or any other statement about rectangles with energy a fixed fraction of m^3; a restatement of JR, of S1 or of U(c) (filter 13); per-sum Jacobi statements (filter 10); an appeal to equidistribution with the difference distribution replaced by the uniform measure. R342 Corollary F is used in its accepted one-sided form with the nonsquare dilation (audit C1). Statements labelled proved, cited, numerical or heuristic. Single call without repository access; the cited material is inlined and hashed in the manifest. Output: research/gpt-jr-low-energy-346.md from the raw API output saved under coordination/drafts/.",
+      "remaining": "JR itself. The proved step covers only rectangles with additive energy a fixed fraction of m^3; the generic rectangle has normalized energy o(1), where JR is a bilinear Jacobi-sum bound at |A||B| of order p, the scale at which orthogonality is trivial. Needed: a fixed loss for rectangles with both energies at most eta m^3 for some fixed eta > 0, with an input that fails at squares; no technique for it is on record."
+    }
+  },
+  "candidate_ids_by_call": {
+    "gpt-jr-low-energy-346": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single call; no other route is active at dispatch (R345 closed, nothing in flight). The planned independent audit is intentional reviewer repetition. The call continues the JR target recorded in R345 (change r345-jacobi-rectangles) at the low-energy end; it shares no estimate with another dispatched route, and with one call there is no pair to compare."
+}

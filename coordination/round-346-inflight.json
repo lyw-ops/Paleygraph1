@@ -1,0 +1,129 @@
+{
+ "round": 346,
+ "dispatcher": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), appointed brain generation 9 (coordination/brain/appointment.json), Claude Fable 5.2",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "6dcca5602bcc77fe24aee8e5fc7f88836a7221d058030e8086ebf22189caa8a3"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "a1df8914173f59c847357a869e1e0dd78fb89c6f54a98a844087ac38cbef7970"
+ },
+ "user_decision": "English rendering: after the R345 closeout (three rounds without progress, 343 to 345; the grant of rounds 343 to 345 used up) the user chose 'One round on the low-energy end of JR; authorize 346.' (2026-12-12 about 14:40 CST, Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043, desktop local_5344633c-a665-42a9-95ec-3f9acecc204f). Recorded as the stall decision and a named correction in coordination/round-345.json and as the authorization of round 346 in coordination/user-hold.json (bound to this session; the user did not say that it follows a rotation). Worker model at the user's earlier word in the same session: route and hard-problem tasks go to GPT Astra 6.3.",
+ "dispatch_status": "one call running",
+ "quota_check": "get_usage at 14:40 CST on 2026-12-12: five-hour 35 percent, weekly 18 percent, Fable weekly 31 percent; below the gates. The worker is an OpenAI API call (gpt-6.3-astra access checked immediately before).",
+ "coordinator": {
+  "path": "coordination/round-345.json",
+  "sha256": "e73a1bf0a53a7dbf2c26e407533d2537bc9067a1750cf30e2462e08cbe3cd832",
+  "previous_version": {
+   "path": "coordination/drafts/round-345-coordinator-hold-version.json",
+   "sha256": "d07a52982dcb6320ba427d869e97fe68026a05a5d51baa70632895bd565fe147"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-346-before.json",
+  "sha256": "149ca9a98baa8d9387c611068dfc50d784ec4c7f605626d043bb526cd955b807"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-346-dependency-assessment.json",
+  "sha256": "cfc34ebfd9240e2fa178bd62ee8e8c2f5e668f6d318e67d1593fd1e1586398f1"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-jr-low-energy-346",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/884532729163/scratchpad/r346/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-jr-low-energy-346.md",
+   "mission": {
+    "path": "coordination/missions/round-346/gpt-jr-low-energy-346.md",
+    "sha256": "abc5005be440a2f52b22a8b85029d9372b39a93de0f9591d6c8203c29167a425"
+   },
+   "brief": {
+    "path": "coordination/missions/round-346/gpt-jr-low-energy-346.brief.md",
+    "sha256": "444c257796da579e59fa17716d596ed6f18f59e70a9a2908c9689cde0234043a"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "d17260377d81ad625d3d955dbe2fc6411b54eab7f5ff7800ce2be567d4958257",
+    "inlined_files": {
+     "coordination/missions/round-346/gpt-jr-low-energy-346.brief.md": "444c257796da579e59fa17716d596ed6f18f59e70a9a2908c9689cde0234043a",
+     "coordination/missions/round-346/gpt-jr-low-energy-346.md": "abc5005be440a2f52b22a8b85029d9372b39a93de0f9591d6c8203c29167a425",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-345.md": "2eea390d671517070f1f3c780d85d3c4b9534765dca5f6d5b79e70757f0d2bca",
+     "research/gpt-campaign-target-345.md": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5",
+     "research/claude-independent-audit-campaign-target-345.md": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a",
+     "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797057739.840874,
+   "started_utc_epoch": 1797057739.840874,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ ],
+ "calls": {
+  "gpt-jr-low-energy-346": {
+   "call_id": "gpt-jr-low-energy-346",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/884532729163/scratchpad/r346/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-jr-low-energy-346.md",
+   "mission": {
+    "path": "coordination/missions/round-346/gpt-jr-low-energy-346.md",
+    "sha256": "abc5005be440a2f52b22a8b85029d9372b39a93de0f9591d6c8203c29167a425"
+   },
+   "brief": {
+    "path": "coordination/missions/round-346/gpt-jr-low-energy-346.brief.md",
+    "sha256": "444c257796da579e59fa17716d596ed6f18f59e70a9a2908c9689cde0234043a"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "d17260377d81ad625d3d955dbe2fc6411b54eab7f5ff7800ce2be567d4958257",
+    "inlined_files": {
+     "coordination/missions/round-346/gpt-jr-low-energy-346.brief.md": "444c257796da579e59fa17716d596ed6f18f59e70a9a2908c9689cde0234043a",
+     "coordination/missions/round-346/gpt-jr-low-energy-346.md": "abc5005be440a2f52b22a8b85029d9372b39a93de0f9591d6c8203c29167a425",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-345.md": "2eea390d671517070f1f3c780d85d3c4b9534765dca5f6d5b79e70757f0d2bca",
+     "research/gpt-campaign-target-345.md": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5",
+     "research/claude-independent-audit-campaign-target-345.md": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a",
+     "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797057739.840874,
+   "started_utc_epoch": 1797057739.840874,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ },
+ "inflight_formal_remaining": [
+  "gpt-jr-low-energy-346"
+ ],
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-345/audit-345.brief.md). It checks the square case, every proof or the barrier's exact scope against the recorded inputs, the literature claims, numerics at p about 4001 and 10009 with research/paley-345-audit-rectangles.py as a starting point, the effect on the record and whether the stop rule of the round is met.",
+ "stall_note": "Rounds without progress are 3 of 3 (343 to 345); the user's stall decision covers that run and this one dispatch. Stop rule of the round: neither a fixed loss on a low-energy class nor a new usable input ends the JR campaign. The grant of round 346 is used up with this round.",
+ "audits": {}
+}

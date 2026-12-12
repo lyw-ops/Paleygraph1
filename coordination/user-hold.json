@@ -10,34 +10,21 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      343,
-      344,
-      345
+      346
     ],
-    "dispatcher": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (appointed brain, rotated from 5515173f-feea-44ff-b917-b9c75237c34c)",
+    "dispatcher": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (appointed brain, generation 9)",
     "dispatcher_tool": "claude",
     "dispatcher_session_id": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
-    "through_rotation": true,
-    "user_words": "It follows the rotation.",
-    "user_words_note": "English rendering. The user wrote in Chinese, answering the generation 8 coordinator's question whether the grant of rounds 343 to 345 ('Authorize 343-345.', 2026-12-11 21:44 CST, same session; recorded in the superseded hold bytes linked below) passes to the next brain when this session rotates; the options were 'follows the rotation' and 'does not'. Rounds and target are unchanged: 343 to 345, U(c); round 343 is in flight. Round 342 is closed and no longer listed. The coordinator's stop rule stands: if R343 and R344 both end without a removed or weakened obligation, it stops and reports before using round 345. The original words are in the source session.",
-    "said_at": "2026-12-11T23:08+08:00",
-    "source": "Claude Code session 5515173f-feea-44ff-b917-b9c75237c34c (desktop local_114946ef-ff26-46ce-83b2-74c1850a2238), Paley checkout",
-    "recorded_by": "claude session 5515173f-feea-44ff-b917-b9c75237c34c, through scripts/brain_control.py, 2026-12-11T23:08:28+08:00",
-    "scope": "Research and audit assignments of rounds 343 to 345, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "through_rotation": false,
+    "user_words": "One round on the low-energy end of JR; authorize 346.",
+    "user_words_note": "English rendering. The user wrote in Chinese, choosing one round on the low-energy end of the Jacobi rectangle target JR (GPT Astra 6.3 as worker) and authorizing round 346, after the R345 closeout reported three rounds without progress (343 to 345) and the grant of rounds 343 to 345 used up. The user did not say whether the grant follows a rotation, so it is bound to this session. The original words are in the source session.",
+    "said_at": "2026-12-12T14:40+08:00",
+    "source": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), Paley checkout",
+    "recorded_by": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043, through scripts/brain_control.py, 2026-12-12T14:41:20+08:00",
+    "scope": "Research and audit assignments of rounds 346 to 346, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/user-hold-superseded-20261211T230828.json",
-      "sha256": "352dfcd4ed73b72124f2a0330c794c1511c39b00ac1f9f88719ab56f66f33dc3"
-    },
-    "rotations": [
-      {
-        "from": "5515173f-feea-44ff-b917-b9c75237c34c",
-        "to": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
-        "at": "2026-12-12T13:45:25+08:00",
-        "previous_hold": {
-          "path": "coordination/drafts/user-hold-before-rotation-20261212T134525.json",
-          "sha256": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47"
-        }
-      }
-    ]
+      "path": "coordination/drafts/user-hold-superseded-20261212T144120.json",
+      "sha256": "2f71223a5086dea350a40435b4db30a5f71d367a18664e8b5cbe9fba8ba3a6ae"
+    }
   }
 }
