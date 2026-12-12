@@ -10,7 +10,7 @@
   "sha256": "a1df8914173f59c847357a869e1e0dd78fb89c6f54a98a844087ac38cbef7970"
  },
  "user_decision": "English rendering: after the R345 closeout (three rounds without progress, 343 to 345; the grant of rounds 343 to 345 used up) the user chose 'One round on the low-energy end of JR; authorize 346.' (2026-12-12 about 14:40 CST, Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043, desktop local_5344633c-a665-42a9-95ec-3f9acecc204f). Recorded as the stall decision and a named correction in coordination/round-345.json and as the authorization of round 346 in coordination/user-hold.json (bound to this session; the user did not say that it follows a rotation). Worker model at the user's earlier word in the same session: route and hard-problem tasks go to GPT Astra 6.3.",
- "dispatch_status": "one call running",
+ "dispatch_status": "the call returned; one independent audit running",
  "quota_check": "get_usage at 14:40 CST on 2026-12-12: five-hour 35 percent, weekly 18 percent, Fable weekly 31 percent; below the gates. The worker is an OpenAI API call (gpt-6.3-astra access checked immediately before).",
  "coordinator": {
   "path": "coordination/round-345.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/884532729163/scratchpad/r346/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-jr-low-energy-346.md",
    "mission": {
     "path": "coordination/missions/round-346/gpt-jr-low-energy-346.md",
@@ -71,7 +71,15 @@
    },
    "requested_utc_epoch": 1797057739.840874,
    "started_utc_epoch": 1797057739.840874,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "eb491d6456c8768f7c5a3f2fcdd6efee2030c2b8ee223d39d1ba37b5f91063ae",
+   "raw_output": {
+    "path": "coordination/drafts/round-346-gpt-jr-low-energy-raw-output.md",
+    "sha256": "2d40569d511226a526e25d3e632fd299a58bab4de1c585e7df8ab6414f6bcf10"
+   },
+   "ended_utc_epoch": 1797058099.41967,
+   "completion_recorded_at_utc": "2026-12-12T06:49:30+00:00",
+   "worker_verdict": "Outcome (A) for a named low-energy class, not for all of (LE). Claimed: over every large finite field of odd order q = 1 mod 4, if either character set A has third absolute spatial Fourier moment at most 5, or its spatial Fourier function P_A splits as U + V with ||U||_4 <= 4 and ||V||_2 <= 10^(-6), then |R(A, B)| < 1 - 10^(-40) for every B of size m (Theorem 2); the class contains a uniformly random m-set with probability tending to one and examples with energies of order m^(5/2); a near-maximal rectangle has smaller individual energy above 10^5 m^2. Separately, a prime-specific product test: a Jacobi rectangle is an average of Paley Rayleigh quotients of products of translated spatial character sums, and R342 line B2 excludes concentration of the conditional pair distributions on 1.03 sqrt p points (fails at the square circle). Square case: both known extremal constructions have energy about m^3 and every exact maximal rectangle at large ordinary prime squares is highly structured; near-maximal low-energy rectangles at squares are not excluded (stated gap). Open: full (LE), JR, S1, (G). Unaudited."
   }
  ],
  "calls": {
@@ -81,7 +89,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/884532729163/scratchpad/r346/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
-   "status": "running",
+   "status": "completed",
    "report": "research/gpt-jr-low-energy-346.md",
    "mission": {
     "path": "coordination/missions/round-346/gpt-jr-low-energy-346.md",
@@ -117,15 +125,37 @@
    },
    "requested_utc_epoch": 1797057739.840874,
    "started_utc_epoch": 1797057739.840874,
-   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T14:42:19+08:00); background shell task of the coordinator session, after the shared-obligation capture.",
+   "report_sha256": "eb491d6456c8768f7c5a3f2fcdd6efee2030c2b8ee223d39d1ba37b5f91063ae",
+   "raw_output": {
+    "path": "coordination/drafts/round-346-gpt-jr-low-energy-raw-output.md",
+    "sha256": "2d40569d511226a526e25d3e632fd299a58bab4de1c585e7df8ab6414f6bcf10"
+   },
+   "ended_utc_epoch": 1797058099.41967,
+   "completion_recorded_at_utc": "2026-12-12T06:49:30+00:00",
+   "worker_verdict": "Outcome (A) for a named low-energy class, not for all of (LE). Claimed: over every large finite field of odd order q = 1 mod 4, if either character set A has third absolute spatial Fourier moment at most 5, or its spatial Fourier function P_A splits as U + V with ||U||_4 <= 4 and ||V||_2 <= 10^(-6), then |R(A, B)| < 1 - 10^(-40) for every B of size m (Theorem 2); the class contains a uniformly random m-set with probability tending to one and examples with energies of order m^(5/2); a near-maximal rectangle has smaller individual energy above 10^5 m^2. Separately, a prime-specific product test: a Jacobi rectangle is an average of Paley Rayleigh quotients of products of translated spatial character sums, and R342 line B2 excludes concentration of the conditional pair distributions on 1.03 sqrt p points (fails at the square circle). Square case: both known extremal constructions have energy about m^3 and every exact maximal rectangle at large ordinary prime squares is highly structured; near-maximal low-energy rectangles at squares are not excluded (stated gap). Open: full (LE), JR, S1, (G). Unaudited."
   }
  },
- "inflight_formal_remaining": [
-  "gpt-jr-low-energy-346"
- ],
+ "inflight_formal_remaining": [],
  "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-345/audit-345.brief.md). It checks the square case, every proof or the barrier's exact scope against the recorded inputs, the literature claims, numerics at p about 4001 and 10009 with research/paley-345-audit-rectangles.py as a starting point, the effect on the record and whether the stop rule of the round is met.",
  "stall_note": "Rounds without progress are 3 of 3 (343 to 345); the user's stall decision covers that run and this one dispatch. Stop rule of the round: neither a fixed loss on a low-energy class nor a new usable input ends the JR campaign. The grant of round 346 is used up with this round.",
- "audits": {},
+ "audits": {
+  "audit-346": {
+   "call_id": "audit-346",
+   "session_id": "Claude subagent of Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (appointed brain generation 9)",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access)",
+   "status": "running",
+   "requested_utc_epoch": 1797058170.107608,
+   "started_utc_epoch": 1797058170.107608,
+   "brief": {
+    "path": "coordination/missions/round-346/audit-346.brief.md",
+    "sha256": "75283881b81bf06c1aacf0daf4125697713fdef1c8fb304aaf7e5a87b10ed697"
+   },
+   "report": "research/claude-independent-audit-jr-low-energy-346.md",
+   "quota_check": "get_usage at 14:40 CST on 2026-12-12: five-hour 35 percent, weekly all models 18 percent, weekly Fable 31 percent; below the gates (90 and 80)."
+  }
+ },
  "authorization_update": {
   "note": "After the dispatch the user said 'The authorization follows the rotation.' (English rendering, 2026-12-12 about 14:43 CST, session 6d0687dd). The grant of round 346 was re-recorded through rotation; the hold bytes bound under dispatch_authorization above are kept at the path below.",
   "hold_at_dispatch": {
