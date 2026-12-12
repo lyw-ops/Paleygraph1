@@ -3,20 +3,30 @@ title: Progress and evidence
 description: A dated snapshot of the reviewed reductions, obstructions, and reproducible finite evidence.
 ---
 
-{span .paley-status}`Research snapshot · 8 December 2026` The archive includes scoped independent agent reviews through R324. R325, the first round of the [campaign on the spectral edge U(c)](./campaign.md), is in progress. The [first gate](./first-gate.md#what-the-first-gate-asks), the fixed gain over the Hoffman coefficient and the ordinary theta conjecture remain open.
+{span .paley-status}`Selected results · 12 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the fixed gain over the Hoffman coefficient and the ordinary theta conjecture remain open.
 
 (recent-results)=
 ## Most recent work
 
-(r325-campaign)=
-### R325 {span .paley-status .status-current}`In progress`
+### R343–R344 {span .paley-status}`Method limitation`
 
-The first round of the campaign attacks U(c) from Kunisky's degree-one trace-method template. It records the predictions on the four control fields first, then either proves an edge bound, gives the strongest genuine partial bound, or locates the step that fails at degree two. A fresh agent will audit it before the next lemma is chosen. {span .paley-sources}`[Campaign page](./campaign.md#campaign-lemmas)`
+A multiplicative coset can satisfy the one-sided count of ratios outside the set and still carry vectors with Rayleigh quotient tending to one. That count alone cannot give the desired uniform gap. The [actual common neighbourhood](./campaign.md#campaign-target) has additional arithmetic structure.
+
+### R341–R342 {span .paley-status}`Scoped independent agent review`
+
+A Wronskian argument bounds the size of near-cliques even when some edges are missing. A Rédei polynomial argument counts the two signs among differences. Inverting about each vertex converts the latter count to a bound on signed triangles and hence to a spectral gap on supports of size at most $1.03\sqrt p$.
+
+{span .paley-sources}`[Near-cliques and spectral gaps](./near-cliques.md) · [Proofs](./near-cliques.md#wronskian-proof) · [Finite check](./near-cliques.md#finite-gap-check)`
+
+(r325-campaign)=
+### R325 {span .paley-status}`Scoped independent agent review`
+
+The top eigenvalue is strictly below one at each eligible prime with a nonempty common neighbourhood. The all-ones direction cannot by itself destroy a uniform gap for the centred problem. This corrects the earlier reading of Kunisky's conjecture. A bound uniform in the prime is still missing. {span .paley-sources}`[Spectral edge](./campaign.md#campaign-literature) · [Review record](https://github.com/lyw-ops/Paleygraph1/blob/91328198d0256f567d7210e5e8de8f96762d47c8/research/round-325-acceptance.json)`
 
 (r324-spectral-edge)=
 ### R324 {span .paley-status}`Scoped independent agent review`
 
-A route review for the unrestricted dispersion estimate. The structured half reduces to the spectral-edge statement U(c): the matrix $\chi(x-y)/\sqrt p$ on the common neighbourhood $D_+$ of $0$ and $1$ has top eigenvalue at most $1-c$, including the all-ones direction. Under U(c), laws with effective support at most $K\sqrt p$ satisfy the dispersion bound with a constant of order $c^3/K$; the audit corrected the constant from $c^2/K$ and narrowed the implication. Read at source, U(c) implies a non-sharp form of Kunisky's open degree-two edge conjecture and is not implied by it. On ordinary primes from $4001$ to $512009$ the top eigenvalue reads $0.863$ to $0.875$, near $\sqrt3/2$. Ordinary squares show one subfield outlier tending to $1$. The diffuse half has no plan, and the review and audit both recommended pausing the route. {span .paley-sources}`[Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/round-324-acceptance.json) · [Review](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/claude-dispersion-proof-route-324.md) · [Independent audit](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/claude-independent-audit-dispersion-proof-route-324.md)`
+A route review for the unrestricted dispersion estimate. The structured half reduces to the spectral-edge statement U(c): the matrix $\chi(x-y)/\sqrt p$ on the common neighbourhood $D_+$ of $0$ and $1$ has top eigenvalue at most $1-c$, including the all-ones direction. Under U(c), laws with effective support at most $K\sqrt p$ satisfy the dispersion bound with a constant of order $c^3/K$; the audit corrected the constant from $c^2/K$ and narrowed the implication. The later R325 analysis corrects the implication concerning Kunisky's degree-two edge conjecture. On ordinary primes from $4001$ to $512009$ the top eigenvalue reads $0.863$ to $0.875$, near $\sqrt3/2$. Ordinary squares show one subfield outlier tending to $1$. The diffuse half has no plan, and the review and audit both recommended pausing the route. {span .paley-sources}`[Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/round-324-acceptance.json) · [Review](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/claude-dispersion-proof-route-324.md) · [Independent audit](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/claude-independent-audit-dispersion-proof-route-324.md)`
 
 (r322-r323-static-lp)=
 ### R322–R323 {span .paley-status}`Scoped independent agent review`

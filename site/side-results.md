@@ -6,11 +6,20 @@ description: Results, computations and tools the search produced along the way t
 :::{div}
 :class: paley-classic-intro
 
-Results the search produced along the way that stand on their own. Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=(p-1)/2$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent agent checked the argument; none of these results has had human review.
+Results the search produced along the way that stand on their own. Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=(p-1)/2$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent AI agent checked the argument. Human review is pending.
 :::
 
 (side-theta)=
 ## Theta and spectral bounds
+
+(side-sparse-spectrum)=
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(Small supports).` Let $T_{xy}=\chi(x-y)/\sqrt p$ on $\mathbb F_p$. For every set $A$ of at most $1.03\sqrt p$ vertices the principal submatrix $T_A$ has operator norm at most $199/200$. For real signs of equal magnitude the proof gives a gap on every fixed multiple of $\sqrt p$.
+
+{span .classic-meta}`Audited · [The bounds](./near-cliques.md#small-support-gap) · [Proof](./near-cliques.md#triangle-proof) · [Finite check](./near-cliques.md#finite-gap-check)`
+:::
 
 (side-hoffman)=
 :::{div}
@@ -52,13 +61,22 @@ Results the search produced along the way that stand on their own. Throughout, $
 :::{div}
 :class: classic-result
 
-{span .classic-label}`Proposition` {span .classic-title}`(Two-vertex localization).` For any graph $G$ with signed adjacency $S_G$, $\vartheta(\overline G)\le1+\lambda_{\max}(S_G)$. Consequently, if the common neighbourhood of $0$ and $1$ has spectral edge $\lambda_{\max}\le(1-c)\sqrt p$, then $\vartheta(\overline{G_{p,2}})\le(1-c)\sqrt p+1$, and local near-cliques stay below $\sqrt p$. The edge bound is open and is the target of the [current campaign](./campaign.md).
+{span .classic-label}`Proposition` {span .classic-title}`(Two-vertex localization).` For any graph $G$ with signed adjacency $S_G$, $\vartheta(\overline G)\le1+\lambda_{\max}(S_G)$. Consequently, if the common neighbourhood of $0$ and $1$ has spectral edge $\lambda_{\max}\le(1-c)\sqrt p$, then $\vartheta(\overline{G_{p,2}})\le(1-c)\sqrt p+1$, and local near-cliques stay below $\sqrt p$. The [edge bound](./campaign.md) remains open. The near-clique result below has a separate proof.
 
 {span .classic-meta}`Audited; conditional · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/claude-independent-audit-dispersion-proof-route-324.md)`
 :::
 
 (side-cliques)=
 ## Cliques
+
+(side-robust-cliques)=
+:::{div}
+:class: classic-result
+
+{span .classic-label}`Theorem` {span .classic-title}`(Near-cliques).` If $A\subseteq\mathbb F_p$ has $m\le n+1$ vertices and $\varepsilon m^2$ ordered nonsquare differences with $0\le\varepsilon\le1/2$, then $m^2(1-2\sqrt{\varepsilon(1-\varepsilon)})\le n+2m$. A fixed error fraction below $(2-\sqrt3)/4$ still gives a leading coefficient below one in units of $\sqrt p$.
+
+{span .classic-meta}`Audited · [Statement](./near-cliques.md#near-clique-bound) · [Wronskian proof](./near-cliques.md#wronskian-proof)`
+:::
 
 (side-quadratic-image)=
 :::{div}
@@ -80,6 +98,9 @@ Results the search produced along the way that stand on their own. Throughout, $
 
 (side-additive)=
 ## Additive combinatorics
+
+(side-twisted-sums)=
+{span .classic-runin}`Twisted character sums.` Polarizing the equal-magnitude bound gives a proposed fixed proportional saving for an order-two character on a subgroup of the squares of size $O(\sqrt p)$. [Read the calculation awaiting review](./near-cliques.md#twisted-sums).
 
 (side-energy)=
 :::{div}
