@@ -1,0 +1,31 @@
+{
+  "status": "hold",
+  "scope": "New research and audit assignments. Receiving, recording and closing out in-flight calls is not blocked.",
+  "user_words": "Pause once this round has finished.",
+  "user_words_note": "English rendering. The user wrote in Chinese; the original words are in the source session.",
+  "said_at": "2026-12-05T13:57+08:00",
+  "source": "Codex goal session 01a23680-e24b-7361-b9dd-4c7e8dcfc1e5, read from its rollout",
+  "recorded_by": "Claude Fable 5.2 review session, 2026-12-05 17:28 CST, after the user approved making the pause a tool-checked switch",
+  "in_flight_when_recorded": "R310 audit-prime-jacobi-exterior-interface, started 17:19 CST by coordinator generation 51 before this file existed. The user has not lifted the pause; whether R310 runs to completion is the user's call.",
+  "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
+  "authorization": {
+    "rounds": [
+      348,
+      349
+    ],
+    "dispatcher": "claude session b04f8911-e4a7-4dcb-8871-3556c3536cac (appointed brain, generation 11)",
+    "dispatcher_tool": "claude",
+    "dispatcher_session_id": "b04f8911-e4a7-4dcb-8871-3556c3536cac",
+    "through_rotation": true,
+    "user_words": "Then attack the hard problem. Authorize two rounds, 348 and 349.",
+    "user_words_note": "English rendering. After choosing that generation 11 closes R347 the user wrote, in Chinese, 'then attack the hard problem'. Asked which rounds to authorize (348 only; 348 and 349; decide after the audit), the user chose the second option on a question card, whose text was: authorize 348 and 349, following a rotation; if 348 proves the open lemma (35) of R347 or obtains a usable new input, 349 goes on to the fixed-width statement EH; if 348 makes no progress, 349 is not used before reporting to the user. The target is chosen by the coordinator from the route judgment of the R347 audit, by default the open lemma (35); if the audit finds that EH meets the same wall, the coordinator reports the audit and alternative targets to the user before dispatching. The original words and the card are in the source session.",
+    "said_at": "2026-12-12T15:32+08:00",
+    "source": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), Paley checkout, appointed brain generation 11",
+    "recorded_by": "claude session b04f8911-e4a7-4dcb-8871-3556c3536cac, through scripts/brain_control.py, 2026-12-12T15:32:29+08:00",
+    "scope": "Research and audit assignments of rounds 348 to 349, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "previous_authorization": {
+      "path": "coordination/drafts/user-hold-superseded-20261212T153229.json",
+      "sha256": "d09f172cfddabf23f9a09c9f99a97fa91acd67477160882ab01cb7b1c1e99c17"
+    }
+  }
+}
