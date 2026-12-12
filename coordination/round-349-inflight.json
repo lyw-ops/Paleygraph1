@@ -10,7 +10,7 @@
   "sha256": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2"
  },
  "user_decision": "English rendering: the user asked this session to look at the progress and continue the attack. Shown the R348 state and the question whether this session takes over as generation 13 and spends round 349 on injectivity of the Jacobi hole (one Codex 6.3 Astra session, prove or stop), the user answered 'Take over and attack injectivity.' (2026-12-12T17:49+08:00, Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017; the original Chinese words are in that session). Recorded with brain_control.py appoint and authorize --rounds 349 (not through rotation), and as a named correction of coordination/round-348.json. Worker on the user's Codex with gpt-6.3-astra at the user's earlier word (session b04f8911, 2026-12-12 about 16:51 CST).",
- "dispatch_status": "running",
+ "dispatch_status": "received; the call returned (gpt-6.3-astra, exit code 0) and was bound by generation 13; independent Opus audit running",
  "quota_check": "get_usage at about 17:55 CST on 2026-12-12: Claude five-hour 2 percent, weekly all models 77 percent (gate 80), weekly Fable 100 percent; Codex weekly 7.0 percent (MacOps sample 09:40 UTC; gate 90). The worker runs on Codex.",
  "coordinator": {
   "path": "coordination/round-348.json",
@@ -35,7 +35,7 @@
    "session_id_kind": "Codex CLI thread id from the first exec event",
    "provider": "Codex CLI exec, gpt-6.3-astra, reasoning effort high, workspace-write sandbox, repository access",
    "provider_note": "Launched as a background shell task of the coordinator session: codex exec -m gpt-6.3-astra -c model_reasoning_effort=high -s workspace-write -C /Users/lyuyuwei/Paley --json -o final.md with the brief on stdin; events, final message, stderr (last line 'exit code N') and start and end epochs in /private/tmp/claude-501/s/342178570445/scratchpad/r349. Codex printed that approval requests are rejected in exec mode; commands inside the sandbox run. A background task dies if the desktop app restarts: then check the events and resume or resend.",
-   "status": "running",
+   "status": "completed",
    "report": "research/codex-jacobi-injectivity-349.md",
    "mission": {
     "path": "coordination/missions/round-349/codex-jacobi-injectivity-349.md",
@@ -48,7 +48,37 @@
    "requested_utc_epoch": 1797069175.651704,
    "started_utc_epoch": 1797069175.651704,
    "started_note": "Sampled immediately before codex exec (2026-12-12T17:52:55+08:00); the manifest write gives the upper bound.",
-   "started_utc_epoch_upper_bound": 1797069197.560592
+   "started_utc_epoch_upper_bound": 1797069197.560592,
+   "ended_utc_epoch": 1797069999.926754,
+   "ended_note": "Sampled immediately after codex exec returned with exit code 0 (2026-12-12T18:06:39+08:00).",
+   "report_sha256": "6d16dc0197b1199ef9c8bee7b9575d704db5fbb72b349e5a31fa1ec71bab3280",
+   "scripts": {
+    "research/paley-349-worker-scan.py": "e44b8c7452c1bd616b488286416b0ffc54ef3bab02e96c210afecf755481113f"
+   },
+   "final_message": {
+    "path": "coordination/drafts/round-349-codex-final-message.md",
+    "sha256": "38bf0cfb453c6d7ee3295ac1a270747b40511d409b1e849e0107667dbf05bdf1"
+   },
+   "completion_recorded_at_utc": "2026-12-12T10:08:06+00:00",
+   "worker_verdict": "Coordinator summary by generation 13 from the full report, unaudited. INJ is not proved for all large primes. Claimed proved: Lemma 1, a rectangular lifting lemma (n = mL, L prime not dividing m; if every residue class mod m has at most as many hole frequencies as every class has samples, F_{E,D} has full row rank; proof by divided differences within classes and reduction at a prime over L); Lemma 2, counts in residue classes (samples at least (L - r - 1)/2; hole frequencies at most (13/50 + o(1))L + (57/50 + o(1))r, from the fixed-degree Chebyshev bound of R346 Lemma 3); Theorem 3, INJ for all large primes with P^+(n) >= C sqrt p, C > 41/6; Theorem 4, this class has relative lower density at least (25 - sqrt 17)/38 = 0.549 among primes 1 mod 4 (Bombieri-Vinogradov, Brun-Titchmarsh, a second-moment refinement of the one-half argument); a cyclotomic norm rate (5), exponentially small; complete-fibre count (4); the Murty-Whang test cannot apply; an exact rank defect at p = 13 (4 rows, 3 samples), a dimension exception only; Section 7, a sufficient finite-characteristic criterion (6) for the remaining primes, unproved. Numerics [N]: lambda_min(A_t) > 0 at all 1124 other primes p = 1 mod 4 up to 20000, smallest 0.0397 at p = 113, medians rising from 0.24 to 0.43."
   }
- ]
+ ],
+ "audits": {
+  "audit-349": {
+   "call_id": "audit-349",
+   "session_id": "Claude subagent of Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (appointed brain generation 13)",
+   "session_id_kind": "Agent tool subagent",
+   "provider": "Claude Opus subagent (general-purpose, Opus 5.5, fresh context, repository access)",
+   "status": "running",
+   "requested_utc_epoch": 1797070086.482796,
+   "started_utc_epoch": 1797070086.482796,
+   "brief": {
+    "path": "coordination/missions/round-349/audit-349.brief.md",
+    "sha256": "b7b2a07ddf87a1db64d94d87b80d25f1e1a8b175728085e2e541804166337fe2"
+   },
+   "report": "research/claude-independent-audit-jacobi-injectivity-349.md",
+   "quota_check": "get_usage at about 18:07 CST on 2026-12-12: five-hour 2 percent, weekly all models 77 percent (gate 80), weekly Fable 100 percent.",
+   "dispatcher_note": "Auditing an in-flight call is not gated by the hold. Dispatched by generation 13, which holds the appointment and the round 349 grant."
+  }
+ }
 }
