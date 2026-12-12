@@ -1,0 +1,82 @@
+{
+  "round": 345,
+  "previous": "research/round-344-acceptance.json",
+  "previous_sha256": "4846064c5e56c070b5615da7821ac87f29aff52ade3029b0ad5bc110a0c5c97a",
+  "accepted_at_utc": "2026-12-12T06:16:08.748493+00:00",
+  "acceptance_authority": "Scoped agent closeout by Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), Claude Fable 5.2, the appointed brain, generation 9 by rotation from generation 8 (5515173f) at the user's request. Generation 8 exported the mission, captured the dispatch snapshot and sent the first request, which was lost to an app restart; generation 9 sent the same prompt again and, at the user's word that route and hard-problem tasks go to GPT Astra 6.3, to gpt-6.3-astra, whose answer is the report of record. Worker: GPT Astra 6.3 through one OpenAI API call with web search and no repository access. Auditor: a fresh Claude Opus subagent of the closing session; the closing session also replayed the rectangle optimization at two primes. This is an agent acceptance. It is not a human acceptance and not a mathematical certification.",
+  "source_statement_url": "https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/",
+  "goal_status": "open",
+  "target_status": "Open. (G), limsup theta_+(p)/sqrt p < 1 at primes p = 1 mod 4, Conjecture 26 and U(c) (row B3) are open and unchanged. R345 adds a new open sufficient statement JR for S1 at the core size, with a proved partial step, and no payment: S1, the structured and diffuse halves of C24, the inverse theorem from near-extremal vectors to near-cliques, C16 and C18 remain open.",
+  "proof_scope": [
+    "Target JR (GPT Astra 6.3; open). Notation: r = sqrt p, n = (p - 1)/2, G the character group of Q, m = floor(n/r), k(j) = r^(-1) sum over x in Q of chi(1 - x) j(x), R(A, B) = m^(-2) sum over a in A, b in B of k(a - b). JR: for all large primes p = 1 mod 4 and all A, B in G with |A| = |B| = m, |R(A, B)| <= 1 - 10^(-40). Proved reduction (report Section 4.7, audited): JR implies S1 of research/claude-dispersion-proof-route-324.md (Section 2.1) at effective support at most r/2 for every probability law, with no alignment or conjugation-invariance hypothesis; R324 Proposition A then gives strip dispersion at that size. Audit correction C2: this is K = 1/2, outside R324's stated range K >= 1; it is exactly the core size, a necessary condition that contains none of the near-extremal laws observed in R323 (effective support between 2.2 r and 18 r).",
+    "Theorem R345 (proved by the worker, every constant checked by the audit; conditional on the agent-accepted R342 Corollary F, research/claude-weighted-wronskian-342.md Section 4.3). If |R(A, B)| >= 1 - 10^(-40) with |A| = |B| = m at a large prime p = 1 mod 4, there is a subgroup H of G of order below 10^(-4) m such that every translation outside H overlaps A and B in at most 0.5001 m points and every translation in H overlaps both in more than (1 - 10^(-26)) m points; in particular both additive energies are below 0.501 m^3. Steps: an overlap dichotomy (field-general), rounding to unions of cosets, an integral convolution identity reduced modulo 2 that produces a real flat Paley character, and the contradiction with Corollary F. Audit correction C1: Corollary F bounds the Rayleigh quotient from above only; the two-sided bound the report uses follows by dilating with a nonsquare, and with that step the accepted statement covers the use for 1 <= K <= 10001. The fallback to R342 line B2 is unnecessary. The theorem is an inverse statement about a hypothetical counterexample to JR; its hypothesis family is not known to be empty and is not excluded by the trivial bound, the ambient contraction, R341 or R342 alone (audit check 3).",
+    "Section 4.8 of the report: only inequality (38) is proved (mixed energy above 10^5 m^2 is excluded for near-maximal rectangles), given Jacobi-sum equidistribution as cited (Katz; Kunisky, arXiv:2303.16475, Theorem 3.9; Katz not read at source in this round); the worker withdraws (34); the surviving range (39) is as stated. Inequalities (43), (44) and (46) of Sections 5.2 and 6 are correct and also hold at squares.",
+    "Square control (report Section 4.9, sharpened by the audit, C4): at q = r^2 the norm-one circle with its quadratic character gives |R| = 1 exactly for disjoint A, B of size exactly m (proved in the audit); this is the real-character case that the argument modulo 2 isolates. JR and the conclusion of Theorem R345 both fail at squares. JR is a statement on the character group, so the quartic block, its square dilates and intervals do not change it.",
+    "Filter 13 (audit, C5): JR is not U(c) and not a literal restatement, but it is close to the recorded C24 item 'an inverse theorem at the core size': JR implies S1 at K = 1/2, and S1 at K = 1 for arbitrary probability laws, without the kappa hypothesis and in both orientations, implies JR.",
+    "Comparison draft (GPT Astra 6.2, same prompt; checked by the auditor, not the report of record): alpha(H x H) >= n/2 + alpha(H) in the strong square (the nonsquare-slope line plus an independent set in the free row), a trivial extension of the n/2 + 1 construction of research/gpt-partial-matching-gain-204.md with gain o(n); an independent exterior set of size m leaves at most O(p alpha(H)/m + sqrt p) words of the line; with at least p^(3/5) retained line words the best net gain of an exchange is exactly alpha(H). Correct and field-general; it refutes a self-chosen exchange class that C18 does not impose, and changes nothing on record."
+  ],
+  "finite_evidence_scope": [
+    "Audit (scripts research/paley-345-audit-rectangles.py and research/paley-345-audit-cosets.py; binary64): largest |R(A, B)| found by alternating optimization from random and structured starts 0.469 at p = 4001, 0.397 at p = 9973, 0.442 at p = 10009; exactly 1 at every square tested; the best rectangles at primes have additive energies between 0.05 and 0.23 times m^3; the finite versions of (9) and (46) show no violation; the report's random-half-subgroup example has |R| of 0.18 and 0.11 and is already excluded by R342 inputs (C6).",
+    "Closing-session replay (not saved in the repository): largest |R| found 0.458 at p = 4001 (120 random starts) and 0.384 at p = 10009 (40 random starts), consistent with the audit.",
+    "All of the above is finite evidence only. JR holds numerically with a wide margin at three primes and remains open."
+  ],
+  "failed_paths_and_open_bounds": [
+    "(G), Conjecture 26 and U(c) open. Nothing removed or weakened in R345: S1 at the core size and the structured half of C24 are unchanged, and JR is a reformulation with a proved partial step. R343 and R344 had none either, so this is the third consecutive round without progress (343 to 345).",
+    "JR is open. Theorem R345 and any successor such as JR45 (energies at most 0.45 m^3) exclude only additively structured rectangles; the generic rectangle has normalized energy o(1), and there JR is an unrestricted bilinear bound for a Jacobi-sum kernel at |A||B| of order p, the scale at which orthogonality is trivial (the square-root barrier in bilinear form). No technique on record crosses it, and the plan's later step names no input for it (audit route judgment).",
+    "The worker's stop rule (JR45 in the next round) cannot be met or failed by the trivial bounds or by R341 and R342 alone, but its threshold 0.45 is justified only as the limit of the single-translate method, and proving JR45 would not change the assessment of the campaign (audit, C6 and check 8).",
+    "Even JR in full pays only S1 at effective support at most r/2; larger effective supports, the diffuse half of C24 and the off-aligned remainder stay open (report Section 5.3).",
+    "The retained-line exchange toward C18 (comparison draft) is refuted by its own author; general C18 is unchanged."
+  ],
+  "main_ranked_closeout": [
+    "Record JR as reformulated: a new open sufficient statement for S1 at the core size, law-general, with the proved high-energy exclusion (Theorem R345, conditional on R342 Corollary F with C1) and (38). S1 at the core size, the structured half of C24 and U(c) unchanged. Rounds without progress: 3 of 3 (R343 to R345); the stall gate stops further missions until the user decides.",
+    "If the user grants a further round on JR: not JR45, but the low-energy end, a fixed loss for rectangles with both energies at most eta m^3 for a fixed eta > 0, or a barrier showing that the entry cap, the near-isometry, equidistribution of k and the R341 and R342 inputs cannot give it; alternatively a refutation-oriented search for laws at K = 1 that bound how much JR can pay (audit route judgment). Otherwise stop the JR campaign and keep JR on record as a sharpened core-size form of the C24 structured half.",
+    "The grant of rounds 343 to 345 is used up. The proved prime-specific results on record remain those of R341 (RNC, M1, C25) and R342 (line B2 and Corollary F); before any outside use they need a human reading."
+  ],
+  "independent_review": {
+    "reports": [
+      "research/claude-independent-audit-campaign-target-345.md"
+    ],
+    "session": "A fresh Claude Opus subagent of Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043. See coordination/round-345-inflight.json audits.",
+    "verdict": "Theorem R345 and the reduction from JR accepted with corrections C1 to C6; effect: S1 at the core size and the structured half of C24 unchanged, JR reformulated, nothing weakened; route: JR45 decidable but uninformative, the obstacle is the low-energy range; one round on that question or stop the campaign."
+  },
+  "proof_and_code_sha256": {
+    "research/gpt-campaign-target-345.md": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5",
+    "research/claude-independent-audit-campaign-target-345.md": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a",
+    "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+    "research/claude-independent-audit-weighted-wronskian-342.md": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088",
+    "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+    "research/claude-independent-audit-weighted-redei-342.md": "989345c9a2b710f1e582887e89643ca6be951372e610b364cd489151dfc1108a",
+    "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+    "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+    "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+    "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+    "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+    "research/gpt-independent-audit-scale-barrier-343.md": "41909e5d93f7236df2fafba5ac2968922c7c02ab7cb5674c64a45b4108db45ba",
+    "research/claude-independent-audit-density-scale-input-343.md": "09dbf917f656ac543095a6cd83888e828df6669a5260a624fab7cfb1efe05f66",
+    "research/gpt-partial-matching-gain-204.md": "c8aea9d29b445ecc4f60c935d5cd248d67798f20bf0f8015773dbe3fe5f019fd",
+    "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+    "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a",
+    "research/gpt-fourier-packets-344.md": "4b815b2d33d05cb51efe1ff538abe3d5ac3b2560ee5a98907635c20ccfb434ed",
+    "research/claude-independent-audit-fourier-packets-344.md": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874"
+  },
+  "dispatch_and_review_sha256": {
+    "coordination/round-344.json": "437134aefeb5339ec4069cb7b13ef79451e313df576d4c5ed30d932833b59ef1",
+    "coordination/drafts/round-344-coordinator-hold-version.json": "151228588e39ab14e4d7e12d4f8b776250d41f458ded533f825ccd02f1af4aa8",
+    "coordination/round-345-inflight.json": "628c092543a085b65050aaf4ed65f5dfd103efacc594166a7bbe5160be7f4424",
+    "coordination/shared-obligations/round-345-before.json": "aa1b14a53bd003f8acc209fe1782dbf5c63a9490e10a1ebff7ba7849271654d8",
+    "coordination/shared-obligations/round-345-after.json": "9fbc65fcda759092310a88283c04e4be96ae5a8614deb078efd06e94cd425b52",
+    "coordination/drafts/round-345-dependency-assessment.json": "36d11599bc6b0160cc4a725117928fad9aacc52de542ce5f7d3eb15083d573b4",
+    "coordination/drafts/round-345-gpt-campaign-target-raw-output.md": "ca35efd26f695aa41545967a9053870efbcf341f16fb17ccca1415ee552bf4f8",
+    "coordination/drafts/round-345-gpt-campaign-target-astra62-raw-output.md": "c1ff7671dbc631aba5d1fe3f9b99ca33f3a42a2eaa11a5245b090ea81a9bc02c",
+    "coordination/brain/appointment.json": "a1df8914173f59c847357a869e1e0dd78fb89c6f54a98a844087ac38cbef7970",
+    "coordination/user-hold.json": "2f71223a5086dea350a40435b4db30a5f71d367a18664e8b5cbe9fba8ba3a6ae",
+    "coordination/drafts/user-hold-before-rotation-20261212T134525.json": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47",
+    "coordination/missions/round-345/gpt-campaign-target-345.brief.md": "b79011561f92ec389f3b79a8e326892640ee3d755af688905036f88dd8c71913",
+    "coordination/missions/round-345/gpt-campaign-target-345.md": "0955757d4768cbfd75ae172be2fd56c260b4ed598b1c524225f53e7debeb271e",
+    "coordination/missions/round-345/audit-345.brief.md": "8e8c7b0b4b29119f619ee9b8d2ec79c89c068aa9539bdcdecda4e9618a1201a9"
+  },
+  "finite_replay_sha256": {
+    "research/paley-345-audit-rectangles.py": "3ad19d426dceb8846c32a062cb430dc6d8e5732cbcac44d8ffc0bc331750ebcf",
+    "research/paley-345-audit-cosets.py": "49e17953b0c54aa795344d77a0463e467b7c06fb8c7fe81b9fb3aca21b5892dd"
+  }
+}

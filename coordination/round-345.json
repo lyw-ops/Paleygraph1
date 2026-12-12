@@ -1,0 +1,111 @@
+{
+ "schema_version": 1,
+ "round": 345,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), Claude Fable 5.2, appointed brain generation 9 (rotation from 5515173f), R345 closeout. Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-344-acceptance.json",
+   "sha256": "4846064c5e56c070b5615da7821ac87f29aff52ade3029b0ad5bc110a0c5c97a"
+  },
+  "current": {
+   "path": "research/round-345-acceptance.json",
+   "sha256": "d7b7edf3c67832a65df8aab5e31bc34f32b9bf310769fd305794a0b040206257"
+  }
+ },
+ "changes": [
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open after three rounds of scoped obstructions (R342 to R344); no further one-round question on record; the user chose a new target for R345.",
+   "after": "U(c) open. R345 did not address it: the round's target JR lives on the character group and is not U(c) (audit, C5).",
+   "remaining": "U(c) itself, as recorded after R344: an input that fails at squares and for the quartic block and its square dilates and that bounds a signed quadratic form for vectors spread over D.",
+   "evidence": [
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-independent-audit-campaign-target-345.md",
+     "sha256": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a"
+    },
+    {
+     "path": "research/claude-independent-audit-fourier-packets-344.md",
+     "sha256": "425698802aabd0045aab40e031883b5990f09a7cc1477f0058ec13fbf0a71874"
+    }
+   ]
+  },
+  {
+   "id": "r345-s1-core-size",
+   "route": "S1 of R324 at the core size and the structured half of C24 (row C24 of the R332 route table; the inverse theorem at the core size)",
+   "effect": "unchanged",
+   "before": "S1 (R324 Section 2.1, stated for K >= 1 with its alignment hypothesis) and the structured half of C24 open; the diffuse half of C24 open.",
+   "after": "Open and no smaller. R345 proves nothing about S1: the reduction from JR is conditional on JR, and Theorem R345 is a structural statement about hypothetical counterexamples to JR (audit check 7 (a)). Audit note C2: the size JR would pay, effective support at most sqrt p / 2 (K = 1/2), lies below R324's stated range and contains none of the near-extremal laws observed in R323.",
+   "remaining": "S1 at K >= 1, the structured half of C24 at larger effective supports, the diffuse half of C24 and the off-aligned remainder, as before.",
+   "evidence": [
+    {
+     "path": "research/claude-dispersion-proof-route-324.md",
+     "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+    },
+    {
+     "path": "research/claude-independent-audit-campaign-target-345.md",
+     "sha256": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/gpt-campaign-target-345.md",
+     "sha256": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5"
+    }
+   ]
+  },
+  {
+   "id": "r345-jacobi-rectangles",
+   "route": "JR: a fixed loss for rectangular averages of normalized Jacobi sums on two arbitrary sets of m = floor(n / sqrt p) characters (campaign target chosen by GPT Astra 6.3 in R345)",
+   "effect": "reformulated",
+   "before": "Not on record. The recorded item nearest to it is 'an inverse theorem at the core size' under C24.",
+   "after": "JR (for all large primes p = 1 mod 4 and all A, B of m characters, |m^(-2) sum k(a - b)| <= 1 - 10^(-40)) is a new open sufficient statement: it implies S1 at effective support at most sqrt p / 2 for every probability law, with no alignment hypothesis, hence by R324 Proposition A strip dispersion at that size (proved, audited). Proved partial steps on JR (agent proof, one agent audit): Theorem R345, a rectangle with |R| >= 1 - 10^(-40) has a common almost-period subgroup of order below 10^(-4) m, overlaps at most 0.5001 m outside it and additive energies below 0.501 m^3, conditional on R342 Corollary F made two-sided by a nonsquare dilation (C1); and (38), mixed energy above 10^5 m^2 excluded, given Jacobi-sum equidistribution as cited. JR and the theorem's conclusion fail at squares (|R| = 1 exactly on the norm-one circle). S1 at K = 1 for arbitrary laws in both orientations implies JR (C5), so JR is a sharpened core-size form of a recorded item, not a discharge of it. Numerically the largest |R| found is 0.47, 0.40, 0.44 at p = 4001, 9973, 10009 (finite evidence).",
+   "remaining": "JR itself. The proved step covers only rectangles with additive energy a fixed fraction of m^3; the generic rectangle has normalized energy o(1), where JR is a bilinear Jacobi-sum bound at |A||B| of order p, the scale at which orthogonality is trivial. Needed: a fixed loss for rectangles with both energies at most eta m^3 for some fixed eta > 0, with an input that fails at squares; no technique for it is on record.",
+   "evidence": [
+    {
+     "path": "research/claude-dispersion-proof-route-324.md",
+     "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+    },
+    {
+     "path": "research/claude-independent-audit-campaign-target-345.md",
+     "sha256": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a"
+    },
+    {
+     "path": "research/claude-independent-audit-weighted-wronskian-342.md",
+     "sha256": "3e31a11de52d007ca15e8a0d1053fc3af07e6a62de3bd1e2a57cc9c3a2781088"
+    },
+    {
+     "path": "research/claude-weighted-wronskian-342.md",
+     "sha256": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572"
+    },
+    {
+     "path": "research/gpt-campaign-target-345.md",
+     "sha256": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5"
+    },
+    {
+     "path": "research/paley-345-audit-cosets.py",
+     "sha256": "49e17953b0c54aa795344d77a0463e467b7c06fb8c7fe81b9fb3aca21b5892dd"
+    },
+    {
+     "path": "research/paley-345-audit-rectangles.py",
+     "sha256": "3ad19d426dceb8846c32a062cb430dc6d8e5732cbcac44d8ffc0bc331750ebcf"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R345 ended with no removed or weakened obligation: the audit records S1 at the core size and the structured half of C24 as unchanged and the new target JR as reformulated. With R343 and R344 this is the third consecutive round without progress (343 to 345), so the stall gate stops further missions until the user decides, and the grant of rounds 343 to 345 is used up. No call is proposed. The options put to the user: (1) one more round on JR at the low-energy end (a fixed loss for rectangles with both additive energies at most eta m^3, or a barrier for the recorded inputs), as the auditor recommends instead of the worker's JR45, sent to GPT Astra 6.3; (2) stop the JR campaign, keep JR on record as a sharpened core-size form of the C24 structured half, and turn to writing up the proved prime-specific results of R341 and R342; (3) pause. A further round needs both the user's stall decision for the run 343 to 345 and a new authorization under the hold.",
+ "next_calls": []
+}
