@@ -1,0 +1,130 @@
+{
+ "round": 348,
+ "dispatcher": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), appointed brain generation 11 (coordination/brain/appointment.json), Claude Fable 5.2",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "3fd8b7c588d3b685bbbe852a11a792d81dc216968654c1b0a72c747863bee508"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "cbd4cc3d699af3127e61f58e9b2f44be3a70cb2813dee2a25613bc6162b8127b"
+ },
+ "user_decision": "English rendering: while R347 was being audited the user wrote 'Then attack the hard problem.' and, asked which rounds, authorized rounds 348 and 349 for generation 11 through rotation (question card, 2026-12-12T15:32+08:00, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; recorded in coordination/user-hold.json). After the R347 closeout the user was shown three options (the polynomial-rate gap named by the auditor, as prove or stop; the open lemma (35) as the worker posed it; no round now) and answered 'Attack the polynomial-rate gap.' (about 16:10 CST, same session; the original Chinese words are in that session). Recorded as a named correction of coordination/round-347.json. Worker model at the user's earlier word (session 6d0687dd): route and hard-problem tasks go to GPT Astra 6.3.",
+ "dispatch_status": "one call running",
+ "quota_check": "get_usage at about 16:20 CST on 2026-12-12: five-hour 79 percent, weekly all models 24 percent, weekly Fable 41 percent; below the gates (90 and 80). The worker is an OpenAI API call (gpt-6.3-astra reported accessible immediately before).",
+ "coordinator": {
+  "path": "coordination/round-347.json",
+  "sha256": "97da19a68734324073afc0e04a58b42efa9cfb823def3f8b1c9de298df7945d2",
+  "previous_version": {
+   "path": "coordination/drafts/round-347-coordinator-hold-version.json",
+   "sha256": "5316b6be7ff80c779898594adc6f13aef1a16cb266dd8819a768e3e51fbdf04a"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-348-before.json",
+  "sha256": "bb27c3306175dcfceb2818c83667921104e16f814f2a43c4c507d269f2a21980"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-348-dependency-assessment.json",
+  "sha256": "98d48d1fb61015b190e3b48bf3a9098abd38051e095aba734b46fa2f1339f529"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-polynomial-gap-348",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/961221443689/scratchpad/r348/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json, build_prompt.py) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-polynomial-gap-348.md",
+   "mission": {
+    "path": "coordination/missions/round-348/gpt-polynomial-gap-348.md",
+    "sha256": "1f75106b1142023f8154633d498f43b5d46349050bbdcc659abc42453ff83b52"
+   },
+   "brief": {
+    "path": "coordination/missions/round-348/gpt-polynomial-gap-348.brief.md",
+    "sha256": "b95eacf1be0b0c38de58eba0c8a46904e260c9dae79f5e631a2f753777a8ae5b"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "fc74bb71a7cdf47723b8681298ad6960291a07ea9b6c35ca5ae4848d04a64b8a",
+    "inlined_files": {
+     "coordination/missions/round-348/gpt-polynomial-gap-348.brief.md": "b95eacf1be0b0c38de58eba0c8a46904e260c9dae79f5e631a2f753777a8ae5b",
+     "coordination/missions/round-348/gpt-polynomial-gap-348.md": "1f75106b1142023f8154633d498f43b5d46349050bbdcc659abc42453ff83b52",
+     "research/gpt-route-selection-347.md": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+     "research/claude-independent-audit-route-selection-347.md": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "coordination/checkpoints/round-347.md": "fdc0840b4dc9ce21907b2265fd0a99a863d7ac3e2093c2955d84a5f846a9c7ff",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797065402.2761889,
+   "started_utc_epoch": 1797065402.2761889,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ ],
+ "calls": {
+  "gpt-polynomial-gap-348": {
+   "call_id": "gpt-polynomial-gap-348",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/961221443689/scratchpad/r348/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json, build_prompt.py) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-polynomial-gap-348.md",
+   "mission": {
+    "path": "coordination/missions/round-348/gpt-polynomial-gap-348.md",
+    "sha256": "1f75106b1142023f8154633d498f43b5d46349050bbdcc659abc42453ff83b52"
+   },
+   "brief": {
+    "path": "coordination/missions/round-348/gpt-polynomial-gap-348.brief.md",
+    "sha256": "b95eacf1be0b0c38de58eba0c8a46904e260c9dae79f5e631a2f753777a8ae5b"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "fc74bb71a7cdf47723b8681298ad6960291a07ea9b6c35ca5ae4848d04a64b8a",
+    "inlined_files": {
+     "coordination/missions/round-348/gpt-polynomial-gap-348.brief.md": "b95eacf1be0b0c38de58eba0c8a46904e260c9dae79f5e631a2f753777a8ae5b",
+     "coordination/missions/round-348/gpt-polynomial-gap-348.md": "1f75106b1142023f8154633d498f43b5d46349050bbdcc659abc42453ff83b52",
+     "research/gpt-route-selection-347.md": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48",
+     "research/claude-independent-audit-route-selection-347.md": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "coordination/checkpoints/round-347.md": "fdc0840b4dc9ce21907b2265fd0a99a863d7ac3e2093c2955d84a5f846a9c7ff",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/gpt-hoffman-strictness-200.md": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/claude-scale-barrier-343.md": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797065402.2761889,
+   "started_utc_epoch": 1797065402.2761889,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T16:50:02+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ },
+ "inflight_formal_remaining": [
+  "gpt-polynomial-gap-348"
+ ],
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-347/audit-347.brief.md, to be written by the receiving brain). It checks what the trivial and recorded bounds already give for lambda_min(A_t) and for 1 - lambda_max(T_{D_+}), every proof line by line with every constant, the square case of both statements (PG-A must fail at squares; the gap of T_{D_+} is about 0.5/sqrt q there by the coordinator's computation), the controls (X_4 and its translates, a log interval, arbitrary holes), the literature claims at source, numerics at p = 4001 and larger primes and at squares, the effect on the record and a route judgment.",
+ "coordinator_precheck": "Finite evidence computed by generation 11 before dispatch (scratchpad script gap.py, not saved in the repository): 1 - lambda_max(T_{D_+}) = 0.180519, 0.146739, 0.133667 at p = 1009, 1861, 3469 and 0.018143, 0.011651, 0.009061 at q = 961, 1849, 3481 (0.56, 0.50, 0.53 times q^(-1/2)). The brief states these numbers and takes the Gram form PG-A as the prime-specific target for that reason.",
+ "stall_note": "Rounds without progress are 1 of 3 (round 347). Stop rule of the round, at the user's choice: prove or stop; round 349 of the grant is used only if round 348 yields a proof of PG-A or a usable new input, otherwise the coordinator reports to the user first.",
+ "context_note": "Generation 11 was at about 77 percent context at dispatch, past its 50 percent line (the user chose that generation 11 closes R347 and then asked for the attack); the user is told and asked whether a generation 12 receives and closes the round. The grant follows a rotation."
+}
