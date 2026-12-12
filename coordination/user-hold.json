@@ -14,9 +14,9 @@
       344,
       345
     ],
-    "dispatcher": "claude session 5515173f-feea-44ff-b917-b9c75237c34c (appointed brain, generation 8)",
+    "dispatcher": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (appointed brain, rotated from 5515173f-feea-44ff-b917-b9c75237c34c)",
     "dispatcher_tool": "claude",
-    "dispatcher_session_id": "5515173f-feea-44ff-b917-b9c75237c34c",
+    "dispatcher_session_id": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
     "through_rotation": true,
     "user_words": "It follows the rotation.",
     "user_words_note": "English rendering. The user wrote in Chinese, answering the generation 8 coordinator's question whether the grant of rounds 343 to 345 ('Authorize 343-345.', 2026-12-11 21:44 CST, same session; recorded in the superseded hold bytes linked below) passes to the next brain when this session rotates; the options were 'follows the rotation' and 'does not'. Rounds and target are unchanged: 343 to 345, U(c); round 343 is in flight. Round 342 is closed and no longer listed. The coordinator's stop rule stands: if R343 and R344 both end without a removed or weakened obligation, it stops and reports before using round 345. The original words are in the source session.",
@@ -27,6 +27,17 @@
     "previous_authorization": {
       "path": "coordination/drafts/user-hold-superseded-20261211T230828.json",
       "sha256": "352dfcd4ed73b72124f2a0330c794c1511c39b00ac1f9f88719ab56f66f33dc3"
-    }
+    },
+    "rotations": [
+      {
+        "from": "5515173f-feea-44ff-b917-b9c75237c34c",
+        "to": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
+        "at": "2026-12-12T13:45:25+08:00",
+        "previous_hold": {
+          "path": "coordination/drafts/user-hold-before-rotation-20261212T134525.json",
+          "sha256": "8b7011e7c12b152054799cfe94748b9f753348633a85930cc7f2173df48c7a47"
+        }
+      }
+    ]
   }
 }
