@@ -12,9 +12,9 @@
     "rounds": [
       346
     ],
-    "dispatcher": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (appointed brain, generation 9)",
+    "dispatcher": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328 (appointed brain, rotated from 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043)",
     "dispatcher_tool": "claude",
-    "dispatcher_session_id": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
+    "dispatcher_session_id": "f6dd980d-c738-48a9-860e-9823aa2d1328",
     "through_rotation": true,
     "user_words": "The authorization follows the rotation.",
     "user_words_note": "English rendering. The user wrote in Chinese after being told that the grant of round 346 ('One round on the low-energy end of JR; authorize 346.', 2026-12-12 14:40 CST, same session; recorded in the superseded hold bytes linked below) was bound to session 6d0687dd because the user had not said whether it follows a rotation. Round and target are unchanged: 346, the low-energy rectangles of JR on GPT Astra 6.3; round 346 is in flight. The original words are in the source session.",
@@ -25,6 +25,17 @@
     "previous_authorization": {
       "path": "coordination/drafts/user-hold-superseded-20261212T144336.json",
       "sha256": "6dcca5602bcc77fe24aee8e5fc7f88836a7221d058030e8086ebf22189caa8a3"
-    }
+    },
+    "rotations": [
+      {
+        "from": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
+        "to": "f6dd980d-c738-48a9-860e-9823aa2d1328",
+        "at": "2026-12-12T14:58:54+08:00",
+        "previous_hold": {
+          "path": "coordination/drafts/user-hold-before-rotation-20261212T145854.json",
+          "sha256": "db2ae12343431cc36444639f5f4eadaa4d2e1d184ca83abd1b5df03e21877a96"
+        }
+      }
+    ]
   }
 }
