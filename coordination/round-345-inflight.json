@@ -10,7 +10,7 @@
   "sha256": "4fec161ae37980f722ef9066c79494466242b3a689c122bf5670445101024284"
  },
  "user_decision": "English rendering: after R344 the user chose 'New target' (2026-12-12 about 00:55 CST, Claude Code session 2b361f6e-ff88-4bb5-aac8-479dac9f44f2, desktop local_1c02c15b-8fd4-4e74-b93a-1e4a15a5e203), recorded there as a named correction of coordination/round-344.json. Round 345 is the last round of the grant of rounds 343 to 345 given to generation 8 in session 5515173f ('Authorize 343-345.', carried through rotation). The user's later message in session 5515173f, 'Use GPT now' (English rendering), answered a question about the R344 audit asked before that session was interrupted; by then R344 had been audited by a Claude Opus subagent and closed by session 2b361f6e, so no second audit was run.",
- "dispatch_status": "one call running",
+ "dispatch_status": "one call running (relaunched by generation 9 after the first request was lost to an app restart)",
  "quota_check": "get_usage at 13:43 CST on 2026-12-12: five-hour 5 percent, weekly 14 percent, Fable weekly 24 percent; below the gates. The worker is an OpenAI API call (model access checked).",
  "coordinator": {
   "path": "coordination/round-344.json",
@@ -31,7 +31,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r345/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "running (relaunched)",
    "report": "research/gpt-campaign-target-345.md",
    "mission": {
     "path": "coordination/missions/round-345/gpt-campaign-target-345.md",
@@ -74,7 +74,19 @@
    },
    "requested_utc_epoch": 1797054254.0275059,
    "started_utc_epoch": 1797054254.0275059,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture.",
+   "relaunch": {
+    "first_launch": "Launched by generation 8 (session 5515173f) at 13:44:14 CST on 2026-12-12 (epoch 1797054254.0275059), process 3547, a background shell task of that session. It was lost with no output when the user restarted the desktop app at about 13:48 CST: the process was gone and raw-output.md and stderr.txt in /private/tmp/claude-501/s/343176689088/scratchpad/r345/ were empty (checked by generation 9 at 13:49 CST).",
+    "relaunched_by": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), appointed brain generation 9 by rotation at 13:45:25 CST, Claude Fable 5.2",
+    "relaunched_utc_epoch": 1797054584.011702,
+    "relaunched_at_local": "2026-12-12T13:49:44+08:00",
+    "prompt_sha256": "cb9822f8e8fd1f7235a168ca75f8fa51ac8447085e2cd9c630850d0170ce14ce",
+    "prompt_note": "The same prompt bytes: prompt.txt copied from generation 8's scratchpad, SHA-256 checked against this manifest before sending. Same command and flags (--web-search --max-output-tokens 64000, model gpt-6.2-astra); model access checked immediately before.",
+    "output": "/private/tmp/claude-501/s/884532729163/scratchpad/r345/ (prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt) until saved under coordination/drafts/.",
+    "user_instruction": "English rendering: 'continue running now' (the user, in Chinese, 2026-12-12 13:49 CST, in the handoff session, desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), relayed by that session. The original words are in that session.",
+    "scope_note": "The same call of the same round, sent again because the first request returned nothing. No mission was exported and no dispatch snapshot was captured for the relaunch; the mission, brief, coordinator record and shared-obligation snapshot bound above are unchanged. The dispatch_authorization and appointment hashes above are the bytes at the first launch; the claim by generation 9 changed both files afterwards (previous hold bytes: coordination/drafts/user-hold-before-rotation-20261212T134525.json; previous appointment bytes: commit 80463f6).",
+    "quota_check": "get_usage at about 13:47 CST: five-hour 12 percent, weekly 15 percent, Fable weekly 26 percent; below the gates. The worker is an OpenAI API call."
+   }
   }
  ],
  "calls": {
@@ -84,7 +96,7 @@
    "session_id_kind": "API call",
    "provider": "OpenAI gpt-6.2-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
    "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/343176689088/scratchpad/r345/prompt.txt and raw-output.md) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list.",
-   "status": "running",
+   "status": "running (relaunched)",
    "report": "research/gpt-campaign-target-345.md",
    "mission": {
     "path": "coordination/missions/round-345/gpt-campaign-target-345.md",
@@ -127,7 +139,19 @@
    },
    "requested_utc_epoch": 1797054254.0275059,
    "started_utc_epoch": 1797054254.0275059,
-   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture."
+   "started_note": "Epoch written by the launch command immediately before the request was sent; background shell task of the coordinator session, after the shared-obligation capture.",
+   "relaunch": {
+    "first_launch": "Launched by generation 8 (session 5515173f) at 13:44:14 CST on 2026-12-12 (epoch 1797054254.0275059), process 3547, a background shell task of that session. It was lost with no output when the user restarted the desktop app at about 13:48 CST: the process was gone and raw-output.md and stderr.txt in /private/tmp/claude-501/s/343176689088/scratchpad/r345/ were empty (checked by generation 9 at 13:49 CST).",
+    "relaunched_by": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), appointed brain generation 9 by rotation at 13:45:25 CST, Claude Fable 5.2",
+    "relaunched_utc_epoch": 1797054584.011702,
+    "relaunched_at_local": "2026-12-12T13:49:44+08:00",
+    "prompt_sha256": "cb9822f8e8fd1f7235a168ca75f8fa51ac8447085e2cd9c630850d0170ce14ce",
+    "prompt_note": "The same prompt bytes: prompt.txt copied from generation 8's scratchpad, SHA-256 checked against this manifest before sending. Same command and flags (--web-search --max-output-tokens 64000, model gpt-6.2-astra); model access checked immediately before.",
+    "output": "/private/tmp/claude-501/s/884532729163/scratchpad/r345/ (prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt) until saved under coordination/drafts/.",
+    "user_instruction": "English rendering: 'continue running now' (the user, in Chinese, 2026-12-12 13:49 CST, in the handoff session, desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), relayed by that session. The original words are in that session.",
+    "scope_note": "The same call of the same round, sent again because the first request returned nothing. No mission was exported and no dispatch snapshot was captured for the relaunch; the mission, brief, coordinator record and shared-obligation snapshot bound above are unchanged. The dispatch_authorization and appointment hashes above are the bytes at the first launch; the claim by generation 9 changed both files afterwards (previous hold bytes: coordination/drafts/user-hold-before-rotation-20261212T134525.json; previous appointment bytes: commit 80463f6).",
+    "quota_check": "get_usage at about 13:47 CST: five-hour 12 percent, weekly 15 percent, Fable weekly 26 percent; below the gates. The worker is an OpenAI API call."
+   }
   }
  },
  "inflight_formal_remaining": [
