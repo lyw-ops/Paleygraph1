@@ -1,0 +1,22 @@
+{
+  "captured_at_utc": "2026-12-12T09:52:46.473906Z",
+  "prepared_by": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, appointed brain generation 13 (coordinator, pre-dispatch comparison; agent assessment)",
+  "coordinator": "coordination/round-348.json#next_calls",
+  "coordinator_sha256": "47cf01448be94ede627b345a6cedb3101989a6ed159284a37e6c87aac444d8dc",
+  "call_ids": [
+    "codex-jacobi-injectivity-349"
+  ],
+  "routes": {
+    "r349/codex-jacobi-injectivity-349": {
+      "question": "Prove or refute, for all sufficiently large primes p = 1 mod 4: at t = p^(-1/5) the Jacobi hole E_t = {0} union {j : |k(j)| >= sqrt(1 - t^2)} (about p^(4/5)/pi characters of Q, notation of R347 and R348) is injective on D_-, that is, no nonzero function g on Q with Fourier support in E_t vanishes identically on D_-; equivalently lambda_min(A_t) > 0, equivalently F_{E_t, D_-} has full row rank. The statement is false at prime squares (the subfield vector 1_Z, Z = F_r^x). On record: R348 Theorem 5 with its audit (Loukaki Theorem A) proves injectivity of every hole up to about p/8 characters when n = (p - 1)/2 = 2 ell with ell prime; field-general coherence covers holes below about sqrt p / 2 characters; the Chebotarev and Tao theorems apply to groups of prime order only. Wanted in order: (A) a proof for all large primes, with whatever rate the proof gives; (B) a proof on an explicitly larger class of primes than n = 2 ell, with the exact class and the exact obstruction for the remaining primes; (C) a refutation by a prime or a family where such a g exists, verified exactly.",
+      "scope": "One Codex CLI session on gpt-6.3-astra (reasoning effort high) with repository access; it may run code and must record exact commands. Prove or stop; not a route selection, not a survey, no new campaign. Controls for every step: prime squares (a step toward the claim must fail there), the quartic block X_4 or a square dilate in place of D_- (R347 Section 5.1), and an arbitrary hole of the same cardinality (an argument valid for every hole of this size on the genuine mask is legitimate, as R348 Theorem 5 is; say whether each step uses the specific hole E_t or only its size). Labels: [P] proved, [C] cited with exact place, [N] numerical or heuristic; every gap marked. Output: research/codex-jacobi-injectivity-349.md ending with a section '## Verdict', scripts as research/paley-349-worker-*.py; no other repository file is changed and nothing is committed. Later rounds need the user's authorization.",
+      "remaining": "As after R347: EH at fixed width, and before it (35); below (35), PG-A, or even injectivity at t = p^(-1/5) for general primes. The relative cofactor estimate (77) is PG-A up to a factor e, not a new input. A proof must exclude a single approximate kernel direction at about p^(4/5) modes (the exact direction 1_Z at squares) and separate S from the quartic block; at the moving density p^(-1/5) placement of the hole is not proved necessary (R347 Theorem 9 covers fixed density only). No technique on record addresses this."
+    }
+  },
+  "candidate_ids_by_call": {
+    "codex-jacobi-injectivity-349": []
+  },
+  "known_shared": [],
+  "comparison_status": "assessed",
+  "comparison": "Single call; no other route is active at dispatch (R348 closed, nothing in flight). The planned independent audit is intentional reviewer repetition. The call asks a necessary condition of PG-A (R348) and of the lemma (35) of R347 under the change r347-exact-hole-extension; with one call there is no pair to compare and no estimate shared with another dispatched route."
+}

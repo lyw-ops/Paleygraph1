@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": 348,
  "record_status": "ready",
- "prepared_by": "Claude Code session fea92a0a-7434-461e-93f6-5df91d5468d2 (desktop local_16d6f57f-f06b-4482-b0c0-eb6db96d22e0), Claude Fable 5.2, appointed brain generation 12 (rotation from b04f8911 at the user's word), R348 closeout. Scoped agent assessment, not mathematical certification.",
+ "prepared_by": "Claude Code session fea92a0a-7434-461e-93f6-5df91d5468d2 (desktop local_16d6f57f-f06b-4482-b0c0-eb6db96d22e0), Claude Fable 5.2, appointed brain generation 12 (rotation from b04f8911 at the user's word), R348 closeout. Scoped agent assessment, not mathematical certification. Named correction by Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Claude Opus 5.5, appointed brain generation 13 at the user's word, after the user's answer.",
  "sources": {
   "baseline": {
    "path": "research/round-347-acceptance.json",
@@ -135,8 +135,66 @@
    ]
   }
  ],
- "decision": "hold",
- "decision_reason": "R348 is closed with no removed or weakened assessment: U(c), S1 at the core size with the structured half of C24, JR and EH are unchanged. The run of rounds without progress is two (347 to 348); a third such round makes the mission export refuse until the user decides. The round was a proof attempt, prove or stop, chosen by the user ('Attack the polynomial-rate gap.', English rendering, session b04f8911): neither PG-A nor PG-T is proved or refuted, so the rule gives stop. Round 349 of the user's grant (rounds 348 and 349 for the appointed brain, through rotation) was to be used only after a proof of PG-A or a usable new input; the audit (one GPT Astra 6.3 API call at the user's word, the worker's own model) and the closing session find none: (77) is PG-A up to a factor e; (78) and (79) are out of reach of the recorded bounds and would pay a vanishing rate only; Theorem 5 is qualitative under a factorization hypothesis; the square-order analysis describes the square obstruction. The auditor's route judgment, shared by the closing session: no route on record can make progress toward (G) with the inputs on record. So no call is proposed and round 349 stays unused; the user chooses. Options put to the user by generation 12: (1) pause: keep round 349 unused, record the R348 results (the square-order strictness theorem and the explicit rates) for the website, and wait for a new idea or input; (2) spend round 349 as one Codex 6.3 Astra session with repository access (it can run code) on a single sharply posed sub-question at density scale that R348 left untouched, the first candidate being qualitative injectivity of the Jacobi hole on D_- at t = p^(-1/5) for all large primes (the weakest prime-specific statement at p^(4/5) modes; false at squares; Theorem 5 proves it only for p = 4l + 1 with l prime), as prove or stop; if it removes or weakens nothing the run of rounds without progress reaches three and the gate asks for the user's decision; (3) an independent Claude Opus line-by-line check of Lemma 8 to Theorem 11 (the square-order strictness theorem), since their only audit is by the worker's own model; this is a review of a result for the website, not a step toward (G); it is a new audit session, so under the hold it needs the user's word, and whether it is counted as round 349 is the user's choice. The coordinator's recommendation is (1), together with (3) if the user wants the square-order theorem published. This record does not dispatch.",
- "next_calls": [],
- "shared_candidates": []
+ "decision": "continue",
+ "decision_reason": "R348 closed with PG-A and PG-T neither proved nor refuted and U(c), S1, JR and EH unchanged; rounds without progress 2 of 3. Shown the options of generation 12 (pause; round 349 as one Codex 6.3 Astra session with repository access on qualitative injectivity of the Jacobi hole on D_- at t = p^(-1/5) for all large primes, prove or stop; an Opus check of the square-order theorem), the user chose the second and appointed this session as brain generation 13: 'Take over and attack injectivity.' (English rendering of a Chinese answer, 2026-12-12T17:49+08:00, Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Paley checkout). The user had asked in the same session to look at the progress and continue the attack. Round 349 (authorized by the user for this session, recorded in coordination/user-hold.json) is one Codex CLI session on gpt-6.3-astra with repository access and code execution, on the weakest prime-specific statement at density scale that R348 left open: injectivity of F_{E_t, D_-}^* at t = p^(-1/5). The coordinator states plainly that a proof is a necessary condition for PG-A and (35), not a reduction of them; whether it weakens EH is the auditor's assessment. If the round removes or weakens nothing, the run of rounds without progress reaches three and the mission export refuses until the user records a stall decision. This record does not dispatch.",
+ "next_calls": [
+  {
+   "id": "codex-jacobi-injectivity-349",
+   "priority": 1,
+   "change_id": "r347-exact-hole-extension",
+   "question": "Prove or refute, for all sufficiently large primes p = 1 mod 4: at t = p^(-1/5) the Jacobi hole E_t = {0} union {j : |k(j)| >= sqrt(1 - t^2)} (about p^(4/5)/pi characters of Q, notation of R347 and R348) is injective on D_-, that is, no nonzero function g on Q with Fourier support in E_t vanishes identically on D_-; equivalently lambda_min(A_t) > 0, equivalently F_{E_t, D_-} has full row rank. The statement is false at prime squares (the subfield vector 1_Z, Z = F_r^x). On record: R348 Theorem 5 with its audit (Loukaki Theorem A) proves injectivity of every hole up to about p/8 characters when n = (p - 1)/2 = 2 ell with ell prime; field-general coherence covers holes below about sqrt p / 2 characters; the Chebotarev and Tao theorems apply to groups of prime order only. Wanted in order: (A) a proof for all large primes, with whatever rate the proof gives; (B) a proof on an explicitly larger class of primes than n = 2 ell, with the exact class and the exact obstruction for the remaining primes; (C) a refutation by a prime or a family where such a g exists, verified exactly.",
+   "why_now": "R348 left PG-A open with a determinant barrier (Theorem 2) and named qualitative injectivity at t = p^(-1/5) for general primes as open below PG-A and (35). It is the weakest prime-specific statement at density scale (about p^(4/5) modes, while every proved prime-specific input on record acts on about sqrt p points or modes), it is false at squares, it is not covered by the determinant barrier (which bars only absolute determinant extraction of a rate), and R348 proved it on one factorization class by a CRT-plus-Tao argument that may extend. The user chose this round over a pause.",
+   "scope": "One Codex CLI session on gpt-6.3-astra (reasoning effort high) with repository access; it may run code and must record exact commands. Prove or stop; not a route selection, not a survey, no new campaign. Controls for every step: prime squares (a step toward the claim must fail there), the quartic block X_4 or a square dilate in place of D_- (R347 Section 5.1), and an arbitrary hole of the same cardinality (an argument valid for every hole of this size on the genuine mask is legitimate, as R348 Theorem 5 is; say whether each step uses the specific hole E_t or only its size). Labels: [P] proved, [C] cited with exact place, [N] numerical or heuristic; every gap marked. Output: research/codex-jacobi-injectivity-349.md ending with a section '## Verdict', scripts as research/paley-349-worker-*.py; no other repository file is changed and nothing is committed. Later rounds need the user's authorization.",
+   "if_yes": "Qualitative injectivity at t = p^(-1/5) is proved for all large primes: after an independent audit it is recorded as a proved prime-specific step at density scale below PG-A and (35); whether EH counts as weakened is the auditor's assessment; the next decision (a rate, PG-A through (77), or a pause) goes to the user.",
+   "if_no": "A counterexample at a prime or in a family is verified exactly: EH at t = p^(-1/5), PG-A and (35) fail as posed on those primes; the record says so and the user decides between a pause and a different route.",
+   "if_inconclusive": "The exact class of primes covered and the exact obstruction for the rest (for example smooth n) are recorded after the audit; with a third round without progress the mission export refuses until the user records a stall decision.",
+   "inputs": [
+    {
+     "path": "research/gpt-polynomial-gap-348.md",
+     "sha256": "47d8ef9da8391790e5810d6b629cd27bccd3f8f933ac14eb23341c6266f43017"
+    },
+    {
+     "path": "research/gpt-independent-audit-polynomial-gap-348.md",
+     "sha256": "8574473b092d9b49cf0cea7ee1eb9e7209609e441d2ba521a98abee3e7c92155"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    },
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    },
+    {
+     "path": "research/claude-scale-barrier-343.md",
+     "sha256": "39dc09400103d7d8b233d19dcea3b1aaa06b669804677ac1fa8f0e341a179ab2"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/paley-348-coordinator-replay.py",
+     "sha256": "61dae7326c5ee57fd57d3e1ad426f32a1e573761deca72af936c5f515c210c8e"
+    }
+   ]
+  }
+ ],
+ "shared_candidates": [],
+ "correction": {
+  "kind": "named correction of the hold version",
+  "previous_version": {
+   "path": "coordination/drafts/round-348-coordinator-hold-version.json",
+   "sha256": "ba263cb0112dc75aed2cf0022ec251d631c8154f3c44d21483d607efcbf9e9d8"
+  },
+  "reason": "The hold version proposed no call and put three options to the user. The user chose round 349 on injectivity of the Jacobi hole and appointed this session as brain generation 13: 'Take over and attack injectivity.' (English rendering of a Chinese answer, 2026-12-12T17:49+08:00, Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Paley checkout). The assessments are unchanged; only prepared_by, the decision, its reason and the proposed call change."
+ }
 }

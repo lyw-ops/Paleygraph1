@@ -1,0 +1,54 @@
+{
+ "round": 349,
+ "dispatcher": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), appointed brain generation 13 (coordination/brain/appointment.json), Claude Opus 5.5",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "c3fd2ec6d8cb913e21061b4565fd9e14a5c9b465058eba300dbc4bf21dad490f"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "8c18369363496b73fe27041f70e964429c84b501ae6f586e69e2003c63d2e2e2"
+ },
+ "user_decision": "English rendering: the user asked this session to look at the progress and continue the attack. Shown the R348 state and the question whether this session takes over as generation 13 and spends round 349 on injectivity of the Jacobi hole (one Codex 6.3 Astra session, prove or stop), the user answered 'Take over and attack injectivity.' (2026-12-12T17:49+08:00, Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017; the original Chinese words are in that session). Recorded with brain_control.py appoint and authorize --rounds 349 (not through rotation), and as a named correction of coordination/round-348.json. Worker on the user's Codex with gpt-6.3-astra at the user's earlier word (session b04f8911, 2026-12-12 about 16:51 CST).",
+ "dispatch_status": "running",
+ "quota_check": "get_usage at about 17:55 CST on 2026-12-12: Claude five-hour 2 percent, weekly all models 77 percent (gate 80), weekly Fable 100 percent; Codex weekly 7.0 percent (MacOps sample 09:40 UTC; gate 90). The worker runs on Codex.",
+ "coordinator": {
+  "path": "coordination/round-348.json",
+  "sha256": "47cf01448be94ede627b345a6cedb3101989a6ed159284a37e6c87aac444d8dc",
+  "previous_version": {
+   "path": "coordination/drafts/round-348-coordinator-hold-version.json",
+   "sha256": "ba263cb0112dc75aed2cf0022ec251d631c8154f3c44d21483d607efcbf9e9d8"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-349-before.json",
+  "sha256": "788241b877f67971d00094b6bf0fa8a0de64f3d9ac13baad9a4e49893044d45b"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-349-dependency-assessment.json",
+  "sha256": "2fe3d5393220f3d56a8621333c76a24e6b1ddb9f315ccce79a5c41ece6793c3f"
+ },
+ "lanes": [
+  {
+   "call_id": "codex-jacobi-injectivity-349",
+   "session_id": "01a269ab-7bd5-7933-8aba-d69ee6210d08",
+   "session_id_kind": "Codex CLI thread id from the first exec event",
+   "provider": "Codex CLI exec, gpt-6.3-astra, reasoning effort high, workspace-write sandbox, repository access",
+   "provider_note": "Launched as a background shell task of the coordinator session: codex exec -m gpt-6.3-astra -c model_reasoning_effort=high -s workspace-write -C /Users/lyuyuwei/Paley --json -o final.md with the brief on stdin; events, final message, stderr (last line 'exit code N') and start and end epochs in /private/tmp/claude-501/s/342178570445/scratchpad/r349. Codex printed that approval requests are rejected in exec mode; commands inside the sandbox run. A background task dies if the desktop app restarts: then check the events and resume or resend.",
+   "status": "running",
+   "report": "research/codex-jacobi-injectivity-349.md",
+   "mission": {
+    "path": "coordination/missions/round-349/codex-jacobi-injectivity-349.md",
+    "sha256": "ec66a21ddc8aa55719f8e6e2582106497a2b6d20960f472f0ad68d2eeae870bb"
+   },
+   "brief": {
+    "path": "coordination/missions/round-349/codex-jacobi-injectivity-349.brief.md",
+    "sha256": "483bf476b9ae3adad59fb96be8e377cb133bb8f312f53a1816f5a9d67ba86eb4"
+   },
+   "requested_utc_epoch": 1797069175.651704,
+   "started_utc_epoch": 1797069175.651704,
+   "started_note": "Sampled immediately before codex exec (2026-12-12T17:52:55+08:00); the manifest write gives the upper bound.",
+   "started_utc_epoch_upper_bound": 1797069197.560592
+  }
+ ]
+}

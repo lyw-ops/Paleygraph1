@@ -2,19 +2,19 @@
   "schema_version": 1,
   "brain": {
     "tool": "claude",
-    "session_id": "fea92a0a-7434-461e-93f6-5df91d5468d2",
-    "host_session_id": "local_16d6f57f-f06b-4482-b0c0-eb6db96d22e0",
-    "generation": 12,
-    "since": "2026-12-12T17:11:08+08:00",
-    "how": "rotation from b04f8911-e4a7-4dcb-8871-3556c3536cac"
+    "session_id": "77d3ae2d-d4a3-4a1b-a14d-0c67cb301585",
+    "host_session_id": "local_dc921d1e-911d-4aa6-9b63-8275c53cd017",
+    "generation": 13,
+    "since": "2026-12-12T17:50:10+08:00",
+    "how": "user appointment"
   },
   "user_appointment": {
-    "user_words": "Open a new Fable session.",
-    "user_words_note": "English rendering. The user wrote in Chinese, choosing among three options after moving from the organization (Team) account to a personal Max account, where generation 7 (cf1f356c) is unreachable: the handoff session takes over and switches to Fable; it takes over on Opus; or a fresh Fable session becomes the brain. The user chose the fresh Fable session, started as desktop local_114946ef (CLI 5515173f) and appointed as generation 8. No round authorization was given; the R342 grant stays bound to generation 7. The original words are in the source session.",
-    "said_at": "2026-12-11T21:35+08:00",
-    "source": "Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6 (desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), Paley checkout"
+    "user_words": "Take over and attack injectivity.",
+    "user_words_note": "English rendering of the user's Chinese reply in this session, answering the question whether this session takes over as generation 13 and spends round 349 on injectivity of the Jacobi hole on D_- at t = p^(-1/5) (one Codex 6.3 Astra session, prove or stop). Generation 12 (fea92a0a) was past 50 percent context.",
+    "said_at": "2026-12-12T17:49+08:00",
+    "source": "Claude Code session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585 (desktop local_dc921d1e-911d-4aa6-9b63-8275c53cd017), Paley checkout"
   },
-  "recorded_by": "claude session 4fa6a576-a644-48aa-85b8-541e44a67bc6, through scripts/brain_control.py, 2026-12-11T21:37:07+08:00",
+  "recorded_by": "claude session 77d3ae2d-d4a3-4a1b-a14d-0c67cb301585, through scripts/brain_control.py, 2026-12-12T17:50:10+08:00",
   "history": [
     {
       "tool": "claude",
@@ -87,6 +87,15 @@
       "since": "2026-12-12T15:19:00+08:00",
       "how": "rotation from f6dd980d-c738-48a9-860e-9823aa2d1328",
       "until": "2026-12-12T17:11:08+08:00"
+    },
+    {
+      "tool": "claude",
+      "session_id": "fea92a0a-7434-461e-93f6-5df91d5468d2",
+      "host_session_id": "local_16d6f57f-f06b-4482-b0c0-eb6db96d22e0",
+      "generation": 12,
+      "since": "2026-12-12T17:11:08+08:00",
+      "how": "rotation from b04f8911-e4a7-4dcb-8871-3556c3536cac",
+      "until": "2026-12-12T17:50:10+08:00"
     }
   ]
 }
