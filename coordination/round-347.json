@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": 347,
  "record_status": "ready",
- "prepared_by": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), Claude Fable 5.2, appointed brain generation 11 (rotation from f6dd980d at the user's word), R347 closeout. Scoped agent assessment, not mathematical certification.",
+ "prepared_by": "Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac (desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0), Claude Fable 5.2, appointed brain generation 11 (rotation from f6dd980d at the user's word), R347 closeout. Scoped agent assessment, not mathematical certification. Named correction by the same session after the user's answer.",
  "sources": {
   "baseline": {
    "path": "research/round-346-acceptance.json",
@@ -139,8 +139,58 @@
    ]
   }
  ],
- "decision": "hold",
- "decision_reason": "R347 is closed with no removed or weakened assessment: JR, S1 at the core size with the structured half of C24, and U(c) are unchanged, and the new target EH is recorded as reformulated (a verified direct criterion for (G), Theorem 4, with a first step that is empty at every tested prime). The run of rounds without progress is one (round 347). The independent auditor finds that the EH campaign meets the same wall as the R340 target, U(c) and JR (a missing density-scale prime-specific input that separates D_+ from the quartic block and excludes one near-kernel direction), does not recommend a round on the open lemma (35) as posed, and names the question to ask if one round is spent: a polynomial lower bound for 1 - lambda_max(T_{D_+}), or for lambda_min(A_t) at t = p^(-1/5), as prove or stop. The grant of round 347 is used. While the audit was running the user wrote 'Then attack the hard problem.' and authorized rounds 348 and 349 for generation 11 through rotation (English rendering, 2026-12-12T15:32+08:00, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac; recorded in coordination/user-hold.json), on the condition stated on the question card: the coordinator chooses the target from the audit's route judgment, by default (35), and if the audit finds EH at the same wall it reports the audit and alternative targets to the user before dispatching. That condition is met, so no call is proposed here and the user chooses. Options put to the user by generation 11: (1) round 348 on the audit's question, the weakest statement that would show the arithmetic acting above sqrt p modes: a polynomial lower bound, for some fixed K, 1 - lambda_max(T_{D_+}) >= p^(-K) at primes (a polynomial-rate form of R325 Theorem D), or the same for lambda_min(A_t) at t = p^(-1/5), GPT Astra 6.3, prove or stop, round 349 used only if it yields a proof or a usable new input; it belongs to the U(c) family and would be recorded under cand:a2-spectral-edge-uc; (2) round 348 on (35) as the worker posed it, which the auditor judges not a one-round question and which implies (1); (3) no round now: keep the grant unused and pause. The coordinator's recommendation is (1) if a round is spent, with the plain statement that the auditor sees no route on record that can progress with the inputs on record. This record does not dispatch.",
- "next_calls": [],
- "shared_candidates": []
+ "decision": "continue",
+ "decision_reason": "R347 closed with no removed or weakened assessment (JR, S1 at the core size and U(c) unchanged; the new target EH reformulated); rounds without progress 1 of 3. The auditor found the EH campaign at the same density-scale wall and named the question to ask if a round is spent. The user had authorized rounds 348 and 349 for generation 11 through rotation ('Then attack the hard problem.', English rendering, 2026-12-12T15:32+08:00, session b04f8911) and, shown the options after the closeout (the polynomial-rate gap as prove or stop; the open lemma (35) as posed; no round now), chose the first: 'Attack the polynomial-rate gap.' (English rendering of a Chinese answer, 2026-12-12 about 16:10 CST, Claude Code session b04f8911-e4a7-4dcb-8871-3556c3536cac, desktop local_aaaf2f83-82cc-4892-ac18-84e17bedb7b0; the original words are in that session). Round 348 is one GPT Astra 6.3 call on the polynomial-rate statements below, prove or stop; round 349 is used only if round 348 yields a proof or a usable new input, otherwise the coordinator reports first. Coordinator note recorded before dispatch (finite evidence, script not saved in the repository): 1 - lambda_max(T_{D_+}) is 0.181, 0.147, 0.134 at p = 1009, 1861, 3469 and 0.0181, 0.0117, 0.0091 at q = 31^2, 43^2, 59^2, about 0.5/sqrt q at squares; so the T_{D_+} form of the polynomial gap is not false at squares for an exponent K >= 1/2 and is not by itself a prime-specific statement, while the Gram form (lambda_min(A_t) with the constant mode in the hole and the mask S) is exactly zero at squares. The call therefore takes the Gram form as the prime-specific target and asks for the status of the T_{D_+} form over every field. This record does not dispatch.",
+ "next_calls": [
+  {
+   "id": "gpt-polynomial-gap-348",
+   "priority": 1,
+   "change_id": "r347-exact-hole-extension",
+   "question": "Prove or refute a polynomial-rate, prime-specific uncertainty bound at density scale, the weakest statement that would show arithmetic acting above sqrt p modes. Notation of R347: p = 1 mod 4 prime, r = sqrt p, n = (p - 1)/2, Q the squares, D_+ and D_- the squares x with chi(1 - x) = 1 and -1, S = {1} union D_+, k(j) = r^(-1) sum over Q of chi(1 - x) j(x), E_t the constant character together with the characters j with |k(j)| >= sqrt(1 - t^2), A_t = (2/n) F_{E_t, D_-} F_{E_t, D_-}^* the Gram matrix of R347 Lemma 6. Primary statement (PG-A): there is a fixed K with lambda_min(A_t) >= p^(-K) at t = p^(-1/5) for all large primes; equivalently every function in the span of the characters of E_t has at least p^(-K)/2 of its l^2 mass on D_-. It is false at prime squares (lambda_min = 0, the subfield vector) and the hole has about p^(4/5)/pi modes, far above the coherence range of about sqrt p / 2 modes. Secondary statement (PG-T): 1 - lambda_max(T_{D_+}) >= p^(-K) for the compression of the normalized Paley matrix to D_+ (a polynomial-rate form of R325 Theorem D; implied with K = 7/5 by the open lemma (35) of R347). Decide its status over every finite field of order q = 1 mod 4: numerically the gap is about 0.5/sqrt q at prime squares and about 0.13 to 0.18 at primes, so it may be a field-general statement with K = 1/2; prove it, field-general or at primes, or show why neither is within reach. Outcomes wanted, in order: a proof of PG-A (any fixed K, or any bound better than exponential in sqrt p); a proof of PG-T with its exact dependence on the field; a refutation or a proved barrier for a named method class; otherwise the strongest partial bound with the exact failing inequality.",
+   "why_now": "R347 put on record a direct criterion for (G), the exact-hole extension EH (Theorem 4), whose first step is empty at tested primes and whose prime-specific input (the rank of the cross-block, Lemma 2) is per-sum and mask-free. The audit judged the worker's open lemma (35) not a one-round question and named the polynomial lower bound as the right question: the record has R325 Theorem D with no rate and only exponentially small rates from norm arguments (R200 (5), R347 Corollary 8). Four campaigns (R340, U(c), JR, EH) stopped at the same wall, the absence of any prime-specific input above sqrt p points or modes; a polynomial-rate bound for a density-scale minor would be the first such input, and a proved barrier would say why the arithmetic of Chebotarev type cannot be made quantitative here. The user chose this question for round 348.",
+   "scope": "A proof attempt, not a survey and not a new route selection. One call without repository access; the cited material is inlined and hashed in the manifest. Controls every step must pass: prime squares q = r^2 (PG-A false exactly; PG-T holds numerically with gap about 0.5/sqrt q, so a step toward PG-A must fail at squares and a step toward PG-T with K < 1/2 must fail there); the quartic block X_4 and its translates in place of the mask (R343 and R347 Section 5.1: pairs j, j + zeta inside the hole; the worker must say what rate, if any, survives on X_4); a multiplicative-log interval; arbitrary holes of the same cardinality (R347 Theorem 9); the trivial and recorded bounds (coherence below sqrt p / 2 modes, the determinant bound of R347 Lemma 2, R200 (5), Corollary 8) must be stated for the quantity first, and a result they already give does not count. Excluded: a new target or a reformulation; fixed-gain statements (U(c), EH at fixed width); the open lemma (35) with constant 10 as such. Statements labelled proved, cited, numerical or heuristic. Output: research/gpt-polynomial-gap-348.md from the raw API output saved under coordination/drafts/.",
+   "if_yes": "PG-A is proved at primes with a polynomial or sub-exponential rate: after an independent audit it is recorded as the first prime-specific input above sqrt p modes, and the coordinator proposes round 349 on the step from it toward (35) or the extension price, within the user's grant.",
+   "if_no": "A refutation or a barrier for a named method class is proved: it is recorded with its scope, round 349 is not used, and the user decides between a pause and a different kind of round.",
+   "if_inconclusive": "Only PG-T or a field-general bound is obtained, or a partial estimate: the exact failing inequality is recorded; round 349 is not used before the coordinator reports to the user.",
+   "inputs": [
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-independent-audit-route-selection-347.md",
+     "sha256": "857b70a7b83aa58c5c1c0fa203d68036d89be70190d8c3eb526fcbb5f8b6baca"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/gpt-hoffman-strictness-200.md",
+     "sha256": "eaa57eef995edd2b43117b78242411955dea9f7bec5d70d6be2d994b689dac4c"
+    },
+    {
+     "path": "research/gpt-route-selection-347.md",
+     "sha256": "484d06190cdf7f7a688d09df7d77b89e616af328b52c17f30e5f26e21807ea48"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "shared_candidates": [],
+ "correction": {
+  "kind": "named correction of the hold version",
+  "previous_version": {
+   "path": "coordination/drafts/round-347-coordinator-hold-version.json",
+   "sha256": "5316b6be7ff80c779898594adc6f13aef1a16cb266dd8819a768e3e51fbdf04a"
+  },
+  "reason": "The hold version proposed no call and put three options to the user. The user chose the first, the polynomial-rate gap as prove or stop ('Attack the polynomial-rate gap.', English rendering, 2026-12-12 about 16:10 CST, session b04f8911), under the authorization of rounds 348 and 349 already recorded in coordination/user-hold.json. The assessments are unchanged; only the decision, its reason and the proposed call change."
+ }
 }
