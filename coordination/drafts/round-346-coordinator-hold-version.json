@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "round": 346,
+ "record_status": "ready",
+ "prepared_by": "Claude Code session f6dd980d-c738-48a9-860e-9823aa2d1328 (desktop local_067be7f4-43c7-4d9d-8250-910e6fbc2a37), Claude Fable 5.2, appointed brain generation 10 (rotation from 6d0687dd at the user's word), R346 closeout. Scoped agent assessment, not mathematical certification.",
+ "sources": {
+  "baseline": {
+   "path": "research/round-345-acceptance.json",
+   "sha256": "d7b7edf3c67832a65df8aab5e31bc34f32b9bf310769fd305794a0b040206257"
+  },
+  "current": {
+   "path": "research/round-346-acceptance.json",
+   "sha256": "21722daba914b19bd5476e162e3c3f0f19be37075d85bddd4f2843c0ce4dba64"
+  }
+ },
+ "changes": [
+  {
+   "id": "r342-uc-small-support",
+   "route": "U(c) (row B3), the a = 2 spectral edge, cand:a2-spectral-edge-uc",
+   "effect": "unchanged",
+   "before": "U(c) open after three rounds of scoped obstructions (R342 to R344); not addressed in R345.",
+   "after": "U(c) open. R346 did not address it: Theorem 5 uses R342 line B2 at the 1.03 sqrt p scale as an input and proves nothing new about Rayleigh quotients on D (audit check 7 (c)).",
+   "remaining": "U(c) itself, as recorded after R344: an input that fails at squares and for the quartic block and its square dilates and that bounds a signed quadratic form for vectors spread over D.",
+   "evidence": [
+    {
+     "path": "research/claude-a2-spectral-edge-325.md",
+     "sha256": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23"
+    },
+    {
+     "path": "research/claude-independent-audit-jr-low-energy-346.md",
+     "sha256": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36"
+    },
+    {
+     "path": "research/gpt-weighted-redei-342.md",
+     "sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    }
+   ]
+  },
+  {
+   "id": "r345-s1-core-size",
+   "route": "S1 of R324 at the core size and the structured half of C24 (row C24 of the R332 route table; the inverse theorem at the core size)",
+   "effect": "unchanged",
+   "before": "S1 (R324 Section 2.1, K >= 1 with its alignment hypothesis) and the structured half of C24 open; the diffuse half of C24 open. JR in full would pay S1 at effective support at most sqrt p / 2 for every law (R345).",
+   "after": "Open and no smaller. The reduction from JR to S1 (R345 Section 4.7) uses the bound for every pair of m-sets (its convex-hull argument runs over all vertex pairs), so the class result of R346 pays nothing (report Section 5.5, audit check 7 (b)).",
+   "remaining": "S1 at K >= 1, the structured half of C24 at larger effective supports, the diffuse half of C24 and the off-aligned remainder, as before.",
+   "evidence": [
+    {
+     "path": "research/claude-dispersion-proof-route-324.md",
+     "sha256": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e"
+    },
+    {
+     "path": "research/claude-independent-audit-jr-low-energy-346.md",
+     "sha256": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36"
+    },
+    {
+     "path": "research/claude-route-status-audit-332.md",
+     "sha256": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0"
+    },
+    {
+     "path": "research/gpt-campaign-target-345.md",
+     "sha256": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5"
+    },
+    {
+     "path": "research/gpt-jr-low-energy-346.md",
+     "sha256": "eb491d6456c8768f7c5a3f2fcdd6efee2030c2b8ee223d39d1ba37b5f91063ae"
+    }
+   ]
+  },
+  {
+   "id": "r345-jacobi-rectangles",
+   "route": "JR: a fixed loss for rectangular averages of normalized Jacobi sums on two arbitrary sets of m = floor(n / sqrt p) characters (campaign target chosen by GPT Astra 6.3 in R345)",
+   "effect": "weakened",
+   "before": "JR open (for all large primes p = 1 mod 4 and all A, B of m characters, |R(A, B)| <= 1 - 10^(-40)). Proved: Theorem R345, a rectangle at that deficit has a common almost-period subgroup and both additive energies below 0.501 m^3 (conditional on R342 Corollary F with C1), and R345 (38), mixed energy above 10^5 m^2. Recorded as needed: a fixed loss for rectangles with both energies at most eta m^3 for some fixed eta > 0, with an input that fails at squares; no technique on record.",
+   "after": "JR open on a strictly smaller class. Proved in R346 (agent proof, one agent audit with every constant checked, constants recomputed by the closing session; inputs Xi arXiv:1809.04286 Theorem 1.1 and Lemma 2.2, citing Katz ESDE Theorem 8.4.2): Theorem 2, over every sufficiently large finite field of odd order q = 1 mod 4, if |A| = |B| = m and one of the two sets has third absolute moment of its spatial Fourier function P at most 5, or P = U + V with ||U||_4 <= 4 and ||V||_2 <= 10^(-6), then |R(A, B)| < 1 - 10^(-40), with no hypothesis on the other set; and (10), a rectangle at the JR deficit has min(E(A), E(B)) > 10^5 m^2. The part of JR now proved was not covered by any recorded result: rectangles with one diffuse side and an arbitrary other side, and diffuse sets of every energy between O(m^2) and about 10^(-11) m^3 (for example random subsets of an interval of N characters, m << N << m^2, whose mixed energies of order m^4/N are beyond R345 (38)). Scope and limits, as the audit states them: narrowly weakened. The argument is field-general, so it reduces nothing of the prime-specific part: every square extremal and every rectangle shaped like one lies in the remaining class (the circle has third moment sqrt m). The thresholds are purely asymptotic (M of order 10^40, 10^17 harmonics); at every accessible size the class contains every set (K2). The random rectangle had already been excluded by R345 (38) (K1). Low energy alone does not put a set in the class, so the mission's full statement for all rectangles with both energies at most eta m^3 is not proved. The audit names 'reformulated' as the alternative reading for a coordinator who counts only reductions of the prime-specific part, and rejects 'unchanged'; the effect recorded here follows the audit's first reading because a non-empty, previously uncovered part of the recorded obligation is proved with its hypotheses. Also proved: the exact classification at ordinary prime squares (Proposition 1: |R| = 1 forces both sets into cosets of subgroups of order at most m + 1), the field-general product identity (40)-(41) and, conditional on R342 line B2, the conditional product test (Theorem 5, Corollary 6), which fails at squares but loses by scale and reaches nothing in the remaining class (K3).",
+   "remaining": "JR itself, now needed only for the Fourier-peaked class: rectangles with 10^5 m^2 < min(E(A), E(B)), max(E(A), E(B)) < 0.501 m^3, the almost-period conditions of Theorem R345, and for both X in {A, B}: E|P_X|^3 > 5 and no decomposition P_X = U + V with ||U||_4 <= 4 and ||V||_2 <= 10^(-6). Typical members: unions of cosets of a subgroup of order h with h = o(m), sets containing a positive proportion of such a structure, Bohr-type and progression-type sets of characters; on unions of cosets of one subgroup the problem reproduces JR on the dual subgroup at the same scale. Equivalent target with Theorem R345: the field-general statement that |R(A, B)| >= 1 - 10^(-40) forces max(E(A), E(B)) >= 0.501 m^3 over every finite field of order q = 1 mod 4; an input that fails at squares is required only if squares carry near-maximal rectangles of energy below 0.501 m^3, which is open (Proposition 1 excludes exact ones at large prime squares). No technique for the Fourier-peaked class is on record, and the auditor finds no one-round question that would change the assessment.",
+   "evidence": [
+    {
+     "path": "research/claude-independent-audit-campaign-target-345.md",
+     "sha256": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a"
+    },
+    {
+     "path": "research/claude-independent-audit-jr-low-energy-346.md",
+     "sha256": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36"
+    },
+    {
+     "path": "research/claude-weighted-wronskian-342.md",
+     "sha256": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572"
+    },
+    {
+     "path": "research/fourier.md",
+     "sha256": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4"
+    },
+    {
+     "path": "research/gpt-campaign-target-345.md",
+     "sha256": "006b41303d78629e97db28275139b9928e7a1444f9060dc3a946654c14e7e0d5"
+    },
+    {
+     "path": "research/gpt-jr-low-energy-346.md",
+     "sha256": "eb491d6456c8768f7c5a3f2fcdd6efee2030c2b8ee223d39d1ba37b5f91063ae"
+    },
+    {
+     "path": "research/gpt-weighted-redei-342.md",
+     "sha256": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e"
+    },
+    {
+     "path": "research/paley-345-audit-rectangles.py",
+     "sha256": "3ad19d426dceb8846c32a062cb430dc6d8e5732cbcac44d8ffc0bc331750ebcf"
+    },
+    {
+     "path": "research/paley-346-audit-lemma3.py",
+     "sha256": "fab954b55d23552a41f6b129fe8c88237adb34d0c7672191f50207d5d161ade9"
+    },
+    {
+     "path": "research/paley-346-audit-moments.py",
+     "sha256": "102cc2e3ce4ccaa96c51e9ca420581bb6eb7f53c36af99eb39a65a228fb9e7e5"
+    },
+    {
+     "path": "research/square-order-control.md",
+     "sha256": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b"
+    }
+   ]
+  }
+ ],
+ "decision": "hold",
+ "decision_reason": "R346 is closed with JR weakened, narrowly (Theorem 2, a field-general fixed loss on rectangles with a Fourier-diffuse side); the prime-specific part of JR, S1 at the core size, the structured half of C24 and U(c) are unchanged. The round's stop rule is met by its first clause only, so it does not end the JR campaign by itself; the independent auditor finds no one-round question toward JR that would change the assessment and recommends stopping the campaign. The grant of round 346 is used up and the user hold stands: every further round needs the user's authorization. With this assessment the run of rounds without progress ends at round 345 (0 of 3 after R346); the user is told plainly that this rests on the narrow reading above and that the audit's alternative reading ('reformulated') would make it 4 of 3. No call is proposed; the user decides. Options put to the user by generation 10: (1) stop the JR campaign as the auditor recommends, keep JR on record with Theorem R345, Theorem 2, (10), Proposition 1 and the remaining Fourier-peaked class, and spend one round on a new route selection by GPT Astra 6.3 with the R341 to R346 results as input; (2) one more round on JR at the square-stability question (prove, or refute by a construction at squares, that a near-maximal rectangle over any field has an energy at least 0.501 m^3), which the auditor judges not decidable in one round; (3) pause. The coordinator's recommendation is (1), or (3) if the user does not want to spend a round now. This record does not dispatch.",
+ "next_calls": [],
+ "shared_candidates": []
+}

@@ -1,0 +1,143 @@
+{
+ "round": 347,
+ "dispatcher": "Claude Code session f6dd980d-c738-48a9-860e-9823aa2d1328 (desktop local_067be7f4-43c7-4d9d-8250-910e6fbc2a37), appointed brain generation 10 (coordination/brain/appointment.json), Claude Fable 5.2",
+ "dispatch_authorization": {
+  "path": "coordination/user-hold.json",
+  "sha256": "d09f172cfddabf23f9a09c9f99a97fa91acd67477160882ab01cb7b1c1e99c17"
+ },
+ "appointment": {
+  "path": "coordination/brain/appointment.json",
+  "sha256": "7cebb4cc86b88ebd9506a4dd0a987d2fe3542e49d0f6bd029542518e42c6a4eb"
+ },
+ "user_decision": "English rendering: after the R346 closeout the user was shown three options (stop JR and spend one round on a new route selection by GPT Astra 6.3; one more round on JR at the square-stability question; a pause) and answered 'Stop JR; authorize 347 and let GPT re-choose the route.' (2026-12-12T15:11+08:00, Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6, desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89, the Paley checkout handoff session; the original Chinese words are in that session). The answer was relayed to generation 10, which read the user's own message in that session's transcript before recording it. Recorded as the authorization of round 347 in coordination/user-hold.json (bound to this session; the user did not say that it follows a rotation) and as a named correction of coordination/round-346.json. Worker model at the user's earlier word (session 6d0687dd): route and hard-problem tasks go to GPT Astra 6.3.",
+ "dispatch_status": "one call running",
+ "quota_check": "get_usage at 15:12 CST on 2026-12-12: five-hour 51 percent, weekly all models 21 percent, weekly Fable 34 percent; below the gates (90 and 80). The worker is an OpenAI API call (gpt-6.3-astra reported accessible immediately before).",
+ "coordinator": {
+  "path": "coordination/round-346.json",
+  "sha256": "6c33567d30ad5e55475fd66252b0ce3b11dfde10227e4ebb096299711f1854ea",
+  "previous_version": {
+   "path": "coordination/drafts/round-346-coordinator-hold-version.json",
+   "sha256": "952be0fc7673bcbd9c723941210dde56c80f55f86e810d5ee7ab11220f14fc22"
+  }
+ },
+ "shared_obligations_before": {
+  "path": "coordination/shared-obligations/round-347-before.json",
+  "sha256": "6af0aa5b8199e434b681a3eae4424b302bc36c7e7e251419a5bb3b7fe015fbc2"
+ },
+ "dependency_assessment": {
+  "path": "coordination/drafts/round-347-dependency-assessment.json",
+  "sha256": "77dade8ec949fdccba68c52d3121515081be3f908c9986c1bf6305c7bdfe4006"
+ },
+ "lanes": [
+  {
+   "call_id": "gpt-route-selection-347",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/767585749762/scratchpad/r347/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-route-selection-347.md",
+   "mission": {
+    "path": "coordination/missions/round-347/gpt-route-selection-347.md",
+    "sha256": "0d4764fafc7bde17bc81a62afb2cdfe097772515b8af0faa96aa0739baa04e13"
+   },
+   "brief": {
+    "path": "coordination/missions/round-347/gpt-route-selection-347.brief.md",
+    "sha256": "19c6c0ef08623439a34ba0bed65fd14043ae12647a08f5bf6e5d3d243e083009"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "bd00d5d1a61c992f02d58101e01b8791f015ff434e1e8f02cce3ead7cd6e1470",
+    "inlined_files": {
+     "coordination/missions/round-347/gpt-route-selection-347.brief.md": "19c6c0ef08623439a34ba0bed65fd14043ae12647a08f5bf6e5d3d243e083009",
+     "coordination/missions/round-347/gpt-route-selection-347.md": "0d4764fafc7bde17bc81a62afb2cdfe097772515b8af0faa96aa0739baa04e13",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "coordination/checkpoints/round-345.md": "2eea390d671517070f1f3c780d85d3c4b9534765dca5f6d5b79e70757f0d2bca",
+     "coordination/checkpoints/round-346.md": "77caa403136e7b5f5e2f8158b519ede4d47fae053fd68f3dd44e49142600992c",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-independent-audit-jr-low-energy-346.md": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36",
+     "research/claude-independent-audit-campaign-target-345.md": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+     "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797059724.050286,
+   "started_utc_epoch": 1797059724.050286,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ ],
+ "calls": {
+  "gpt-route-selection-347": {
+   "call_id": "gpt-route-selection-347",
+   "session_id": "single OpenAI Responses API call",
+   "session_id_kind": "API call",
+   "provider": "OpenAI gpt-6.3-astra via the local script .paley-local/openai_research.py (git-excluded; key read from .env.local, never written to the repository)",
+   "provider_note": "Single-shot call with hosted web search, no repository access; material inlined. Prompt and raw output in the dispatcher's scratchpad (/private/tmp/claude-501/s/767585749762/scratchpad/r347/prompt.txt, raw-output.md, stderr.txt with the exit code, gpt-start.txt, gpt-end.txt, meta.json) until saved under coordination/drafts/; if they are gone, rebuild the prompt from the inlined-file list and resend. A background request dies if the desktop app restarts.",
+   "status": "running",
+   "report": "research/gpt-route-selection-347.md",
+   "mission": {
+    "path": "coordination/missions/round-347/gpt-route-selection-347.md",
+    "sha256": "0d4764fafc7bde17bc81a62afb2cdfe097772515b8af0faa96aa0739baa04e13"
+   },
+   "brief": {
+    "path": "coordination/missions/round-347/gpt-route-selection-347.brief.md",
+    "sha256": "19c6c0ef08623439a34ba0bed65fd14043ae12647a08f5bf6e5d3d243e083009"
+   },
+   "prompt": {
+    "assembly": "brief, then a header line '# Appended material', then each file below under a line '===== FILE: path =====' followed by a blank line and the file, each part stripped of leading and trailing whitespace, parts joined by blank lines, one final newline",
+    "sha256": "bd00d5d1a61c992f02d58101e01b8791f015ff434e1e8f02cce3ead7cd6e1470",
+    "inlined_files": {
+     "coordination/missions/round-347/gpt-route-selection-347.brief.md": "19c6c0ef08623439a34ba0bed65fd14043ae12647a08f5bf6e5d3d243e083009",
+     "coordination/missions/round-347/gpt-route-selection-347.md": "0d4764fafc7bde17bc81a62afb2cdfe097772515b8af0faa96aa0739baa04e13",
+     "coordination/checkpoints/round-341.md": "efcfbf0bfe263643daab2aaf378f93f9bef46a2217efc2de5d2fc624324c239e",
+     "coordination/checkpoints/round-342.md": "72bd3cc86ef010c1ef7b4c14aef7a59badc8c39846e7d8da353f120b2b49baf5",
+     "coordination/checkpoints/round-343.md": "629e3429d461610f7af8c1a8ef9c4245c01553b8a837d17d9d232f504968ac6c",
+     "coordination/checkpoints/round-344.md": "869403b2bb7bab5ab9e8bb4bfcdfc99c31f37bf229bea92ad583601d37bfe88f",
+     "coordination/checkpoints/round-345.md": "2eea390d671517070f1f3c780d85d3c4b9534765dca5f6d5b79e70757f0d2bca",
+     "coordination/checkpoints/round-346.md": "77caa403136e7b5f5e2f8158b519ede4d47fae053fd68f3dd44e49142600992c",
+     "research/claude-route-status-audit-332.md": "9b5d9784012e64a199dc71313d974c1247ae695795daee016b1954e835ea26c0",
+     "research/square-order-control.md": "2946fe5f1a2b3bc614daef3e00ad38fb142e7b8bab25977b1d121ad191789b6b",
+     "research/fourier.md": "ce9f0f270fe344597d1567368dba853f03351c058e834f5afa16b1bf97e192c4",
+     "research/claude-dispersion-proof-route-324.md": "1db15382f6dc6ba867694e5c9df61b61c87316cc23f406705c6cbb14915bcf0e",
+     "research/claude-a2-spectral-edge-325.md": "8d065181b422b32418dbf746444560d34f596775f5bf632105375366d61f2d23",
+     "research/claude-independent-audit-jr-low-energy-346.md": "54b3d38020c31da9610f54ed815235568758da585e4b279d81960c4cc8950c36",
+     "research/claude-independent-audit-campaign-target-345.md": "8aa5863aed01a50369a27cec7b472dcc376db43291ef455a91fe858a64d5a47a",
+     "research/gpt-weighted-redei-342.md": "e38bfbc80f84abbb73dff2645b09fb36f016cc65c3aab5080da270f4e587cc6e",
+     "research/claude-weighted-wronskian-342.md": "38b699b2a34d37f934f021f7427c846a73793d81a4b3fcef45fe702b42c60572",
+     "research/gpt-direction-theorems-341.md": "d4c23d885446be0dcce5790cdbd5cdebd390bc58351b7a2c8ec397b08c0a653f",
+     "research/gpt-campaign-target-340.md": "8c664ddd53c94ccb5644dee5d171c6864f6f324920868b424ba9945d69810c80",
+     "research/claude-independent-audit-campaign-target-340.md": "111b0fb26a57f3d18c74c95476ade46c696ca276809d6cf2be5b2cc57a479c1a"
+    }
+   },
+   "request": {
+    "model": "gpt-6.3-astra",
+    "max_output_tokens": 64000,
+    "web_search": true
+   },
+   "requested_utc_epoch": 1797059724.050286,
+   "started_utc_epoch": 1797059724.050286,
+   "started_note": "Epoch written by the launch command immediately before the request was sent (2026-12-12T15:15:24+08:00); background shell task of the coordinator session, after the shared-obligation capture."
+  }
+ },
+ "inflight_formal_remaining": [
+  "gpt-route-selection-347"
+ ],
+ "audit_plan": "One independent audit after the call returns: a fresh Claude Opus subagent with repository access (quota permitting; brief after coordination/missions/round-345/audit-345.brief.md). It checks the target's chain to (G) at the cited places, the scale test, the square control and the other controls, filter 13 against U(c), JR and the recorded obligations, every proof of the first step, the literature claims, the stop rule against known bounds, numerics where the report names a test case, the effect on the record, and a route judgment.",
+ "stall_note": "Rounds without progress are 0 of 3 on the recorded reading of R346 (JR weakened, narrowly); on the audit's alternative reading (reformulated) the run 343 to 346 would be four rounds, and the user was told so before choosing. The grant of round 347 is used up with this round; it does not follow a rotation, but receiving, auditing and closing an in-flight call is not gated by the hold.",
+ "context_note": "Generation 10 was at about 70 percent context at dispatch, past its 50 percent line; the user has been told and asked whether generation 10 or a generation 11 receives and closes the round."
+}

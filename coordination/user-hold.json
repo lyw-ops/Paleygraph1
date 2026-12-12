@@ -10,32 +10,21 @@
   "release": "Only the user lifts this hold: delete this file, or tell an agent in your own words. An agent acting on that adds a release field (the user's words, time and source session) and moves the file to coordination/drafts/. Watchdog messages, rotation templates, relayed messages and coordinator decisions do not lift it.",
   "authorization": {
     "rounds": [
-      346
+      347
     ],
-    "dispatcher": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328 (appointed brain, rotated from 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043)",
+    "dispatcher": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328 (appointed brain, generation 10)",
     "dispatcher_tool": "claude",
     "dispatcher_session_id": "f6dd980d-c738-48a9-860e-9823aa2d1328",
-    "through_rotation": true,
-    "user_words": "The authorization follows the rotation.",
-    "user_words_note": "English rendering. The user wrote in Chinese after being told that the grant of round 346 ('One round on the low-energy end of JR; authorize 346.', 2026-12-12 14:40 CST, same session; recorded in the superseded hold bytes linked below) was bound to session 6d0687dd because the user had not said whether it follows a rotation. Round and target are unchanged: 346, the low-energy rectangles of JR on GPT Astra 6.3; round 346 is in flight. The original words are in the source session.",
-    "said_at": "2026-12-12T14:43+08:00",
-    "source": "Claude Code session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043 (desktop local_5344633c-a665-42a9-95ec-3f9acecc204f), Paley checkout",
-    "recorded_by": "claude session 6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043, through scripts/brain_control.py, 2026-12-12T14:43:36+08:00",
-    "scope": "Research and audit assignments of rounds 346 to 346, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
+    "through_rotation": false,
+    "user_words": "Stop JR; authorize 347 and let GPT re-choose the route.",
+    "user_words_note": "English rendering of the user's Chinese answer to the three options generation 10 put after the R346 closeout (stop JR with a new route selection by GPT Astra 6.3; one round on the square-stability question; pause). The answer was given in the source session and relayed to generation 10 (session f6dd980d), which read the user's own message in that session's transcript before recording it. The user did not say that the grant follows a rotation.",
+    "said_at": "2026-12-12T15:11+08:00",
+    "source": "Claude Code session 4fa6a576-a644-48aa-85b8-541e44a67bc6 (desktop local_a59caaf7-acfd-45ec-ba6b-2901a0be0a89), Paley checkout",
+    "recorded_by": "claude session f6dd980d-c738-48a9-860e-9823aa2d1328, through scripts/brain_control.py, 2026-12-12T15:13:09+08:00",
+    "scope": "Research and audit assignments of rounds 347 to 347, dispatched by the appointed brain only. The hold stays in force for every other session and for any other round.",
     "previous_authorization": {
-      "path": "coordination/drafts/user-hold-superseded-20261212T144336.json",
-      "sha256": "6dcca5602bcc77fe24aee8e5fc7f88836a7221d058030e8086ebf22189caa8a3"
-    },
-    "rotations": [
-      {
-        "from": "6d0687dd-0bf4-4fbc-87ca-01ecc7f8a043",
-        "to": "f6dd980d-c738-48a9-860e-9823aa2d1328",
-        "at": "2026-12-12T14:58:54+08:00",
-        "previous_hold": {
-          "path": "coordination/drafts/user-hold-before-rotation-20261212T145854.json",
-          "sha256": "db2ae12343431cc36444639f5f4eadaa4d2e1d184ca83abd1b5df03e21877a96"
-        }
-      }
-    ]
+      "path": "coordination/drafts/user-hold-superseded-20261212T151309.json",
+      "sha256": "1cff736062d71550e2b8f722e464b800a4278c73918f3db16d6d0e46dad32a05"
+    }
   }
 }
