@@ -3,12 +3,48 @@ title: Progress and evidence
 description: A dated snapshot of the reviewed reductions, obstructions, and reproducible finite evidence.
 ---
 
-{span .paley-status}`Selected results · 12 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the [fixed gain (G)](./campaign.md#why-this-target) over the Hoffman coefficient and [Conjecture 26](./problem-26.md#the-conjecture) remain open.
+{span .paley-status}`Selected results · 14 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the [fixed gain (G)](./campaign.md#why-this-target) over the Hoffman coefficient and [Conjecture 26](./problem-26.md#the-conjecture) remain open.
 
 (recent-results)=
 ## Most recent work
 
-R347–R349 removed or weakened no recorded proof obligation. The user paused the campaigns on the recorded routes. The task for R350 is to design a new framework and test its first step. {span .paley-sources}`[Campaign decisions](./campaign.md#decisions) · [R349 coordinator record](https://github.com/lyw-ops/Paleygraph1/blob/4fdddac460f15e0d0cceece0d7384cc2c644481e/coordination/round-349.json)`
+The latest work asks how much of a [Fourier witness](./repair.md) survives repeated corrections. An estimate for the tail reduces the task to a growing initial segment. The remaining inequality must hold uniformly over sufficiently large primes. The R350–R370 entries below summarize scoped AI reviews. Human review is pending.
+
+{span .paley-sources}`[Why this would give a fixed gain](./repair.md#repair-gain) · [Mathematical record and review qualifications](./assets/repair-record.json)`
+
+(r370-jacobi)=
+### R370 {span .paley-status}`Signed Jacobi estimates`
+
+One test tracks [which frequencies become negative](./repair.md#repair-signs) after a fixed number of steps. A second uses the Jacobi row $K(2k^2-1)$ and the entire history of corrections. These tests constrain how the witness could lose its margin. The necessary uniform upper bound on the combined loss is still missing.
+
+For the separate [reflected iteration](./repair.md#repair-reflection), a new test passes at $p=13109$ where an earlier test fails at three indices. This distinguishes two sufficient tests on one field. At the 14 December snapshot, R371 was under way and its results were still pending.
+
+(r369-spectrum)=
+### R369 {span .paley-status}`Spectral restriction`
+
+A later block of corrections can matter in aggregate only if the projection on the persistently negative coordinates has an eigenvalue in a [specified range](./repair.md#repair-residual). Blocks outside this range cost $o(1)$ in total. Inside the range, the signed contribution still depends on which directions the iteration actually reaches. For the early corrections, the full family of observed directions gives equality in the proposed Cauchy–Schwarz estimate.
+
+(r368-residual)=
+### R361–R368 {span .paley-status}`Conditional criterion`
+
+At $d=\lceil5\sqrt p\rceil$ a hypothetical sequence with $D_d\le0.002$ would force a residual cost with limit inferior above $0.029318$, under the stated seed and arithmetic hypotheses. An upper bound of $0.0293$ in the limit superior would rule this out. [This upper bound is missing](./repair.md#repair-residual). A separate reflected iteration needs both a positive starting margin and contraction across a growing window.
+
+(r360-threshold)=
+### R354–R360 {span .paley-status}`Smaller sufficient margin`
+
+The correction loss after $\lceil C\sqrt p\rceil$ steps can be bounded on a sequence where the terminal margin fails. At $C=3$, R360 lowers the [sufficient prefix margin](./repair.md#repair-tail) from about $0.22279$ to $0.01700$. The earlier part can incur repeated costs wherever the same entries stay negative.
+
+(r353-checks)=
+### R351–R353 {span .paley-status}`Reduction and finite evidence`
+
+R351 characterizes a uniform positive leakage bound by bounded witnesses for the complementary Fourier program. R352 identifies the scalar margin needed by a particular construction. At the [five primes tested](./repair.md#repair-panel) the terminal margin exceeds $0.4504$. At the five square orders it lies between $-4.1\times10^{-11}$ and zero. A positive limit inferior over primes remains open.
+
+(r350-sampling)=
+### R350 {span .paley-status}`Sampling criterion`
+
+A proposed sampling inequality for sparse integer polynomials would give a fixed gain on a set of primes of relative density one. The partial estimates restrict the Fourier coefficients of the magnitude profile. They leave open the case where the profile can depend on the sample set. Even the proposed conclusion would allow exceptional primes.
+
+## Earlier spectral results
 
 (r349-sampling)=
 ### R349 {span .paley-status}`Scoped independent agent review`

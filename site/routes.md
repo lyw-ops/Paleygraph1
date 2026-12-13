@@ -3,7 +3,12 @@ title: Routes explored
 description: What each approach establishes and which estimates or examples bound its scope.
 ---
 
-All of these approaches start from the same ordinary-theta linear program. The static approach works on that program directly and aims first at a fixed gain over the Hoffman coefficient. The two first-gate routes, a damped static optimizer and a signed comparison on the actual orbit, are open and parked. Earlier approaches look for a direct Fourier certificate, a smoothed trajectory, or a pair of near-optimal rows. {span .paley-sources}`[The two Fourier linear programs](./problem-26.md#two-complementary-linear-programs)`
+All of these approaches start from the same ordinary-theta linear program. The current work constructs a witness for the complementary program. The static approach works on that program directly and aims first at a fixed gain over the Hoffman coefficient. The two first-gate routes, a damped static optimizer and a signed comparison on the actual orbit, are open and parked. Earlier approaches look for a direct Fourier certificate, a smoothed trajectory, or a pair of near-optimal rows. {span .paley-sources}`[The two Fourier linear programs](./problem-26.md#two-complementary-linear-programs)`
+
+(repair-route)=
+## Repairing a Fourier witness
+
+{span .paley-status .status-current}`Current approach · open` A feasible row for $\vartheta_-$ gives an upper bound on $\vartheta_+$ by the product identity. Starting from a row with a large value at frequency zero, alternate clipping negative entries and projecting back onto the allowed Fourier subspace. The [loss after a fixed multiple of $\sqrt p$ steps](./repair.md#repair-tail) admits a useful estimate on a hypothetical failure sequence. Repeated corrections during the [initial segment](./repair.md#repair-residual) still need a bound uniform over primes.
 
 (static-fourier-lp)=
 ## Static Fourier LP

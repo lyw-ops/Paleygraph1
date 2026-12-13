@@ -16,7 +16,7 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{div}
 :class: paley-actions
 
-[Read Problem 26](./problem-26.md) [Near-cliques and spectral gaps](./near-cliques.md)
+[Read Problem 26](./problem-26.md) [Follow the current approach](./repair.md)
 :::
 ::::
 
@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-The conjecture is open. Two results now hold on the full prime field. A bound on near-cliques tolerates a positive fraction of missing edges. A second bound controls arbitrary complex weights on at most $1.03\sqrt p$ vertices. A uniform spectral gap on the full common neighbourhood of $0$ and $1$ remains open.
+**Conjecture 26 remains open.** The current approach aims to beat the Hoffman bound by a fixed fraction. A Fourier construction keeps a positive margin on five tested primes and loses it on five square fields. The missing step is a bound on the first $\lceil5\sqrt p\rceil$ corrections that holds for every sufficiently large prime $p\equiv1\pmod4$.
 
-[The spectral question](./campaign.md#campaign-target) [See the latest results](./progress.md#recent-results)
+[Latest results · R370](./progress.md#recent-results) [Prime and square examples](./repair.md#repair-panel)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -44,6 +44,18 @@ The conjecture is open. Two results now hold on the full prime field. A bound on
 
 ::::{grid} 1
 :class: paley-reading-links
+
+:::{card} Repairing a Fourier witness
+:link: ./repair.md
+
+How a correction can restore positivity, what it costs, and why the remaining inequality matters.
+:::
+
+:::{card} Near-cliques and spectral gaps
+:link: ./near-cliques.md
+
+Bounds for sets with missing edges and for arbitrary complex weights on small supports.
+:::
 
 :::{card} The spectral edge
 :link: ./campaign.md
@@ -74,5 +86,5 @@ Theorems on Paley cliques and character sums, certified theta computations, and 
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **12 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **14 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::
