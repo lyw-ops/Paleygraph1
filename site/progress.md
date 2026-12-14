@@ -8,7 +8,38 @@ description: A dated snapshot of the reviewed reductions, obstructions, and repr
 (recent-results)=
 ## Most recent work
 
-The latest work asks how much of a [Fourier witness](./repair.md) survives repeated corrections. An estimate for the tail reduces the task to a growing initial segment. The remaining inequality must hold uniformly over sufficiently large primes. The R350–R370 entries below summarize scoped AI reviews. Human review is pending.
+The [research highlights](./highlights.md) collect results by topic. The chronology here runs through R390. Statements have scoped AI reviews, with human review pending. The latest entries summarize working results and include selected numerical evidence.
+
+(r390-face)=
+### R389–390 {span .paley-status}`Finite certificates`
+
+Seven primes have unique real inversion-even optima on both sides. At $97$ the plus optima form a [two-dimensional quadrilateral](./certificates.md#face-97). Two vertices have relative entropy below $0.94$ and two exceed it. Each of the [eight primes](./certificates.md#eight-primes) therefore admits at least one optimum below that threshold.
+
+{span .paley-sources}`[Selected interval data and active sets](./assets/optimal-spectra.json)`
+
+(r388-entropy)=
+### R388 {span .paley-status .status-open}`Conditional gain`
+
+A [bounded relative entropy](./certificates.md#entropy-criterion) of the nonzero Fourier distribution for one plus optimum per sufficiently large prime would give a fixed gain over the Hoffman coefficient. Even a uniform positive overlap with the uniform distribution suffices. Establishing either premise on the prime optima remains open.
+
+(r387-pairs)=
+### R386–387 {span .paley-status}`Restricted certificates`
+
+R386 treats fixed joint classes of two multiplicative characters. R387 lets the characters move with the field. A fixed fractional gain in the [minus program](./certificates.md#character-pairs) requires at least order $\sqrt q$ character pairs on the allowed set. This is a necessary condition.
+
+(r385-identity)=
+### R385 {span .paley-status}`Exact identity`
+
+The gap from $\sqrt p-1$ is a [sum of nonnegative terms](./certificates.md#gain-identity) weighted by the plus spectrum. Computations at selected primes and square orders were inconclusive on whether a single structured family accounts for a fixed fraction of the gain.
+
+(r384-review)=
+### R371–384 {span .paley-status}`Limits of the repair approach`
+
+The reflected iteration still needs a starting estimate and contraction over a growing window. The ordinary iteration led to counting nonsquare differences on two multiplicative cosets. Some arithmetic cases were excluded, but the uniform count and the full [correction cost](./repair.md#repair-residual) remain open. The R384 review paused these approaches and redirected the comparison to optimal certificates.
+
+## Earlier Fourier witness estimates
+
+The R350–370 entries examine how much of a [Fourier witness](./repair.md) survives repeated corrections. An estimate for the tail reduces the task to a growing initial segment. The remaining inequality must hold uniformly over sufficiently large primes.
 
 {span .paley-sources}`[Why this would give a fixed gain](./repair.md#repair-gain) · [Mathematical record and review qualifications](./assets/repair-record.json)`
 
@@ -17,7 +48,7 @@ The latest work asks how much of a [Fourier witness](./repair.md) survives repea
 
 One test tracks [which frequencies become negative](./repair.md#repair-signs) after a fixed number of steps. A second uses the Jacobi row $K(2k^2-1)$ and the entire history of corrections. These tests constrain how the witness could lose its margin. The necessary uniform upper bound on the combined loss is still missing.
 
-For the separate [reflected iteration](./repair.md#repair-reflection), a new test passes at $p=13109$ where an earlier test fails at three indices. This distinguishes two sufficient tests on one field. At the 14 December snapshot, R371 was under way and its results were still pending.
+For the separate [reflected iteration](./repair.md#repair-reflection), a new test passes at $p=13109$ where an earlier test fails at three indices. This distinguishes two sufficient tests on one field.
 
 (r369-spectrum)=
 ### R369 {span .paley-status}`Spectral restriction`

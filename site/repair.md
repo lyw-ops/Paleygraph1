@@ -3,7 +3,7 @@ title: Repairing a Fourier witness
 description: Why the first few multiples of the square root of p matter, what the five prime controls show, and which uniform estimate is missing.
 ---
 
-{span .paley-status .status-open}`Conditional route to (G)` Can we beat the Hoffman bound by a fixed fraction at every sufficiently large prime $p\equiv1\pmod4$? A candidate Fourier witness has a useful value at frequency zero, but some of its other entries are negative. Removing those entries costs part of the advantage. **How much survives all the corrections?**
+{span .paley-status .status-open}`Paused · conditional route to (G)` Can we beat the Hoffman bound by a fixed fraction at every sufficiently large prime $p\equiv1\pmod4$? A candidate Fourier witness has a useful value at frequency zero, but some of its other entries are negative. Removing those entries costs part of the advantage. **How much survives all the corrections?**
 
 For $p=6089$ the initial margin is about $0.891488$. The corrections cost about $0.441042$, leaving $0.450446$. Over the field of order $79^2=6241$ the same construction uses up the entire positive margin. The challenge is to explain why a positive margin should persist as primes grow.
 
@@ -129,6 +129,8 @@ A separate experiment replaces clipping with reflection, $X_{j+1}=P|X_j|$. At or
 
 (repair-record)=
 ## Scope of the record
+
+The R384 review paused this approach. The prefix estimate remains open. Later work considers the [spectrum of a true optimum](./certificates.md#entropy-criterion) and [limits on short witnesses](./certificates.md#character-pairs).
 
 These results underwent scoped AI review. Human review is pending. The [mathematical record for R350–R370](./assets/repair-record.json) collects the hypotheses, finite evidence and corrections from the round reports. The [round-by-round account](./progress.md#recent-results) distinguishes the conditional implications from the computations.
 

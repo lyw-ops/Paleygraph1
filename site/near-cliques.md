@@ -35,7 +35,7 @@ $$
 
 The size restriction disappears here. For $m>d+1$, a uniformly chosen subset of size $d+1$ has expected error fraction at most $\varepsilon_0$. The theorem would bound that subset by $O(\sqrt p)$, a contradiction for large $p$.
 
-At zero error we recover the leading constant of [Hanson and Petridis](https://arxiv.org/abs/1905.09134). Even at $\varepsilon_0=0.05$ the coefficient of $\sqrt p$ is below $0.942$.
+At zero error we recover the leading constant of [Hanson and Petridis](https://arxiv.org/abs/1905.09134). Even at $\varepsilon_0=0.05$ the coefficient of $\sqrt p$ is below $0.942$. [Compare the coefficients at five error levels](./highlights.md#highlights-cliques).
 
 (small-support-gap)=
 ## What changes when vertices carry weights?
