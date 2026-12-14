@@ -1,5 +1,6 @@
 ---
 title: The first gate
+short_title: The first gate · parked
 description: The credited negative tail and the two open estimates that lead toward it.
 ---
 
@@ -9,7 +10,7 @@ description: The credited negative tail and the two open estimates that lead tow
 ::::{div}
 :class: paley-gate-opening
 
-Two open estimates lead toward the gate. The direct one asks that two dual rows of a static optimizer stay small at every eligible prime. The signed one asks that a score on the actual orbit stay below the full receiver price on the critical-energy class. Both routes are parked since R319 and R321. Active work has moved to the [static Fourier LP route](./routes.md#static-fourier-lp) and its [campaign on U(c)](./campaign.md).
+Two open estimates lead toward the gate. The direct one asks that two dual rows of a static optimizer stay small at every eligible prime. The signed one asks that a score on the actual orbit stay below the full receiver price on the critical-energy class. Both routes are parked since R319 and R321. The [static Fourier LP route](./routes.md#static-fourier-lp) and its [campaign on U(c)](./campaign.md) followed and paused on 12 December. The latest work studies [optimal spectra and certificate size](./certificates.md).
 
 :::{div}
 :class: paley-actions

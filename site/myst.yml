@@ -8,16 +8,23 @@ project:
     equation: false
   toc:
     - file: index.md
-    - file: highlights.md
     - file: problem-26.md
-    - file: certificates.md
-    - file: repair.md
-    - file: campaign.md
-    - file: routes.md
-    - file: first-gate.md
-    - file: progress.md
-    - file: side-results.md
-    - file: near-cliques.md
+    - title: Results
+      children:
+        - file: highlights.md
+        - file: near-cliques.md
+        - file: side-results.md
+    - title: Routes
+      children:
+        - file: routes.md
+        - file: certificates.md
+        - file: repair.md
+        - file: campaign.md
+        - file: first-gate.md
+    - title: Record
+      children:
+        - file: progress.md
+        - file: about.md
 site:
   title: Paley Research
   template: book-theme
