@@ -1,55 +1,50 @@
 # Paley graph 1-localization
 
-An open, AI-assisted search for a proof of [Randomstrasse101 Conjecture 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/). **The conjecture is open.**
+**[Randomstrasse101 Conjecture 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) is open.** [Hanson and Petridis](https://arxiv.org/abs/1905.09134) showed that a clique in a Paley graph of prime order $p$ has at most $\sqrt{p/2}+1$ vertices. Can the ordinary Lovász theta number recover the same leading constant from the neighbors of a single vertex?
 
-**[Read the research site](https://lyw-ops.github.io/Paleygraph1/)** for the problem, the approaches tried, and the estimate still missing. This repository holds the arguments, countermodels, scripts and saved evidence behind it.
+[Research site](https://lyw-ops.github.io/Paleygraph1/) · [Current approach](https://lyw-ops.github.io/Paleygraph1/repair/) · [Results and evidence](https://lyw-ops.github.io/Paleygraph1/progress/) · [Run the examples](#reproduce-the-computations)
 
 ## The problem
 
-Let $p\equiv1\pmod4$ be prime. Let $H_p$ be the graph induced by the nonzero squares in the Paley graph on $\mathbb F_p$, and write $n=(p-1)/2$. The two ordinary Lovász theta values are
+<img align="right" width="156" src="site/assets/paley-13.svg#gh-light-mode-only" alt="The six neighbors of zero in Paley(13) form a cycle. Dotted lines join them to zero.">
+
+Let $p\equiv1\pmod4$ be prime. In the Paley graph $G_p$, two distinct residues are adjacent when their difference is a square modulo $p$. The graph $H_p$ induced by the neighbors of zero is the **1-localization**. Its vertices are the $n=(p-1)/2$ nonzero squares.
+
+For $p=13$, the [six neighbors](https://lyw-ops.github.io/Paleygraph1/problem-26/#start-with-six-vertices) form the cycle $1,4,3,12,9,10,1$. Its theta number is $3$ and its complement has theta number $2$. The two values bracket $\sqrt{6}$.
+
+**Conjecture 26** asks whether the following limit holds as $p$ grows through these primes.
 
 $$
-\vartheta_+=\vartheta(\overline{H_p}),\qquad \vartheta_-=\vartheta(H_p).
+\frac{\vartheta(\overline{H_p})}{\sqrt{(p-1)/2}}\longrightarrow 1.
 $$
 
-**Conjecture.** $\vartheta_+/\sqrt n\to1$ through these primes.
-
-Vertex transitivity gives $\vartheta_+\vartheta_-=n$, so the conjecture needs an upper bound $(1+o(1))\sqrt n$ on **both** values. Magsino, Mixon and Parshall reduced theta for this graph to a linear program and observed the proposed scale numerically. [Prior LP work](https://arxiv.org/abs/1907.05971) · [Fourier formulation](research/fourier.md)
+Translating a clique to contain zero gives $\omega(G_p)\le 1+\vartheta(\overline{H_p})$. [Magsino, Mixon and Parshall](https://arxiv.org/abs/1907.05971) reduced the local theta problem to a linear program. We use [two Fourier programs](research/fourier.md), one for $\vartheta_+=\vartheta(\overline{H_p})$ and one for $\vartheta_-=\vartheta(H_p)$. Vertex transitivity gives $\vartheta_+\vartheta_-=n$, so a lower bound on either side gives an upper bound on the other.
 
 ## Where things stand
 
-R295 is the latest round with a scoped agent acceptance. It narrows the signed comparison on the critical-energy branch. R296 is a draft that sharpens one receiver-mass estimate. [Research ledger](research/ledger.md) · [R295 checkpoint](coordination/checkpoints/round-295.md) · [R296 draft](research/gpt-physical-sender-squared-receiver-mass-296.md)
+[Round 200](research/round-200-acceptance.json) gives a strict improvement over the optimized Hoffman bound for every eligible prime $p\ge13$. The relative gap could shrink with $p$. Our intermediate goal **(G)** is a fixed improvement, $\limsup_p\vartheta_+(p)/\sqrt p<1$. The conjecture asks for the precise limit $1/\sqrt{2}$ in this normalization.
 
-Reviews recorded here are made by independent AI agents within a stated scope. They are not human refereeing.
+### How the Fourier approach could give (G)
 
-| Kind | Result | Record |
-| --- | --- | --- |
-| Reduction | With $T=\lceil n^{1/3}\rceil$, the negative spectrum of the delayed positive-floor window is expressed through the zero-floor iterate at time $4T$, a nonnegative credit and a controlled error. So $\lVert z^0_{4T}\rVert_2^2=o(n^{1/6})$ suffices for the tail. | [R218](research/round-218-acceptance.json) · [R219](research/round-219-acceptance.json) · [Credited equivalence](research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate) |
-| Sufficient criterion | $\lVert z^0_{4T}\rVert_2^2\le4\mathcal E_p(8T)$ for the zero-floor orbit started at zero, where $\mathcal E_p$ is a static minimum over pairs of spectra, defined below. So $\mathcal E_p(8T)=o(n^{1/6})$ would give the tail. | [R220 bound and audit](research/gpt-isolated-audit-220.md#b-proof-report) · [R220 checkpoint](coordination/checkpoints/round-220.md) |
-| Pointwise result | $\vartheta_+$ is strictly below the Hoffman bound at every eligible prime $p\ge13$, with equality at $p=5$. An improvement in the leading constant is open. | [R200](research/round-200-acceptance.json) |
-| Finite evidence | A floating-point census covers all 1,372 eligible primes through 25,000. Outward interval certificates show strict loss in $\vartheta_-$ at cap 8 for $p=997$ and $p=22{,}769$. | [Census and methods](research/gpt-optimal-pair-spread-census-220.md) · [Cap-loss certificates](coordination/roadmaps/optimal-pair-uncapping-signed-defect.md#certified-fixed-cap-losses) |
+A [feasible solution for the minus program](https://lyw-ops.github.io/Paleygraph1/repair/#repair-gain) with value at least $(1+\eta)n/(\sqrt p-1)$ would give $\vartheta_+\le(\sqrt p-1)/(1+\eta)$. We need some fixed $\eta>0$ that works for every sufficiently large eligible prime.
 
-The static minimum is taken over nonnegative spectra $u,v$ in the two opposite Fourier cones, each of total mass $\sqrt n$. The subscript $0$ is the zero frequency and the norm is the counting norm.
+Our [candidate solution](https://lyw-ops.github.io/Paleygraph1/repair/#repair-step) starts with a positive margin over $n/(\sqrt p-1)$, but some Fourier entries are negative. We set them to zero, then project back to restore the support constraint. Projection can make entries negative again. How much margin survives all the corrections?
 
-$$
-\mathcal E_p(\lambda)=\min_{u,v}
-\bigl[\lVert u-v\rVert_2^2+\lambda(1-\sqrt{u_0v_0})\bigr].
-$$
+| Evidence | What it tells us |
+| --- | --- |
+| [Finite checks](https://lyw-ops.github.io/Paleygraph1/repair/#repair-panel) | At $p=6089$ the margin starts at $0.891488$ and ends at $0.450446$, rounded. It stays positive at all five tested primes. Over five fields of square order it ends within $4.1\times10^{-11}$ of zero. These examples give no uniform bound. |
+| [Sufficient condition](https://lyw-ops.github.io/Paleygraph1/repair/#repair-tail) | Write $D_j$ for the margin after $j$ corrections. The tail estimate shows that $D_d>0.002$ at $d=\lceil5\sqrt p\rceil$ for every sufficiently large eligible prime would imply (G). |
+| [Missing estimate](https://lyw-ops.github.io/Paleygraph1/repair/#repair-residual) | Under the stated assumptions on the starting row and character sums, any sequence of growing primes with $D_d\le0.002$ forces the residual cost to have limit inferior above $0.029318$. A limit superior at most $0.0293$ would rule this out. That upper bound is open. |
 
-## What is still missing
+### A counting question from R381 · 14 December 2026
 
-1. **The prime-uniform negative tail.** Set $a=\lfloor\sqrt T\rfloor$ and $b=4T$. For the orbit started at zero with floor $1/T$, average the positive activation over $a\le t<b$. Project it onto the sum of the constant and plus Fourier subspaces, then multiply by $\sqrt n$ to obtain $R_+$. The needed estimate, through all primes $p\equiv1\pmod4$ and with $(x)_+=\max(x,0)$, is
+The analysis of late corrections raises a question about two multiplicative cosets. Take a subgroup $B$ of the nonzero squares with odd order $b$, where $16b\mid p-1$, $3\nmid b$ and $0.289\le b/\sqrt p\le0.299$. Let $zB$ have order eight in the quotient of the squares by $B$.
 
-   $$
-   \sum_i(-R_+(i)-\eta)_+^2=o(\sqrt n)
-   \qquad\text{for every fixed }\eta>0.
-   $$
+Write $A_0$ and $A_z$ for the counts of $x$ in $B$ and $zB$, respectively, for which $1-x$ is a nonsquare. Does $A_0+A_z\ge13$ hold in every remaining case for sufficiently large $p$? So far we have this bound only under extra arithmetic assumptions. A proof for all remaining cases would still leave us to bound the combined cost of the corrections.
 
-   The site follows the current attempt at this estimate. [The first gate](https://lyw-ops.github.io/Paleygraph1/first-gate/) · [Window normalization](research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate) · [Equivalent signed-defect test, R221](research/codex-static-signed-defect-221.md)
+### Scope of the public record
 
-2. **A Jacobi pairing estimate.** Let $\rho_b$ be the mean of the positive root activation in the zero-floor orbit over $0\le t<b$. The tail implies $\limsup_p(\vartheta_-/\sqrt n)\rho_b\le1$. The Jacobi estimate is intended to give $\liminf_p\rho_b\ge1$, which would establish the upper bound for $\vartheta_-$. [Ordered estimates](coordination/checkpoints/round-219.md) · [Implications for theta](research/gpt-isolated-audit-220.md#e-what-remains-of-the-first-estimate)
-
-3. **The upper bound for $\vartheta_+$.** It still needs an argument.
+The [public research index](research/README.md) contains round records through R349. The [R350–R370 supplement](site/assets/repair-record.json) collects the hypotheses, evidence and corrections behind the [site summary](https://lyw-ops.github.io/Paleygraph1/progress/#recent-results). Later working notes are unpublished. AI agents reviewed the arguments within the scopes recorded for each round. Human review is pending.
 
 ## Reproduce the computations
 
@@ -62,39 +57,56 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
 
-**Small theta certificates.** Prints both theta values with rational lower and upper bounds. At $p=5$ the bounds coincide at $\vartheta_+=1$ and $\vartheta_-=2$.
+**Small theta certificates**
+
+The output gives rational bounds for both values. At $p=13$ the columns `theta_complement` and `theta_local` approximate $2$ and $3$. At $p=5$ the bounds coincide at $1$ and $2$.
 
 ```sh
 .venv/bin/python -B python/theta.py --certify 5 13 41
 ```
 
-**Fixed-cap interval replay.** Verifies the saved integer rows with Arb interval arithmetic. For cap 8, the printed `theta_minus_loss` lower endpoints at $997$ and $22{,}769$ are `0.0010962763816` and `0.0284556609135`. [Witnesses](research/paley-uncapping-cap-loss-witnesses.json)
+<details>
+<summary>Check interval certificates, the floating-point census and archived hashes</summary>
+
+**Fixed-cap interval replay**
+
+This command verifies the [saved integer rows](research/paley-uncapping-cap-loss-witnesses.json) with Arb interval arithmetic. For cap 8, the `theta_minus_loss` lower endpoints at $997$ and $22{,}769$ are `0.0010962763816` and `0.0284556609135`.
 
 ```sh
 PYTHONPATH=python:. .venv/bin/python -B research/paley-uncapping-cap-loss.py \
   --verify research/paley-uncapping-cap-loss-witnesses.json
 ```
 
-**One row of the floating-point census.** The fourth output column at $p=1213$ is the computed minimum squared distance, about `6.02841823`. [Full census replay](research/gpt-optimal-pair-spread-census-220.md#replay-and-integrity) · [Saved table](research/paley-220-pair-spread-census-rows.csv)
+**Floating-point census**
+
+The [saved table](research/paley-220-pair-spread-census-rows.csv) covers all 1,372 eligible primes through 25,000. In this example the fourth column at $p=1213$ is the computed minimum squared distance, about `6.02841823`. [Full census replay](research/gpt-optimal-pair-spread-census-220.md#replay-and-integrity)
 
 ```sh
 PYTHONPATH=python:. OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
   .venv/bin/python -B research/paley-220-pair-spread-census-lp.py --test 1213
 ```
 
-**Verify the archived sources.** Compares the latest acceptance's recorded file hashes and its previous-record pointer with the checkout. [Replay guide](docs/REPLAY.md)
+**Verify the R349 snapshot**
+
+The [R349 record](research/round-349-acceptance.json) includes a hash of `coordination/user-hold.json`, which changed in the next round. Run the check on the recorded revision in a temporary directory. This verifies 28 hashes and the index, without changing your checkout.
 
 ```sh
-.venv/bin/python -B scripts/research_index.py --verify-latest
+(
+  set -e
+  snapshot=$(mktemp -d)
+  trap 'rm -r "$snapshot"' EXIT
+  git archive 1bd5221a801eb755210a282e7e760bf0ccd97f06 | tar -x -C "$snapshot"
+  .venv/bin/python -B "$snapshot/scripts/research_index.py" --verify-latest --check
+)
 ```
+
+</details>
 
 ## Browse the archive
 
-| To find | Read |
+| Topic | Starting points |
 | --- | --- |
-| Accepted rounds, scopes and evidence | [Research index](research/README.md) |
-| Approaches tried, including obstructions | [Route map](coordination/roadmaps/README.md) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
-| Computation scripts and saved outputs | [Python catalogue](docs/PYTHON.md) · [Replay guide](docs/REPLAY.md) · [Data tables](data/) |
-| Python sources | [`python/`](python/) (shared) · [`research/rounds/`](research/rounds/) (by round) |
-| Assessments, checkpoints and workflow | [Coordination records](coordination/) · [Round review guide](docs/ROUND_REVIEW.md) · [Workflow](docs/WORKFLOW.md) |
-| Site source | [`site/`](site/) |
+| Other results | [Near-cliques and spectral gaps](https://lyw-ops.github.io/Paleygraph1/near-cliques/) · [Jacobi sums and Fourier rank](https://lyw-ops.github.io/Paleygraph1/side-results/) |
+| Earlier approaches | [Route map](https://lyw-ops.github.io/Paleygraph1/routes/) · [Delayed window](https://lyw-ops.github.io/Paleygraph1/first-gate/) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
+| Computations | [Python catalogue](docs/PYTHON.md) · [Replay guide](docs/REPLAY.md) · [Shared code](python/) · [Round scripts](research/rounds/) · [Data](data/) |
+| Research process | [Coordination records](coordination/) · [Round review guide](docs/ROUND_REVIEW.md) · [Workflow](docs/WORKFLOW.md) · [Site source](site/) |
