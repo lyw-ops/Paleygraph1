@@ -1177,3 +1177,26 @@ main .paley-actions p {
 main .paley-gate-opening .paley-actions p {
   justify-content: center;
 }
+
+/* The face diagram follows the same conventions as the home figure. */
+main .paley-face img {
+  max-width: 100%;
+  border: 0;
+}
+
+.dark main .paley-face img {
+  filter: invert(0.88) hue-rotate(180deg);
+}
+
+main .paley-face figcaption {
+  max-width: 33rem;
+  margin: 0.6rem auto 0;
+  text-align: center;
+  font-style: italic;
+}
+
+main .paley-home :is(.paley-actions p, .paley-home-current > p:last-child) a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+}

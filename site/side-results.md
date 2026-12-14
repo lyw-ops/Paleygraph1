@@ -12,6 +12,8 @@ Results the search produced along the way that stand on their own. Throughout, $
 (side-theta)=
 ## Theta and spectral bounds
 
+For a short overview see the [research highlights](./highlights.md). The [certificate and entropy results](./certificates.md) cover R385–390, including the conditional gain and the optimal face at $97$.
+
 (side-sparse-spectrum)=
 :::{div}
 :class: classic-result
@@ -251,7 +253,7 @@ The right side is positive for all sufficiently large $p$ since $C>82/12=41/6$. 
 
 {span .classic-runin}`Scope.` The injectivity result is qualitative. The question for all sufficiently large primes remains open, as does a polynomial lower bound for the least eigenvalue.
 
-{span .classic-runin}`Density.` No specialist has reviewed the agent proof of the density bound. Its constant would exceed the best lower density the auditor found in the literature for the weaker condition that $p-1$ has a prime factor above $\sqrt p$: above $0.5436$, in [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347), after Goldfeld's $1/2$.
+{span .classic-runin}`Density.` No specialist has reviewed the agent proof of the density bound. The [density argument](./highlights.md#highlights-primes) concerns primes congruent to one modulo four. For comparison, [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347) gives a lower bound above $0.5436$ among all primes for $P^+(p-1)\ge\sqrt p$. The two statements have different thresholds and populations.
 
 {span .classic-runin}`Finite evidence.` For every prime $p\equiv1\pmod4$ with $17\le p\le20000$, the audit certified full row rank over $\mathbb F_p$ for the selected $E_t$, including primes outside the stated class. The rank calculation was exact. The selection of $E_t$ used binary64 arithmetic without interval certification. {span .classic-meta}`[Finite checks](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-349-audit-checks.py) · [Audit, section 7](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
 
@@ -263,6 +265,8 @@ The right side is positive for all sufficiently large $p$ since $C>82/12=41/6$. 
 | [Theta, both sides](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/theta-certified.csv) | 20 primes up to 1997 | Rational enclosures |
 | [Theta by smoothing](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/smoothing-certified.csv) | 12 primes up to 1,000,033 | Interval certified |
 | [Theta at prime powers](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/native-claude-ns-universality-certified-194.md) | $5^3$ to $5^7$; $7^2$, $13^2$, $3^6$ | Certified; exact on squares |
+| [Optimal spectra](./certificates.md#eight-primes) | 8 primes from 97 to 509 | Interval bounds and an exact face at 97 |
+| [Pair distances](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-220-pair-spread-census-rows.csv) | All 1,372 eligible primes through 25,000 | Floating point |
 | [Theta by two LPs](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/theta-large.csv) | primes up to 10009 | Floating point |
 | [Fourier witnesses](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/witnesses.csv) | primes up to 200009 | Floating point |
 | [Two-vertex spectral edge](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/paley-324-dispersion-proof-route-check.jsonl) | primes up to 512009 | Floating point |

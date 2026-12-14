@@ -1,6 +1,6 @@
 ---
 title: The Paley localization problem
-description: Problem 26, the approaches explored so far, and the estimate still missing.
+description: Results on Paley cliques, Fourier certificates and the open Lovász theta limit through R390.
 ---
 
 :::::{div}
@@ -16,7 +16,7 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{div}
 :class: paley-actions
 
-[Read Problem 26](./problem-26.md) [Follow the current approach](./repair.md)
+[Research highlights](./highlights.md) [Read Problem 26](./problem-26.md)
 :::
 ::::
 
@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-**Conjecture 26 remains open.** The current approach aims to beat the Hoffman bound by a fixed fraction. A Fourier construction keeps a positive margin on five tested primes and loses it on five square fields. The missing step is a bound on the first $\lceil5\sqrt p\rceil$ corrections that holds for every sufficiently large prime $p\equiv1\pmod4$.
+**Conjecture 26 remains open.** At each eligible prime from $13$ onward, ordinary theta strictly improves on the optimized Hoffman bound. Can the improvement stay above a fixed fraction as primes grow? One sufficient condition concerns how the Fourier mass of an optimal solution spreads across frequencies.
 
-[Latest results · R370](./progress.md#recent-results) [Prime and square examples](./repair.md#repair-panel)
+[Theta and entropy](./certificates.md) [Latest results · R390](./progress.md#recent-results)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -44,6 +44,18 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 
 ::::{grid} 1
 :class: paley-reading-links
+
+:::{card} Research highlights
+:link: ./highlights.md
+
+Five results on near-cliques, sparse vectors, large prime factors, the Hoffman bound and certificate size.
+:::
+
+:::{card} Theta certificates and entropy
+:link: ./certificates.md
+
+A conditional bound, eight certified examples and the four optimal vertices at prime 97.
+:::
 
 :::{card} Repairing a Fourier witness
 :link: ./repair.md
@@ -86,5 +98,5 @@ Theorems on Paley cliques and character sums, certified theta computations, and 
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Research snapshot dated **14 December 2026**. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Snapshot through **R390 · 14 December 2026**. Human review is pending. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::

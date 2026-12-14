@@ -77,7 +77,8 @@ A proof of U(c) would establish the dispersion estimate for laws with effective 
 :::{div}
 :class: paley-milestones
 
-- **13–14 December · A different route to (G).** The [Fourier witness construction](./repair.md) aims to beat the Hoffman bound for the complementary program with a bounded witness. It leaves U(c) open. The [latest comparison](./repair.md#repair-residual) concerns signs on the actual sequence of corrections.
+- **14 December · Optimal spectra.** After the R384 review the search turned to [certificate size and relative entropy](./certificates.md). The spectral edge question remains open.
+- **13–14 December · A different route to (G).** The [Fourier witness construction](./repair.md) aims to beat the Hoffman bound for the complementary program with a bounded witness. It leaves U(c) open. The [comparison of correction costs](./repair.md#repair-residual) concerns signs on the actual sequence of corrections.
 - **12 December · Campaigns paused.** R347–R349 removed or weakened no recorded obligation toward (G) or Conjecture 26. The user paused the campaigns on the recorded routes and assigned R350 the design of a new framework and a test of its first step. Both targets remain open. {span .paley-sources}`[Side results](./side-results.md#side-jacobi) · [Decision](https://github.com/lyw-ops/Paleygraph1/blob/4fdddac460f15e0d0cceece0d7384cc2c644481e/coordination/round-349.json)`
 - **12 December · Spectral approach paused.** The small-support theorems stand independently. The method based on one-sided ratio counts stops at the example above.
 - **8 December · Campaign on U(c).** After R324 the dispersion route was paused at two open problems. The decision was to attack one of them directly, the $a=2$ spectral edge, as a fixed-target campaign of rounds R325 to R335.
