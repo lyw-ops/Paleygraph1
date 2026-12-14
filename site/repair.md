@@ -1,5 +1,6 @@
 ---
 title: Repairing a Fourier witness
+short_title: Witness repair · paused
 description: Why the first few multiples of the square root of p matter, what the five prime controls show, and which uniform estimate is missing.
 ---
 

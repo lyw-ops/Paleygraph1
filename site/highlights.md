@@ -1,5 +1,6 @@
 ---
 title: Research highlights
+short_title: Highlights
 description: Five results from the search for the Paley theta limit, their proof ideas, and the difference between a strict and a uniform gain.
 ---
 
@@ -81,7 +82,7 @@ The proof counts the logarithmic weight of small prime factors of $p-1$. Bombier
 
 [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347) gives a lower bound above $0.5436$ for $P^+(p-1)\ge\sqrt p$ among **all** primes. Both the population and the threshold differ. We make no claim of a record.
 
-{span .paley-sources}`[R349, Theorems 3 and 4](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/codex-jacobi-injectivity-349.md) · [Review and literature comparison](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
+{span .paley-sources}`[Injectivity on the Jacobi hole](./side-results.md#side-jacobi-injectivity) · [R349, Theorems 3 and 4](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/codex-jacobi-injectivity-349.md) · [Review and literature comparison](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
 
 (highlights-hoffman)=
 ## Hoffman strictness
@@ -129,10 +130,10 @@ This rules out an entire family of short certificates. It leaves open whether en
 - **Jacobi sums.** The [spectral gap estimates](./side-results.md#side-jacobi) include explicit rates at nonsquare orders and strictness at large square orders. The [determinant estimate](./side-results.md#side-gram) explains why a direct bound from the determinant and trace loses too much. R348 still needs a separate line-by-line check of part of its square-order proof.
 - **Regularization and square orders.** The reciprocal quadratic values converge to one at [fixed positive width](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/parallel-fixed-width-13.md), and uniformly down to [slowly shrinking widths](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/parallel-complexity-14.md) with $s_q\log_2^*q\to\infty$. These results hold even at square orders, where $\vartheta_+(r^2)=r-1$ and the [optimal plus spectrum is unique for odd prime $r$](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/square-endpoint-uniqueness.md).
 
-(highlights-papers)=
-## Possible papers
+(highlights-groups)=
+## Result groups
 
-These are proposed groupings of the research notes. The titles are provisional. Human review and a literature comparison would precede submission.
+These groups show which research notes belong together. The titles are working titles. Human review and a literature comparison are pending.
 
 1. [Robust Clique Bounds and Sparse Spectral Gaps in Paley Graphs](./near-cliques.md) · R341–342
 2. [A Lower Density Bound for Shifted Primes with Large Prime Factors](#highlights-primes) · R349

@@ -1,5 +1,6 @@
 ---
 title: Progress and evidence
+short_title: Progress and evidence
 description: A dated snapshot of the reviewed reductions, obstructions, and reproducible finite evidence.
 ---
 
@@ -138,11 +139,4 @@ Four audited diagnostics on the one-sided cold energy. R315 proves a full-price 
 - **R200.** The ordinary clique-bounding theta is strictly below the optimized Hoffman bound for every eligible prime $p\ge13$. A saving in the leading constant remains open. [Acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-200-acceptance.json)
 :::
 
-## How to read the record
-
-- **Scoped agent review** means an independent agent checked the stated argument and recorded its hypotheses. The scope of each review is in the archive.
-- **Conditional criterion** means the stated implication is available within its hypotheses. Its remaining hypothesis is listed as a proof obligation.
-- **Finite evidence** includes exact checks, outward interval certificates, and floating-point diagnostics. The source record states which kind was used and which inputs were checked. The R220 census through $p=25{,}000$ is floating point. Specific cap-loss examples and the [R287 example at $p=181$](./first-gate.md#r287-example-181) use outward intervals.
-- **Obstruction** concerns its specified construction or family. Square-order fields and abstract matrix families test arguments that would apply to them equally. A lower bound there shows where prime-order input is required and does not refute the estimate on primes. An estimate toward the first gate is expected to fail on reversed squares. The static LP milestone and U(c) must instead fail on ordinary squares.
-
-{span .paley-sources}`[Public research index](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/README.md) · [R220 census and methods](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-optimal-pair-spread-census-220.md) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/docs/REPLAY.md)`
+{span .paley-sources}`[How to read the record](./about.md#how-to-read)`

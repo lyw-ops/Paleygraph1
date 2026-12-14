@@ -1,5 +1,6 @@
 ---
 title: Theta certificates and entropy
+short_title: Theta certificates · latest
 description: Why a short character expansion cannot yield a fixed gain, what a diffuse spectrum would imply, and the four optimal vertices at 97.
 ---
 

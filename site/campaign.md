@@ -1,5 +1,6 @@
 ---
 title: The spectral edge
+short_title: The spectral edge · paused
 description: How the common neighbourhood enters the search for a fixed improvement to the theta bound, and what the small-support results leave open.
 ---
 

@@ -42,6 +42,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 
 ## Research record
 
+(home-results)=
+### Results
+
 ::::{grid} 1
 :class: paley-reading-links
 
@@ -51,46 +54,74 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 Five results on near-cliques, sparse vectors, large prime factors, the Hoffman bound and certificate size.
 :::
 
-:::{card} Theta certificates and entropy
-:link: ./certificates.md
-
-A conditional bound, eight certified examples and the four optimal vertices at prime 97.
-:::
-
-:::{card} Repairing a Fourier witness
-:link: ./repair.md
-
-How a correction can restore positivity, what it costs, and why the remaining inequality matters.
-:::
-
 :::{card} Near-cliques and spectral gaps
 :link: ./near-cliques.md
 
-Bounds for sets with missing edges and for arbitrary complex weights on small supports.
-:::
-
-:::{card} The spectral edge
-:link: ./campaign.md
-
-Why the common neighbourhood matters, which bounds hold on small sets, and where the argument stops.
-:::
-
-:::{card} Routes explored
-:link: ./routes.md
-
-See what the static LP, damped optimizer, signed trajectory, Fourier and smoothing approaches establish and where each stops.
-:::
-
-:::{card} Progress and evidence
-:link: ./progress.md
-
-Find the public milestones, recent working results, and reproducible computations.
+Full proofs of the bounds for sets with missing edges and for arbitrary complex weights on small supports.
 :::
 
 :::{card} Side results
 :link: ./side-results.md
 
-Theorems on Paley cliques and character sums, certified theta computations, and tools for long multi-agent searches that stand apart from the main line.
+Theorems on Paley cliques and character sums, Jacobi-hole estimates and certified theta computations that stand apart from the main line.
+:::
+
+::::
+
+(home-routes)=
+### Routes
+
+::::{grid} 1
+:class: paley-reading-links
+
+:::{card} Routes explored
+:link: ./routes.md
+
+Every approach, its status, and what it establishes and where it stops.
+:::
+
+:::{card} Theta certificates and entropy · latest
+:link: ./certificates.md
+
+A conditional bound, eight certified examples and the four optimal vertices at prime 97.
+:::
+
+:::{card} Repairing a Fourier witness · paused
+:link: ./repair.md
+
+How a correction can restore positivity, what it costs, and why the remaining inequality matters.
+:::
+
+:::{card} The spectral edge · paused
+:link: ./campaign.md
+
+Why the common neighbourhood matters, which bounds hold on small sets, and where the argument stops.
+:::
+
+:::{card} The first gate · parked
+:link: ./first-gate.md
+
+The credited negative tail and the two open estimates that lead toward it.
+:::
+
+::::
+
+(home-record)=
+### Record
+
+::::{grid} 1
+:class: paley-reading-links
+
+:::{card} Progress and evidence
+:link: ./progress.md
+
+A dated chronology of results, public milestones and selected numerical evidence.
+:::
+
+:::{card} About this record
+:link: ./about.md
+
+What the review labels mean and how the multi-agent search is run.
 :::
 
 ::::

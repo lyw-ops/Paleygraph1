@@ -1,10 +1,21 @@
 ---
 title: Routes explored
+short_title: Overview
 description: What each approach establishes and which estimates or examples bound its scope.
 ---
 
 The [two Fourier linear programs](./problem-26.md#two-complementary-linear-programs) turn the same theta question into two optimization problems. We can look for strong minus witnesses or study the spectra of actual plus optima. The older repair, static and delayed-window approaches below remain open.
 
+| Route | Status | Detail page |
+| --- | --- | --- |
+| [Optimal spectra and certificate size](#optimal-spectra) | Latest work · R385–390 | [Theta certificates and entropy](./certificates.md) |
+| [Repairing a Fourier witness](#repair-route) | Paused at R384 | [Repairing a Fourier witness](./repair.md) |
+| [Static Fourier LP](#static-fourier-lp) | Paused 12 December | [The spectral edge](./campaign.md) |
+| [Damped static optimizer](#damped-optimizer) | Parked | [The first gate](./first-gate.md#the-direct-estimate) |
+| [Delayed-window signed comparison](#delayed-window) | Parked | [The first gate](./first-gate.md#where-the-current-route-stops) |
+| [Direct Fourier certificates](#direct-certificates), [codegree completion](#codegree-completion), [smoothing](#smoothing), [static pair](#static-pair) | Earlier results | This page |
+
+(optimal-spectra)=
 ## Optimal spectra and certificate size
 
 {span .paley-status .status-open}`Conditional criterion · R385–390` A [positive sum](./certificates.md#gain-identity) expresses the improvement over the explicit Hoffman reference. A bounded [relative entropy](./certificates.md#entropy-criterion) on one plus optimum for each large prime would imply a fixed gain. The [eight finite examples](./certificates.md#eight-primes) leave this premise open. On the minus side, [short sums of character pairs](./certificates.md#character-pairs) cannot achieve that gain.
@@ -21,28 +32,33 @@ The [two Fourier linear programs](./problem-26.md#two-complementary-linear-progr
 
 {span .paley-status}`Orientation of the controls` Unlike the first gate, this milestone must fail on the ordinary square, where the subfield clique attains $\vartheta_+=r-1$, and is predicted to pass on the reversed square. {span .paley-sources}`[R322 acceptance record](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/round-322-acceptance.json)`
 
+(damped-optimizer)=
 ## Damped static optimizer
 
 {span .paley-status .status-open}`Parked · first gate open` Compare the cold orbit with the fixed point of a damped iteration. That fixed point comes from the minimizer of a quadratic form that weights the two Fourier sectors by $t$ and $t^{-1}$, over nonnegative rows with root entry one. R306 bounds the squared norm of the orbit by the gap between this soft minimum and its hard counterpart. R308 bounds it directly by the squared bulk norms of two dual rows. A bound of $o(\sqrt T)$ on those norms at every eligible prime would give the first tail with no energy or hinge qualification. {span .paley-sources}`[Two-dual norm estimate](./first-gate.md#r308-two-dual-norm) · [Dated progress](./progress.md#recent-results)`
 
 {span .paley-status}`Obstructions on controls` On square orders the subfield forces the negative dual load to order $\sqrt T$ at the widest allowed window, and the hard-soft gap stays above the required size at its prescribed width. R307 shows that an additive Fourier extension budget fails for the actual prime optimizer. R309 gives abstract matrices with the kernel, square, sign ranks and entry cap of the Paley convolution whose credited hinge stays at the critical size. The missing input is arithmetic of the prime-field symbol that these controls lack. {span .paley-sources}`[What the controls show](./first-gate.md#direct-estimate-controls)`
 
+(delayed-window)=
 ## Delayed-window signed comparison
 
 {span .paley-status .status-open}`Parked · open on the critical-energy class` Keep the true cold and warm trajectories, the two signed endpoint contributions, and the credit in the terminal inequality. One can remove some terms at a controlled cost and combine others by residue class. This produces a smaller test of the joint score, with its signs and its original shared price. The necessary arithmetic control on the surviving score is still missing. {span .paley-sources}`[R287 equation (7)](./first-gate.md#r287-equation-7) · [Dated progress](./progress.md)`
 
 {span .paley-status}`R310–R321` R311 to R319 replace the credited tail by the one-sided cold energy $N_b$ and narrow it with audited diagnostics. The strongest uses a mod-$p$ reduction of Jacobi sums that fails on square fields (R317). None pays a fixed fraction of R287 (7). R319 was a decisive test and came back inconclusive, so the R314 (10) line is parked. R320 and R321 found no credited estimate or literature input ready for a proof round. {span .paley-sources}`[R317 audit](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/gpt-independent-audit-bulk-commutator-317.md) · [R319 audit](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/gpt-independent-audit-late-positive-increments-319.md) · [R320 check](https://github.com/lyw-ops/Paleygraph1/blob/296f64de7e260832f13f251e0022b7faed3e0162/research/gpt-independent-check-credited-route-review-320.md)`
 
+(direct-certificates)=
 ## Direct Fourier certificates
 
 {span .paley-status}`Restricted-family obstruction` The simplest feasible row places the same weight on every allowed nonidentity ratio. Adding a second weight depending on $\chi(1+x)$ can improve finite examples. The best value in this two-parameter family, normalized by $\sqrt n$, still tends to $1/\sqrt2$ on each side. Jacobi-sum phases supply the simultaneous Fourier extremes that restrict the weights. A sharp direct certificate therefore requires additional structure beyond these two columns. {span .paley-sources}`[Fourier witness calculation](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/fourier.md)`
 
 {span .paley-status}`Pointwise result` R200 establishes a strict improvement over the optimized finite Hoffman bound for the clique-bounding theta on eligible primes $p\ge13$. Its argument excludes equality at each prime. The two bounds can still have the same leading constant. {span .paley-sources}`[R200 proof and acceptance](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/round-200-acceptance.json)`
 
+(codegree-completion)=
 ## Codegree completion
 
 {span .paley-status}`Conditional bound and obstruction` In a second-moment certificate, prescribe centered common-neighbor counts on the edges of $H_p$ and choose the entries on nonedges. If the completed matrix has top eigenvalue at most $c$, the public Jig result gives the upper bound $2+\sqrt{p/2+4c}$. Jig also reports a linear-in-$p$ obstruction to achieving $c=o(p)$ with these prescribed entries. Paley R201 establishes a barrier for the more restricted family with two global coefficients. The obstruction concerns that certificate construction. {span .paley-sources}`[Jig bound](https://jig.so/p/7?s=6) · [Jig completion obstruction](https://jig.so/p/7?s=18) · [R201 checkpoint](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/coordination/checkpoints/round-201.md)`
 
+(smoothing)=
 ## Smoothing, iteration and complex continuation
 
 {span .paley-status}`Fixed-parameter results; uniform estimate open` A reciprocal positive-floor regularization links the two complementary Fourier cones. At a fixed scale, it yields contraction, moment identities and controlled marked responses. Lowering the floor or letting the number of iterations grow exposes energy estimates that fixed-depth arguments cannot supply. {span .paley-sources}`[Smoothing](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/smoothing.md) · [Fixed-width argument](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/parallel-fixed-width-13.md)`
@@ -51,6 +67,7 @@ The [two Fourier linear programs](./problem-26.md#two-complementary-linear-progr
 
 {span .paley-status}`Related public route` Jig's complex continuation approach reduces a key step to ruling out concentration of genuine complex Hessian null vectors on small sets, uniformly through primes. The project has also studied finite complex branches. The uniform estimate remains open. {span .paley-sources}`[Jig research record](https://jig.so/p/7?s=1) · [Paley complex-branch study](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/complex-branches-34.md)`
 
+(static-pair)=
 ## Static pair and signed defect
 
 {span .paley-status}`Sufficient criterion` R220 controls the zero-floor endpoint by a static convex minimum. For nonnegative spectra $u,v$ in the two opposite Fourier cones, each of mass $\sqrt n$, set

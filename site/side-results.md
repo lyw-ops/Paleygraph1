@@ -272,12 +272,3 @@ The right side is positive for all sufficiently large $p$ since $C>82/12=41/6$. 
 | [Two-vertex spectral edge](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/paley-324-dispersion-proof-route-check.jsonl) | primes up to 512009 | Floating point |
 
 {span .classic-meta}`[All data](https://github.com/lyw-ops/Paleygraph1/tree/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/docs/REPLAY.md)`
-
-(side-workflow)=
-## On running the search
-
-{span .classic-runin}`Tools.` Acceptance records chained by hash, a six-way account of what each round did to each route, a check for shared unproved estimates before dispatch, and a pause set by the user that the dispatch tools enforce. {span .classic-meta}`[Workflow](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/docs/WORKFLOW.md) · [Scripts](https://github.com/lyw-ops/Paleygraph1/tree/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/scripts)`
-
-{span .classic-runin}`Upstream.` Feedback to the Conjecture Search template led to its synthesis checkpoint, and a proposed `needs:` field lets routes declare the open statements they rest on. {span .classic-meta}`[Issue 13](https://github.com/human-ai-mathematics/conjecture-search-template/issues/13) · [Pull request 14](https://github.com/human-ai-mathematics/conjecture-search-template/pull/14) · [Pull request 15](https://github.com/human-ai-mathematics/conjecture-search-template/pull/15)`
-
-{span .classic-runin}`Lessons.` A field where the target fails, here the square orders, is the strongest filter on inputs. Independent review of every step does not by itself make a search converge. A pause must be state that tools check, not a line in a conversation.
