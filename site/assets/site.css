@@ -996,6 +996,15 @@ main .article table td a {
   font-weight: 400;
 }
 
+/* A short table of numbers only (every column right-aligned) keeps its
+   natural width and sits centered, instead of stretching across the page
+   and leaving the left half empty. Wider ones still scroll in the wrapper. */
+main .article table:not(:has(th:not(.text-right))) {
+  width: auto;
+  min-width: min(22rem, 100%);
+  margin-inline: auto;
+}
+
 /* Numbered results, as in a paper. */
 main .classic-result {
   counter-increment: paley-result;

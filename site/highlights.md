@@ -30,7 +30,7 @@ $$
 
 At zero error this recovers the leading constant of [Hanson and Petridis](https://arxiv.org/abs/1905.09134). The proof uses a family of polynomials. At each vertex, each missing neighbor costs at most one dimension in the space of polynomials that vanish there to high order. A Wronskian counts these zeros simultaneously.
 
-For a fixed upper bound $\varepsilon_0$ on the error, write the conclusion as $m\le c\sqrt p+O(1)$. The coefficient reaches one at $\varepsilon_0=(2-\sqrt3)/4$. The table gives $c=(2-4\sqrt{\varepsilon_0(1-\varepsilon_0)})^{-1/2}$ to four decimals.
+For a fixed upper bound $\varepsilon_0$ on the error, write the conclusion as $m\le c\sqrt p+O(1)$. The coefficient reaches one at $\varepsilon_0=(2-\sqrt3)/4\approx6.70\%$. The table gives $c=(2-4\sqrt{\varepsilon_0(1-\varepsilon_0)})^{-1/2}$ to four decimals.
 
 | Error bound $\varepsilon_0$ | Coefficient $c$ |
 | ---: | ---: |
@@ -38,7 +38,7 @@ For a fixed upper bound $\varepsilon_0$ on the error, write the conclusion as $m
 | 1% | 0.7901 |
 | 3% | 0.8712 |
 | 5% | 0.9415 |
-| $(2-\sqrt3)/4\approx6.70\%$ | 1 |
+| 6.70% | 1.0000 |
 
 {span .paley-sources}`[Statement and asymptotic range](./near-cliques.md#near-clique-bound) · [Wronskian proof](./near-cliques.md#wronskian-proof) · [R341 review](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-weighted-stepanov-341.md)`
 
