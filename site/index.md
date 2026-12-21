@@ -1,6 +1,6 @@
 ---
 title: The Paley localization problem
-description: Results on Paley cliques, Fourier certificates and the open Lovász theta limit through R390.
+description: Results on Paley cliques, Fourier certificates and the open Lovász theta limit through R419.
 ---
 
 :::::{div}
@@ -26,9 +26,9 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-**Conjecture 26 remains open.** At each eligible prime from $13$ onward, ordinary theta strictly improves on the optimized Hoffman bound. Can the improvement stay above a fixed fraction as primes grow? One sufficient condition concerns how the Fourier mass of an optimal solution spreads across frequencies.
+**Conjecture 26 remains open.** For a class of feasible rows, we now have the upper bound $\sqrt{p/2}+o(\sqrt p)$. It requires one separated band of positive entries and a total of $o(\sqrt p)$ from the smaller positive entries. We do not know whether an optimal row always meets these conditions.
 
-[Theta and entropy](./certificates.md) [Latest results · R390](./progress.md#recent-results)
+[The new bound](./separated.md) [Latest results · R419](./progress.md#recent-results)
 ::::
 
 :::{figure} assets/paley-13.svg
@@ -51,7 +51,19 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 :::{card} Research highlights
 :link: ./highlights.md
 
-Five results on near-cliques, sparse vectors, large prime factors, the Hoffman bound and certificate size.
+Selected results on theta bounds, near-cliques, sparse vectors, large prime factors and certificate size.
+:::
+
+:::{card} When small entries control the theta bound
+:link: ./separated.md
+
+How near-cliques and Fourier positivity give the conjectured upper coefficient for a restricted class of rows.
+:::
+
+:::{card} Polynomial certificate degree
+:link: ./degree.md
+
+How much of the improvement can a low-degree polynomial capture? Certified thresholds at 18 primes.
 :::
 
 :::{card} Near-cliques and spectral gaps
@@ -80,7 +92,7 @@ Theorems on Paley cliques and character sums, Jacobi-hole estimates and certifie
 Every approach, its status, and what it establishes and where it stops.
 :::
 
-:::{card} Theta certificates and entropy · latest
+:::{card} Theta certificates and entropy
 :link: ./certificates.md
 
 A conditional bound, eight certified examples and the four optimal vertices at prime 97.
@@ -129,5 +141,5 @@ What the review labels mean and how the multi-agent search is run.
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Snapshot through **R390 · 14 December 2026**. Human review is pending. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Snapshot through **R419 · 20 December 2026**. Human review is pending. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::

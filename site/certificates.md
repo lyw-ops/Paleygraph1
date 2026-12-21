@@ -1,6 +1,6 @@
 ---
 title: Theta certificates and entropy
-short_title: Theta certificates · latest
+short_title: Theta certificates
 description: Why a short character expansion cannot yield a fixed gain, what a diffuse spectrum would imply, and the four optimal vertices at 97.
 ---
 
@@ -45,7 +45,7 @@ H&\le M_K\le H+12000\sqrt{tW}.
 \end{aligned}
 $$
 
-In particular $K=o(\sqrt q)$ gives $M_K=(1/2+o(1))\sqrt q$. A mass of $(1+\delta)H$ or more requires at least $c_\delta\sqrt q$ pairs for each fixed $\delta>0$. Whether that many terms suffice is open.
+In particular $K=o(\sqrt q)$ gives $M_K=(1/2+o(1))\sqrt q$. A mass of $(1+\delta)H$ or more requires at least $c_\delta\sqrt q$ pairs for each fixed $\delta>0$. Whether that many terms suffice is open. The [degree experiment](./degree.md) measures the cost of a different family, built from polynomials of the normalized spectrum.
 
 For fixed even $m\mid q-1$, suppose $w$ depends only on the pair of values $\rho(x),\rho(1-x)$ for a character $\rho$ of order $m$. The optimal mass is then $H+O_m(q^{1/4})$. Expanding the two coordinates uses at most $m^2$ pairs, so even $m=o(q^{1/4})$ leaves the leading coefficient unchanged. Square orders attain $H$ exactly without any sparsity constraint.
 

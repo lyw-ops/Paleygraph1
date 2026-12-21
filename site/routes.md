@@ -8,12 +8,25 @@ The [two Fourier linear programs](./problem-26.md#two-complementary-linear-progr
 
 | Route | Status | Detail page |
 | --- | --- | --- |
-| [Optimal spectra and certificate size](#optimal-spectra) | Latest work · R385–390 | [Theta certificates and entropy](./certificates.md) |
+| [Positive entries in one band](#separated-route) | Restricted bound · R410 | [The separated row bound](./separated.md) |
+| [Averaging and spectral projections](#averaging-route) | Obstructions · R416–419 | [Progress and evidence](./progress.md#r419-cutoff) |
+| Polynomial minus certificates | Conditional and finite · R396–398 | [Certificate degree](./degree.md) |
+| [Optimal spectra and certificate size](#optimal-spectra) | Conditional · R385–394 | [Theta certificates and entropy](./certificates.md) |
 | [Repairing a Fourier witness](#repair-route) | Paused at R384 | [Repairing a Fourier witness](./repair.md) |
 | [Static Fourier LP](#static-fourier-lp) | Paused 12 December | [The spectral edge](./campaign.md) |
 | [Damped static optimizer](#damped-optimizer) | Parked | [The first gate](./first-gate.md#the-direct-estimate) |
 | [Delayed-window signed comparison](#delayed-window) | Parked | [The first gate](./first-gate.md#where-the-current-route-stops) |
 | [Direct Fourier certificates](#direct-certificates), [codegree completion](#codegree-completion), [smoothing](#smoothing), [static pair](#static-pair) | Earlier results | This page |
+
+(separated-route)=
+## Positive entries in one band
+
+{span .paley-status}`Restricted bound · R410` A [near-clique cover](./separated.md#separated-proof) gives the predicted upper coefficient when the small positive entries of a separated plus row have total mass $o(\sqrt p)$. Even a limit superior below $1-1/\sqrt2$ after division by $\sqrt p$ would rule out approaching the Hoffman coefficient. Two cases remain difficult. The small entries could carry too much mass, or there could be no [admissible split](./separated.md#separated-bound) into two ranges.
+
+(averaging-route)=
+## Averaging and spectral projections
+
+A minus row of value at least $(1/2+c)\sqrt p$ for fixed $c>0$ at every large eligible prime would give a fixed gain. One can enforce the support by averaging over multiplicative ratios and deleting forbidden ratios. The difficulty is keeping every Fourier coefficient nonnegative. [R418](./progress.md#r418-torus) separates one family from the optimum at a single prime. [R419](./progress.md#r419-cutoff) gives a conditional obstruction for one choice of spectral projector and weights. Other minus rows remain possible.
 
 (optimal-spectra)=
 ## Optimal spectra and certificate size

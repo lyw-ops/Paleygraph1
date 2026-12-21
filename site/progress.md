@@ -4,12 +4,82 @@ short_title: Progress and evidence
 description: A dated snapshot of the reviewed reductions, obstructions, and reproducible finite evidence.
 ---
 
-{span .paley-status}`Selected results · 14 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the [fixed gain (G)](./campaign.md#why-this-target) over the Hoffman coefficient and [Conjecture 26](./problem-26.md#the-conjecture) remain open.
+{span .paley-status}`Selected results · 20 December 2026` The [first gate](./first-gate.md#what-the-first-gate-asks), the [fixed gain (G)](./campaign.md#why-this-target) over the Hoffman coefficient and [Conjecture 26](./problem-26.md#the-conjecture) remain open.
 
 (recent-results)=
 ## Most recent work
 
-The [research highlights](./highlights.md) collect results by topic. The chronology here runs through R390. Statements have scoped AI reviews, with human review pending. The latest entries summarize working results and include selected numerical evidence.
+Through R419, the main new upper bound applies to [rows with one separated positive level](./separated.md). The [polynomial degree experiment](./degree.md) measures a different restriction on the opposite side of the theta problem. These are selected working results with scoped AI reviews. Human review is pending.
+
+(r419-cutoff)=
+### R419 {span .paley-status}`Conditional obstruction`
+
+**A large objective can hide a negative coefficient.** At $p=53$, one candidate for the [minus program](./problem-26.md#two-complementary-linear-programs) has value about $4.34752$. Yet the Fourier coefficients at indices $11$ and $12$ are about $-0.42070$ and $-0.15809$, using generator $4$ of the squares. This is a floating-point illustration.
+
+For the general test put $t=\sqrt p$, $n=(p-1)/2$, $B=D_-$ and $b=|B|=n/2$. Restrict $(\chi(x-y)/t)$ to $B$ and take its spectral projector $P$ on $[-1,-2/3]$. Start with
+$$
+K=\frac{I}{8b}+\frac{7P}{8\operatorname{tr}P}.
+$$
+Add a constant to every entry so that the sum over pairs with $y/x\in D_+$ vanishes. Sum by ratio $y/x$, set each forbidden ratio sum to zero, and normalize the identity entry to one.
+
+Under the fixed-length character sum estimate of [Hexagon 2612.03978v1](https://hexagonmath.org/pdf/2612.03978v1), Theorem 3.1, the resulting objective divided by $t$ tends to about $0.663065$. With the additional commuting Mellin marginal of Theorem 23.1, more than $n/5000$ Fourier coefficients are below $-1/200$ for every sufficiently large eligible prime. Thus this particular choice fails positivity even after averaging. Both external results are hypotheses here. Other projectors, weights and unrestricted minus rows remain open.
+
+(r418-torus)=
+### R418 {span .paley-status}`Finite separation`
+
+At $p=53$ the ordinary minus optimum is at least $1111431/200000=5.557155$. Restricting to feasible probability mixtures of characters on the norm-one torus, pushed forward by the squared half trace and averaged under inversion, gives a value strictly below $111/20=5.55$. Rational bounds separate the two optima at this prime. They leave the asymptotic question open.
+
+(r416-averaging)=
+### R416–417 {span .paley-status}`Two limits of averaging and interpolation`
+
+Averaging a plus row on $D_+$ under inversion and $x\mapsto1-x$ preserves its objective. It can destroy Fourier positivity. At $p=17$ the unique inversion-even optimum acquires mean negative part $(3\sqrt2-4)/12$. At large primes there are feasible rows within $o(\sqrt p)$ of the optimum whose mean negative part after averaging diverges. The large-prime statement leaves the behavior of exact optima open.
+
+A separate attempt to construct a bounded operator on the additive Fourier side fails at frequency zero for the minimum Frobenius norm interpolant. Fixing that block leaves the other frequencies uncontrolled.
+
+(r411-interpolation)=
+### R411–415 {span .paley-status}`Sufficient conditions`
+
+R411 interpolates from a random choice of allowed inverse pairs to the Paley set $D_+$. Reoptimizing after a pair is added measures its influence on log theta. The endpoint contributions vanish, but the signed sum over the interior still needs a bound. R412–414 tested density bounds and sign choices for certificates. R415 returned to the [overlap criterion](./certificates.md#entropy-criterion) via a determinant ratio for an optimal basis. No uniform lower bound on this ratio is known.
+
+(r410-rows)=
+### R410 {span .paley-status}`Restricted upper bound`
+
+For a feasible plus row with [one separated positive level](./separated.md#separated-bound), let $W$ sum the positive weak entries. Then
+$$
+\widehat f(0)\le\sqrt{p/2}+W+o(\sqrt p).
+$$
+The [proof](./separated.md#separated-proof) uses prime near-clique bounds and the Fourier mass shared by at most two subgroups. It requires no assumption that the row is already close to optimal. Extending the conclusion to an unrestricted optimum remains open.
+
+(r409-gap)=
+### R409 {span .paley-status}`Conditional spectral gap`
+
+Assume Theorem 1.3 of [Hexagon 2612.03978v1](https://hexagonmath.org/pdf/2612.03978v1) and the R342 [signed Wronskian bound](./near-cliques.md#wronskian-proof). Let $U$ be the matrix $(\chi(x-y)/\sqrt p)$ with one extra row and column at infinity, each equal to $1/\sqrt p$ off the diagonal and zero on it. There are constants $\varepsilon,\eta>0$ such that for all sufficiently large eligible primes and every complex unit vector $v$ supported on at most $(\sqrt2+\varepsilon)\sqrt p$ points,
+$$
+|v^*Uv|\le1-\eta.
+$$
+Under the additional hypothesis of Theorem 3.1 of the same preprint, a uniform gap also holds for real unit vectors with $\|v\|_1^2\le1.209\sqrt p$, regardless of support size.
+
+Why does this matter? For a feasible plus row $f$ of value $V$, put $B_{xy}=f(x/y)$ on the squares $Q$. The restriction $U_Q$ satisfies
+$$
+\frac{\operatorname{tr}((I-U_Q)B)}{n}
+=1-\frac{V-1}{\sqrt p}.
+$$
+If $V/\sqrt p\to1$, this trace ratio tends to zero. In any real factorization $B=\sum_i v_i v_i^{\mathsf T}$, each nonzero column whose normalization meets the applicable gap condition contributes at least $\eta\|v_i\|_2^2/n$. Their combined share of the squared norms must therefore vanish. To exclude this limit one still needs a factorization in which they carry a fixed positive share.
+
+(r400-masks)=
+### R400–408 {span .paley-status}`Tests of generality`
+
+Changing which entries a row may use exposed limits of arguments based only on the size of that set or the concentration of a few frequencies. R403 and R408 checked the relevant character sum inputs. The examples with artificial allowed sets do not settle the question for the Paley set.
+
+(r398-degrees)=
+### R396–399 {span .paley-status}`Conditional bound and finite certificates`
+
+Under [three external inputs](./degree.md#degree-ceiling), degrees $d=o(p^{1/6})$ in one polynomial family cannot improve the leading minus coefficient. Separately, among the [18 primes tested](./degree.md#degree-sample), degree 16 always recovered at least 5% of the available improvement. At $p=14{,}897$ the first degree to recover half lies between 893 and 901. The finite results give no growth law.
+
+(r392-overlap)=
+### R391–395 {span .paley-status}`Optimal spectra`
+
+R392 expressed the best overlap with the uniform law on the optimal plus face as a dual optimization over minus rows. R393 compared the two optimal spectral laws at eight primes and two square orders. R394 refined the loss estimate for a fixed small density of [character pairs](./certificates.md#character-pairs) under the stated Katz input. The uniform gain remains open.
 
 (r390-face)=
 ### R389–390 {span .paley-status}`Finite certificates`

@@ -1,7 +1,7 @@
 ---
 title: Research highlights
 short_title: Highlights
-description: Five results from the search for the Paley theta limit, their proof ideas, and the difference between a strict and a uniform gain.
+description: Results from the search for the Paley theta limit, their proof ideas, and the difference between a strict and a uniform gain.
 ---
 
 :::{div}
@@ -10,9 +10,21 @@ description: Five results from the search for the Paley theta limit, their proof
 How much of a clique bound survives missing edges? How many character pairs does a theta certificate need? Both questions grew out of [Conjecture 26](./problem-26.md#the-conjecture). The conjecture remains open.
 :::
 
-{span .paley-status}`Through R390 · 14 December 2026` AI reviewers checked the arguments within the stated scopes. Human review and checks of priority are pending.
+{span .paley-status}`Through R419 · 20 December 2026` AI reviewers checked the arguments within the stated scopes. Human review and checks of priority are pending.
 
 Let $p\equiv1\pmod4$ be prime and put $n=(p-1)/2$. Write $\chi$ for the quadratic character with $\chi(0)=0$. Two distinct vertices of the Paley graph are adjacent when their difference is a square.
+
+(highlights-separated)=
+## A sharp upper coefficient for a class of rows
+
+**How much can the small entries add?** In the [plus program](./problem-26.md#two-complementary-linear-programs), suppose the positive entries away from $1$ split into a narrow band and much smaller values, with a controlled number of exceptions. Write $W$ for the sum of those smaller positive values. Under the [precise separation conditions](./separated.md#separated-bound), R410 gives
+$$
+\widehat f(0)\le\sqrt{p/2}+W+o(\sqrt p).
+$$
+
+The proof covers almost all entries in the band by at most two multiplicative subgroups. Each is a near-clique, so each has size at most $(1+o(1))\sqrt{p/2}$. Fourier positivity limits their **combined** contribution to the same leading term. The argument allows negative entries. Its open step is finding an optimum with the required separation and small enough $W$.
+
+{span .paley-sources}`[Example and proof](./separated.md) · [Why two subgroups suffice](./separated.md#separated-cover) · [Certificate degrees at 18 primes](./degree.md#degree-sample)`
 
 (highlights-cliques)=
 ## Cliques with missing edges
@@ -140,5 +152,7 @@ These groups show which research notes belong together. The titles are working t
 3. [Strictness of the Hoffman Bound for Paley Neighborhoods](#highlights-hoffman) · R198–200
 4. [Sparsity Barriers for Fourier Certificates of Localized Paley Graphs](./certificates.md#character-pairs) · R199, R386–387
 5. [Spectral Entropy and Certified Computations for Paley Localizations](./certificates.md#entropy-criterion) · R29, R220, R385, R388–390
+6. [Polynomial Degrees for Minus Certificates](./degree.md) · R396–398
+7. [Near-Clique Covers for Separated Plus Rows](./separated.md) · R410
 
 {span .paley-sources}`[Numerical evidence](./certificates.md#computations) · [Research chronology](./progress.md#recent-results) · [Open questions](./certificates.md#what-remains)`
