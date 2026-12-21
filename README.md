@@ -2,7 +2,7 @@
 
 **[Randomstrasse101 Conjecture 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) is open.** [Hanson and Petridis](https://arxiv.org/abs/1905.09134) showed that a clique in a Paley graph of prime order $p$ has at most $\sqrt{p/2}+1$ vertices. Can the ordinary Lovász theta number recover the same leading constant from the neighbors of a single vertex?
 
-[Research site](https://lyw-ops.github.io/Paleygraph1/) · [Current approach](https://lyw-ops.github.io/Paleygraph1/repair/) · [Results and evidence](https://lyw-ops.github.io/Paleygraph1/progress/) · [Run the examples](#reproduce-the-computations)
+[Research site](https://lyw-ops.github.io/Paleygraph1/) · [Current approach](https://lyw-ops.github.io/Paleygraph1/repair/) · [Results and evidence](https://lyw-ops.github.io/Paleygraph1/progress/) · [Run the examples](#reproduce-the-computations) · [How to cite](#how-to-cite)
 
 ## The problem
 
@@ -101,6 +101,24 @@ The [R349 record](research/round-349-acceptance.json) includes a hash of `coordi
 ```
 
 </details>
+
+## How to cite
+
+Yuwei Lyu (2026). *Paley graph 1-localization*. AI-assisted research record.
+
+For a specific result, include the round number and link to the version you used. See the [R410 example](https://lyw-ops.github.io/Paleygraph1/about/#how-to-cite) for a bound with restricted hypotheses. Human review is pending.
+
+[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
+
+```bibtex
+@misc{lyu2026paley,
+  author = {Lyu, Yuwei},
+  title = {{Paley} graph 1-localization},
+  year = {2026},
+  note = {AI-assisted research record},
+  url = {https://lyw-ops.github.io/Paleygraph1/}
+}
+```
 
 ## Browse the archive
 

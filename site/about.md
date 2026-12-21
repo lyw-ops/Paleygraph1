@@ -1,6 +1,6 @@
 ---
 title: About this record
-description: What the review labels mean, how the multi-agent search is run, and where its data and replay guide live.
+description: How to cite the project and individual results, interpret the review labels and reproduce the computations.
 ---
 
 :::{div}
@@ -18,6 +18,23 @@ This site is an AI-assisted research record. Each statement carries a label for 
 - **Obstruction** concerns its specified construction or family. Square-order fields and abstract matrix families test arguments that would apply to them equally. A lower bound there shows where prime-order input is required and does not refute the estimate on primes. An estimate toward the first gate is expected to fail on reversed squares. The static LP milestone and U(c) must instead fail on ordinary squares.
 
 {span .paley-sources}`[Public research index](https://github.com/lyw-ops/Paleygraph1/blob/def3cee5834c6a8b3e37e506025c166707232519/research/README.md) · [R220 census and methods](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/research/gpt-optimal-pair-spread-census-220.md) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/571fc78300935d8771b33b879ad1aefc2afbe864/docs/REPLAY.md)`
+
+(how-to-cite)=
+## How to cite
+
+Yuwei Lyu (2026). *Paley graph 1-localization*. AI-assisted research record. [Download BibTeX](https://raw.githubusercontent.com/lyw-ops/Paleygraph1/main/CITATION.bib)
+
+```bibtex
+@misc{lyu2026paley,
+  author = {Lyu, Yuwei},
+  title = {{Paley} graph 1-localization},
+  year = {2026},
+  note = {AI-assisted research record},
+  url = {https://lyw-ops.github.io/Paleygraph1/}
+}
+```
+
+For a specific result, include the round number and link to the version you used. For example, the [separated row bound (Lyu, 2026, R410)](https://github.com/lyw-ops/Paleygraph1/blob/81bfe11395cc18b097426269f740df2297db183f/site/separated.md?plain=1#L28-L62) applies to feasible plus rows satisfying the stated separation conditions. Its extension to an unrestricted optimum remains open. Human review is pending.
 
 (about-workflow)=
 ## How the search is run

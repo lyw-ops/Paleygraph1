@@ -42,6 +42,8 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 
 ## Research record
 
+[How to cite this project or a specific result](./about.md#how-to-cite)
+
 (home-results)=
 ### Results
 
