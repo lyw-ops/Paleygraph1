@@ -1,7 +1,7 @@
 version: 1
 project:
   title: Paley graph 1-localization
-  description: An open research account of Randomstrasse101 Conjecture 26, its Fourier formulations, and the first unresolved estimate.
+  description: Randomstrasse101 Conjecture 26, the open estimates for ordinary theta, results by topic, reproducible examples and the research record.
   github: https://github.com/lyw-ops/Paleygraph1
   keywords: [Paley graphs, Lovász theta, Fourier analysis, Randomstrasse101]
   numbering:
@@ -9,21 +9,28 @@ project:
   toc:
     - file: index.md
     - file: problem-26.md
-    - title: Results
+    - file: obstacles.md
+    - title: Results and proofs
       children:
         - file: highlights.md
+        - file: reflections.md
+        - file: local-tests.md
         - file: separated.md
-        - file: degree.md
+        - file: certificates.md
         - file: near-cliques.md
         - file: side-results.md
-    - title: Routes
+    - title: Computations
+      children:
+        - file: evidence.md
+        - file: spectra.md
+        - file: degree.md
+    - title: Methods
       children:
         - file: routes.md
-        - file: certificates.md
         - file: repair.md
         - file: campaign.md
         - file: first-gate.md
-    - title: Record
+    - title: Project record
       children:
         - file: progress.md
         - file: about.md

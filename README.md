@@ -2,7 +2,7 @@
 
 **[Randomstrasse101 Conjecture 26](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) is open.** [Hanson and Petridis](https://arxiv.org/abs/1905.09134) showed that a clique in a Paley graph of prime order $p$ has at most $\sqrt{p/2}+1$ vertices. Can the ordinary Lovász theta number recover the same leading constant from the neighbors of a single vertex?
 
-[Research site](https://lyw-ops.github.io/Paleygraph1/) · [Current approach](https://lyw-ops.github.io/Paleygraph1/repair/) · [Results and evidence](https://lyw-ops.github.io/Paleygraph1/progress/) · [Run the examples](#reproduce-the-computations) · [How to cite](#how-to-cite)
+[Research site](https://lyw-ops.github.io/Paleygraph1/) · [Open estimates](https://lyw-ops.github.io/Paleygraph1/obstacles/) · [Results by topic](https://lyw-ops.github.io/Paleygraph1/highlights/) · [Chronology](https://lyw-ops.github.io/Paleygraph1/progress/) · [Run the examples](#reproduce-the-computations) · [How to cite](#how-to-cite)
 
 ## The problem
 
@@ -24,11 +24,19 @@ Translating a clique to contain zero gives $\omega(G_p)\le 1+\vartheta(\overline
 
 [Round 200](research/round-200-acceptance.json) gives a strict improvement over the optimized Hoffman bound for every eligible prime $p\ge13$. The relative gap could shrink with $p$. Our intermediate goal **(G)** is a fixed improvement, $\limsup_p\vartheta_+(p)/\sqrt p<1$. The conjecture asks for the precise limit $1/\sqrt{2}$ in this normalization.
 
+The [open estimates](https://lyw-ops.github.io/Paleygraph1/obstacles/) separate the two sharp bounds from the high-energy and diffuse cases for (G). The [methods index](https://lyw-ops.github.io/Paleygraph1/routes/) explains what each approach would give. The [computations and data](https://lyw-ops.github.io/Paleygraph1/evidence/) distinguish certified examples from floating-point tests.
+
+### Selected results through R433 · 24 December 2026
+
+- [R429, reflected ratios](https://lyw-ops.github.io/Paleygraph1/reflections/). Under the stated Lewko and Xi assumptions, any feasible plus row sequence with sum asymptotic to $\sqrt p$ must have $\sum f^4=o(\sqrt p)$. This leaves both energy cases open.
+- [R433, local positivity](https://lyw-ops.github.io/Paleygraph1/local-tests/). For any $k=o(\sqrt p)$, a relaxed example passes all $k$-site tests on the nonsquare Schur complement while retaining a negative Fourier coefficient. The example is infeasible for ordinary theta.
+- [Working papers](https://lyw-ops.github.io/Paleygraph1/highlights/#highlights-groups) include Hoffman strictness, robust cliques, Fourier certificates and conditional sparse spectral gaps.
+
 ### How the Fourier approach could give (G)
 
 A [feasible solution for the minus program](https://lyw-ops.github.io/Paleygraph1/repair/#repair-gain) with value at least $(1+\eta)n/(\sqrt p-1)$ would give $\vartheta_+\le(\sqrt p-1)/(1+\eta)$. We need some fixed $\eta>0$ that works for every sufficiently large eligible prime.
 
-Our [candidate solution](https://lyw-ops.github.io/Paleygraph1/repair/#repair-step) starts with a positive margin over $n/(\sqrt p-1)$, but some Fourier entries are negative. We set them to zero, then project back to restore the support constraint. Projection can make entries negative again. How much margin survives all the corrections?
+In the earlier [witness repair approach](https://lyw-ops.github.io/Paleygraph1/repair/#repair-step), the candidate starts with a positive margin over $n/(\sqrt p-1)$, but some Fourier entries are negative. We set them to zero, then project back to restore the support constraint. Projection can make entries negative again. How much margin survives all the corrections?
 
 | Evidence | What it tells us |
 | --- | --- |
@@ -44,7 +52,7 @@ Write $A_0$ and $A_z$ for the counts of $x$ in $B$ and $zB$, respectively, for w
 
 ### Scope of the public record
 
-The [public research index](research/README.md) contains round records through R349. The [R350–R370 supplement](site/assets/repair-record.json) collects the hypotheses, evidence and corrections behind the [site summary](https://lyw-ops.github.io/Paleygraph1/progress/#recent-results). Later working notes are unpublished. AI agents reviewed the arguments within the scopes recorded for each round. Human review is pending.
+The [public research index](research/README.md) contains round records through R349. The [R350–R370 supplement](site/assets/repair-record.json) collects the hypotheses, evidence and corrections behind the [site summary](https://lyw-ops.github.io/Paleygraph1/progress/#earlier-fourier-witness-estimates). The [site chronology](https://lyw-ops.github.io/Paleygraph1/progress/) contains selected summaries through R433. The underlying round files after R349 remain outside this public archive. AI agents reviewed the arguments within the scopes recorded for each round. Human review is pending.
 
 ## Reproduce the computations
 
@@ -125,6 +133,6 @@ For a specific result, include the round number and link to the version you used
 | Topic | Starting points |
 | --- | --- |
 | Other results | [Near-cliques and spectral gaps](https://lyw-ops.github.io/Paleygraph1/near-cliques/) · [Jacobi sums and Fourier rank](https://lyw-ops.github.io/Paleygraph1/side-results/) |
-| Earlier approaches | [Route map](https://lyw-ops.github.io/Paleygraph1/routes/) · [Delayed window](https://lyw-ops.github.io/Paleygraph1/first-gate/) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
+| Earlier approaches | [Methods by goal](https://lyw-ops.github.io/Paleygraph1/routes/) · [Delayed window](https://lyw-ops.github.io/Paleygraph1/first-gate/) · [Research ledger](research/ledger.md) · [Early milestones](docs/RESEARCH.md) |
 | Computations | [Python catalogue](docs/PYTHON.md) · [Replay guide](docs/REPLAY.md) · [Shared code](python/) · [Round scripts](research/rounds/) · [Data](data/) |
 | Research process | [Coordination records](coordination/) · [Round review guide](docs/ROUND_REVIEW.md) · [Workflow](docs/WORKFLOW.md) · [Site source](site/) |

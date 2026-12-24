@@ -1,16 +1,16 @@
 ---
-title: The first gate
-short_title: The first gate · parked
+title: The first gate in the delayed-window argument
+short_title: Delayed windows
 description: The credited negative tail and the two open estimates that lead toward it.
 ---
 
 (current-obstacle)=
-## Current obstacle
+## Two estimates for the tail
 
 ::::{div}
 :class: paley-gate-opening
 
-Two open estimates lead toward the gate. The direct one asks that two dual rows of a static optimizer stay small at every eligible prime. The signed one asks that a score on the actual orbit stay below the full receiver price on the critical-energy class. Both routes are parked since R319 and R321. The [static Fourier LP route](./routes.md#static-fourier-lp) and its [campaign on U(c)](./campaign.md) followed and paused on 12 December. Later work studies [optimal spectra](./certificates.md), [polynomial certificates](./degree.md) and [rows with one separated level](./separated.md).
+Two open estimates lead toward the gate. The direct one asks that two dual rows of a static optimizer stay small at every eligible prime. The signed one asks that a score on the actual orbit stay below the full receiver price on the critical-energy class. These approaches have been parked since R319 and R321. See [how this argument fits the two sharp bounds](./obstacles.md#sharp-comparison) and [other methods by goal](./routes.md).
 
 :::{div}
 :class: paley-actions

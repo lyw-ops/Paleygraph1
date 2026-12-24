@@ -67,4 +67,4 @@ This would rule out improving the leading coefficient of $H$ within this degree 
 
 The implication uses the corrected R396 argument and three external inputs. The hypergeometric irreducibility and monodromy assumptions (E2) still need a source check. The fixed even-mode law and bounds (E4) received preliminary review. The convolution and trace estimates (E5) received an initial source reading, with further verification pending. The bound leaves larger degrees and unrestricted minus certificates open.
 
-{span .paley-sources}`[Other certificate families](./certificates.md#character-pairs) · [Research chronology](./progress.md#recent-results) · [Review labels](./about.md#how-to-read)`
+{span .paley-sources}`[Other certificate families](./certificates.md#character-pairs) · [Data and replay](./evidence.md#certified-data) · [Research chronology](./progress.md#r398-degrees) · [Review labels](./about.md#how-to-read)`

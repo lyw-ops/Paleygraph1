@@ -1,13 +1,13 @@
 ---
 title: Theta certificates and entropy
 short_title: Theta certificates
-description: Why a short character expansion cannot yield a fixed gain, what a diffuse spectrum would imply, and the four optimal vertices at 97.
+description: Why a short character expansion cannot yield a fixed gain, what a diffuse spectrum would imply, and how to test the entropy criterion.
 ---
 
 :::{div}
 :class: paley-classic-intro
 
-At $p=97$, one optimal Fourier row has relative entropy about $0.906$ and another about $1.015$. This difference matters when a proof needs just one optimum with a sufficiently spread-out spectrum.
+How much can a feasible minus row improve the bound on $\vartheta_+$? Short character expansions have a limit. On the other side, the spread of an optimal plus spectrum gives a possible way to prove a [fixed gap](./obstacles.md#fixed-gap).
 :::
 
 {span .paley-status}`R385–390 · 14 December 2026` We use ordinary Lovász theta. The [two Fourier programs](./problem-26.md#two-complementary-linear-programs) have values $\vartheta_+=\vartheta(\overline{H_p})$ and $\vartheta_-=\vartheta(H_p)$ with product $n=(p-1)/2$. Their rows are real and invariant under $x\mapsto x^{-1}$. We use the counting Fourier transform throughout.
@@ -77,65 +77,26 @@ The [gain identity](#gain-identity) reduces the problem to bounding the $\mu$-av
 
 :::{admonition} What a bound of 0.94 would give
 
-If $B=0.94$ worked uniformly, taking $s=3.5$ would already give an upper coefficient below $0.84$. Optimizing gives approximately $0.839574$. The eight examples below satisfy this budget for a selected optimum. The required uniform bound remains open. [Conjecture 26](./problem-26.md#the-conjecture) asks for the precise limit $1/\sqrt2\approx0.707107$.
+If $B=0.94$ worked uniformly, taking $s=3.5$ would already give an upper coefficient below $0.84$. Optimizing gives approximately $0.839574$. The [eight certified examples](./spectra.md#eight-prime-table) satisfy this budget for a selected optimum. The required uniform bound remains open. [Conjecture 26](./problem-26.md#the-conjecture) asks for the precise limit $1/\sqrt2\approx0.707107$.
 :::
 
 Even the weaker hypothesis that $\sum_{k\ne0}\min(\mu(k),u(k))$ stays above a fixed positive constant for one such optimum per prime would give a fixed gain. On square orders $q=r^2$, by contrast, **every** plus optimum has relative entropy at least $\tfrac14\log q-O(1)$. For the canonical subfield row the exact value is $\log((r^2-3)/(r-1))$.
 
+(certificate-examples)=
+## Testing the criterion
+
 (face-97)=
-## Four vertices at 97
-
-{span .paley-status}`Exact face and interval bounds · R390` At $p=97$, the plus program has twelve variables after identifying inverse pairs. Ten independent equalities hold throughout the optimal face. The two remaining coordinates are the nonnegative Fourier entries $T=y(10)$ and $U=y(21)$, indexed using the generator $5^2$ of $Q$.
-
-:::{figure} assets/optimal-face-97.svg
-:class: paley-face
-:alt: A trapezoid of optimal spectra. The lower vertices have relative entropies 0.90567 and 0.92315. The upper vertices have 1.00399 and 1.01493, respectively. The top edge is shorter.
-:width: 540px
-
-{span .classic-runin}`Figure 1.` Each point in the quadrilateral gives the same optimal plus value. Labels show relative entropy at the vertices, rounded to five places. The two axes use different scales.
-:::
-
-Two dual multipliers vanish, at frequencies $10$ and $21$. The inequalities at $3$ and $19$ cut out the upper and sloping edges. Exact field arithmetic verifies all four vertices and all remaining inequalities. The minus optimum is unique.
-
-The common plus value lies in $[6.948258655255,6.948258655259]$. By convexity, relative entropy attains its maximum at a vertex. Interval arithmetic puts the maximum at $V_{11}$ in $[1.014927445669,1.014927445673]$. Thus **some** optima at this prime pass the $0.94$ test and **some** fail it. A single example cannot separate asymptotic hypotheses.
+**Four vertices at 97.** On the [optimal face](./spectra.md#optimal-face), relative entropy ranges across the proposed budget of $0.94$. Every vertex gives the same theta value.
 
 (eight-primes)=
-## Eight certified examples
-
-At the seven primes other than $97$, strict primal and dual signs certify unique real inversion-even rows on both sides. At $97$ the table uses the vertex $V_{00}$. Both theta values have interval widths below $10^{-8}$ at each prime. The displayed theta values are rounded and the entropy bounds are rounded upward.
-
-| $p$ | $\vartheta_+$ | $\vartheta_-$ | $D$ upper bound |
-| ---: | ---: | ---: | ---: |
-| 97 | 6.94826 | 6.90821 | 0.90568 |
-| 101 | 6.29026 | 7.94880 | 0.75067 |
-| 193 | 9.50576 | 10.09914 | 0.93927 |
-| 197 | 9.65169 | 10.15366 | 0.89880 |
-| 257 | 10.55776 | 12.12379 | 0.85780 |
-| 269 | 11.30671 | 11.85136 | 0.80853 |
-| 401 | 13.92667 | 14.36093 | 0.88923 |
-| 509 | 15.57956 | 16.30342 | 0.88249 |
-
-{span .paley-sources}`[Selected numerical evidence, including bases, active sets and interval endpoints (JSON)](./assets/optimal-spectra.json)`
-
-For a strict basis, take $g$ as listed in the data and form the cosine matrix with entries $\cos(2\pi kj/n)$ for $1\le j\le n/2$ with $g^{2j}\in D_+$. The listed active rows $B$ give $C_B x=-\mathbf1$ and $C_B^{\mathsf T}z=-\mathbf1$. Strict positivity of $z$ and of the remaining slacks, together with invertibility, certifies the optimum. At $97$ the two vanishing multipliers require the separate face calculation above. The seven bases and the face calculation were replayed without the LP solver.
+**Eight certified examples.** The [table of interval bounds](./spectra.md#eight-prime-table) lists a qualifying optimum at each prime together with both theta values and the data for checking the bases.
 
 (computations)=
-## Larger orders
-
-**Interval certificate.** At $p=1{,}000{,}033$ a rational trial vector and an outward interval calculation give
-$$
-1.00076969\le\frac{\vartheta_+}{\sqrt n}\le1.00088152.
-$$
-Here $n=(p-1)/2$, as in the conjecture. The [certificate](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/root-coupled-tail-29.md) bounds ordinary theta directly, independently of the floating-point method used to find the trial. [Saved intervals](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/root-coupled-tail-29-certified.jsonl)
-
-- **Floating-point census.** R220 covers all 1,372 eligible primes through 25,000. These [pair-distance data](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-220-pair-spread-census-rows.csv) are diagnostics. The census does not certify uniqueness.
-- **Prime and square comparisons.** R385 compared numerical LP solutions at 137 selected primes from 17,189 to 99,109 with subfield solutions at 28 square orders. The comparison did not establish a general structural distinction between prime and square optimizers.
-
-{span .paley-sources}`[Rational enclosures, smoothing data and spectral-edge computations](./side-results.md#side-data) · [Five-prime repair experiment](./repair.md#repair-panel)`
+**Larger orders.** See [direct interval bounds](./evidence.md#certified-data) up to $p=1{,}000{,}033$ and the [floating-point census](./evidence.md#numerical-tests). Finite checks cannot establish a uniform entropy bound.
 
 (what-remains)=
 ## What remains open
 
-[Pointwise strictness](./highlights.md#highlights-hoffman) holds at every eligible prime from $13$ onward. We still lack a uniform positive fraction of the gain for all large primes. The [entropy criterion](#entropy-criterion) would suffice for that intermediate goal. Determining the sharp limit would require more.
+[Pointwise strictness](./highlights.md#highlights-hoffman) holds at every eligible prime from $13$ onward. We still lack a uniform positive fraction of the gain for all large primes. The [entropy criterion](#entropy-criterion) would suffice for that intermediate goal. The [two sharp bounds](./obstacles.md#sharp-comparison) remain open.
 
 {span .paley-status}`Scope of review` R385 had a separate AI review. R386–390 used separate reviews with fresh inputs to the same model. The numerical reviewers inspected the code and outputs, and the project coordinator ran the verifiers. These pages summarize the reviewed statements and selected data. Human verification is pending.

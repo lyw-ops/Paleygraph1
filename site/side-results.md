@@ -1,18 +1,15 @@
 ---
-title: Side results
-description: Results, computations and tools the search produced along the way that can be read without its main line.
+title: Further results
+short_title: Further results
+description: Statements, proof references and review notes for spectral bounds, cliques, additive combinatorics and Jacobi sums.
 ---
 
-:::{div}
-:class: paley-classic-intro
+For a short overview, see [Results by topic](./highlights.md). This reference collects precise statements, assumptions and source links.
 
-Results the search produced along the way that stand on their own. Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=|Q|$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent AI agent checked the argument. Human review is pending.
-:::
+Throughout, $p\equiv1\pmod4$ is prime, $\chi$ is the quadratic character, $Q$ is the set of nonzero squares, $n=|Q|$, and a *local clique* is a clique in $H_p$, the graph induced on $Q$. *Audited* means an independent AI agent checked the argument. Human review is pending.
 
 (side-theta)=
 ## Theta and spectral bounds
-
-For a short overview see the [research highlights](./highlights.md). The [certificate and entropy results](./certificates.md) cover R385–390, including the conditional gain and the optimal face at $97$.
 
 (side-sparse-spectrum)=
 :::{div}
@@ -27,7 +24,7 @@ For a short overview see the [research highlights](./highlights.md). The [certif
 :::{div}
 :class: classic-result
 
-{span .classic-label}`Theorem` {span .classic-title}`(Hoffman strictness).` For every prime $p\ge13$, $\vartheta_+(p)<H_p=nL/(n/2+L)$, where $L$ is minus the least eigenvalue of the complementary adjacency. Equality holds at $p=5$ and on every square order. The gap is explicit but very small, so the leading constant is unchanged.
+{span .classic-label}`Theorem` {span .classic-title}`(Hoffman strictness).` For every eligible prime $p\ge13$, $\vartheta_+(p)<B_p=nL/(n/2+L)$, where $L$ is minus the least eigenvalue of the complementary adjacency. Equality holds at $p=5$ and over odd square orders. For primes starting at $13$, the proof rules out the Fourier support required by equality. It is analytic for $p>157^2$ and uses exact modular checks below that cutoff. The resulting bound has the same leading constant.
 
 {span .classic-meta}`Audited · [Proof](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/gpt-hoffman-strictness-200.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/native-claude-audit-200.md)`
 :::
@@ -36,7 +33,7 @@ For a short overview see the [research highlights](./highlights.md). The [certif
 :::{div}
 :class: classic-result
 
-{span .classic-label}`Theorem` {span .classic-title}`(The Hoffman limit).` $H_p/\sqrt n\to\sqrt2$. In particular no Hoffman-type ratio bound reaches the conjectured constant $1$.
+{span .classic-label}`Theorem` {span .classic-title}`(The Hoffman limit).` $B_p/\sqrt n\to\sqrt2$. In particular no Hoffman-type ratio bound reaches the conjectured constant $1$.
 
 {span .classic-meta}`Audited · [Proof](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/gpt-neighbourhood-projectors-198.md) · [Kunisky](https://arxiv.org/abs/2303.16475)`
 :::
@@ -45,10 +42,12 @@ For a short overview see the [research highlights](./highlights.md). The [certif
 :::{div}
 :class: classic-result
 
-{span .classic-label}`Theorem` {span .classic-title}`(Square orders).` Over $\mathbb F_{r^2}$, $\vartheta(\overline{H_q})=r-1$ and $\vartheta(H_q)=(r+1)/2$, attained by the subfield clique; over odd prime squares the optimum is unique. Hence the normalized limit there is $\sqrt2$, and a proof of the conjecture must use primality.
+{span .classic-label}`Theorem` {span .classic-title}`(Square orders).` For $q=r^2$ with $r$ an odd prime power, $\vartheta(\overline{H_q})=r-1$ and $\vartheta(H_q)=(r+1)/2$, with the plus value attained by the subfield clique. For odd prime $r$ the optimal plus spectrum is unique. Hence the normalized limit there is $\sqrt2$, and a proof of the conjecture must use primality.
 
 {span .classic-meta}`Audited · [Proof](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/square-order-control.md) · [Uniqueness](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/square-endpoint-uniqueness.md)`
 :::
+
+**Regularization and square orders.** The reciprocal quadratic values converge to one at [fixed positive width](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/parallel-fixed-width-13.md), and uniformly down to [slowly shrinking widths](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/parallel-complexity-14.md) with $s_q\log_2^*q\to\infty$. These results hold even at square orders. See also the [proof of uniqueness for odd prime $r$](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/square-endpoint-uniqueness.md).
 
 (side-codegree)=
 :::{div}
@@ -84,7 +83,7 @@ For a short overview see the [research highlights](./highlights.md). The [certif
 :::{div}
 :class: classic-result
 
-{span .classic-label}`Theorem` {span .classic-title}`(Short quadratic images).` Let $N=\lfloor C\sqrt p\rfloor$. The matrix $\chi(t-s)\chi(t+s)$ on $[1,N]$ has operator norm $O_C(p^{1/2-1/224}(\log p)^{5/4})$. Hence a local clique meets any $d\cdot\{t^2:t\le N\}$ in $o(\sqrt p)$ points.
+{span .classic-label}`Theorem` {span .classic-title}`(Short quadratic images).` Fix $C>0$ and let $N=\lfloor C\sqrt p\rfloor$. The matrix $\chi(t-s)\chi(t+s)$ on $[1,N]$ has operator norm $O_C(p^{1/2-1/224}(\log p)^{5/4})$. Hence a local clique meets any nonzero dilate $d\cdot\{t^2:1\le t\le N\}$ in at most $O_C(p^{1/2-1/224}(\log p)^{5/4})$ points.
 
 {span .classic-meta}`Audited · [Proof](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/gpt-prime-quadratic-image-clique-intersection-214.md) · [Audit](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/gpt-isolated-audit-214.md)`
 :::
@@ -138,7 +137,7 @@ For a short overview see the [research highlights](./highlights.md). The [certif
 
 The coordinators accepted the following five results after separate agent audits. In R348 the only auditor used the worker's own model, GPT Astra 6.3. An independent line-by-line check of Lemma 8 through Theorem 11 is still pending. An independent Claude Opus agent audited R349. These are agent acceptances. Human certification is pending. All proof obligations remain unchanged for [the fixed gain (G)](./campaign.md#why-this-target) or [Conjecture 26](./problem-26.md#the-conjecture).
 
-{span .paley-sources}`[R348 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/round-348-acceptance.json) · [R349 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/round-349-acceptance.json) · [Progress](./progress.md#recent-results)`
+{span .paley-sources}`[R348 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/55e52512ba9b6b328a72d96c39f680b7c5c82c9f/research/round-348-acceptance.json) · [R349 acceptance](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/round-349-acceptance.json) · [R349 summary](./progress.md#r349-sampling)`
 :::
 
 In this section $q\equiv1\pmod4$ is a prime power, $Q$ is the group of nonzero squares in $\mathbb F_q$ and $n=(q-1)/2$. Put $s(x)=\chi(1-x)$ and $D_\pm=\{x\in Q:s(x)=\pm1\}$. For $T_{xy}=\chi(x-y)/\sqrt q$ and $D_+\ne\varnothing$ write
@@ -253,22 +252,13 @@ The right side is positive for all sufficiently large $p$ since $C>82/12=41/6$. 
 
 {span .classic-runin}`Scope.` The injectivity result is qualitative. The question for all sufficiently large primes remains open, as does a polynomial lower bound for the least eigenvalue.
 
-{span .classic-runin}`Density.` No specialist has reviewed the agent proof of the density bound. The [density argument](./highlights.md#highlights-primes) concerns primes congruent to one modulo four. For comparison, [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347) gives a lower bound above $0.5436$ among all primes for $P^+(p-1)\ge\sqrt p$. The two statements have different thresholds and populations.
+{span .classic-runin}`Density.` No specialist has reviewed the agent proof of the density bound. The estimate concerns primes congruent to one modulo four. The proof counts the logarithmic weight of small prime factors of $p-1$. Bombieri–Vinogradov supplies the first two moments up to the required cutoffs, and Brun–Titchmarsh bounds the intervening range. A covariance estimate gives $2-3z\le\sqrt{z(1-z)/2}$ for the limiting lower proportion in the proof. Solving this inequality gives the constant above.
+
+For comparison, [Yang's 2026 preprint](https://arxiv.org/abs/2609.24347) gives a lower bound above $0.5436$ among all primes for $P^+(p-1)\ge\sqrt p$. The two statements have different thresholds and populations.
 
 {span .classic-runin}`Finite evidence.` For every prime $p\equiv1\pmod4$ with $17\le p\le20000$, the audit certified full row rank over $\mathbb F_p$ for the selected $E_t$, including primes outside the stated class. The rank calculation was exact. The selection of $E_t$ used binary64 arithmetic without interval certification. {span .classic-meta}`[Finite checks](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-349-audit-checks.py) · [Audit, section 7](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/claude-independent-audit-jacobi-injectivity-349.md)`
 
 (side-data)=
 ## Computations
 
-| Data | Range | Kind |
-| --- | --- | --- |
-| [Theta, both sides](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/theta-certified.csv) | 20 primes up to 1997 | Rational enclosures |
-| [Theta by smoothing](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/smoothing-certified.csv) | 12 primes up to 1,000,033 | Interval certified |
-| [Theta at prime powers](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/native-claude-ns-universality-certified-194.md) | $5^3$ to $5^7$; $7^2$, $13^2$, $3^6$ | Certified; exact on squares |
-| [Optimal spectra](./certificates.md#eight-primes) | 8 primes from 97 to 509 | Interval bounds and an exact face at 97 |
-| [Pair distances](https://github.com/lyw-ops/Paleygraph1/blob/1bd5221a801eb755210a282e7e760bf0ccd97f06/research/paley-220-pair-spread-census-rows.csv) | All 1,372 eligible primes through 25,000 | Floating point |
-| [Theta by two LPs](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/theta-large.csv) | primes up to 10009 | Floating point |
-| [Fourier witnesses](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data/witnesses.csv) | primes up to 200009 | Floating point |
-| [Two-vertex spectral edge](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/research/paley-324-dispersion-proof-route-check.jsonl) | primes up to 512009 | Floating point |
-
-{span .classic-meta}`[All data](https://github.com/lyw-ops/Paleygraph1/tree/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/data) · [Replay guide](https://github.com/lyw-ops/Paleygraph1/blob/1cc9f9afffc0c1b1e8975f8e3990f845f52f47e9/docs/REPLAY.md)`
+The data catalogue separates [certified bounds](./evidence.md#certified-data) from [floating-point experiments](./evidence.md#numerical-tests). To check the two theta conventions, [run the six-vertex example](./evidence.md#replay-example).

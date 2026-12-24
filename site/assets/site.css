@@ -172,10 +172,6 @@ main figure figcaption {
   line-height: 1.45;
 }
 
-main article:has(> .paley-home) > div:has(.myst-outline-section) {
-  display: none;
-}
-
 main .paley-home {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -296,37 +292,45 @@ main .paley-actions p a:hover {
   text-underline-offset: 0.18em;
 }
 
-/* Reading cards: one column on a phone, two columns from a tablet up. */
+/* The four reading paths on the overview follow the book's section order. */
 main .paley-reading-links {
+  display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0.75rem 1.5rem;
+  gap: 1.25rem 2.5rem;
+  padding-block-end: 1.5rem;
+}
+
+main .paley-reading-links > div {
+  border-top: 1px solid var(--paley-rule);
+}
+
+main .article .paley-reading-links h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-style: normal;
+}
+
+main .paley-reading-links h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--paley-accent);
+  text-decoration: none;
+}
+
+main .paley-reading-links h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main .paley-reading-links p {
+  margin: 0;
 }
 
 @media (min-width: 40rem) {
   main .paley-reading-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-
-main .paley-reading-links .myst-card {
-  display: block;
-  height: 100%;
-  margin: 0;
-  padding: 0.85rem 1rem;
-  border-block-start: 2px solid var(--paley-accent);
-  color: var(--paley-ink);
-  text-decoration: none;
-}
-
-main .paley-reading-links .myst-card-title {
-  padding: 0;
-  color: var(--paley-accent);
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-
-main .paley-reading-links p {
-  margin: 0.35rem 0 0;
 }
 
 main .paley-gate-opening {
@@ -511,9 +515,7 @@ main .katex-display {
   padding-block: 0.25rem;
 }
 
-/* Below the width where the outline has its own column, it becomes a single
-   centered line of section links under the title, on every reading page.
-   Only the section level is listed. */
+/* On narrow screens the outline lists section links under the title. */
 @media (max-width: 63.999rem) {
   main article > div:has(> .myst-outline-section) {
     margin-block: 0 1.75rem;
@@ -535,7 +537,7 @@ main .katex-display {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.15rem 0;
+    gap: 0 1.2rem;
   }
 
   main .myst-outline-item {
@@ -543,19 +545,16 @@ main .katex-display {
   }
 
   main .myst-outline-item > a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    text-align: center;
     padding: 0.3rem 0;
     color: var(--paley-accent);
     font-size: 1.05rem;
     font-variant-caps: all-small-caps;
     letter-spacing: 0.06em;
     line-height: 1.3;
-  }
-
-  main .myst-outline-item:has(~ .myst-outline-item > a.pl-2)::after {
-    content: "\00b7";
-    margin-inline: 0.7em;
-    color: var(--paley-muted);
   }
 }
 
@@ -825,22 +824,6 @@ main .paley-actions p > :first-child a {
 
 main .paley-actions p a::after {
   content: "\2002\2192";
-}
-
-/* Cards: a hairline above, a small-capital title. */
-main .paley-reading-links .myst-card {
-  border: 0;
-  border-block-start: 1px solid var(--paley-ink);
-  border-radius: 0;
-  box-shadow: none;
-  background: transparent;
-}
-
-main .paley-reading-links .myst-card-title {
-  font-variant-caps: all-small-caps;
-  font-size: 1.1em;
-  letter-spacing: 0.08em;
-  text-decoration: none;
 }
 
 /* Roadmap steps read as entries in a ruled list: no tinted boxes. The

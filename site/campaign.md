@@ -1,10 +1,10 @@
 ---
 title: The spectral edge
-short_title: The spectral edge · paused
+short_title: The spectral edge
 description: How the common neighbourhood enters the search for a fixed improvement to the theta bound, and what the small-support results leave open.
 ---
 
-{span .paley-status .status-open}`Paused · 12 December 2026` The [near-clique and small-support bounds](./near-cliques.md) answer two questions raised by this approach. The main spectral question remains open for weights spread across the common neighbourhood of two adjacent vertices.
+{span .paley-status .status-open}`Paused · 12 December 2026` The [near-clique and small-support bounds](./near-cliques.md) answer two questions raised by this approach. The main spectral question remains open for weights spread across the common neighbourhood of two adjacent vertices. It is one step toward a [fixed gap](./obstacles.md#fixed-gap).
 
 (campaign-target)=
 ## The target

@@ -10,7 +10,7 @@ $$
 1\longleftrightarrow4\longleftrightarrow3\longleftrightarrow12
 \longleftrightarrow9\longleftrightarrow10\longleftrightarrow1.
 $$
-Its theta is $3$. An independent triple gives the lower bound and a partition into three adjacent pairs gives the upper bound. The product identity for vertex-transitive graphs then gives theta $2$ on the complement. At this prime the two numbers bracket $\sqrt6$. The conjecture asks whether the two ratios to $\sqrt{(p-1)/2}$ both approach $1$ as the prime grows.
+Its theta is $3$. An independent triple gives the lower bound and a partition into three adjacent pairs gives the upper bound. The product identity for vertex-transitive graphs then gives theta $2$ on the complement. At this prime the two numbers bracket $\sqrt6$. The conjecture asks whether the two ratios to $\sqrt{(p-1)/2}$ both approach $1$ as the prime grows. [Check the numbers with Python](./evidence.md#replay-example).
 
 (the-conjecture)=
 ## The conjecture
@@ -50,3 +50,5 @@ where $f$ is real and inversion-even. The zero frequency is denoted by $0$. The 
 Lovász's vertex-transitive identity gives $\vartheta_+\vartheta_-=n$. An upper bound $(1+o(1))\sqrt n$ on **each** side therefore gives the corresponding lower bounds. This is why the search tracks both Fourier cones and why a proof plan for one upper half still needs an argument for the other.
 
 {span .paley-status}`Proof and verification` {span .paley-sources}`[Published Fourier LP proof, Proposition 2](https://arxiv.org/html/1907.05971#S3) · [Lovász's product theorem](https://doi.org/10.1109/TIT.1979.1055985) · [Lean-checked finite Fourier extraction on both sides](https://jig.so/p/7?s=20) · [Lean-checked Paley product identity](https://jig.so/p/7?s=11)`
+
+Continue to the [two sharp bounds](./obstacles.md#sharp-comparison) or see how the [fixed gap](./obstacles.md#fixed-gap) would improve the clique bound.

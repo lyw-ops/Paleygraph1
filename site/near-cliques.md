@@ -1,5 +1,6 @@
 ---
 title: Near-cliques and spectral gaps
+short_title: Near-cliques and spectra
 description: A robust clique bound for prime Paley graphs and an operator norm bound for every set of at most 1.03 times the square root of the field size.
 ---
 
@@ -35,7 +36,20 @@ $$
 
 The size restriction disappears here. For $m>d+1$, a uniformly chosen subset of size $d+1$ has expected error fraction at most $\varepsilon_0$. The theorem would bound that subset by $O(\sqrt p)$, a contradiction for large $p$.
 
-At zero error we recover the leading constant of [Hanson and Petridis](https://arxiv.org/abs/1905.09134). Even at $\varepsilon_0=0.05$ the coefficient of $\sqrt p$ is below $0.942$. [Compare the coefficients at five error levels](./highlights.md#highlights-cliques).
+At zero error we recover the leading constant of [Hanson and Petridis](https://arxiv.org/abs/1905.09134). Even at $\varepsilon_0=0.05$ the coefficient of $\sqrt p$ is below $0.942$.
+
+(error-levels)=
+### The effect of missing edges
+
+For a fixed upper bound $\varepsilon_0$ on the error, write the conclusion as $m\le c\sqrt p+O(1)$. The coefficient reaches one at $\varepsilon_0=(2-\sqrt3)/4\approx6.70\%$. The table gives $c=(2-4\sqrt{\varepsilon_0(1-\varepsilon_0)})^{-1/2}$ to four decimals.
+
+| Error bound $\varepsilon_0$ | Coefficient $c$ |
+| ---: | ---: |
+| 0% | 0.7071 |
+| 1% | 0.7901 |
+| 3% | 0.8712 |
+| 5% | 0.9415 |
+| 6.70% | 1.0000 |
 
 (small-support-gap)=
 ## What changes when vertices carry weights?

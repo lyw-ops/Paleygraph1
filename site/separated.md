@@ -7,7 +7,7 @@ description: A sharp upper coefficient for a class of Paley theta rows, the role
 :::{div}
 :class: paley-classic-intro
 
-Can a collection of tiny entries change the leading term of a theta bound? In one feasible row every positive entry away from the identity tends to zero, yet together they contribute about $\sqrt p/2$. The new bound isolates where this sum enters.
+Can a collection of tiny entries change the leading term of a theta bound? In one feasible row every positive entry away from the identity tends to zero, yet together they contribute about $\sqrt p/2$. The bound isolates where this sum enters.
 :::
 
 {span .paley-status}`R410 · Restricted upper bound` The argument uses the prime [near-clique estimate](./near-cliques.md#near-clique-bound). It does not depend on the external hypotheses in the [projective spectral estimate](./progress.md#r409-gap). Human review is pending.
@@ -59,7 +59,7 @@ $$
 - If $W=o(t)$, the upper coefficient is $1/\sqrt2$, the one predicted by [Conjecture 26](./problem-26.md#the-conjecture).
 - To stay a fixed fraction below $t$, it suffices that $\limsup W/t<1-1/\sqrt2\approx0.292893$.
 
-**What is open?** We do not know whether for every large prime we can choose an optimal row with this separation and sufficiently little weak positive mass. An optimum may have several positive levels, or too much mass at the small ones. Even an upper bound with the conjectured coefficient would leave the matching lower bound to prove.
+**What is open?** We do not know whether for every large prime we can choose an optimal row with this separation and sufficiently little weak positive mass. An optimum may have several positive levels, or too much mass at the small ones. Even an upper bound with the conjectured coefficient would leave the [matching lower bound](./obstacles.md#sharp-comparison) to prove.
 
 (separated-proof)=
 ## Two groups share the Fourier mass
@@ -137,4 +137,4 @@ Among the neighbors of $x$, an independent set of $m$ vertices with no exception
 
 Three such subgroups through $1$ would have orders dividing $n$ with pairwise greatest common divisors at most $61D$, since $Q$ is cyclic. Their least common multiple would be at least the product of their orders divided by the product of the three pairwise greatest common divisors, exceeding $n$. At most two remain. All smaller enlargements through $1$ together cover at most $300KD n^{1/3}=o(t)$ points. This proves the cover.
 
-{span .paley-sources}`[Near-clique proof](./near-cliques.md#wronskian-proof) · [Other approaches](./routes.md) · [Progress through R419](./progress.md#recent-results)`
+{span .paley-sources}`[Near-clique proof](./near-cliques.md#wronskian-proof) · [Other approaches](./routes.md) · [The later fixed-height result](./reflections.md#fixed-height)`

@@ -1,6 +1,6 @@
 ---
 title: Repairing a Fourier witness
-short_title: Witness repair · paused
+short_title: Fourier witness repair
 description: Why the first few multiples of the square root of p matter, what the five prime controls show, and which uniform estimate is missing.
 ---
 
@@ -15,7 +15,7 @@ Write $r=\sqrt p$ and $n=(p-1)/2$. The [two Fourier programs](./problem-26.md#tw
 $$
 \vartheta_+(p)\le \frac{r-1}{1+\eta}.
 $$
-This would prove the fixed gain **(G)**, $\limsup_p\vartheta_+(p)/\sqrt p<1$. [Conjecture 26](./problem-26.md#the-conjecture) asks for the specific limit $1/\sqrt2$ in this normalization.
+This would prove the [fixed gap **(G)**](./obstacles.md#fixed-gap), $\limsup_p\vartheta_+(p)/\sqrt p<1$. [Conjecture 26](./problem-26.md#the-conjecture) asks for the specific limit $1/\sqrt2$ in this normalization.
 
 R351 gives a second way to recognize such witnesses when their counting norms stay bounded. Take real inversion-even functions $f$ on the nonzero squares $Q$ with $f(1)=1$, $\widehat f\ge0$ and $\widehat f(0)=r-1$. For $D_-=\{x\in Q:\chi(1-x)=-1\}$ define
 $$
@@ -133,6 +133,6 @@ A separate experiment replaces clipping with reflection, $X_{j+1}=P|X_j|$. At or
 
 The R384 review paused this approach. The prefix estimate remains open. Later work considers the [spectrum of a true optimum](./certificates.md#entropy-criterion) and [limits on short witnesses](./certificates.md#character-pairs).
 
-These results underwent scoped AI review. Human review is pending. The [mathematical record for R350–R370](./assets/repair-record.json) collects the hypotheses, finite evidence and corrections from the round reports. The [round-by-round account](./progress.md#recent-results) distinguishes the conditional implications from the computations.
+These results underwent scoped AI review. Human review is pending. The [mathematical record for R350–R370](./assets/repair-record.json) collects the hypotheses, finite evidence and corrections from the round reports. The [round-by-round account](./progress.md#earlier-fourier-witness-estimates) distinguishes the conditional implications from the computations.
 
 {span .paley-sources}`[R335 character inputs](https://github.com/lyw-ops/Paleygraph1/blob/03d79832b58804446f914574cd1516d9e9088811/research/claude-conjecture-26-reduction-335.md) · [R342 bounds](./near-cliques.md#small-support-gap)`

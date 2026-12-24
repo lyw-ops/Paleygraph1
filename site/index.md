@@ -1,6 +1,9 @@
 ---
 title: The Paley localization problem
-description: Results on Paley cliques, Fourier certificates and the open Lovász theta limit through R419.
+short_title: Overview
+site:
+  hide_outline: true
+description: Start with the six-cycle at prime 13, see which estimates would settle Conjecture 26, or find a result, computation or source.
 ---
 
 :::::{div}
@@ -9,14 +12,18 @@ description: Results on Paley cliques, Fourier certificates and the open Lovász
 ::::{div}
 :class: paley-home-lead
 
-**Randomstrasse101 · Conjecture 26**
+**Randomstrasse101 · Conjecture 26 · Open**
 
-Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does $\vartheta(\overline{H_p})\sim\sqrt{p/2}$ as $p\to\infty$ through primes $p\equiv1\pmod4$? Here $\vartheta$ denotes the Lovász theta function.
+Let $H_p$ be the graph on the neighbors of zero in the Paley graph of prime order $p$. Does the Lovász theta number of its complement satisfy
+$$
+\vartheta(\overline{H_p})\sim\sqrt{p/2}
+$$
+as $p$ grows through primes $p\equiv1\pmod4$?
 
 :::{div}
 :class: paley-actions
 
-[Research highlights](./highlights.md) [Read Problem 26](./problem-26.md)
+[Problem 26](./problem-26.md) [Open estimates](./obstacles.md)
 :::
 ::::
 
@@ -26,122 +33,59 @@ Let $H_p$ be the graph induced by the neighbors of $0$ in the Paley graph. Does 
 (where-the-search-stands)=
 ## Where the search stands
 
-**Conjecture 26 remains open.** For a class of feasible rows, we now have the upper bound $\sqrt{p/2}+o(\sqrt p)$. It requires one separated band of positive entries and a total of $o(\sqrt p)$ from the smaller positive entries. We do not know whether an optimal row always meets these conditions.
+Under [incidence and character sum assumptions](./reflections.md#fixed-height), a row approaching the Hoffman coefficient must spread its mass among small entries. Can local tests rule this out? [R433 shows why small blocks can miss a violation](./local-tests.md). The [fixed gap](./obstacles.md#fixed-gap) remains open.
 
-[The new bound](./separated.md) [Latest results · R419](./progress.md#recent-results)
+[Results by topic](./highlights.md) [Working papers](./highlights.md#highlights-groups)
 ::::
 
 :::{figure} assets/paley-13.svg
 :alt: The six neighbors of zero in Paley(13) form the cycle 1, 4, 3, 12, 9, 10, 1. Dotted lines connect those vertices to zero in the original graph.
 :width: 460px
 
-{span .classic-runin}`Figure 1.` The six neighbors of $0$ in $G_{13}$ form the outer cycle $H_{13}$. The theta values are $\vartheta(H_{13})=3$ and $\vartheta(\overline{H_{13}})=2$. [Work through the example](./problem-26.md#start-with-six-vertices)
+{span .classic-runin}`Figure 1.` At $p=13$ the six neighbors form a cycle. Its theta number is $3$ and its complement has theta number $2$. [Work through the example](./problem-26.md#start-with-six-vertices)
 :::
-
 :::::
 
-## Research record
+(research-record)=
+## Explore the research
 
-[How to cite this project or a specific result](./about.md#how-to-cite)
+:::::{div}
+:class: paley-reading-links
 
+::::{div}
 (home-results)=
-### Results
+### [Results and proofs](./highlights.md)
 
-::::{grid} 1
-:class: paley-reading-links
-
-:::{card} Research highlights
-:link: ./highlights.md
-
-Selected results on theta bounds, near-cliques, sparse vectors, large prime factors and certificate size.
-:::
-
-:::{card} When small entries control the theta bound
-:link: ./separated.md
-
-How near-cliques and Fourier positivity give the conjectured upper coefficient for a restricted class of rows.
-:::
-
-:::{card} Polynomial certificate degree
-:link: ./degree.md
-
-How much of the improvement can a low-degree polynomial capture? Certified thresholds at 18 primes.
-:::
-
-:::{card} Near-cliques and spectral gaps
-:link: ./near-cliques.md
-
-Full proofs of the bounds for sets with missing edges and for arbitrary complex weights on small supports.
-:::
-
-:::{card} Side results
-:link: ./side-results.md
-
-Theorems on Paley cliques and character sums, Jacobi-hole estimates and certified theta computations that stand apart from the main line.
-:::
-
+Find a bound by topic, from [near-cliques](./near-cliques.md) to [Fourier certificates](./certificates.md).
 ::::
 
+::::{div}
+(home-computations)=
+### [Computations and data](./evidence.md)
+
+Reproduce the six-cycle calculation or compare [bounds at eight primes](./spectra.md#eight-prime-table).
+::::
+
+::::{div}
 (home-routes)=
-### Routes
+### [Methods by goal](./routes.md)
 
-::::{grid} 1
-:class: paley-reading-links
-
-:::{card} Routes explored
-:link: ./routes.md
-
-Every approach, its status, and what it establishes and where it stops.
-:::
-
-:::{card} Theta certificates and entropy
-:link: ./certificates.md
-
-A conditional bound, eight certified examples and the four optimal vertices at prime 97.
-:::
-
-:::{card} Repairing a Fourier witness · paused
-:link: ./repair.md
-
-How a correction can restore positivity, what it costs, and why the remaining inequality matters.
-:::
-
-:::{card} The spectral edge · paused
-:link: ./campaign.md
-
-Why the common neighbourhood matters, which bounds hold on small sets, and where the argument stops.
-:::
-
-:::{card} The first gate · parked
-:link: ./first-gate.md
-
-The credited negative tail and the two open estimates that lead toward it.
-:::
-
+See what each argument needs and where it stops, including the [Fourier repair method](./repair.md).
 ::::
 
+::::{div}
 (home-record)=
-### Record
+### [Research chronology](./progress.md)
 
-::::{grid} 1
-:class: paley-reading-links
-
-:::{card} Progress and evidence
-:link: ./progress.md
-
-A dated chronology of results, public milestones and selected numerical evidence.
-:::
-
-:::{card} About this record
-:link: ./about.md
-
-What the review labels mean and how the multi-agent search is run.
-:::
-
+Look up a round, check the [review labels](./about.md#how-to-read) or [cite a result](./about.md#how-to-cite).
 ::::
+
+:::::
 
 :::{div}
 :class: paley-colophon
 
-Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted research site follows the chapter structure of the KLS project. Snapshot through **R419 · 20 December 2026**. Human review is pending. {span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
+Afonso S. Bandeira stated the conjecture following numerical work by Mark Magsino, Dustin Mixon and Hans Parshall. This AI-assisted record covers selected results [through R433](./progress.md#recent-results) as of 24 December 2026. Human review is pending.
+
+{span .paley-sources}`[Original problem](https://randomstrasse101.math.ethz.ch/posts/PaleyGraph/) · [Fourier formulation](https://arxiv.org/abs/1907.05971) · [How the search works](./about.md#about-workflow) · [KLS research site](https://human-ai-mathematics.github.io/kls-conjecture-search/)`
 :::
